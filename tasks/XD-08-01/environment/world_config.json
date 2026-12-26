@@ -1,0 +1,76 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-08-01",
+  "view_id": "view_a",
+  "as_of_date": "2026-08-09",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-08-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-08-09",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "luhui_asphalt_tax_inc_twd",
+        "type": "integer",
+        "description": "甲廠商瀝青 total quoted amount in TWD including 5% VAT"
+      },
+      {
+        "key": "asphalt_prime_vs_lowest_sub_untaxed_margin_twd",
+        "type": "integer",
+        "description": "Untaxed gross spread in TWD: Prime BOQ asphalt subtotal minus lowest asphalt subcontractor untaxed subtotal"
+      },
+      {
+        "key": "negative_margin_cable_spec",
+        "type": "enum",
+        "options": [
+          "XLPE_22MM_3C",
+          "XLPE_14MM_3C",
+          "XLPE_2MM_3C",
+          "NONE"
+        ],
+        "description": "Which XLPE cable specification in 丁廠商電纜's quote has a quoted unit price per meter exceeding our Prime BOQ unit price?"
+      },
+      {
+        "key": "ruimei_pcc_table2_design_fee_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum Design & Tender Assist fee cap in TWD under 機關委託技術服務廠商評選及計費辦法 附表二 (non-building) on the project's exact untaxed direct construction BOQ subtotal"
+      },
+      {
+        "key": "ruimei_pcc_table2_supervision_fee_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum Supervision (監造) fee cap in TWD under 附表二 (non-building) on the project's exact untaxed direct construction BOQ subtotal"
+      },
+      {
+        "key": "swcb_park_sports_ground_bond_twd",
+        "type": "integer",
+        "description": "Statutory SWCB bond in TWD under 水土保持保證金繳納及保管運用辦法第2條 for a park/sports-ground grading project with approved SWC engineering cost equal to the 瑞美運動 BOQ subtotal (rounded down to whole NT$10,000 per Art. 2(3))"
+      },
+      {
+        "key": "moenv_road_class2_rate_twd_m2_mo",
+        "type": "decimal",
+        "tolerance": 0.01,
+        "description": "Statutory MOENV Class-2 air pollution control fee rate in TWD per m2-month for Road Engineering (道路工程第二級費率)"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

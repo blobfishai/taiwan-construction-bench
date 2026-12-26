@@ -1,0 +1,90 @@
+{
+  "task_id": "XD-02-01",
+  "views": {
+    "view_a": {
+      "answers": {
+        "site_superintendent_mandatory": true,
+        "qc_staffing_min_fulltime_engineers": 1
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-02-01）"
+        },
+        {
+          "file": "drive/01-投標廠商資格審查表.docx",
+          "quote": "農業部農村發展及水土保持署花蓮分署"
+        },
+        {
+          "file": "drive/02-9.投標廠商資格審查表.docx",
+          "quote": "投標廠商資格審查表(本文件應放入證件封內、各項資格證明文件均用影印本並填妥廠商基本資料)"
+        },
+        {
+          "file": "drive/03-9.投標廠商資格審查表.docx",
+          "quote": "投標廠商資格審查表(本文件應放入證件封內、各項資格證明文件均用影印本並填妥廠商基本資料)"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "site_superintendent_mandatory": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "qc_staffing_min_fulltime_engineers": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "site_superintendent_mandatory": true,
+        "qc_staffing_min_fulltime_engineers": 2
+      },
+      "oracle_citations": [
+        {
+          "file": "drive/01-投標廠商資格審查表.docx",
+          "quote": "農業部農村發展及水土保持署花蓮分署"
+        },
+        {
+          "file": "drive/01-投標廠商資格審查表.docx",
+          "quote": "農業部農村發展及水土保持署花蓮分署"
+        },
+        {
+          "file": "drive/01-投標廠商資格審查表.docx",
+          "quote": "農業部農村發展及水土保持署花蓮分署"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 141,400,000 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 164,024,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "site_superintendent_mandatory": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "qc_staffing_min_fulltime_engineers": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      },
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (qc_staffing_min_fulltime_engineers)."
+    }
+  }
+}

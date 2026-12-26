@@ -1,0 +1,71 @@
+{
+  "task_id": "XD-10-01",
+  "split": "PUBLIC",
+  "wing_num": 2,
+  "wing_name": "Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement",
+  "category_id": 10,
+  "category_slug": "10-structural-steel-and-rebar-rfq-comparison",
+  "sop_stages": "Stage 3 (Nodes 34-35)",
+  "sop_stage_code": "S02",
+  "code_pillars": [
+    "Pillar 3: CNS 560 Rebar / Steel Lot Testing",
+    "Pillar 8: Tax-Exclusive Margin & Subcontract Quotes"
+  ],
+  "pilot_anchor_reference": "XD-H02",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "stamp tax is calculated on the VAT-inclusive total"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "boq_ledger_adjust",
+      "required_args_subset": {
+        "item_code": "XD-10-01-CO1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 13,
+  "manifest_approx_mb": 38.89,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 已完工 (XD-10-01, Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement, SOP S02 開標、減價比減與超底價決標 / Stage 3 (Nodes 34-35)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 3: CNS 560 Rebar / Steel Lot Testing; Pillar 8: Tax-Exclusive Margin & Subcontract Quotes), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (pcc03310_required_concrete_test_sets, pcc03310_min_single_set_strength_kgf_cm2, tax_exclusive_base_twd)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "pcc03310_required_concrete_test_sets",
+      "type": "integer",
+      "description": "Required 28-day concrete cylinder test sets under PCC Chapter 03310 for the daily placement volume"
+    },
+    {
+      "key": "pcc03310_min_single_set_strength_kgf_cm2",
+      "type": "integer",
+      "description": "Minimum acceptable single-set 28-day compressive strength (f'c - 35 kgf/cm2) under PCC Chapter 03310"
+    },
+    {
+      "key": "tax_exclusive_base_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
+    },
+    {
+      "key": "contractor_stamp_tax_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
+    }
+  ]
+}

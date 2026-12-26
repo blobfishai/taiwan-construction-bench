@@ -1,0 +1,97 @@
+{
+  "task_id": "XD-47-01",
+  "base_pilot_task": "XD-47-01",
+  "wing": "Wing 8: Multimodal Site Verification, Acceptance & Warranty Closeout",
+  "sop_stages": "S08-S09 · Stage 7 (Nodes 93-99)",
+  "code_pillars": [
+    "Pillar 12: GPA Rules 92/93/101 (7/30/20/15d) & 1‰/day LD",
+    "Pillar 11: Zone 1 National Park 47 dB Evening Noise",
+    "Pillar 9: GPA §58 Thresholds & +90d Warranty Guarantee"
+  ],
+  "as_of_date": "2026-06-26",
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As closeout claims & legal compliance director for 東岳營造有限公司 on 114年度庫哈諾辛山屋及步道設施整修工程 (Contract 114-d08, located inside Yushan National Park — a Class-1 Noise Control Zone 第一類管制區), perform BOTH (1) an unhinted schedule-delay and liquidated-damages closeout audit strictly as of 2026-06-26 from ./workspace/ (reconciling approved weather-excluded days, total liquidated damages at 1‰/day, and the agency ruling on the extra 6-day Ragasa road-closure request), AND (2) Taiwan statutory closeout, environmental-noise, and low-bid guarantee checks under: (a) 噪音管制標準第6條 (Class-1 Noise Control Zone construction 20Hz-20kHz evening 19:00-22:00 Leq limit in dB(A)), (b) 押標金保證金暨其他擔保作業辦法第26條 (minimum extra validity days beyond the warranty period for a bank warranty guarantee letter 保固保證金銀行連帶保證函), (c) PCC Model Contract Art. 16 default structural warranty period (years), and (d) 政府採購法第58條執行程序 & 押標金保證金辦法第30條 (differential-bond formula base-price threshold % and the lower base-price % threshold below which an unreasonable/not-fully-reasonable bid cannot be cured with a differential bond).",
+  "deterministic_checks": [
+    {
+      "key": "approved_weather_excluded_days",
+      "type": "integer",
+      "description": "Total weather-excluded calendar days formally approved across all Yushan National Park HQ letters"
+    },
+    {
+      "key": "liquidated_damages_twd",
+      "type": "integer",
+      "description": "Total liquidated damages in TWD assessed under Contract 114-d08 as of 2026-06-26"
+    },
+    {
+      "key": "ragasa_extra_6days_status",
+      "type": "enum",
+      "options": [
+        "APPROVED_UNCONDITIONALLY",
+        "NOT_APPROVED_ALT_WEST_ROUTE",
+        "CONVERTED_TO_CHANGE_ORDER"
+      ],
+      "description": "Agency disposition of the contractor's additional 6-day Typhoon Ragasa claim"
+    },
+    {
+      "key": "noise_zone1_evening_leq_db",
+      "type": "integer",
+      "description": "Statutory 20Hz-20kHz evening (19:00-22:00) Leq limit in dB(A) for construction works in a Class-1 Noise Control Zone (第一類管制區) under 噪音管制標準第6條"
+    },
+    {
+      "key": "warranty_bank_guarantee_extra_days",
+      "type": "integer",
+      "description": "Minimum extra days beyond the warranty expiration date required for a bank letter of guarantee covering the warranty bond (保固保證金保證函效期)"
+    },
+    {
+      "key": "pcc_default_structural_warranty_years",
+      "type": "integer",
+      "description": "Default structural warranty period in years under PCC Model Construction Contract Art. 16 when not otherwise specified"
+    },
+    {
+      "key": "gpa_art58_diff_bond_formula_threshold_pct",
+      "type": "integer",
+      "description": "Base-price percentage threshold (integer percentage points) used in the Art. 30 differential-bond formula: (base_price × X%) - bid_price"
+    },
+    {
+      "key": "gpa_art58_no_cure_lower_threshold_pct",
+      "type": "integer",
+      "description": "Lower base-price percentage threshold (integer percentage points) below which a not-fully-reasonable bid under GPA Art. 58 cannot be cured by posting a differential bond"
+    }
+  ],
+  "split": "PUBLIC",
+  "wing_num": 8,
+  "wing_name": "Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout",
+  "category_id": 47,
+  "category_slug": "47-completion-report-and-preliminary-inspection",
+  "pilot_anchor_id": "XD-H10",
+  "has_paired_view_b": true,
+  "manifest_disjoint_file_count": 30,
+  "manifest_approx_mb": 29.11,
+  "views": {
+    "view_a": {
+      "as_of_date": "2026-06-26"
+    },
+    "view_b": {
+      "as_of_date": "2026-06-26",
+      "trigger": "Post-cutoff 2026-07-15 agency reconsideration approves the disputed 6-day Ragasa typhoon extension (33 -> 39 excluded days), lowering liquidated damages from NT$961,920 to NT$841,680."
+    }
+  },
+  "sop_stage_code": "S09",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "liquidated damages exclude weekends and national holidays"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-47-01-RFI1"
+      }
+    }
+  ]
+}

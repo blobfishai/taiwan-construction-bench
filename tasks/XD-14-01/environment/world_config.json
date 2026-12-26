@@ -1,0 +1,71 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-14-01",
+  "view_id": "view_a",
+  "as_of_date": "2025-10-16",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-14-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-10-16",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "total_gross_floor_area_m2",
+        "type": "decimal",
+        "tolerance": 0.05,
+        "description": "Total floor area in m2 summing 1F + 2F + roof penthouse (屋突層) from the architectural drawings"
+      },
+      {
+        "key": "primary_plan_vs_boq_dimension_delta_cm",
+        "type": "integer",
+        "description": "Absolute dimensional conflict in cm discovered between the latest primary architectural floor plan annotation and the blank BOQ"
+      },
+      {
+        "key": "activity_hall_movable_seat_live_load_kgf_m2",
+        "type": "integer",
+        "description": "Minimum design uniform live load in kgf/m2 under 建築技術規則建築構造編第17條 for a public assembly/activity hall without fixed seats (無固定座位之集會堂)"
+      },
+      {
+        "key": "floor_impact_sound_min_delta_lw_db",
+        "type": "integer",
+        "description": "Minimum impact sound reduction ΔLw in dB required under 建築技術規則建築設計施工編第46條之6 over a >=15cm RC slab"
+      },
+      {
+        "key": "zhongping_rc_epa_air_fee_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Statutory MOENV RC building air pollution fee in TWD (building footprint area from drawings × 300-day duration in 30-day months × applicable RC class rate)"
+      },
+      {
+        "key": "stamp_tax_at_budget_twd",
+        "type": "integer",
+        "tolerance": 1,
+        "description": "Exact contractor stamp tax in TWD under 印花稅法第7條 & MOF tax-exclusive ruling if awarded at published budget"
+      },
+      {
+        "key": "agency_eng_mgmt_fee_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum agency engineering management fee cap in TWD (委託設計監造級距) on published budget"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

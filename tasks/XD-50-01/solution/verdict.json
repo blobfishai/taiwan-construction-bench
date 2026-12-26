@@ -1,0 +1,27 @@
+{
+  "gpa_waiting_period_calendar_days": 12,
+  "gpa58_differential_bond_twd": 0,
+  "gpa58_in_no_cure_sub70_band": false,
+  "gpa_performance_bond_cap_twd": 800010,
+  "pcc_retention_deduction_twd": 112000,
+  "liquidated_damages_twd": 280004,
+  "pcc_cpi_general_escalation_triggered": false,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-50-01）"
+    },
+    {
+      "file": "drive/01-文化廊道-保固切結.pdf",
+      "quote": "花蓮縣卓溪鄉古風村石平部落舊校"
+    },
+    {
+      "file": "drive/02-結算驗收證明書-3工程保固切結書_1_0611印.pdf",
+      "quote": "卓溪鄉古風村石平部落舊校區"
+    },
+    {
+      "file": "inbox/03-1141022-1141022001-有關申請退還履保金_扣保固金_正.pdf",
+      "quote": "受文者：臺東縣海端鄉廣原國民小學"
+    }
+  ]
+}

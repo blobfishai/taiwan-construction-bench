@@ -1,0 +1,28 @@
+{
+  "combined_insurance_premium_twd": 5128,
+  "epa_actual_construction_days_inclusive": 281,
+  "epa_mandatory_seal_party": "PROJECT_OWNER_AGENCY_SEAL",
+  "kuhano_epa_class_level": 1,
+  "kuhano_epa_statutory_fee_twd": 17813,
+  "kuhano_stamp_tax_twd": 6361,
+  "moenv_pipeline_class2_rate_twd_m2_mo": 2.99,
+  "osha_fulltime_unit_worker_threshold": 100,
+  "citations": [
+    {
+      "file": "archive/參考-工程採購發包十大原則.pdf",
+      "quote": "專業•誠信 流程•控風險•創價值"
+    },
+    {
+      "file": "archive/型錄-TYD100-12-1規格書.pdf",
+      "quote": "TY DYNAMIC CO., LTD."
+    },
+    {
+      "file": "archive/工地管理-工具分類標語.docx",
+      "quote": "15.假設工程【設備B(架.板)具】"
+    },
+    {
+      "file": "drive/他案契約價目-石平部落文化廊道.xlsx",
+      "quote": "花蓮縣政府 4.3.1000.218"
+    }
+  ]
+}

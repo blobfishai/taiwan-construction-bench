@@ -1,0 +1,61 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-07-01",
+  "view_id": "view_a",
+  "as_of_date": "2025-11-15",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-07-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-11-15",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "moenv_other_class_level",
+        "type": "integer",
+        "description": "Statutory MOENV construction tier (1 if tax-exclusive contract >= NT$1.8M, else 2) for 其他營建工程"
+      },
+      {
+        "key": "moenv_other_epa_fee_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Statutory MOENV 其他營建工程 air pollution fee in TWD on the tax-exclusive contract sum"
+      },
+      {
+        "key": "pcc_table2_design_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+      },
+      {
+        "key": "pcc_table2_supervision_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+      },
+      {
+        "key": "agency_eng_mgmt_fee_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

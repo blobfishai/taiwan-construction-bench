@@ -1,0 +1,72 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-16-01",
+  "view_id": "view_a",
+  "as_of_date": "2025-11-05",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-16-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-11-05",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "contract_duration_calendar_days",
+        "type": "integer",
+        "description": "Total construction duration in calendar days from commencement under CHT Additional Terms Art. 9(2)"
+      },
+      {
+        "key": "machine_room_access_violation_fine_twd",
+        "type": "integer",
+        "description": "Per-incident punitive fine in TWD for violating access-control / machine-room rules under Additional Terms Art. 23"
+      },
+      {
+        "key": "precedence_drawing_vs_spec",
+        "type": "enum",
+        "options": [
+          "SPECIFICATION_OVERRIDES_DRAWING",
+          "LARGE_SCALE_DETAIL_OVERRIDES_SMALL_SCALE_AND_SPEC",
+          "TENDER_INSTRUCTIONS_OVERRIDE_CONTRACT"
+        ],
+        "description": "Document precedence rule between drawings and construction specifications under Additional Terms Art. 5"
+      },
+      {
+        "key": "noise_zone2_daytime_leq_db",
+        "type": "integer",
+        "description": "Statutory 20Hz-20kHz daytime (07:00-19:00) Leq limit in dB(A) for construction works in Noise Control Zone 2 (第二類管制區) under 噪音管制標準第6條"
+      },
+      {
+        "key": "noise_zone2_evening_leq_db",
+        "type": "integer",
+        "description": "Statutory 20Hz-20kHz evening (19:00-22:00) Leq limit in dB(A) for construction works in Noise Control Zone 2 (第二類管制區) under 噪音管制標準第6條"
+      },
+      {
+        "key": "noise_zone2_night_lmax_db",
+        "type": "integer",
+        "description": "Statutory nighttime (22:00-07:00) maximum noise level Lmax limit in dB(A) for construction works in Noise Control Zone 2 under 噪音管制標準第6條"
+      },
+      {
+        "key": "osha_construction_30_to_99_requires_specialist",
+        "type": "boolean",
+        "description": "Under 職業安全衛生管理辦法附表二, whether a construction site (營造業) with 30-99 combined prime+subcontractor workers must appoint a licensed 職業安全衛生管理員 in addition to a Class-B supervisor (乙種業務主管)"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

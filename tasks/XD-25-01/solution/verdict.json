@@ -1,0 +1,24 @@
+{
+  "moenv_pipeline_class_level": 2,
+  "moenv_pipeline_air_fee_twd": 4711,
+  "tax_exclusive_base_twd": 235714286,
+  "contractor_stamp_tax_twd": 235714,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-25-01）"
+    },
+    {
+      "file": "drive/01-12.20.pdf",
+      "quote": "(三)-4-壹、貳層露台新設遮雨棚架"
+    },
+    {
+      "file": "drive/02-12.21.pdf",
+      "quote": "里程4K+200~5K+700，80cm仿木板階梯面整修"
+    },
+    {
+      "file": "drive/03-12.22.pdf",
+      "quote": "二、工地材料管理概況(含約定之重要材料使用狀況及數量等)："
+    }
+  ]
+}

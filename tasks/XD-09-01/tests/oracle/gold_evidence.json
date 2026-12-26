@@ -1,0 +1,32 @@
+{
+  "osha_fulltime_level1_unit_required": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "osha_required_specialists_count": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "wbgt_rest_protocol_triggered": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "pcc_table2_design_cap_twd": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "pcc_table2_supervision_cap_twd": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "agency_eng_mgmt_fee_cap_twd": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "task_id": "XD-06-01",
+  "split": "PUBLIC",
+  "wing_num": 1,
+  "wing_name": "Wing 1: Bid Qualification, Tender Review & Bonding Compliance",
+  "category_id": 6,
+  "category_slug": "06-contract-execution-and-stamp-tax-compliance",
+  "sop_stages": "Stage 5 (Nodes 62)",
+  "sop_stage_code": "S03",
+  "code_pillars": [
+    "Pillar 8: Stamp Tax 1‰ Tax-Exclusive MOF Ruling",
+    "Pillar 6: Agency Engineering Mgmt Fee Cap"
+  ],
+  "pilot_anchor_reference": "XD-H03",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "stamp tax is calculated on the VAT-inclusive total"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-06-01-RFI1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 33,
+  "manifest_approx_mb": 18.61,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 1130813開標-武陵吊橋災後復建 + 114年庫哈諾辛山屋及步道設施整修工程 (XD-06-01, Wing 1: Bid Qualification, Tender Review & Bonding Compliance, SOP S03 估價備標、押標金與履約保證金 / Stage 5 (Nodes 62)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 8: Stamp Tax 1‰ Tax-Exclusive MOF Ruling; Pillar 6: Agency Engineering Mgmt Fee Cap), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (pcc_table2_design_cap_twd, pcc_table2_supervision_cap_twd, agency_eng_mgmt_fee_cap_twd)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "pcc_table2_design_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+    },
+    {
+      "key": "pcc_table2_supervision_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+    },
+    {
+      "key": "agency_eng_mgmt_fee_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+    },
+    {
+      "key": "tax_exclusive_base_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
+    },
+    {
+      "key": "contractor_stamp_tax_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
+    }
+  ]
+}

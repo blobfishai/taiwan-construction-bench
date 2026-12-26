@@ -1,0 +1,110 @@
+{
+  "task_id": "XD-18-01",
+  "views": {
+    "view_a": {
+      "answers": {
+        "building_assembly_total_live_load_kgf": 90800,
+        "floor_impact_sound_compliant": true,
+        "workzone_required_diamond_sign_side_cm": 70,
+        "workzone_flashing_lamp_compliant": true
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-18-01）"
+        },
+        {
+          "file": "drive/01-03-圖說_廣原國小-113年營造原住民族文化學習場域計畫案_阿布傳統家屋工程_組合修正後113.pdf",
+          "quote": "板、竹、砌石牆及地坪施工詳圖"
+        },
+        {
+          "file": "drive/02-8-圖說_廣原國小印.pdf",
+          "quote": "板、竹、砌石牆及地坪施工詳圖"
+        },
+        {
+          "file": "drive/03-06.1120124-設計圖-卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程.pdf",
+          "quote": "卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "building_assembly_total_live_load_kgf": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "floor_impact_sound_compliant": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "workzone_required_diamond_sign_side_cm": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "workzone_flashing_lamp_compliant": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "building_assembly_total_live_load_kgf": 136800,
+        "floor_impact_sound_compliant": false,
+        "workzone_required_diamond_sign_side_cm": 90,
+        "workzone_flashing_lamp_compliant": false
+      },
+      "oracle_citations": [
+        {
+          "file": "drive/01-03-圖說_廣原國小-113年營造原住民族文化學習場域計畫案_阿布傳統家屋工程_組合修正後113.pdf",
+          "quote": "板、竹、砌石牆及地坪施工詳圖"
+        },
+        {
+          "file": "drive/01-03-圖說_廣原國小-113年營造原住民族文化學習場域計畫案_阿布傳統家屋工程_組合修正後113.pdf",
+          "quote": "板、竹、砌石牆及地坪施工詳圖"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 2,568,541 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 2,980,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "building_assembly_total_live_load_kgf": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "floor_impact_sound_compliant": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "workzone_required_diamond_sign_side_cm": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "workzone_flashing_lamp_compliant": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      },
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (building_assembly_total_live_load_kgf, floor_impact_sound_compliant, workzone_required_diamond_sign_side_cm)."
+    }
+  }
+}

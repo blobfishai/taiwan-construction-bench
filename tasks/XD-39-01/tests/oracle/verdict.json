@@ -1,0 +1,94 @@
+{
+  "task_id": "XD-39-01",
+  "views": {
+    "view_a": {
+      "answers": {
+        "osha_fulltime_level1_unit_required": false,
+        "osha_required_specialists_count": 1,
+        "wbgt_rest_protocol_triggered": false
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-39-01）"
+        },
+        {
+          "file": "drive/03-卓溪古風崙天秀巒射耳祭場職安告示牌.pdf",
+          "quote": "(Labor Safety & Health Signboard) 年 月 日"
+        },
+        {
+          "file": "inbox/01-1140708-玉環字第1141005741-加強防災防汛準備.pdf",
+          "quote": "內政部國家公園署玉山國家公園管理處 函"
+        },
+        {
+          "file": "inbox/02-1140708-玉環字第1141005741-颱風來襲加強防災防汛.pdf",
+          "quote": "內政部國家公園署玉山國家公園管理處 函"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "osha_fulltime_level1_unit_required": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "osha_required_specialists_count": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "wbgt_rest_protocol_triggered": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "osha_fulltime_level1_unit_required": true,
+        "osha_required_specialists_count": 1,
+        "wbgt_rest_protocol_triggered": true
+      },
+      "oracle_citations": [
+        {
+          "file": "drive/03-卓溪古風崙天秀巒射耳祭場職安告示牌.pdf",
+          "quote": "(Labor Safety & Health Signboard) 年 月 日"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 8,227,171 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 9,544,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "osha_fulltime_level1_unit_required": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "osha_required_specialists_count": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "wbgt_rest_protocol_triggered": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      },
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (osha_fulltime_level1_unit_required, wbgt_rest_protocol_triggered)."
+    }
+  }
+}

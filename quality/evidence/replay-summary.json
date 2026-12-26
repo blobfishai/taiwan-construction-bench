@@ -1,0 +1,9 @@
+{
+  "edition_id": "blobfish-tcb-harbor-v4.2.0-remediated",
+  "generated_at": "2026-12-26T10:14:38Z",
+  "tasks_total": 50,
+  "rollouts_replayed": 0,
+  "replay_output_mismatches": 0,
+  "ok": true,
+  "note": "Pre-redaction rollouts purged upon v4.2.0 multimodal privacy, embedded-media & external-link remediation."
+}

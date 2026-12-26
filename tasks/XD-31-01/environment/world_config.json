@@ -1,0 +1,76 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-31-01",
+  "view_id": "view_a",
+  "as_of_date": "2026-05-10",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-31-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-05-10",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "combined_contractor_settlement_twd",
+        "type": "integer",
+        "description": "Combined final settlement price in TWD for 東岳營造有限公司 across Dispatch #1 + Dispatch #2 ONLY (excluding consultant contract 113-a02)"
+      },
+      {
+        "key": "net_contractor_payable_after_ld_twd",
+        "type": "integer",
+        "description": "Net combined contractor settlement in TWD after deducting combined liquidated damages"
+      },
+      {
+        "key": "dispatch2_jan06_completion_status",
+        "type": "enum",
+        "options": [
+          "ACCEPTED_ON_JAN06",
+          "REJECTED_UNDER_GPA_RULE_92",
+          "WAIVED_BY_SUPERVISOR"
+        ],
+        "description": "Agency disposition of the contractor's 115/01/06 Dispatch #2 completion filing"
+      },
+      {
+        "key": "batongguan_epa_class1_fee_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Statutory MOENV air pollution fee in TWD for 'Other Construction' (其他營建工程) computed on the tax-exclusive combined contractor settlement"
+      },
+      {
+        "key": "batongguan_stamp_tax_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "Contractor stamp tax in TWD (1‰ of tax-exclusive combined settlement, truncated per Stamp Tax practice)"
+      },
+      {
+        "key": "batongguan_pcc_table2_design_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum non-building Design & Tender Assist fee cap in TWD under 附表二 applied to the Art. 29(2) tax-exclusive combined settlement"
+      },
+      {
+        "key": "batongguan_agency_mgmt_fee_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum agency engineering management fee cap in TWD (委託設計監造級距) on the combined settled contractor total"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

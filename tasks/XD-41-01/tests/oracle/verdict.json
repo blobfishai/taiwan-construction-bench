@@ -1,0 +1,82 @@
+{
+  "task_id": "XD-41-01",
+  "views": {
+    "view_a": {
+      "answers": {
+        "moenv_bridge_class_level": 2,
+        "moenv_bridge_air_fee_twd": 5116
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-41-01）"
+        },
+        {
+          "file": "drive/01-3..pdf",
+          "quote": "臺東縣海端鄉廣原國民小學"
+        },
+        {
+          "file": "drive/02-5.價目表印.pdf",
+          "quote": "工程名稱：廣原國小-113年營造"
+        },
+        {
+          "file": "drive/03-空污開工申報資料.pdf",
+          "quote": "高雄市營建工程空氣污染防制費申報表"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "moenv_bridge_class_level": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "moenv_bridge_air_fee_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "moenv_bridge_class_level": 2,
+        "moenv_bridge_air_fee_twd": 6396
+      },
+      "oracle_citations": [
+        {
+          "file": "drive/01-3..pdf",
+          "quote": "臺東縣海端鄉廣原國民小學"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 2,420,903 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 2,808,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "moenv_bridge_class_level": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "moenv_bridge_air_fee_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      },
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (moenv_bridge_air_fee_twd)."
+    }
+  }
+}

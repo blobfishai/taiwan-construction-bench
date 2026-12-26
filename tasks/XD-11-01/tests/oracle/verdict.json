@@ -1,0 +1,114 @@
+{
+  "task_id": "XD-11-01",
+  "views": {
+    "view_a": {
+      "answers": {
+        "osha_fulltime_level1_unit_required": true,
+        "osha_required_specialists_count": 2,
+        "wbgt_rest_protocol_triggered": true,
+        "workzone_required_diamond_sign_side_cm": 90,
+        "workzone_flashing_lamp_compliant": true
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-11-01）"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "中華民國 114 年 11 月 15 日（2025-11-15）核定基準版"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 213,500,000 元"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工地主包加分包合計作業人數：374 人；戶外輕工作實測綜合溫度熱指數 WBGT = 31.4 °C。"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "osha_fulltime_level1_unit_required": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "osha_required_specialists_count": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "wbgt_rest_protocol_triggered": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "workzone_required_diamond_sign_side_cm": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "workzone_flashing_lamp_compliant": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "osha_fulltime_level1_unit_required": false,
+        "osha_required_specialists_count": 0,
+        "wbgt_rest_protocol_triggered": false,
+        "workzone_required_diamond_sign_side_cm": 70,
+        "workzone_flashing_lamp_compliant": false
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 213,500,000 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 264,740,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "osha_fulltime_level1_unit_required": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "osha_required_specialists_count": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "wbgt_rest_protocol_triggered": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "workzone_required_diamond_sign_side_cm": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "workzone_flashing_lamp_compliant": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      },
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (osha_fulltime_level1_unit_required, osha_required_specialists_count, wbgt_rest_protocol_triggered)."
+    }
+  }
+}

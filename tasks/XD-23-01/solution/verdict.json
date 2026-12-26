@@ -1,0 +1,27 @@
+{
+  "gpa_waiting_period_calendar_days": 26,
+  "gpa58_differential_bond_twd": 0,
+  "gpa58_in_no_cure_sub70_band": false,
+  "gpa_performance_bond_cap_twd": 24750000,
+  "pcc_retention_deduction_twd": 3465000,
+  "liquidated_damages_twd": 11137500,
+  "pcc_cpi_general_escalation_triggered": true,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-23-01）"
+    },
+    {
+      "file": "inbox/01-1141125_玉環字第1140004693號_已逾期施工期限.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處 函"
+    },
+    {
+      "file": "inbox/02-1150528_北總玉醫秘字第1150002407號_逾期意見陳述_請進查明提出專業審查意見.pdf",
+      "quote": "臺北榮民總醫院玉里分院 函"
+    },
+    {
+      "file": "inbox/03-1150626_115隆_長良_字第1150626001號_本工程已逾期制定之工項施作_請妥散規.pdf",
+      "quote": "地址：花蓮市建華路183號"
+    }
+  ]
+}

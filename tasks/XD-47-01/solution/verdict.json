@@ -1,0 +1,28 @@
+{
+  "approved_weather_excluded_days": 33,
+  "liquidated_damages_twd": 961920,
+  "ragasa_extra_6days_status": "NOT_APPROVED_ALT_WEST_ROUTE",
+  "noise_zone1_evening_leq_db": 47,
+  "warranty_bank_guarantee_extra_days": 90,
+  "pcc_default_structural_warranty_years": 5,
+  "gpa_art58_diff_bond_formula_threshold_pct": 80,
+  "gpa_art58_no_cure_lower_threshold_pct": 70,
+  "citations": [
+    {
+      "file": "archive/他案送審-106瓦拉米太陽能比較表.pdf",
+      "quote": "106 年度園區山屋維修工程"
+    },
+    {
+      "file": "archive/型錄-TYD100-12-1規格書.pdf",
+      "quote": "TY DYNAMIC CO., LTD."
+    },
+    {
+      "file": "archive/工地管理-工具分類標語.docx",
+      "quote": "15.假設工程【設備B(架.板)具】"
+    },
+    {
+      "file": "drive/他案契約價目-石平部落文化廊道.xlsx",
+      "quote": "花蓮縣政府 4.3.1000.218"
+    }
+  ]
+}

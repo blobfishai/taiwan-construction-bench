@@ -1,0 +1,27 @@
+{
+  "gpa_waiting_period_calendar_days": 16,
+  "gpa58_differential_bond_twd": 0,
+  "gpa58_in_no_cure_sub70_band": false,
+  "gpa_performance_bond_cap_twd": 5935000,
+  "pcc_retention_deduction_twd": 830900,
+  "liquidated_damages_twd": 830900,
+  "pcc_cpi_general_escalation_triggered": true,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-32-01）"
+    },
+    {
+      "file": "drive/01-image001.pdf",
+      "quote": "WOODEASYIniernatonalco..L"
+    },
+    {
+      "file": "drive/02-188.pdf",
+      "quote": "2.46,2580550.255,280860.720,0"
+    },
+    {
+      "file": "drive/03-188_txt.pdf",
+      "quote": "2.46,2580550.255,280860.720,0"
+    }
+  ]
+}

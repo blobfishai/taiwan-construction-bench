@@ -1,0 +1,15 @@
+{
+  "edition_id": "blobfish-tcb-harbor-v4.2.0-remediated",
+  "release_tag": "v4.2.0",
+  "benchmark": "Taiwan Construction Bench (TCB)",
+  "portal_url": "https://blobfish.ai/tcb",
+  "github_url": "https://github.com/blobfishai/taiwan-construction-bench",
+  "huggingface_rlvr_url": "https://huggingface.co/SamuelChien821/tcb-qwen4-35b-a3b",
+  "harbor_format_version": "1.0",
+  "world_version": "4.0.0",
+  "public_tasks": 50,
+  "private_tasks_held": 450,
+  "recorded_rollout_rows": 0,
+  "recorded_rollout_runs": 0,
+  "built_at": "2026-12-26T10:14:38Z"
+}

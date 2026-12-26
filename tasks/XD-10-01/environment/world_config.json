@@ -1,0 +1,54 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-10-01",
+  "view_id": "view_a",
+  "as_of_date": "2025-11-15",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-10-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-11-15",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "pcc03310_required_concrete_test_sets",
+        "type": "integer",
+        "description": "Required 28-day concrete cylinder test sets under PCC Chapter 03310 for the daily placement volume"
+      },
+      {
+        "key": "pcc03310_min_single_set_strength_kgf_cm2",
+        "type": "integer",
+        "description": "Minimum acceptable single-set 28-day compressive strength (f'c - 35 kgf/cm2) under PCC Chapter 03310"
+      },
+      {
+        "key": "tax_exclusive_base_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
+      },
+      {
+        "key": "contractor_stamp_tax_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

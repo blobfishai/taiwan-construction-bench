@@ -1,0 +1,26 @@
+{
+  "osha_fulltime_level1_unit_required": true,
+  "osha_required_specialists_count": 1,
+  "wbgt_rest_protocol_triggered": false,
+  "pcc_table2_design_cap_twd": 10485000,
+  "pcc_table2_supervision_cap_twd": 8140000,
+  "agency_eng_mgmt_fee_cap_twd": 2411000,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-09-01）"
+    },
+    {
+      "file": "drive/01-臺北榮民總醫院玉里分院榮十六及榮十八病房耐震補強工程-發包後調整預算-PCCES版-單價分析表.pdf",
+      "quote": "H200*200*8*12型鋼"
+    },
+    {
+      "file": "drive/02-單價分析-114年庫哈諾_1.pdf",
+      "quote": "工作項目：既有山屋鋼骨架除鏽"
+    },
+    {
+      "file": "drive/03-單價分析-_更_P3.pdf",
+      "quote": "高山技術工施工費(登山口至瓦拉米間)"
+    }
+  ]
+}

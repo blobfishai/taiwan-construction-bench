@@ -1,0 +1,1 @@
+task_id,task_sha256,wing,harness,model,reasoning_effort,passes,counted,pass_rate,excluded_errors,total_attempts,replay_measured,replay_mismatches,mean_deterministic,mean_grounding,sequence

@@ -1,0 +1,57 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-35-01",
+  "view_id": "view_a",
+  "as_of_date": "2025-11-15",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-35-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-11-15",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "osha_fulltime_level1_unit_required",
+        "type": "boolean",
+        "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
+      },
+      {
+        "key": "osha_required_specialists_count",
+        "type": "integer",
+        "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
+      },
+      {
+        "key": "wbgt_rest_protocol_triggered",
+        "type": "boolean",
+        "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
+      },
+      {
+        "key": "site_superintendent_mandatory",
+        "type": "boolean",
+        "description": "Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18"
+      },
+      {
+        "key": "qc_staffing_min_fulltime_engineers",
+        "type": "integer",
+        "description": "Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

@@ -1,0 +1,22 @@
+version = "1.0"
+
+[metadata]
+task_id = "XD-03-01"
+wing = "Wing 1: Bid Qualification, Tender Review & Bonding Compliance"
+category = "03-bid-bond-and-invalid-tender-defects"
+sop_stages = "Stage 3-4 (Nodes 44, 48, 57-58)"
+deliverable = "workpaper.xlsx + action-memo.docx + verdict.json"
+schema_version = "3.0.0"
+as_of_date = "2025-11-15"
+canary = "BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC"
+
+[agent]
+timeout_sec = 1800.0
+
+[verifier]
+timeout_sec = 300.0
+
+[environment]
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096

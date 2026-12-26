@@ -1,0 +1,142 @@
+{
+  "task_id": "XD-23-01",
+  "views": {
+    "view_a": {
+      "answers": {
+        "gpa_waiting_period_calendar_days": 26,
+        "gpa58_differential_bond_twd": 0,
+        "gpa58_in_no_cure_sub70_band": false,
+        "gpa_performance_bond_cap_twd": 24750000,
+        "pcc_retention_deduction_twd": 3465000,
+        "liquidated_damages_twd": 11137500,
+        "pcc_cpi_general_escalation_triggered": true
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-23-01）"
+        },
+        {
+          "file": "inbox/01-1141125_玉環字第1140004693號_已逾期施工期限.pdf",
+          "quote": "內政部國家公園署玉山國家公園管理處 函"
+        },
+        {
+          "file": "inbox/02-1150528_北總玉醫秘字第1150002407號_逾期意見陳述_請進查明提出專業審查意見.pdf",
+          "quote": "臺北榮民總醫院玉里分院 函"
+        },
+        {
+          "file": "inbox/03-1150626_115隆_長良_字第1150626001號_本工程已逾期制定之工項施作_請妥散規.pdf",
+          "quote": "地址：花蓮市建華路183號"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "differential bond cures any bid below 70% unconditionally",
+        "liquidated damages exclude weekends and national holidays"
+      ],
+      "gold_evidence": {
+        "gpa_waiting_period_calendar_days": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa58_differential_bond_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa58_in_no_cure_sub70_band": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa_performance_bond_cap_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_retention_deduction_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "liquidated_damages_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_cpi_general_escalation_triggered": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "gpa_waiting_period_calendar_days": 23,
+        "gpa58_differential_bond_twd": 12375000,
+        "gpa58_in_no_cure_sub70_band": false,
+        "gpa_performance_bond_cap_twd": 30690000,
+        "pcc_retention_deduction_twd": 5370750,
+        "liquidated_damages_twd": 20562300,
+        "pcc_cpi_general_escalation_triggered": false
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 247,500,000 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 306,900,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "differential bond cures any bid below 70% unconditionally",
+        "liquidated damages exclude weekends and national holidays"
+      ],
+      "gold_evidence": {
+        "gpa_waiting_period_calendar_days": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa58_differential_bond_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa58_in_no_cure_sub70_band": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa_performance_bond_cap_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_retention_deduction_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "liquidated_damages_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_cpi_general_escalation_triggered": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      },
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (gpa_waiting_period_calendar_days, gpa58_differential_bond_twd, gpa_performance_bond_cap_twd)."
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "task_id": "XD-28-01",
+  "split": "PUBLIC",
+  "wing_num": 5,
+  "wing_name": "Wing 5: Progress Payment Estimates, Price Escalation & Change Orders",
+  "category_id": 28,
+  "category_slug": "28-cpi-material-price-escalation-adjustment",
+  "sop_stages": "Stage 6 (Nodes 86)",
+  "sop_stage_code": "S07",
+  "code_pillars": [
+    "Pillar 12: PCC Art. 5(1)(6) CPI 10%/5%/2.5% Triggers",
+    "Pillar 6: Agency Engineering Mgmt Fee Cap"
+  ],
+  "pilot_anchor_reference": "XD-H06",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "boq_ledger_adjust",
+      "required_args_subset": {
+        "item_code": "XD-28-01-CO1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 4,
+  "manifest_approx_mb": 0.24,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 已完工 (XD-28-01, Wing 5: Progress Payment Estimates, Price Escalation & Change Orders, SOP S07 估驗計價、保留款、付款期限與物價調整 / Stage 6 (Nodes 86)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 12: PCC Art. 5(1)(6) CPI 10%/5%/2.5% Triggers; Pillar 6: Agency Engineering Mgmt Fee Cap), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (pcc_table2_design_cap_twd, pcc_table2_supervision_cap_twd, agency_eng_mgmt_fee_cap_twd)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "pcc_table2_design_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+    },
+    {
+      "key": "pcc_table2_supervision_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+    },
+    {
+      "key": "agency_eng_mgmt_fee_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+    },
+    {
+      "key": "pcc_retention_deduction_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
+    },
+    {
+      "key": "liquidated_damages_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
+    },
+    {
+      "key": "pcc_cpi_general_escalation_triggered",
+      "type": "boolean",
+      "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
+    }
+  ]
+}

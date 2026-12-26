@@ -1,0 +1,73 @@
+{
+  "task_id": "XD-43-01",
+  "split": "PUBLIC",
+  "wing_num": 7,
+  "wing_name": "Wing 7: OSHA Safety, Construction Insurance, Environmental & SWCB Compliance",
+  "category_id": 43,
+  "category_slug": "43-site-superintendent-and-prestart-filings",
+  "sop_stages": "Stage 0 & 5 (Nodes 4-5, 65, 71)",
+  "sop_stage_code": "S04",
+  "code_pillars": [
+    "Pillar 7: Construction Act §30/§18 (50M/36m/10m/25m)",
+    "Pillar 4: Hazardous Workplace & OSHA 100-Worker Unit"
+  ],
+  "pilot_anchor_reference": "XD-H01",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "submittal_disposition_set",
+      "required_args_subset": {
+        "submittal_id": "XD-43-01-SUB1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 23,
+  "manifest_approx_mb": 13.29,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 114年庫哈諾辛山屋及步道設施整修工程 + 1131008廣原國小營造原住民族文化學習場域計畫 (XD-43-01, Wing 7: OSHA Safety, Construction Insurance, Environmental & SWCB Compliance, SOP S04 開工前人員報備、保險與環保水保許可 / Stage 0 & 5 (Nodes 4-5, 65, 71)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 7: Construction Act §30/§18 (50M/36m/10m/25m); Pillar 4: Hazardous Workplace & OSHA 100-Worker Unit), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (osha_fulltime_level1_unit_required, wbgt_rest_protocol_triggered, site_superintendent_mandatory)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "osha_fulltime_level1_unit_required",
+      "type": "boolean",
+      "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
+    },
+    {
+      "key": "osha_required_specialists_count",
+      "type": "integer",
+      "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
+    },
+    {
+      "key": "wbgt_rest_protocol_triggered",
+      "type": "boolean",
+      "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
+    },
+    {
+      "key": "site_superintendent_mandatory",
+      "type": "boolean",
+      "description": "Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18"
+    },
+    {
+      "key": "qc_staffing_min_fulltime_engineers",
+      "type": "integer",
+      "description": "Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "XD-25-01",
+  "split": "PUBLIC",
+  "wing_num": 4,
+  "wing_name": "Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions",
+  "category_id": 25,
+  "category_slug": "25-emergency-typhoon-dispatch-chronology",
+  "sop_stages": "Stage 5-6 (Nodes 64, 70, 87-88)",
+  "sop_stage_code": "S06",
+  "code_pillars": [
+    "Pillar 1: MOENV Other Construction 2.8‰",
+    "Pillar 8: Emergency Contract Tax-Exclusive Stamp Tax"
+  ],
+  "pilot_anchor_reference": "XD-H09",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "stamp tax is calculated on the VAT-inclusive total"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-25-01-RFI1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 4,
+  "manifest_approx_mb": 0.49,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 郵件附件_公司營運/2017 + 硬碟-舊桌面1130509桌面資料/逐案簽 (XD-25-01, Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions, SOP S06 工地職安、噪音、交維、天候與契約變更 / Stage 5-6 (Nodes 64, 70, 87-88)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 1: MOENV Other Construction 2.8‰; Pillar 8: Emergency Contract Tax-Exclusive Stamp Tax), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (moenv_pipeline_air_fee_twd, tax_exclusive_base_twd, contractor_stamp_tax_twd)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "moenv_pipeline_class_level",
+      "type": "integer",
+      "description": "Statutory MOENV Class level (1 or 2) for pipeline under 營建工程空氣污染防制設施管理辦法§4"
+    },
+    {
+      "key": "moenv_pipeline_air_fee_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Statutory MOENV pipeline air pollution fee in TWD (area × duration_days/30 × class rate)"
+    },
+    {
+      "key": "tax_exclusive_base_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
+    },
+    {
+      "key": "contractor_stamp_tax_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
+    }
+  ]
+}

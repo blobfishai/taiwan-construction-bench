@@ -1,0 +1,32 @@
+{
+  "tax_exclusive_base_twd": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "contractor_stamp_tax_twd": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "gpa_waiting_period_calendar_days": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "gpa58_differential_bond_twd": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "gpa58_in_no_cure_sub70_band": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "gpa_performance_bond_cap_twd": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ]
+}

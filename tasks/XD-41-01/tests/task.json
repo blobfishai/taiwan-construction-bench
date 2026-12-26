@@ -1,0 +1,59 @@
+{
+  "task_id": "XD-41-01",
+  "split": "PUBLIC",
+  "wing_num": 7,
+  "wing_name": "Wing 7: OSHA Safety, Construction Insurance, Environmental & SWCB Compliance",
+  "category_id": 41,
+  "category_slug": "41-air-pollution-fee-and-env-filing-audit",
+  "sop_stages": "Stage 5 & 8 (Nodes 70)",
+  "sop_stage_code": "S04",
+  "code_pillars": [
+    "Pillar 1: MOENV Full Rate Matrix (RC/Road/Pipe/Bridge/Other)",
+    "Pillar 1: 4,600 m2-mo & NT$1.8M Class 1 Thresholds"
+  ],
+  "pilot_anchor_reference": "XD-H09",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "submittal_disposition_set",
+      "required_args_subset": {
+        "submittal_id": "XD-41-01-SUB1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 21,
+  "manifest_approx_mb": 24.86,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 1131008廣原國小營造原住民族文化學習場域計畫 (XD-41-01, Wing 7: OSHA Safety, Construction Insurance, Environmental & SWCB Compliance, SOP S04 開工前人員報備、保險與環保水保許可 / Stage 5 & 8 (Nodes 70)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 1: MOENV Full Rate Matrix (RC/Road/Pipe/Bridge/Other); Pillar 1: 4,600 m2-mo & NT$1.8M Class 1 Thresholds), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (moenv_bridge_air_fee_twd)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "moenv_bridge_class_level",
+      "type": "integer",
+      "description": "Statutory MOENV Class level (1 or 2) for bridge under 營建工程空氣污染防制設施管理辦法§4"
+    },
+    {
+      "key": "moenv_bridge_air_fee_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Statutory MOENV bridge air pollution fee in TWD (area × duration_days/30 × class rate)"
+    }
+  ]
+}

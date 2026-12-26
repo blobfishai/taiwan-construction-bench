@@ -1,0 +1,26 @@
+{
+  "osha_fulltime_level1_unit_required": true,
+  "osha_required_specialists_count": 1,
+  "wbgt_rest_protocol_triggered": true,
+  "pcc_retention_deduction_twd": 2989000,
+  "liquidated_damages_twd": 4270000,
+  "pcc_cpi_general_escalation_triggered": false,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-21-01）"
+    },
+    {
+      "file": "drive/01-庫哈-11407月-施工日誌.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處"
+    },
+    {
+      "file": "drive/02-114年8月份施工日誌及月報-庫哈-更.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處"
+    },
+    {
+      "file": "drive/03-11407月施工日誌-八通關.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處"
+    }
+  ]
+}

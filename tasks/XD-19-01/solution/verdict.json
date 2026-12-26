@@ -1,0 +1,27 @@
+{
+  "agency_approved_excluded_days": 0,
+  "binding_scheduled_completion_date": "2025-09-25",
+  "authority_approval_status": "PENDING_AGENCY_APPROVAL",
+  "wbgt_heavy_work_continuous_limit_c": 25.9,
+  "wbgt_moderate_work_continuous_limit_c": 28.0,
+  "workzone_diamond_sign_standard_side_cm": 70,
+  "workzone_flashing_lamp_min_candela": 20,
+  "citations": [
+    {
+      "file": "archive/他案送審-106瓦拉米太陽能比較表.pdf",
+      "quote": "106 年度園區山屋維修工程"
+    },
+    {
+      "file": "archive/參考-工程採購發包十大原則.pdf",
+      "quote": "專業•誠信 流程•控風險•創價值"
+    },
+    {
+      "file": "archive/型錄-TYD100-12-1規格書.pdf",
+      "quote": "TY DYNAMIC CO., LTD."
+    },
+    {
+      "file": "archive/工地管理-工具分類標語.docx",
+      "quote": "15.假設工程【設備B(架.板)具】"
+    }
+  ]
+}

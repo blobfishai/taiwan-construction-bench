@@ -1,0 +1,23 @@
+{
+  "osha_fulltime_level1_unit_required": false,
+  "osha_required_specialists_count": 1,
+  "wbgt_rest_protocol_triggered": false,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-39-01）"
+    },
+    {
+      "file": "drive/03-卓溪古風崙天秀巒射耳祭場職安告示牌.pdf",
+      "quote": "(Labor Safety & Health Signboard) 年 月 日"
+    },
+    {
+      "file": "inbox/01-1140708-玉環字第1141005741-加強防災防汛準備.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處 函"
+    },
+    {
+      "file": "inbox/02-1140708-玉環字第1141005741-颱風來襲加強防災防汛.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處 函"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "site_superintendent_mandatory": true,
+  "qc_staffing_min_fulltime_engineers": 0,
+  "gpa_waiting_period_calendar_days": 8,
+  "gpa58_differential_bond_twd": 0,
+  "gpa58_in_no_cure_sub70_band": true,
+  "gpa_performance_bond_cap_twd": 296641,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-13-01）"
+    },
+    {
+      "file": "inbox/01-延平吊橋估價單131203.pdf",
+      "quote": "縱樑及橋面緣木木材(太平洋鐵木)"
+    },
+    {
+      "file": "inbox/02-延平吊橋估價單131206.pdf",
+      "quote": "報價價日期:113年12月6日"
+    },
+    {
+      "file": "inbox/03-延平吊橋估價單131206.xlsx",
+      "quote": "中華民國 98 年 4 月 21 日 加油亭防水工程"
+    }
+  ]
+}

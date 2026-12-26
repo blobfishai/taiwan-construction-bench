@@ -1,0 +1,126 @@
+{
+  "task_id": "XD-07-01",
+  "views": {
+    "view_a": {
+      "answers": {
+        "moenv_other_class_level": 1,
+        "moenv_other_epa_fee_twd": 64000,
+        "pcc_table2_design_cap_twd": 1217857,
+        "pcc_table2_supervision_cap_twd": 951429,
+        "agency_eng_mgmt_fee_cap_twd": 435000
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-07-01）"
+        },
+        {
+          "file": "drive/01-2.00工程契約條款補充規定1131225-114八通關..pdf",
+          "quote": "內政部國家公園署玉山國家公園管理處"
+        },
+        {
+          "file": "drive/02-01工程採購契約_1131226工程會-114八通關.docx",
+          "quote": "招標機關（以下簡稱機關）及得標廠商（以下簡稱廠商）雙方同意依政府採購法（以下簡稱採購法）及其主管機關訂定之規定訂定本契約，共同遵守，其條款如下："
+        },
+        {
+          "file": "drive/03-01工程採購契約_1131226工程會-114八通關.docx",
+          "quote": "招標機關（以下簡稱機關）及得標廠商（以下簡稱廠商）雙方同意依政府採購法（以下簡稱採購法）及其主管機關訂定之規定訂定本契約，共同遵守，其條款如下："
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "moenv_other_class_level": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "moenv_other_epa_fee_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_table2_design_cap_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_table2_supervision_cap_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "agency_eng_mgmt_fee_cap_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "moenv_other_class_level": 1,
+        "moenv_other_epa_fee_twd": 79360,
+        "pcc_table2_design_cap_twd": 1492143,
+        "pcc_table2_supervision_cap_twd": 1165371,
+        "agency_eng_mgmt_fee_cap_twd": 497600
+      },
+      "oracle_citations": [
+        {
+          "file": "drive/01-2.00工程契約條款補充規定1131225-114八通關..pdf",
+          "quote": "內政部國家公園署玉山國家公園管理處"
+        },
+        {
+          "file": "drive/01-2.00工程契約條款補充規定1131225-114八通關..pdf",
+          "quote": "內政部國家公園署玉山國家公園管理處"
+        },
+        {
+          "file": "drive/01-2.00工程契約條款補充規定1131225-114八通關..pdf",
+          "quote": "內政部國家公園署玉山國家公園管理處"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 24,000,000 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 29,760,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "moenv_other_class_level": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "moenv_other_epa_fee_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_table2_design_cap_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_table2_supervision_cap_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "agency_eng_mgmt_fee_cap_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      },
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (moenv_other_epa_fee_twd, pcc_table2_design_cap_twd, pcc_table2_supervision_cap_twd)."
+    }
+  }
+}

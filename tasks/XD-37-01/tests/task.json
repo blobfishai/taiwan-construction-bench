@@ -1,0 +1,70 @@
+{
+  "task_id": "XD-37-01",
+  "split": "PUBLIC",
+  "wing_num": 6,
+  "wing_name": "Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control",
+  "category_id": 37,
+  "category_slug": "37-construction-plan-and-notice-board-compliance",
+  "sop_stages": "Stage 5 (Nodes 66-68, 74)",
+  "sop_stage_code": "S05",
+  "code_pillars": [
+    "Pillar 10: Work-Zone Sign 70/90cm & Lamp 20-40 cd",
+    "Pillar 11: Zone 1-4 Construction Noise Limits"
+  ],
+  "pilot_anchor_reference": "XD-H04",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "nighttime construction Lmax limit is 80 dB for Class 2",
+    "no nighttime noise limit applies"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "submittal_disposition_set",
+      "required_args_subset": {
+        "submittal_id": "XD-37-01-SUB1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 15,
+  "manifest_approx_mb": 44.37,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 1131008廣原國小營造原住民族文化學習場域計畫 (XD-37-01, Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control, SOP S05 施工執行與三級品管人員配置 / Stage 5 (Nodes 66-68, 74)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 10: Work-Zone Sign 70/90cm & Lamp 20-40 cd; Pillar 11: Zone 1-4 Construction Noise Limits), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (workzone_required_diamond_sign_side_cm, workzone_flashing_lamp_compliant, noise_zone_evening_leq_db)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "workzone_required_diamond_sign_side_cm",
+      "type": "integer",
+      "description": "Required diamond construction warning sign side length (cm: 70 standard, 90 high-speed/expressway >=60 km/h) under 道路交通標誌標線號誌設置規則§142"
+    },
+    {
+      "key": "workzone_flashing_lamp_compliant",
+      "type": "boolean",
+      "description": "Whether the field-tested nighttime flashing warning lamp falls within the statutory 20-40 cd band under §144"
+    },
+    {
+      "key": "noise_zone_evening_leq_db",
+      "type": "integer",
+      "description": "Statutory evening (19:00-22:00) construction Leq limit in dB(A) for the governing Noise Control Zone under 噪音管制標準§6"
+    },
+    {
+      "key": "noise_zone_night_lmax_db",
+      "type": "integer",
+      "description": "Statutory nighttime construction Lmax limit in dB(A) for the governing Noise Control Zone under 噪音管制標準§6 (Class 1-2: 70 dB; Class 3-4: 75 dB)"
+    }
+  ]
+}

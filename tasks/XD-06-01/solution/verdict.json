@@ -1,0 +1,25 @@
+{
+  "pcc_table2_design_cap_twd": 460333,
+  "pcc_table2_supervision_cap_twd": 359905,
+  "agency_eng_mgmt_fee_cap_twd": 200250,
+  "tax_exclusive_base_twd": 7952381,
+  "contractor_stamp_tax_twd": 7952,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-06-01）"
+    },
+    {
+      "file": "drive/01-3.契約文件及效力.pdf",
+      "quote": "招標機關：臺東縣延平鄉公所（以下簡稱機關）及得標廠商：東岳營造有限"
+    },
+    {
+      "file": "drive/02-東岳-武陵_追加_2.pdf",
+      "quote": "客戶名稱：東岳營造有限公司"
+    },
+    {
+      "file": "inbox/03-1131216-延鄉財字第1130018947-訂於1131217下午14時第一次契約變更議價_.pdf",
+      "quote": "地址：953嘉東縣延平鄉桃源村昇平路一號"
+    }
+  ]
+}

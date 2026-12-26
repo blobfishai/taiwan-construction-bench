@@ -1,0 +1,24 @@
+{
+  "pcc03310_required_concrete_test_sets": 5,
+  "pcc03310_min_single_set_strength_kgf_cm2": 315,
+  "tax_exclusive_base_twd": 23619048,
+  "contractor_stamp_tax_twd": 23619,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-10-01）"
+    },
+    {
+      "file": "drive/01-戊廠商鋼材報價明細表.docx",
+      "quote": "115.09.14戊廠商報價-1(貨到未付款)"
+    },
+    {
+      "file": "inbox/02-1140203-府原建字第1140019584號函-有關提送之鋼筋_礫石_混凝土_鋼材材料送審_.pdf",
+      "quote": "也址：970270芷蓮縣花蓮市府前路17號"
+    },
+    {
+      "file": "inbox/03-1150904-戊廠商報價單_用印回傳.pdf",
+      "quote": "平頭壁虎 1/2x3\"304#"
+    }
+  ]
+}

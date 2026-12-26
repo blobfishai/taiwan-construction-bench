@@ -1,0 +1,22 @@
+{
+  "pcc03310_required_concrete_test_sets": 4,
+  "pcc03310_min_single_set_strength_kgf_cm2": 175,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-34-01）"
+    },
+    {
+      "file": "drive/01-紅膠木-出廠證明書.pdf",
+      "quote": "主辦機關：臺東縣海端鄉廣原國民小學"
+    },
+    {
+      "file": "drive/02-辛廠商出廠證明.pdf",
+      "quote": "工程名稱：卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程"
+    },
+    {
+      "file": "drive/03-紅膠木-出廠證明書.pdf",
+      "quote": "主辦機關：臺東縣海端鄉廣原國民小學"
+    }
+  ]
+}

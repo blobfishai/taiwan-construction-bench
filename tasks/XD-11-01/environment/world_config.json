@@ -1,0 +1,57 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-11-01",
+  "view_id": "view_a",
+  "as_of_date": "2025-11-15",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 1,
+  "public_contract": {
+    "task_id": "XD-11-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-11-15",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "osha_fulltime_level1_unit_required",
+        "type": "boolean",
+        "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
+      },
+      {
+        "key": "osha_required_specialists_count",
+        "type": "integer",
+        "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
+      },
+      {
+        "key": "wbgt_rest_protocol_triggered",
+        "type": "boolean",
+        "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
+      },
+      {
+        "key": "workzone_required_diamond_sign_side_cm",
+        "type": "integer",
+        "description": "Required diamond construction warning sign side length (cm: 70 standard, 90 high-speed/expressway >=60 km/h) under 道路交通標誌標線號誌設置規則§142"
+      },
+      {
+        "key": "workzone_flashing_lamp_compliant",
+        "type": "boolean",
+        "description": "Whether the field-tested nighttime flashing warning lamp falls within the statutory 20-40 cd band under §144"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

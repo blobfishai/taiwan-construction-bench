@@ -1,0 +1,106 @@
+{
+  "task_id": "XD-15-01",
+  "views": {
+    "view_a": {
+      "answers": {
+        "building_assembly_total_live_load_kgf": 245600,
+        "floor_impact_sound_compliant": false,
+        "site_superintendent_mandatory": true,
+        "qc_staffing_min_fulltime_engineers": 1
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-15-01）"
+        },
+        {
+          "file": "drive/01-7.113年0403地震武陵吊橋災後復建工程-圖說.pdf",
+          "quote": "工程名稱：113年0403地震武陵吊橋災後復建工程"
+        },
+        {
+          "file": "drive/02-08_圖說_羅山瀑布拱橋修繕工程.pdf",
+          "quote": "交通部觀光署花東縱谷國家風景區管理處"
+        },
+        {
+          "file": "drive/03-37工程設計圖說_吊橋.pdf",
+          "quote": "內政部國家公園署玉山國家公園管理處"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "building_assembly_total_live_load_kgf": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "floor_impact_sound_compliant": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "site_superintendent_mandatory": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "qc_staffing_min_fulltime_engineers": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "building_assembly_total_live_load_kgf": 291600,
+        "floor_impact_sound_compliant": true,
+        "site_superintendent_mandatory": true,
+        "qc_staffing_min_fulltime_engineers": 2
+      },
+      "oracle_citations": [
+        {
+          "file": "drive/01-7.113年0403地震武陵吊橋災後復建工程-圖說.pdf",
+          "quote": "工程名稱：113年0403地震武陵吊橋災後復建工程"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 114,400,000 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 132,704,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "building_assembly_total_live_load_kgf": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "floor_impact_sound_compliant": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "site_superintendent_mandatory": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "qc_staffing_min_fulltime_engineers": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      },
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (building_assembly_total_live_load_kgf, floor_impact_sound_compliant, qc_staffing_min_fulltime_engineers)."
+    }
+  }
+}

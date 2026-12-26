@@ -1,0 +1,22 @@
+{
+  "pcc03310_required_concrete_test_sets": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "pcc03310_min_single_set_strength_kgf_cm2": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "tax_exclusive_base_twd": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "contractor_stamp_tax_twd": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ]
+}

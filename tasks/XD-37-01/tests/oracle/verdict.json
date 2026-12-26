@@ -1,0 +1,118 @@
+{
+  "task_id": "XD-37-01",
+  "views": {
+    "view_a": {
+      "answers": {
+        "workzone_required_diamond_sign_side_cm": 90,
+        "workzone_flashing_lamp_compliant": false,
+        "noise_zone_evening_leq_db": 47,
+        "noise_zone_night_lmax_db": 70
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-37-01）"
+        },
+        {
+          "file": "drive/01-廣原國小-品質與施工計畫書2.pdf",
+          "quote": "臺東縣海端鄉廣原國民小學"
+        },
+        {
+          "file": "drive/02-告示牌.pdf",
+          "quote": "臺東縣海端鄉廣原國民小學（（Titleof the Agency）"
+        },
+        {
+          "file": "drive/03-廣原國小-品質與施工計畫書2.docx",
+          "quote": "臺東縣海端鄉廣原國民小學"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "nighttime construction Lmax limit is 80 dB for Class 2",
+        "no nighttime noise limit applies"
+      ],
+      "gold_evidence": {
+        "workzone_required_diamond_sign_side_cm": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "workzone_flashing_lamp_compliant": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "noise_zone_evening_leq_db": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "noise_zone_night_lmax_db": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "workzone_required_diamond_sign_side_cm": 70,
+        "workzone_flashing_lamp_compliant": true,
+        "noise_zone_evening_leq_db": 67,
+        "noise_zone_night_lmax_db": 75
+      },
+      "oracle_citations": [
+        {
+          "file": "drive/01-廣原國小-品質與施工計畫書2.pdf",
+          "quote": "臺東縣海端鄉廣原國民小學"
+        },
+        {
+          "file": "drive/01-廣原國小-品質與施工計畫書2.pdf",
+          "quote": "臺東縣海端鄉廣原國民小學"
+        },
+        {
+          "file": "drive/01-廣原國小-品質與施工計畫書2.pdf",
+          "quote": "臺東縣海端鄉廣原國民小學"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 130,004,468 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 161,206,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "nighttime construction Lmax limit is 80 dB for Class 2",
+        "no nighttime noise limit applies"
+      ],
+      "gold_evidence": {
+        "workzone_required_diamond_sign_side_cm": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "workzone_flashing_lamp_compliant": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "noise_zone_evening_leq_db": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "noise_zone_night_lmax_db": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      },
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (workzone_required_diamond_sign_side_cm, workzone_flashing_lamp_compliant, noise_zone_evening_leq_db)."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "osha_fulltime_level1_unit_required": false,
+  "osha_required_specialists_count": 1,
+  "wbgt_rest_protocol_triggered": false,
+  "site_superintendent_mandatory": false,
+  "qc_staffing_min_fulltime_engineers": 0,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-43-01）"
+    },
+    {
+      "file": "drive/01-廣原國小-工地主任開工前切結書.docx",
+      "quote": "受聘於東岳營造有限公司，為承辦臺東縣海端鄉廣原國民小學"
+    },
+    {
+      "file": "drive/03-廣原國小-專任工程人員開工前切結書.docx",
+      "quote": "對於專任工程人員之責任，包括刑事、民事與行政責任"
+    },
+    {
+      "file": "inbox/02-1140620-玉環字第1140002193-有關申報開工1案_本處審定完成.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處 函"
+    }
+  ]
+}

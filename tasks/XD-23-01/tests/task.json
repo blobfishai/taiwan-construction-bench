@@ -1,0 +1,89 @@
+{
+  "task_id": "XD-23-01",
+  "split": "PUBLIC",
+  "wing_num": 4,
+  "wing_name": "Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions",
+  "category_id": 23,
+  "category_slug": "23-liquidated-damages-and-overdue-penalty-cap",
+  "sop_stages": "Stage 7 (Nodes 94-95)",
+  "sop_stage_code": "S08",
+  "code_pillars": [
+    "Pillar 12: Holiday-Inclusive 1‰/day LD & 20% Cap",
+    "Pillar 9: GPA §58 Low-Bid Guarantee Thresholds"
+  ],
+  "pilot_anchor_reference": "XD-H10",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2026-07-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "differential bond cures any bid below 70% unconditionally",
+    "liquidated damages exclude weekends and national holidays"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-23-01-RFI1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 4,
+  "manifest_approx_mb": 2.23,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 已完工 (XD-23-01, Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions, SOP S08 異議、申訴與履約爭議處理時效 / Stage 7 (Nodes 94-95)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 12: Holiday-Inclusive 1‰/day LD & 20% Cap; Pillar 9: GPA §58 Low-Bid Guarantee Thresholds), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (gpa_waiting_period_calendar_days, gpa58_differential_bond_twd, gpa_performance_bond_cap_twd)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "gpa_waiting_period_calendar_days",
+      "type": "integer",
+      "description": "Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9"
+    },
+    {
+      "key": "gpa58_differential_bond_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)"
+    },
+    {
+      "key": "gpa58_in_no_cure_sub70_band",
+      "type": "boolean",
+      "description": "Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)"
+    },
+    {
+      "key": "gpa_performance_bond_cap_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15"
+    },
+    {
+      "key": "pcc_retention_deduction_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
+    },
+    {
+      "key": "liquidated_damages_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
+    },
+    {
+      "key": "pcc_cpi_general_escalation_triggered",
+      "type": "boolean",
+      "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
+    }
+  ]
+}

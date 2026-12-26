@@ -1,0 +1,93 @@
+{
+  "task_id": "XD-19-01",
+  "base_pilot_task": "XD-19-01",
+  "wing": "Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions",
+  "sop_stages": "S06 · Stage 6 (Nodes 88-89)",
+  "code_pillars": [
+    "Pillar 12: Paired View A<->B Agency Authority Separation",
+    "Pillar 4: WBGT Continuous Limits (25.9/28.0 C)",
+    "Pillar 10: Work-Zone Traffic Sign 70cm & Lamp 20cd"
+  ],
+  "as_of_date": "2025-08-20",
+  "has_paired_view_b": true,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-08-20"
+    },
+    "view_b": {
+      "as_of_date": "2025-08-28",
+      "trigger": "Post-cutoff 2025-08-28 Yushan NP formal approval letter."
+    }
+  },
+  "prompt": "As project controls & site-safety engineer on 114年八通關越道東段設施整修工程（開口契約）第1次派工 (commenced 114/06/18, original 100-day completion 114/09/25), perform BOTH (1) a strict as-of-date authority-chain audit of the Typhoon Wipha & Podul non-working-day claims in ./workspace/ (separating superseded contractor drafts, supervising consultant forwarding letters, unrelated Wuling letters, and legally binding Yushan National Park HQ rulings), AND (2) summer outdoor field-safety & roadway traffic-control statutory checks under Taiwan 高溫作業勞工作息時間標準第5條 (maximum continuous-work WBGT thresholds in °C for Heavy Work 重工作 and Moderate Work 中度工作) and 道路交通標誌標線號誌設置規則第142、144條 (standard diamond construction warning sign side length in cm and minimum nighttime flashing warning lamp luminous intensity in candela).",
+  "deterministic_checks": [
+    {
+      "key": "agency_approved_excluded_days",
+      "type": "integer",
+      "description": "Total excluded days formally approved by the contracting agency (玉管處) for Batongguan Dispatch #1 strictly as of the as-of date"
+    },
+    {
+      "key": "binding_scheduled_completion_date",
+      "type": "date",
+      "description": "Legally binding scheduled completion date (ISO YYYY-MM-DD) reflecting ONLY formal agency approvals as of the as-of date"
+    },
+    {
+      "key": "authority_approval_status",
+      "type": "enum",
+      "options": [
+        "APPROVED_BY_AGENCY",
+        "PENDING_AGENCY_APPROVAL",
+        "REJECTED_BY_AGENCY"
+      ],
+      "description": "Binding legal status of the Wipha & Podul exclusion claims as of the as-of date"
+    },
+    {
+      "key": "wbgt_heavy_work_continuous_limit_c",
+      "type": "decimal",
+      "tolerance": 0.1,
+      "description": "Statutory maximum continuous-work WBGT limit in °C for Heavy Work (重工作) under 高溫作業勞工作息時間標準第5條"
+    },
+    {
+      "key": "wbgt_moderate_work_continuous_limit_c",
+      "type": "decimal",
+      "tolerance": 0.1,
+      "description": "Statutory maximum continuous-work WBGT limit in °C for Moderate Work (中度工作) under 高溫作業勞工作息時間標準第5條"
+    },
+    {
+      "key": "workzone_diamond_sign_standard_side_cm",
+      "type": "integer",
+      "description": "Standard side length in cm of a diamond-shaped road construction warning sign (菱形標準型施工標誌) under 道路交通標誌標線號誌設置規則第142條"
+    },
+    {
+      "key": "workzone_flashing_lamp_min_candela",
+      "type": "integer",
+      "description": "Minimum luminous intensity in candela (燭光) for a nighttime flashing construction warning lamp (閃光燈號) under 道路交通標誌標線號誌設置規則第144條"
+    }
+  ],
+  "split": "PUBLIC",
+  "wing_num": 4,
+  "wing_name": "Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions",
+  "category_id": 19,
+  "category_slug": "19-authority-chain-request-vs-owner-approval",
+  "pilot_anchor_id": "XD-H05",
+  "manifest_disjoint_file_count": 99,
+  "manifest_approx_mb": 65.82,
+  "sop_stage_code": "S06",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-19-01-RFI1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "workzone_required_diamond_sign_side_cm": 90,
+  "workzone_flashing_lamp_compliant": false,
+  "noise_zone_evening_leq_db": 47,
+  "noise_zone_night_lmax_db": 70,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-37-01）"
+    },
+    {
+      "file": "drive/01-廣原國小-品質與施工計畫書2.pdf",
+      "quote": "臺東縣海端鄉廣原國民小學"
+    },
+    {
+      "file": "drive/02-告示牌.pdf",
+      "quote": "臺東縣海端鄉廣原國民小學（（Titleof the Agency）"
+    },
+    {
+      "file": "drive/03-廣原國小-品質與施工計畫書2.docx",
+      "quote": "臺東縣海端鄉廣原國民小學"
+    }
+  ]
+}

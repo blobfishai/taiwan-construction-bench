@@ -1,0 +1,97 @@
+{
+  "task_id": "XD-08-01",
+  "base_pilot_task": "XD-08-01",
+  "wing": "Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement",
+  "sop_stages": "S02 · Stage 2-3 (Nodes 32-33, 37, 41)",
+  "code_pillars": [
+    "Pillar 6: PCC Table 2 Non-Building Fees",
+    "Pillar 8: 5% VAT Tax-Exclusive Decomposition",
+    "Pillar 5: SWCB Sports-Ground Bond",
+    "Pillar 1: MOENV Road Rate"
+  ],
+  "as_of_date": "2026-08-09",
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As chief estimator for 東岳營造有限公司 on 瑞穗鄉瑞美運動公園環境改善計畫, perform BOTH (1) a subcontractor quote audit of 甲廠商瀝青, 乙廠商瀝青, 丙廠商涵管, and 丁廠商電纜 against the awarded prime BOQ in the 瑞美運動 sheet of 契約標單項目比重總表.xlsx (whose untaxed direct engineering subtotal represents the Art. 29(2) tax-exclusive construction cost base 建造費用), AND (2) Taiwan public-works statutory benchmark calculations applying: (a) 機關委託技術服務廠商評選及計費辦法 附表二 (non-building public-works progressive schedule for Design & Tender Assist and for Supervision) on that exact untaxed 瑞美運動 BOQ subtotal, (b) 水土保持保證金繳納及保管運用辦法第2條 for a slopeland park/sports-ground grading SWC plan of that exact engineering cost (applying BOTH the statutory percentage for park/sports grounds AND the statutory NT$10,000 truncation rule 未滿萬元部分不計), and (c) 環境部營建工程空氣污染防制費收費費率 for Class-2 Road Engineering (道路工程第二級費率).",
+  "deterministic_checks": [
+    {
+      "key": "luhui_asphalt_tax_inc_twd",
+      "type": "integer",
+      "description": "甲廠商瀝青 total quoted amount in TWD including 5% VAT"
+    },
+    {
+      "key": "asphalt_prime_vs_lowest_sub_untaxed_margin_twd",
+      "type": "integer",
+      "description": "Untaxed gross spread in TWD: Prime BOQ asphalt subtotal minus lowest asphalt subcontractor untaxed subtotal"
+    },
+    {
+      "key": "negative_margin_cable_spec",
+      "type": "enum",
+      "options": [
+        "XLPE_22MM_3C",
+        "XLPE_14MM_3C",
+        "XLPE_2MM_3C",
+        "NONE"
+      ],
+      "description": "Which XLPE cable specification in 丁廠商電纜's quote has a quoted unit price per meter exceeding our Prime BOQ unit price?"
+    },
+    {
+      "key": "ruimei_pcc_table2_design_fee_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum Design & Tender Assist fee cap in TWD under 機關委託技術服務廠商評選及計費辦法 附表二 (non-building) on the project's exact untaxed direct construction BOQ subtotal"
+    },
+    {
+      "key": "ruimei_pcc_table2_supervision_fee_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum Supervision (監造) fee cap in TWD under 附表二 (non-building) on the project's exact untaxed direct construction BOQ subtotal"
+    },
+    {
+      "key": "swcb_park_sports_ground_bond_twd",
+      "type": "integer",
+      "description": "Statutory SWCB bond in TWD under 水土保持保證金繳納及保管運用辦法第2條 for a park/sports-ground grading project with approved SWC engineering cost equal to the 瑞美運動 BOQ subtotal (rounded down to whole NT$10,000 per Art. 2(3))"
+    },
+    {
+      "key": "moenv_road_class2_rate_twd_m2_mo",
+      "type": "decimal",
+      "tolerance": 0.01,
+      "description": "Statutory MOENV Class-2 air pollution control fee rate in TWD per m2-month for Road Engineering (道路工程第二級費率)"
+    }
+  ],
+  "split": "PUBLIC",
+  "wing_num": 2,
+  "wing_name": "Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement",
+  "category_id": 8,
+  "category_slug": "08-blank-boq-vs-priced-schedule-reconciliation",
+  "pilot_anchor_id": "XD-H02",
+  "has_paired_view_b": true,
+  "manifest_disjoint_file_count": 4,
+  "manifest_approx_mb": 0.9,
+  "views": {
+    "view_a": {
+      "as_of_date": "2026-08-09"
+    },
+    "view_b": {
+      "as_of_date": "2026-08-09",
+      "trigger": "Post-cutoff 2026-09-10 1st Change Order revises Ruimei Sports Park tax-inclusive budget to NT$15,645,000 (tax-exclusive NT$14,900,000), recomputing PCC Table 2 design/supervision caps & SWCB bond."
+    }
+  },
+  "sop_stage_code": "S02",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "SWCB bond rounds up to the nearest NT$10,000"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-08-01-RFI1"
+      }
+    }
+  ]
+}

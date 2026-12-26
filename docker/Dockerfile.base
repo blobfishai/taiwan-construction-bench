@@ -1,0 +1,31 @@
+# Shared offline Harbor 1.0 base image for all 50 Taiwan Construction Bench (TCB) tasks (`tcb-python:3.12`).
+# Build once from repository root:
+#   docker build -t tcb-python:3.12 -f docker/Dockerfile.base .
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      libreoffice-calc-nogui \
+      libreoffice-core-nogui \
+      tesseract-ocr \
+      tesseract-ocr-chi-tra \
+      poppler-utils \
+      fonts-noto-cjk \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /opt/tcb
+
+COPY pyproject.toml README.md LICENSE ./
+COPY tcb_core ./tcb_core
+
+RUN pip install --upgrade pip \
+    && pip install --no-cache-dir . \
+    && rm -rf /opt/tcb/tcb_core \
+    && python -c "import pathlib, tcb_core; d = pathlib.Path(tcb_core.__file__).parent; [p.chmod(0o600) for p in (d / 'grade_xd_task.py', d / 'tw_public_works_codes.py') if p.is_file()]" \
+    && python -c "import fitz, openpyxl, docx, PIL, tcb_core, tcb_core.world.tcb_world"
+
+WORKDIR /workspace
+RUN mkdir -p /app/documents /app/output /var/lib/world /opt/world

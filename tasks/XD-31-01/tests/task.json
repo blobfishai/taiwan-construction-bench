@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-31-01",
+  "base_pilot_task": "XD-31-01",
+  "wing": "Wing 5: Progress Payment Estimates, Price Escalation & Change Orders",
+  "sop_stages": "Stage 6-8 (Nodes 83-85, 94-95, 105)",
+  "code_pillars": [
+    "Pillar 1: MOENV Other Construction 2.8‰",
+    "Pillar 6: PCC Table 2 Design Cap (Art. 29)",
+    "Pillar 8: Stamp Tax"
+  ],
+  "as_of_date": "2026-05-10",
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "Reconcile the combined final settlement and liquidated damages for contractor 東岳營造有限公司 across Dispatch #1 and Dispatch #2 of Contract 114-d04 (114年八通關越道東段設施整修工程（開口契約）) in ./workspace/ (strictly excluding any third-party supervising consultant acceptance record in the bundle), AND apply Taiwan statutory rate schedules to that combined settled contractor amount: (1) Determine combined contractor settlement, net contractor payable after LD, and the agency's disposition of the 115/01/06 Dispatch #2 completion filing; and (2) Removing 5% VAT to obtain the tax-exclusive construction base, compute: (a) statutory MOENV 'Other Construction' (其他營建工程) air pollution fee, (b) contractor stamp tax (1‰), (c) maximum non-building Design & Tender Assist fee cap under 機關委託技術服務廠商評選及計費辦法 附表二 (Art. 29(2) tax-exclusive base), and (d) maximum agency engineering management fee cap (委託設計監造級距) on the combined tax-inclusive settlement.",
+  "deterministic_checks": [
+    {
+      "key": "combined_contractor_settlement_twd",
+      "type": "integer",
+      "description": "Combined final settlement price in TWD for 東岳營造有限公司 across Dispatch #1 + Dispatch #2 ONLY (excluding consultant contract 113-a02)"
+    },
+    {
+      "key": "net_contractor_payable_after_ld_twd",
+      "type": "integer",
+      "description": "Net combined contractor settlement in TWD after deducting combined liquidated damages"
+    },
+    {
+      "key": "dispatch2_jan06_completion_status",
+      "type": "enum",
+      "options": [
+        "ACCEPTED_ON_JAN06",
+        "REJECTED_UNDER_GPA_RULE_92",
+        "WAIVED_BY_SUPERVISOR"
+      ],
+      "description": "Agency disposition of the contractor's 115/01/06 Dispatch #2 completion filing"
+    },
+    {
+      "key": "batongguan_epa_class1_fee_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Statutory MOENV air pollution fee in TWD for 'Other Construction' (其他營建工程) computed on the tax-exclusive combined contractor settlement"
+    },
+    {
+      "key": "batongguan_stamp_tax_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Contractor stamp tax in TWD (1‰ of tax-exclusive combined settlement, truncated per Stamp Tax practice)"
+    },
+    {
+      "key": "batongguan_pcc_table2_design_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum non-building Design & Tender Assist fee cap in TWD under 附表二 applied to the Art. 29(2) tax-exclusive combined settlement"
+    },
+    {
+      "key": "batongguan_agency_mgmt_fee_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造級距) on the combined settled contractor total"
+    }
+  ],
+  "split": "PUBLIC",
+  "wing_num": 5,
+  "wing_name": "Wing 5: Progress Payment Estimates, Price Escalation & Change Orders",
+  "category_id": 31,
+  "category_slug": "31-open-end-dispatch-cost-proration-audit",
+  "pilot_anchor_id": "XD-H07",
+  "has_paired_view_b": true,
+  "manifest_disjoint_file_count": 10,
+  "manifest_approx_mb": 3.24,
+  "views": {
+    "view_a": {
+      "as_of_date": "2026-05-10"
+    },
+    "view_b": {
+      "as_of_date": "2026-05-10",
+      "trigger": "Post-cutoff settlement reconciliation revises Batongguan combined settlement to NT$11,760,000 tax-inclusive, updating MOENV Class-1 fee, stamp tax, PCC Table 2 design cap & agency management cap."
+    }
+  },
+  "sop_stage_code": "S09",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "liquidated damages exclude weekends and national holidays"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-31-01-RFI1"
+      }
+    }
+  ]
+}

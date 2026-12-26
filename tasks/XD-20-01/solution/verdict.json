@@ -1,0 +1,26 @@
+{
+  "osha_fulltime_level1_unit_required": true,
+  "osha_required_specialists_count": 1,
+  "wbgt_rest_protocol_triggered": false,
+  "pcc_retention_deduction_twd": 112000,
+  "liquidated_damages_twd": 136002,
+  "pcc_cpi_general_escalation_triggered": false,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-20-01）"
+    },
+    {
+      "file": "inbox/01-1140714-1140714001-有關丹娜絲颱風影響申請00_0711共5天不計工期.含附件.pdf",
+      "quote": "鎮中山座路江段0號蓮縣蓮鹽鎮野彭路路段服"
+    },
+    {
+      "file": "inbox/02-1140808-1140808001-申請0729_0807共10天不計工期.pdf",
+      "quote": "鎮中山座路江段0號蓮縣蓮鹽鎮野彭路路段段"
+    },
+    {
+      "file": "inbox/03-1140808-1140808001-申請1140729_0807共10天不計工期_副.pdf",
+      "quote": "鎮中山座山路江段0號蓮縣蓮鹽鎮野彭路路段段"
+    }
+  ]
+}

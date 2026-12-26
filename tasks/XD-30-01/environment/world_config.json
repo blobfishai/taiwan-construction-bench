@@ -1,0 +1,61 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-30-01",
+  "view_id": "view_a",
+  "as_of_date": "2025-11-15",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-30-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-11-15",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "tax_exclusive_base_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
+      },
+      {
+        "key": "contractor_stamp_tax_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
+      },
+      {
+        "key": "pcc_retention_deduction_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
+      },
+      {
+        "key": "liquidated_damages_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
+      },
+      {
+        "key": "pcc_cpi_general_escalation_triggered",
+        "type": "boolean",
+        "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

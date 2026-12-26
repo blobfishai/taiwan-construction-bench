@@ -1,0 +1,23 @@
+version = "1.0"
+
+[metadata]
+task_id = "XD-05-01"
+wing = "Wing 1: Bid Qualification, Tender Review & Bonding Compliance"
+category = "05-performance-bond-release-and-art14-audit"
+sop_stages = "Stage 5 & 8 (Nodes 61, 91, 108)"
+deliverable = "workpaper.xlsx + action-memo.docx + verdict.json"
+schema_version = "3.0.0"
+as_of_date = "2026-10-05"
+canary = "BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC"
+pilot_anchor_id = "XD-H01"
+
+[agent]
+timeout_sec = 1800.0
+
+[verifier]
+timeout_sec = 300.0
+
+[environment]
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096

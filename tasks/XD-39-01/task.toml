@@ -1,0 +1,22 @@
+version = "1.0"
+
+[metadata]
+task_id = "XD-39-01"
+wing = "Wing 7: OSHA Safety, Construction Insurance, Environmental & SWCB Compliance"
+category = "39-osha-staffing-heat-wbgt-and-safety-plan"
+sop_stages = "Stage 5-6 (Nodes 65, 68, 80)"
+deliverable = "workpaper.xlsx + action-memo.docx + verdict.json"
+schema_version = "3.0.0"
+as_of_date = "2025-11-15"
+canary = "BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC"
+
+[agent]
+timeout_sec = 1800.0
+
+[verifier]
+timeout_sec = 300.0
+
+[environment]
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096

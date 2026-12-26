@@ -1,0 +1,27 @@
+{
+  "workzone_required_diamond_sign_side_cm": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "workzone_flashing_lamp_compliant": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "pcc_retention_deduction_twd": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "liquidated_damages_twd": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "pcc_cpi_general_escalation_triggered": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ]
+}

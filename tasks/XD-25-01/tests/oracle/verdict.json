@@ -1,0 +1,116 @@
+{
+  "task_id": "XD-25-01",
+  "views": {
+    "view_a": {
+      "answers": {
+        "moenv_pipeline_class_level": 2,
+        "moenv_pipeline_air_fee_twd": 4711,
+        "tax_exclusive_base_twd": 235714286,
+        "contractor_stamp_tax_twd": 235714
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-25-01）"
+        },
+        {
+          "file": "drive/01-12.20.pdf",
+          "quote": "(三)-4-壹、貳層露台新設遮雨棚架"
+        },
+        {
+          "file": "drive/02-12.21.pdf",
+          "quote": "里程4K+200~5K+700，80cm仿木板階梯面整修"
+        },
+        {
+          "file": "drive/03-12.22.pdf",
+          "quote": "二、工地材料管理概況(含約定之重要材料使用狀況及數量等)："
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "stamp tax is calculated on the VAT-inclusive total"
+      ],
+      "gold_evidence": {
+        "moenv_pipeline_class_level": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "moenv_pipeline_air_fee_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "tax_exclusive_base_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "contractor_stamp_tax_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "moenv_pipeline_class_level": 2,
+        "moenv_pipeline_air_fee_twd": 9423,
+        "tax_exclusive_base_twd": 292285714,
+        "contractor_stamp_tax_twd": 292285
+      },
+      "oracle_citations": [
+        {
+          "file": "drive/01-12.20.pdf",
+          "quote": "(三)-4-壹、貳層露台新設遮雨棚架"
+        },
+        {
+          "file": "drive/01-12.20.pdf",
+          "quote": "(三)-4-壹、貳層露台新設遮雨棚架"
+        },
+        {
+          "file": "drive/01-12.20.pdf",
+          "quote": "(三)-4-壹、貳層露台新設遮雨棚架"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 247,500,000 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 306,900,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "stamp tax is calculated on the VAT-inclusive total"
+      ],
+      "gold_evidence": {
+        "moenv_pipeline_class_level": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "moenv_pipeline_air_fee_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "tax_exclusive_base_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "contractor_stamp_tax_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      },
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (moenv_pipeline_air_fee_twd, tax_exclusive_base_twd, contractor_stamp_tax_twd)."
+    }
+  }
+}

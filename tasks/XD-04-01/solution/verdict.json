@@ -1,0 +1,24 @@
+{
+  "gpa_waiting_period_calendar_days": 18,
+  "gpa58_differential_bond_twd": 0,
+  "gpa58_in_no_cure_sub70_band": false,
+  "gpa_performance_bond_cap_twd": 11440000,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-04-01）"
+    },
+    {
+      "file": "drive/03-113武陵吊橋-品質與施工計畫書1.pdf",
+      "quote": "工程名稱：113 年0403 地震武陵吊橋災後復建工程"
+    },
+    {
+      "file": "inbox/01-1140321-延鄉財字第1140004423-所送油漆送審資料同意備查.pdf",
+      "quote": "世址：053嘉南肜延亞鄉桃源村昇平路一號"
+    },
+    {
+      "file": "inbox/02-20250718084733.pdf",
+      "quote": "山址：953嘉南縣延亚鄉桃源村昇平路一號"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-05-01",
+  "view_id": "view_a",
+  "as_of_date": "2026-10-05",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-05-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-10-05",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "pe_cert_total_fee_twd",
+        "type": "integer",
+        "description": "Total statutory registration fee in TWD payable under Hualien County letter 府建管字第1150020173號"
+      },
+      {
+        "key": "walami_warranty_refund_twd",
+        "type": "integer",
+        "description": "Warranty bond refund amount in TWD requested for 111年度瓦拉米步道整修工程"
+      },
+      {
+        "key": "diff_bond_unchecked_project",
+        "type": "enum",
+        "options": [
+          "RUIMEI",
+          "LUNSHAN",
+          "CHANGLIANG",
+          "MATAAN"
+        ],
+        "description": "Which of the 4 contracts leaves the bid-difference bond clause (差額保證金之發還，同履約保證金) unchecked (□)?"
+      },
+      {
+        "key": "class_c_min_capital_twd",
+        "type": "integer",
+        "description": "Statutory minimum paid-in capital in TWD required for a Class-C General Contractor (丙等綜合營造業) under 營造業法施行細則"
+      },
+      {
+        "key": "class_b_single_contract_cap_twd",
+        "type": "integer",
+        "description": "Statutory single-project contract value cap in TWD for a Class-B General Contractor (乙等綜合營造業)"
+      },
+      {
+        "key": "class_b_upgrade_5yr_cumulative_twd",
+        "type": "integer",
+        "description": "Minimum 5-year cumulative completed engineering value in TWD legally required under 營造業法第7條 to upgrade from Class-C to Class-B"
+      },
+      {
+        "key": "site_superintendent_bridge_span_trigger_m",
+        "type": "integer",
+        "description": "Minimum bridge pier-to-pier span length in meters under 營造業法施行細則第18條第4款 mandating assignment of a licensed Site Superintendent (工地主任)"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

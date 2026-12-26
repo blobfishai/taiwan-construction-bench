@@ -1,0 +1,52 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-15-01",
+  "view_id": "view_a",
+  "as_of_date": "2025-11-15",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-15-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-11-15",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "building_assembly_total_live_load_kgf",
+        "type": "integer",
+        "description": "Total minimum statutory design live load (kgf) for the movable-seat assembly hall (area × 建築技術規則建築構造編§17 unit live load)"
+      },
+      {
+        "key": "floor_impact_sound_compliant",
+        "type": "boolean",
+        "description": "Whether the reported slab ΔLw test meets 建築技術規則建築設計施工編§46-6 minimum impact-sound reduction over a >=15cm RC slab"
+      },
+      {
+        "key": "site_superintendent_mandatory",
+        "type": "boolean",
+        "description": "Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18"
+      },
+      {
+        "key": "qc_staffing_min_fulltime_engineers",
+        "type": "integer",
+        "description": "Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "building_assembly_total_live_load_kgf": 170000,
+  "floor_impact_sound_compliant": true,
+  "pcc_retention_deduction_twd": 2546600,
+  "liquidated_damages_twd": 4001800,
+  "pcc_cpi_general_escalation_triggered": true,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-48-01）"
+    },
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "中華民國 114 年 11 月 15 日（2025-11-15）核定基準版"
+    },
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "契約總價（含5%營業稅）：新台幣 181,900,000 元"
+    },
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "無固定座位多功能集會堂樓地板淨面積：425 平方公尺；15cm RC樓板緩衝材實測 ΔLw = 19 dB。"
+    }
+  ]
+}

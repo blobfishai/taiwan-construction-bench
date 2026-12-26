@@ -1,0 +1,74 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-19-01",
+  "view_id": "view_a",
+  "as_of_date": "2025-08-20",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-19-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-08-20",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "agency_approved_excluded_days",
+        "type": "integer",
+        "description": "Total excluded days formally approved by the contracting agency (玉管處) for Batongguan Dispatch #1 strictly as of the as-of date"
+      },
+      {
+        "key": "binding_scheduled_completion_date",
+        "type": "date",
+        "description": "Legally binding scheduled completion date (ISO YYYY-MM-DD) reflecting ONLY formal agency approvals as of the as-of date"
+      },
+      {
+        "key": "authority_approval_status",
+        "type": "enum",
+        "options": [
+          "APPROVED_BY_AGENCY",
+          "PENDING_AGENCY_APPROVAL",
+          "REJECTED_BY_AGENCY"
+        ],
+        "description": "Binding legal status of the Wipha & Podul exclusion claims as of the as-of date"
+      },
+      {
+        "key": "wbgt_heavy_work_continuous_limit_c",
+        "type": "decimal",
+        "tolerance": 0.1,
+        "description": "Statutory maximum continuous-work WBGT limit in °C for Heavy Work (重工作) under 高溫作業勞工作息時間標準第5條"
+      },
+      {
+        "key": "wbgt_moderate_work_continuous_limit_c",
+        "type": "decimal",
+        "tolerance": 0.1,
+        "description": "Statutory maximum continuous-work WBGT limit in °C for Moderate Work (中度工作) under 高溫作業勞工作息時間標準第5條"
+      },
+      {
+        "key": "workzone_diamond_sign_standard_side_cm",
+        "type": "integer",
+        "description": "Standard side length in cm of a diamond-shaped road construction warning sign (菱形標準型施工標誌) under 道路交通標誌標線號誌設置規則第142條"
+      },
+      {
+        "key": "workzone_flashing_lamp_min_candela",
+        "type": "integer",
+        "description": "Minimum luminous intensity in candela (燭光) for a nighttime flashing construction warning lamp (閃光燈號) under 道路交通標誌標線號誌設置規則第144條"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

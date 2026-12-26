@@ -1,0 +1,77 @@
+{
+  "task_id": "XD-07-01",
+  "split": "PUBLIC",
+  "wing_num": 1,
+  "wing_name": "Wing 1: Bid Qualification, Tender Review & Bonding Compliance",
+  "category_id": 7,
+  "category_slug": "07-open-end-framework-contract-dispatch-rules",
+  "sop_stages": "Stage 1 & 6 (Nodes 15, 83, 87)",
+  "sop_stage_code": "S01",
+  "code_pillars": [
+    "Pillar 6: PCC Table 2 Non-Building + Art. 29(2) VAT Excl.",
+    "Pillar 1: MOENV Other Construction 2.8‰"
+  ],
+  "pilot_anchor_reference": "XD-H07",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-07-01-RFI1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 7,
+  "manifest_approx_mb": 12.72,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 114玉管處八通關開口 (XD-07-01, Wing 1: Bid Qualification, Tender Review & Bonding Compliance, SOP S01 資格準備與找標等標期 / Stage 1 & 6 (Nodes 15, 83, 87)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 6: PCC Table 2 Non-Building + Art. 29(2) VAT Excl.; Pillar 1: MOENV Other Construction 2.8‰), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (moenv_other_epa_fee_twd, pcc_table2_design_cap_twd, pcc_table2_supervision_cap_twd)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "moenv_other_class_level",
+      "type": "integer",
+      "description": "Statutory MOENV construction tier (1 if tax-exclusive contract >= NT$1.8M, else 2) for 其他營建工程"
+    },
+    {
+      "key": "moenv_other_epa_fee_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Statutory MOENV 其他營建工程 air pollution fee in TWD on the tax-exclusive contract sum"
+    },
+    {
+      "key": "pcc_table2_design_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+    },
+    {
+      "key": "pcc_table2_supervision_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+    },
+    {
+      "key": "agency_eng_mgmt_fee_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "osha_fulltime_level1_unit_required": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "osha_required_specialists_count": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "wbgt_rest_protocol_triggered": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "site_superintendent_mandatory": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "qc_staffing_min_fulltime_engineers": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ]
+}

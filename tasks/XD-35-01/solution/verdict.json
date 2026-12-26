@@ -1,0 +1,25 @@
+{
+  "osha_fulltime_level1_unit_required": false,
+  "osha_required_specialists_count": 0,
+  "wbgt_rest_protocol_triggered": true,
+  "site_superintendent_mandatory": true,
+  "qc_staffing_min_fulltime_engineers": 1,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-35-01）"
+    },
+    {
+      "file": "drive/01-1151008-石牆-選色.pdf",
+      "quote": "（上圖本色填縫劑，下圖白色填縫劑）"
+    },
+    {
+      "file": "drive/02-老闆修改.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處"
+    },
+    {
+      "file": "drive/03-2025_0912_093436.pdf",
+      "quote": "內政部國家公園暑玉山國案公園管理處"
+    }
+  ]
+}

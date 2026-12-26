@@ -1,0 +1,93 @@
+{
+  "task_id": "XD-16-01",
+  "base_pilot_task": "XD-16-01",
+  "wing": "Wing 3: Multimodal CAD / Engineering Drawing Takeoff & Code Compliance",
+  "sop_stages": "Stage 2-3 & 5 (Nodes 27, 65, 68)",
+  "code_pillars": [
+    "Pillar 11: Noise Zone 2 Day/Eve/Night dB(A)",
+    "Pillar 4: OSHA 30-99 Construction Specialist"
+  ],
+  "as_of_date": "2025-11-05",
+  "min_formulas": 8,
+  "min_live_formula_hits": 0,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "Review 中華電信花蓮玉里線路中心電梯新建工程 (Contract 29K14A1341, urban residential/commercial site in Yuli Township) from ./workspace/ AND apply Taiwan statutory construction noise and OSHA regulations: (1) Audit contract duration, machine-room access punitive fine, and drawing-vs-spec precedence hierarchy from the CHT contract package; and (2) Apply Taiwan Construction Noise Control Standards (噪音管制標準第6條) for a Class-2 Noise Control Zone (第二類管制區: daytime 20Hz-20kHz Leq, evening 20Hz-20kHz Leq, and nighttime Lmax limits in dB(A)), Taiwan OSHA Management Regulations (職業安全衛生管理辦法附表二) for a construction site (第一類事業) with 30-99 combined prime+sub workers, and 起重升降機具安全規則 strong-wind crane halt speed.",
+  "deterministic_checks": [
+    {
+      "key": "contract_duration_calendar_days",
+      "type": "integer",
+      "description": "Total construction duration in calendar days from commencement under CHT Additional Terms Art. 9(2)"
+    },
+    {
+      "key": "machine_room_access_violation_fine_twd",
+      "type": "integer",
+      "description": "Per-incident punitive fine in TWD for violating access-control / machine-room rules under Additional Terms Art. 23"
+    },
+    {
+      "key": "precedence_drawing_vs_spec",
+      "type": "enum",
+      "options": [
+        "SPECIFICATION_OVERRIDES_DRAWING",
+        "LARGE_SCALE_DETAIL_OVERRIDES_SMALL_SCALE_AND_SPEC",
+        "TENDER_INSTRUCTIONS_OVERRIDE_CONTRACT"
+      ],
+      "description": "Document precedence rule between drawings and construction specifications under Additional Terms Art. 5"
+    },
+    {
+      "key": "noise_zone2_daytime_leq_db",
+      "type": "integer",
+      "description": "Statutory 20Hz-20kHz daytime (07:00-19:00) Leq limit in dB(A) for construction works in Noise Control Zone 2 (第二類管制區) under 噪音管制標準第6條"
+    },
+    {
+      "key": "noise_zone2_evening_leq_db",
+      "type": "integer",
+      "description": "Statutory 20Hz-20kHz evening (19:00-22:00) Leq limit in dB(A) for construction works in Noise Control Zone 2 (第二類管制區) under 噪音管制標準第6條"
+    },
+    {
+      "key": "noise_zone2_night_lmax_db",
+      "type": "integer",
+      "description": "Statutory nighttime (22:00-07:00) maximum noise level Lmax limit in dB(A) for construction works in Noise Control Zone 2 under 噪音管制標準第6條"
+    },
+    {
+      "key": "osha_construction_30_to_99_requires_specialist",
+      "type": "boolean",
+      "description": "Under 職業安全衛生管理辦法附表二, whether a construction site (營造業) with 30-99 combined prime+subcontractor workers must appoint a licensed 職業安全衛生管理員 in addition to a Class-B supervisor (乙種業務主管)"
+    }
+  ],
+  "split": "PUBLIC",
+  "wing_num": 3,
+  "wing_name": "Wing 3: Multimodal CAD / Engineering Drawing Takeoff & Code Compliance",
+  "category_id": 16,
+  "category_slug": "16-electrical-hvac-elevator-mep-drawing-audit",
+  "pilot_anchor_id": "XD-H04",
+  "has_paired_view_b": true,
+  "manifest_disjoint_file_count": 4,
+  "manifest_approx_mb": 18.96,
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-05"
+    },
+    "view_b": {
+      "as_of_date": "2025-11-05",
+      "trigger": "Post-cutoff agency addendum extends contract duration by +60 calendar days (330 -> 390d) and doubles repeat machine-room unauthorized access fine (NT$30,000 -> NT$60,000)."
+    }
+  },
+  "sop_stage_code": "S04",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "nighttime construction Lmax limit is 80 dB for Class 2",
+    "no nighttime noise limit applies"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-16-01-RFI1"
+      }
+    }
+  ]
+}

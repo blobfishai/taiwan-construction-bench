@@ -1,0 +1,75 @@
+{
+  "task_id": "XD-36-01",
+  "split": "PUBLIC",
+  "wing_num": 6,
+  "wing_name": "Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control",
+  "category_id": 36,
+  "category_slug": "36-audit-deficiency-rectification-and-penalties",
+  "sop_stages": "Stage 6 (Nodes 77, 79)",
+  "sop_stage_code": "S05",
+  "code_pillars": [
+    "Pillar 3: PCC Concrete/Material Testing Non-Conformance",
+    "Pillar 12: Audit Deficiency Penalty Math"
+  ],
+  "pilot_anchor_reference": "XD-H08",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "submittal_disposition_set",
+      "required_args_subset": {
+        "submittal_id": "XD-36-01-SUB1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 133,
+  "manifest_approx_mb": 637.21,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 113卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程 (XD-36-01, Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control, SOP S05 施工執行與三級品管人員配置 / Stage 6 (Nodes 77, 79)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 3: PCC Concrete/Material Testing Non-Conformance; Pillar 12: Audit Deficiency Penalty Math), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (pcc03310_required_concrete_test_sets, pcc03310_min_single_set_strength_kgf_cm2, pcc_retention_deduction_twd)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "pcc03310_required_concrete_test_sets",
+      "type": "integer",
+      "description": "Required 28-day concrete cylinder test sets under PCC Chapter 03310 for the daily placement volume"
+    },
+    {
+      "key": "pcc03310_min_single_set_strength_kgf_cm2",
+      "type": "integer",
+      "description": "Minimum acceptable single-set 28-day compressive strength (f'c - 35 kgf/cm2) under PCC Chapter 03310"
+    },
+    {
+      "key": "pcc_retention_deduction_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
+    },
+    {
+      "key": "liquidated_damages_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
+    },
+    {
+      "key": "pcc_cpi_general_escalation_triggered",
+      "type": "boolean",
+      "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
+    }
+  ]
+}

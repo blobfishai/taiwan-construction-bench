@@ -1,0 +1,87 @@
+{
+  "task_id": "XD-33-01",
+  "base_pilot_task": "XD-33-01",
+  "wing": "Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control",
+  "sop_stages": "S05 · Stage 5-6 (Nodes 69, 76)",
+  "code_pillars": [
+    "Pillar 3: PCC 03310 / CNS 3090 Concrete Lot Rules",
+    "Pillar 8: Subcontract vs Prime BOQ Audit",
+    "Pillar 5: SWCB Building-Land 30% Bond"
+  ],
+  "as_of_date": "2024-12-05",
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "Audit the 3rd (final) payment request and geotechnical monitoring subcontract for 113年度山風一號吊橋傾斜管增設工程 (Contract 113-d08, total NT$3,575,000) in ./workspace/, AND apply Taiwan public-works quality-testing, slope SWCB, and tax codes: (1) Catch the arithmetic transcription error in the contractor's payment notes, compute the corrected immediate cash disbursement and untaxed gross margin on the 11 quarterly monitoring visits vs. 智博企業有限公司; and (2) Compute contractor stamp tax on the NT$3,575,000 contract (tax-exclusive 1‰), and specify Taiwan statutory standards for: (a) PCC Chapter 03310 / CNS 3090 structural concrete compressive strength sampling increment (m3 per additional test lot above 100 m3) and single-set lower-bound deduction below f'c (in kgf/cm2), and (b) 水土保持保證金繳納及保管運用辦法第2條 statutory bond percentages for slopeland road/ditch works vs. slopeland building-land development.",
+  "deterministic_checks": [
+    {
+      "key": "contractor_note_typo_delta_twd",
+      "type": "integer",
+      "description": "Dollar discrepancy (TWD) between the true BOQ Item 二.6 total and the misprinted figure in Notes 5-6 of the 3rd payment request"
+    },
+    {
+      "key": "corrected_final_disbursement_twd",
+      "type": "integer",
+      "description": "Corrected immediate final cash disbursement in TWD after 2% warranty bond and true deferred monitoring escrow"
+    },
+    {
+      "key": "monitoring_gross_margin_untaxed_twd",
+      "type": "integer",
+      "description": "Untaxed gross margin in TWD on the 11 quarterly monitoring visits vs. 智博企業 subcontract"
+    },
+    {
+      "key": "shanfeng_stamp_tax_twd",
+      "type": "integer",
+      "tolerance": 1,
+      "description": "Contractor stamp tax in TWD on Contract 113-d08 (1‰ on tax-exclusive contract sum, truncated per Stamp Tax practice)"
+    },
+    {
+      "key": "pcc03310_concrete_lot_increment_m3",
+      "type": "integer",
+      "description": "Additional concrete pour volume increment in m3 requiring one extra compressive-strength test set under PCC 公共工程施工綱要規範第03310章"
+    },
+    {
+      "key": "pcc03310_single_set_lower_bound_delta_kgf_cm2",
+      "type": "integer",
+      "description": "Maximum allowable downward deviation below design strength f'c (in kgf/cm2) for any single 28-day concrete test set average (i.e., X in f'c - X) under PCC 第03310章"
+    },
+    {
+      "key": "swcb_building_land_bond_pct",
+      "type": "integer",
+      "description": "Statutory SWCB bond percentage (integer percentage points) for slopeland/forest building-land development (開發建築用地) under 水土保持保證金繳納及保管運用辦法第2條第4款"
+    }
+  ],
+  "split": "PUBLIC",
+  "wing_num": 6,
+  "wing_name": "Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control",
+  "category_id": 33,
+  "category_slug": "33-material-submittal-and-resubmittal-audit",
+  "pilot_anchor_id": "XD-H08",
+  "has_paired_view_b": true,
+  "manifest_disjoint_file_count": 55,
+  "manifest_approx_mb": 59.14,
+  "views": {
+    "view_a": {
+      "as_of_date": "2024-12-05"
+    },
+    "view_b": {
+      "as_of_date": "2024-12-05",
+      "trigger": "Post-cutoff Shanfeng monitoring settlement adjusts tax-exclusive contract sum to NT$4,250,000 (stamp tax -> NT$4,250) and final disbursement to NT$218,500."
+    }
+  },
+  "sop_stage_code": "S05",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-33-01-RFI1"
+      }
+    }
+  ]
+}

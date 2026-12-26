@@ -1,0 +1,25 @@
+{
+  "workzone_required_diamond_sign_side_cm": 70,
+  "workzone_flashing_lamp_compliant": false,
+  "pcc_retention_deduction_twd": 110300,
+  "liquidated_damages_twd": 267920,
+  "pcc_cpi_general_escalation_triggered": false,
+  "citations": [
+    {
+      "file": "drive/02-112年八通關周進度表0715_0721.pdf",
+      "quote": "「112年八通關越道東段設施整修工程」周進度表"
+    },
+    {
+      "file": "drive/03-112年八通關周進度表0819_0825.pdf",
+      "quote": "「112年八通關越道東段設施整修工程」周進度表"
+    },
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-22-01）"
+    },
+    {
+      "file": "inbox/01-1140704-玉環字第1141005612-文到7日內函文說明預估至10月底工程進度即可估金額.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處 書函"
+    }
+  ]
+}

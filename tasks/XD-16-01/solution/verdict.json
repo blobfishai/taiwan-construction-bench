@@ -1,0 +1,27 @@
+{
+  "contract_duration_calendar_days": 330,
+  "machine_room_access_violation_fine_twd": 30000,
+  "precedence_drawing_vs_spec": "LARGE_SCALE_DETAIL_OVERRIDES_SMALL_SCALE_AND_SPEC",
+  "noise_zone2_daytime_leq_db": 67,
+  "noise_zone2_evening_leq_db": 57,
+  "noise_zone2_night_lmax_db": 70,
+  "osha_construction_30_to_99_requires_specialist": true,
+  "citations": [
+    {
+      "file": "archive/參考-工程採購發包十大原則.pdf",
+      "quote": "專業•誠信 流程•控風險•創價值"
+    },
+    {
+      "file": "archive/型錄-TYD100-12-1規格書.pdf",
+      "quote": "TY DYNAMIC CO., LTD."
+    },
+    {
+      "file": "drive/01-營繕工程採購契約稿.pdf",
+      "quote": "購案契約編號：29K14A1341號"
+    },
+    {
+      "file": "drive/02-營繕工程契約附加條款稿.pdf",
+      "quote": "中華電信股份有限公司花蓮營運處營繕工程契約附加條款"
+    }
+  ]
+}

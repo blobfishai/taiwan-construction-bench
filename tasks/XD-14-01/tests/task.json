@@ -1,0 +1,91 @@
+{
+  "task_id": "XD-14-01",
+  "base_pilot_task": "XD-14-01",
+  "wing": "Wing 3: Multimodal CAD / Engineering Drawing Takeoff & Code Compliance",
+  "sop_stages": "S04 · Stage 2-3 (Nodes 27, 29, 32-33)",
+  "code_pillars": [
+    "Pillar 2: Building Tech Rules §17 Live Loads & §46-6 Acoustics",
+    "Pillar 1: MOENV RC Building 2.65 Fee",
+    "Pillar 6: Agency Engineering Mgmt Fee Cap",
+    "Pillar 8: Stamp Tax 1‰ Tax-Exclusive"
+  ],
+  "as_of_date": "2025-10-16",
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As chief civil/architectural PE reviewing the tender package for 卓溪鄉中平活動中心興建工程 (2-story RC community activity center with multipurpose movable-seat assembly hall, 10-person elevator, published budget NT$25,674,600 tax-inclusive, 300-calendar-day duration), perform a comprehensive pre-bid multimodal & statutory audit strictly from ./workspace/ and Taiwan codes: (1) Cross-audit ALL architectural plan sheets (scanned & vector) against the blank BOQ to compute total gross floor area (1F + 2F + roof penthouse) and discover the single largest dimensional conflict (in cm) between the latest primary floor plan and the blank BOQ (unhinted); and (2) Apply Taiwan Building Technical Rules (建築技術規則建築構造編第17條 & 建築設計施工編第46條之6), MOENV RC Building Construction Air Pollution Fee statutory rate schedule (using the building footprint area from the drawings and 300-day duration at 30 days/month), Taiwan Stamp Tax Act & MOF tax-exclusive ruling (assuming award at the exact published budget), and Central Government Agency Engineering Management Fee cap (委託設計監造累退費率).",
+  "deterministic_checks": [
+    {
+      "key": "total_gross_floor_area_m2",
+      "type": "decimal",
+      "tolerance": 0.05,
+      "description": "Total floor area in m2 summing 1F + 2F + roof penthouse (屋突層) from the architectural drawings"
+    },
+    {
+      "key": "primary_plan_vs_boq_dimension_delta_cm",
+      "type": "integer",
+      "description": "Absolute dimensional conflict in cm discovered between the latest primary architectural floor plan annotation and the blank BOQ"
+    },
+    {
+      "key": "activity_hall_movable_seat_live_load_kgf_m2",
+      "type": "integer",
+      "description": "Minimum design uniform live load in kgf/m2 under 建築技術規則建築構造編第17條 for a public assembly/activity hall without fixed seats (無固定座位之集會堂)"
+    },
+    {
+      "key": "floor_impact_sound_min_delta_lw_db",
+      "type": "integer",
+      "description": "Minimum impact sound reduction ΔLw in dB required under 建築技術規則建築設計施工編第46條之6 over a >=15cm RC slab"
+    },
+    {
+      "key": "zhongping_rc_epa_air_fee_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Statutory MOENV RC building air pollution fee in TWD (building footprint area from drawings × 300-day duration in 30-day months × applicable RC class rate)"
+    },
+    {
+      "key": "stamp_tax_at_budget_twd",
+      "type": "integer",
+      "tolerance": 1,
+      "description": "Exact contractor stamp tax in TWD under 印花稅法第7條 & MOF tax-exclusive ruling if awarded at published budget"
+    },
+    {
+      "key": "agency_eng_mgmt_fee_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造級距) on published budget"
+    }
+  ],
+  "split": "PUBLIC",
+  "wing_num": 3,
+  "wing_name": "Wing 3: Multimodal CAD / Engineering Drawing Takeoff & Code Compliance",
+  "category_id": 14,
+  "category_slug": "14-cad-dwg-to-boq-quantity-takeoff-audit",
+  "pilot_anchor_id": "XD-H03",
+  "has_paired_view_b": true,
+  "manifest_disjoint_file_count": 19,
+  "manifest_approx_mb": 69.88,
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-10-16"
+    },
+    "view_b": {
+      "as_of_date": "2025-10-16",
+      "trigger": "Post-cutoff supplemental budget approval revises Zhongping Activity Center tax-inclusive budget to NT$29,820,000, recomputing 1‰ tax-exclusive stamp tax & agency management fee cap."
+    }
+  },
+  "sop_stage_code": "S04",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-14-01-RFI1"
+      }
+    }
+  ]
+}

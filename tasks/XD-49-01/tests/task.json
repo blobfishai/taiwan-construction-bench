@@ -1,0 +1,85 @@
+{
+  "task_id": "XD-49-01",
+  "split": "PUBLIC",
+  "wing_num": 8,
+  "wing_name": "Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout",
+  "category_id": 49,
+  "category_slug": "49-final-settlement-certificate-and-retention",
+  "sop_stages": "Stage 7-8 (Nodes 104-110)",
+  "sop_stage_code": "S09",
+  "code_pillars": [
+    "Pillar 9: GPA §58 80%/70% Low-Bid Guarantee Math",
+    "Pillar 8: Final Settlement Stamp Tax & Art. 29 Base"
+  ],
+  "pilot_anchor_reference": "XD-H10",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "differential bond cures any bid below 70% unconditionally",
+    "stamp tax is calculated on the VAT-inclusive total",
+    "liquidated damages exclude weekends and national holidays"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "boq_ledger_adjust",
+      "required_args_subset": {
+        "item_code": "XD-49-01-CO1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 11,
+  "manifest_approx_mb": 1.95,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 已完工 (XD-49-01, Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout, SOP S09 竣工確認、初驗、正式驗收與逾期違約金 / Stage 7-8 (Nodes 104-110)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 9: GPA §58 80%/70% Low-Bid Guarantee Math; Pillar 8: Final Settlement Stamp Tax & Art. 29 Base), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (tax_exclusive_base_twd, contractor_stamp_tax_twd, gpa_waiting_period_calendar_days)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "tax_exclusive_base_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
+    },
+    {
+      "key": "contractor_stamp_tax_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
+    },
+    {
+      "key": "gpa_waiting_period_calendar_days",
+      "type": "integer",
+      "description": "Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9"
+    },
+    {
+      "key": "gpa58_differential_bond_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)"
+    },
+    {
+      "key": "gpa58_in_no_cure_sub70_band",
+      "type": "boolean",
+      "description": "Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)"
+    },
+    {
+      "key": "gpa_performance_bond_cap_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15"
+    }
+  ]
+}

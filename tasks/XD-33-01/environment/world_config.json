@@ -1,0 +1,68 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-33-01",
+  "view_id": "view_a",
+  "as_of_date": "2024-12-05",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-33-01",
+    "view_id": "view_a",
+    "as_of_date": "2024-12-05",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "contractor_note_typo_delta_twd",
+        "type": "integer",
+        "description": "Dollar discrepancy (TWD) between the true BOQ Item 二.6 total and the misprinted figure in Notes 5-6 of the 3rd payment request"
+      },
+      {
+        "key": "corrected_final_disbursement_twd",
+        "type": "integer",
+        "description": "Corrected immediate final cash disbursement in TWD after 2% warranty bond and true deferred monitoring escrow"
+      },
+      {
+        "key": "monitoring_gross_margin_untaxed_twd",
+        "type": "integer",
+        "description": "Untaxed gross margin in TWD on the 11 quarterly monitoring visits vs. 智博企業 subcontract"
+      },
+      {
+        "key": "shanfeng_stamp_tax_twd",
+        "type": "integer",
+        "tolerance": 1,
+        "description": "Contractor stamp tax in TWD on Contract 113-d08 (1‰ on tax-exclusive contract sum, truncated per Stamp Tax practice)"
+      },
+      {
+        "key": "pcc03310_concrete_lot_increment_m3",
+        "type": "integer",
+        "description": "Additional concrete pour volume increment in m3 requiring one extra compressive-strength test set under PCC 公共工程施工綱要規範第03310章"
+      },
+      {
+        "key": "pcc03310_single_set_lower_bound_delta_kgf_cm2",
+        "type": "integer",
+        "description": "Maximum allowable downward deviation below design strength f'c (in kgf/cm2) for any single 28-day concrete test set average (i.e., X in f'c - X) under PCC 第03310章"
+      },
+      {
+        "key": "swcb_building_land_bond_pct",
+        "type": "integer",
+        "description": "Statutory SWCB bond percentage (integer percentage points) for slopeland/forest building-land development (開發建築用地) under 水土保持保證金繳納及保管運用辦法第2條第4款"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

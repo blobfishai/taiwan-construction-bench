@@ -1,0 +1,26 @@
+{
+  "pcc_table2_design_cap_twd": 8445000,
+  "pcc_table2_supervision_cap_twd": 6553333,
+  "agency_eng_mgmt_fee_cap_twd": 1994500,
+  "pcc_retention_deduction_twd": 2989000,
+  "liquidated_damages_twd": 1281000,
+  "pcc_cpi_general_escalation_triggered": false,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-28-01）"
+    },
+    {
+      "file": "drive/01-10.17工程按物價指數調整計價要點1130213f.pdf",
+      "quote": "工程按物價指數調整計價要點"
+    },
+    {
+      "file": "drive/02-10.17工程按物價指數調整計價要點1130213f.docx",
+      "quote": "工程按物價指數調整計價要點"
+    },
+    {
+      "file": "drive/03-20內政部營建署物價指數調整計價要點1061030.docx",
+      "quote": "內政部營建署暨所屬各機關"
+    }
+  ]
+}

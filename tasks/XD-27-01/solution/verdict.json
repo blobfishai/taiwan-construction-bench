@@ -1,0 +1,27 @@
+{
+  "moenv_bridge_class_level": 2,
+  "moenv_bridge_air_fee_twd": 2976,
+  "pcc_table2_design_cap_twd": 3500524,
+  "pcc_table2_supervision_cap_twd": 2720286,
+  "agency_eng_mgmt_fee_cap_twd": 951000,
+  "tax_exclusive_base_twd": 71523810,
+  "contractor_stamp_tax_twd": 71523,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-27-01）"
+    },
+    {
+      "file": "drive/01-廠商聲明.pdf",
+      "quote": "本廠商參加 內政部國家公園署玉山國家公園管理處（機關）招標採購114年八通關越道東段設施整修"
+    },
+    {
+      "file": "drive/02-17.價目表.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處"
+    },
+    {
+      "file": "drive/03-更-調價.pdf",
+      "quote": "承包商管理費及利潤(約7%)"
+    }
+  ]
+}

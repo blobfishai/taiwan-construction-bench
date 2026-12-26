@@ -1,0 +1,11 @@
+{
+  "edition_id": "blobfish-tcb-harbor-v4.2.0-remediated",
+  "generated_at": "2026-12-26T10:14:38Z",
+  "public_harbor_tasks": 50,
+  "private_tasks_excluded": 450,
+  "oracle_libreoffice_verified": 50,
+  "nop_rejected": 50,
+  "verifier_controls_total": 5000,
+  "verifier_controls_passed": 5000,
+  "hmac_pii_leaks": 0
+}

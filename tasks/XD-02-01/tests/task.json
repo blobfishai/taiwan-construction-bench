@@ -1,0 +1,58 @@
+{
+  "task_id": "XD-02-01",
+  "split": "PUBLIC",
+  "wing_num": 1,
+  "wing_name": "Wing 1: Bid Qualification, Tender Review & Bonding Compliance",
+  "category_id": 2,
+  "category_slug": "02-contractor-grade-and-capital-cap-review",
+  "sop_stages": "Stage 0-1 (Nodes 1-6, 19-20)",
+  "sop_stage_code": "S01",
+  "code_pillars": [
+    "Pillar 7: Grade A/B/C Capital, Bid Caps & Upgrade Volume",
+    "Pillar 7: §30/§18 Superintendent Triggers"
+  ],
+  "pilot_anchor_reference": "XD-H01",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-02-01-RFI1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 4,
+  "manifest_approx_mb": 0.15,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 標案/113年 + 標案/114年 (XD-02-01, Wing 1: Bid Qualification, Tender Review & Bonding Compliance, SOP S01 資格準備與找標等標期 / Stage 0-1 (Nodes 1-6, 19-20)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 7: Grade A/B/C Capital, Bid Caps & Upgrade Volume; Pillar 7: §30/§18 Superintendent Triggers), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (qc_staffing_min_fulltime_engineers)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "site_superintendent_mandatory",
+      "type": "boolean",
+      "description": "Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18"
+    },
+    {
+      "key": "qc_staffing_min_fulltime_engineers",
+      "type": "integer",
+      "description": "Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4"
+    }
+  ]
+}

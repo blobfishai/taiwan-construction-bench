@@ -1,0 +1,99 @@
+{
+  "task_id": "XD-40-01",
+  "base_pilot_task": "XD-40-01",
+  "wing": "Wing 7: OSHA Safety, Construction Insurance, Environmental & SWCB Compliance",
+  "sop_stages": "S04 · Stage 5 (Nodes 64)",
+  "code_pillars": [
+    "Pillar 1: MOENV Other Construction Class 1 (2.8‰) & Pipeline Rate",
+    "Pillar 8: Tax-Exclusive Stamp Tax",
+    "Pillar 4: OSHA 100-Worker Full-Time Unit Threshold"
+  ],
+  "as_of_date": "2026-07-25",
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "Perform a statutory insurance, environmental air-fee, tax, and OSHA compliance audit from ./workspace/ covering the Fubon CAR + Employer Liability policies (康芮颱風搶修) and the Kaohsiung City EPA settlement for 114年庫哈諾辛山屋及步道設施整修工程 (Control No. E114SQZ038-1, using its actual tax-exclusive contract sum from 契約調價總表-114庫哈諾辛山屋.xlsx): (1) Reconcile combined CAR+EL premium, inclusive actual EPA construction days, and mandatory EPA seal party; and (2) Apply Taiwan MOENV Construction Air Pollution Fee schedules (determining Kuhano's statutory class level & exact fee under '其他營建工程', plus the statutory Class-2 rate in TWD/m2-month for Pipeline Engineering 管線工程第二級費率), Kuhano contractor stamp tax (1‰ tax-exclusive), and Taiwan 職業安全衛生管理辦法第2-1、3條 combined site worker threshold mandating a dedicated full-time Level-1 OSHA management unit (第一類事業專責一級管理單位).",
+  "deterministic_checks": [
+    {
+      "key": "combined_insurance_premium_twd",
+      "type": "integer",
+      "description": "Combined CAR + Employer Liability total insurance premium in TWD"
+    },
+    {
+      "key": "epa_actual_construction_days_inclusive",
+      "type": "integer",
+      "description": "Inclusive actual construction duration in calendar days reported on the Kuhano EPA settlement form"
+    },
+    {
+      "key": "epa_mandatory_seal_party",
+      "type": "enum",
+      "options": [
+        "CONTRACTOR_SEAL_ONLY",
+        "PROJECT_OWNER_AGENCY_SEAL",
+        "SUPERVISOR_CONSULTANT_SEAL"
+      ],
+      "description": "Party whose official seal must be affixed to the printed Kaohsiung EPA online declaration"
+    },
+    {
+      "key": "kuhano_epa_class_level",
+      "type": "integer",
+      "description": "MOENV Construction Air Pollution Control tier (1, 2, or 3) for 庫哈諾辛山屋 ('其他營建工程')"
+    },
+    {
+      "key": "kuhano_epa_statutory_fee_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Statutory MOENV air pollution control fee in TWD for 庫哈諾辛山屋 ('其他營建工程') on its tax-exclusive contract sum"
+    },
+    {
+      "key": "kuhano_stamp_tax_twd",
+      "type": "integer",
+      "tolerance": 1,
+      "description": "Contractor stamp tax in TWD on 庫哈諾辛山屋 (1‰ of tax-exclusive contract sum)"
+    },
+    {
+      "key": "moenv_pipeline_class2_rate_twd_m2_mo",
+      "type": "decimal",
+      "tolerance": 0.01,
+      "description": "Statutory MOENV Class-2 air pollution control fee rate in TWD per m2-month for Pipeline Engineering (管線工程第二級費率)"
+    },
+    {
+      "key": "osha_fulltime_unit_worker_threshold",
+      "type": "integer",
+      "description": "Minimum combined site worker headcount in construction (第一類事業) mandating a dedicated full-time Level-1 OSHA unit under 職業安全衛生管理辦法第2-1條"
+    }
+  ],
+  "split": "PUBLIC",
+  "wing_num": 7,
+  "wing_name": "Wing 7: OSHA Safety, Construction Insurance, Environmental & SWCB Compliance",
+  "category_id": 40,
+  "category_slug": "40-car-and-employer-liability-insurance-audit",
+  "pilot_anchor_id": "XD-H09",
+  "has_paired_view_b": true,
+  "manifest_disjoint_file_count": 9,
+  "manifest_approx_mb": 10.19,
+  "views": {
+    "view_a": {
+      "as_of_date": "2026-07-25"
+    },
+    "view_b": {
+      "as_of_date": "2026-07-25",
+      "trigger": "Post-cutoff Kuhanuoxin closeout addendum extends actual construction period to 315 inclusive days and revises settlement to NT$7,560,000 tax-inclusive, updating MOENV fee & stamp tax."
+    }
+  },
+  "sop_stage_code": "S04",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-40-01-RFI1"
+      }
+    }
+  ]
+}

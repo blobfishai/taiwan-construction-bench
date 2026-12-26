@@ -1,0 +1,81 @@
+{
+  "task_id": "XD-09-01",
+  "split": "PUBLIC",
+  "wing_num": 2,
+  "wing_name": "Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement",
+  "category_id": 9,
+  "category_slug": "09-unit-price-analysis-and-overhead-proration",
+  "sop_stages": "Stage 3 (Nodes 37-38)",
+  "sop_stage_code": "S02",
+  "code_pillars": [
+    "Pillar 6: Agency Mgmt Fee & Tech Service Brackets",
+    "Pillar 4: Mandatory Safety/QC Overhead Floors"
+  ],
+  "pilot_anchor_reference": "XD-H02",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "boq_ledger_adjust",
+      "required_args_subset": {
+        "item_code": "XD-09-01-CO1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 4,
+  "manifest_approx_mb": 1.28,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 114年庫哈諾辛山屋及步道設施整修工程 + 114玉管處八通關開口 (XD-09-01, Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement, SOP S02 開標、減價比減與超底價決標 / Stage 3 (Nodes 37-38)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 6: Agency Mgmt Fee & Tech Service Brackets; Pillar 4: Mandatory Safety/QC Overhead Floors), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (osha_required_specialists_count, wbgt_rest_protocol_triggered, pcc_table2_design_cap_twd)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "osha_fulltime_level1_unit_required",
+      "type": "boolean",
+      "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
+    },
+    {
+      "key": "osha_required_specialists_count",
+      "type": "integer",
+      "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
+    },
+    {
+      "key": "wbgt_rest_protocol_triggered",
+      "type": "boolean",
+      "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
+    },
+    {
+      "key": "pcc_table2_design_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+    },
+    {
+      "key": "pcc_table2_supervision_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+    },
+    {
+      "key": "agency_eng_mgmt_fee_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+    }
+  ]
+}

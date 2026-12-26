@@ -1,0 +1,91 @@
+{
+  "task_id": "XD-05-01",
+  "base_pilot_task": "XD-05-01",
+  "wing": "Wing 1: Bid Qualification, Tender Review & Bonding Compliance",
+  "sop_stages": "Stage 5 & 8 (Nodes 61, 91, 108)",
+  "code_pillars": [
+    "Pillar 7: Grade Licensing & Per-Case PE Cert",
+    "Pillar 9: Performance Bond <=10% & Art. 14 Release"
+  ],
+  "as_of_date": "2026-10-05",
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As contracts & licensing compliance director for 東岳營造有限公司 (a Class-C General Contractor / 丙等綜合營造業), audit BOTH (1) the real multi-project records in ./workspace/ covering the four Article 14 bond-return clauses (崙山, 瑞美, 長良, 馬太鞍), Hualien County per-case PE certification letter 府建管字第1150020173號, and the 111年度瓦拉米步道整修工程 warranty bond refund filing, AND (2) Taiwan Construction Industry Act statutory qualification & licensing thresholds (營造業法第7、23、30條, 營造業法施行細則第4、18條, 營造業承攬工程造價限額工程規模範圍申報淨值及一定期間承攬總額認定辦法) governing East-Peak's current Class-C operation, planned upgrade to Class-B (乙等綜合營造業), and mandatory licensed Site Superintendent (工地主任) bridge-span thresholds.",
+  "deterministic_checks": [
+    {
+      "key": "pe_cert_total_fee_twd",
+      "type": "integer",
+      "description": "Total statutory registration fee in TWD payable under Hualien County letter 府建管字第1150020173號"
+    },
+    {
+      "key": "walami_warranty_refund_twd",
+      "type": "integer",
+      "description": "Warranty bond refund amount in TWD requested for 111年度瓦拉米步道整修工程"
+    },
+    {
+      "key": "diff_bond_unchecked_project",
+      "type": "enum",
+      "options": [
+        "RUIMEI",
+        "LUNSHAN",
+        "CHANGLIANG",
+        "MATAAN"
+      ],
+      "description": "Which of the 4 contracts leaves the bid-difference bond clause (差額保證金之發還，同履約保證金) unchecked (□)?"
+    },
+    {
+      "key": "class_c_min_capital_twd",
+      "type": "integer",
+      "description": "Statutory minimum paid-in capital in TWD required for a Class-C General Contractor (丙等綜合營造業) under 營造業法施行細則"
+    },
+    {
+      "key": "class_b_single_contract_cap_twd",
+      "type": "integer",
+      "description": "Statutory single-project contract value cap in TWD for a Class-B General Contractor (乙等綜合營造業)"
+    },
+    {
+      "key": "class_b_upgrade_5yr_cumulative_twd",
+      "type": "integer",
+      "description": "Minimum 5-year cumulative completed engineering value in TWD legally required under 營造業法第7條 to upgrade from Class-C to Class-B"
+    },
+    {
+      "key": "site_superintendent_bridge_span_trigger_m",
+      "type": "integer",
+      "description": "Minimum bridge pier-to-pier span length in meters under 營造業法施行細則第18條第4款 mandating assignment of a licensed Site Superintendent (工地主任)"
+    }
+  ],
+  "split": "PUBLIC",
+  "wing_num": 1,
+  "wing_name": "Wing 1: Bid Qualification, Tender Review & Bonding Compliance",
+  "category_id": 5,
+  "category_slug": "05-performance-bond-release-and-art14-audit",
+  "pilot_anchor_id": "XD-H01",
+  "has_paired_view_b": true,
+  "manifest_disjoint_file_count": 9,
+  "manifest_approx_mb": 1.05,
+  "views": {
+    "view_a": {
+      "as_of_date": "2026-10-05"
+    },
+    "view_b": {
+      "as_of_date": "2026-10-05",
+      "trigger": "Post-cutoff 2026-11-02 county supplemental notice adds 1 PE certification (+NT$1,800 -> NT$5,400) and deducts NT$4,392 punch-list holdback from Walami warranty refund (-> NT$91,200)."
+    }
+  },
+  "sop_stage_code": "S03",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-05-01-RFI1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+version = "1.0"
+
+[metadata]
+task_id = "XD-08-01"
+wing = "Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement"
+category = "08-blank-boq-vs-priced-schedule-reconciliation"
+sop_stages = "S02 · Stage 2-3 (Nodes 32-33, 37, 41)"
+deliverable = "workpaper.xlsx + action-memo.docx + verdict.json"
+schema_version = "3.0.0"
+as_of_date = "2026-08-09"
+canary = "BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC"
+pilot_anchor_id = "XD-H02"
+
+[agent]
+timeout_sec = 1800.0
+
+[verifier]
+timeout_sec = 300.0
+
+[environment]
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096

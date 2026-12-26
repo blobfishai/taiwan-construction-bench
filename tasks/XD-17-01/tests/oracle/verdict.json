@@ -1,0 +1,92 @@
+{
+  "task_id": "XD-17-01",
+  "views": {
+    "view_a": {
+      "answers": {
+        "moenv_pipeline_class_level": 2,
+        "moenv_pipeline_air_fee_twd": 11048,
+        "swcb_statutory_bond_twd": 51970000
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-17-01）"
+        },
+        {
+          "file": "drive/01-10德武簡易自來水設計圖說.pdf",
+          "quote": "德武里簡易自來水災後復建工程"
+        },
+        {
+          "file": "drive/02-一樓平面圖.pdf",
+          "quote": "F1=100×100×30"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "中華民國 114 年 11 月 15 日（2025-11-15）核定基準版"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "SWCB bond rounds up to the nearest NT$10,000"
+      ],
+      "gold_evidence": {
+        "moenv_pipeline_class_level": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "moenv_pipeline_air_fee_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "swcb_statutory_bond_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "moenv_pipeline_class_level": 2,
+        "moenv_pipeline_air_fee_twd": 14362,
+        "swcb_statutory_bond_twd": 40190000
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 181,900,000 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 211,004,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "SWCB bond rounds up to the nearest NT$10,000"
+      ],
+      "gold_evidence": {
+        "moenv_pipeline_class_level": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "moenv_pipeline_air_fee_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "swcb_statutory_bond_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      },
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (moenv_pipeline_air_fee_twd, swcb_statutory_bond_twd)."
+    }
+  }
+}

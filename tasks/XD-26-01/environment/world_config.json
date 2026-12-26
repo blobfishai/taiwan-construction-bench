@@ -1,0 +1,71 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-26-01",
+  "view_id": "view_a",
+  "as_of_date": "2025-06-15",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-26-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-06-15",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "six_new_items_negotiated_subtotal_twd",
+        "type": "integer",
+        "description": "Direct cost subtotal in TWD of the 6 newly negotiated items (壹.一.1.16-1.21)"
+      },
+      {
+        "key": "total_project_budget_overrun_twd",
+        "type": "integer",
+        "description": "Amount in TWD by which revised contract + indirect engineering costs exceeds NT$6,690,000 approved funding ceiling"
+      },
+      {
+        "key": "change_order_revised_duration_days",
+        "type": "integer",
+        "description": "Revised construction duration in calendar days after the 1st Change Order"
+      },
+      {
+        "key": "wuling_co1_incremental_stamp_tax_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "Incremental contractor stamp tax in TWD on the Change Order #1 net addition (1‰ on tax-exclusive addition, truncated per Stamp Tax practice)"
+      },
+      {
+        "key": "wuling_revised_agency_mgmt_fee_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum agency engineering management fee cap in TWD (委託設計監造級距) on the CO#1 revised contract price"
+      },
+      {
+        "key": "wuling_pcc_table2_supervision_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum non-building Supervision (監造) fee cap in TWD under 附表二 applied to the Art. 29(2) tax-exclusive revised construction cost"
+      },
+      {
+        "key": "moenv_bridge_class2_rate_twd_m2_mo",
+        "type": "decimal",
+        "tolerance": 0.01,
+        "description": "Statutory MOENV Class-2 air pollution control fee rate in TWD per m2-month for Bridge Engineering (橋樑工程第二級費率)"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "task_id": "XD-45-01",
+  "split": "PUBLIC",
+  "wing_num": 8,
+  "wing_name": "Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout",
+  "category_id": 45,
+  "category_slug": "45-site-photo-before-during-after-qc-audit",
+  "sop_stages": "Stage 6-7 (Nodes 83, 92)",
+  "sop_stage_code": "S08",
+  "code_pillars": [
+    "Pillar 3: PCC 03310 Concrete Acceptance & Hidden-Work Proof",
+    "Pillar 12: 5% Retention & Progress Verification"
+  ],
+  "pilot_anchor_reference": "XD-H08",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "liquidated damages exclude weekends and national holidays"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-45-01-RFI1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 721,
+  "manifest_approx_mb": 810.66,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 114玉管處八通關開口 + 已完工 (XD-45-01, Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout, SOP S08 異議、申訴與履約爭議處理時效 / Stage 6-7 (Nodes 83, 92)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 3: PCC 03310 Concrete Acceptance & Hidden-Work Proof; Pillar 12: 5% Retention & Progress Verification), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (pcc03310_required_concrete_test_sets, pcc03310_min_single_set_strength_kgf_cm2, pcc_retention_deduction_twd)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "pcc03310_required_concrete_test_sets",
+      "type": "integer",
+      "description": "Required 28-day concrete cylinder test sets under PCC Chapter 03310 for the daily placement volume"
+    },
+    {
+      "key": "pcc03310_min_single_set_strength_kgf_cm2",
+      "type": "integer",
+      "description": "Minimum acceptable single-set 28-day compressive strength (f'c - 35 kgf/cm2) under PCC Chapter 03310"
+    },
+    {
+      "key": "pcc_retention_deduction_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
+    },
+    {
+      "key": "liquidated_damages_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
+    },
+    {
+      "key": "pcc_cpi_general_escalation_triggered",
+      "type": "boolean",
+      "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
+    }
+  ]
+}

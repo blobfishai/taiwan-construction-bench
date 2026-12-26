@@ -1,0 +1,26 @@
+{
+  "tax_exclusive_base_twd": 7504762,
+  "contractor_stamp_tax_twd": 7504,
+  "gpa_waiting_period_calendar_days": 5,
+  "gpa58_differential_bond_twd": 0,
+  "gpa58_in_no_cure_sub70_band": false,
+  "gpa_performance_bond_cap_twd": 788000,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-49-01）"
+    },
+    {
+      "file": "drive/01-結算驗收證明書-112八通關_final_2.pdf",
+      "quote": "（內政部國家公園署玉山國家公園管理處）"
+    },
+    {
+      "file": "drive/02-112八通關-結算數量表1.pdf",
+      "quote": "工程告示牌，不含基座(120*75cm)"
+    },
+    {
+      "file": "drive/03-結算驗收證明書-112八通關_final.pdf",
+      "quote": "(內政部國家公園署玉山國家公園管理處)"
+    }
+  ]
+}

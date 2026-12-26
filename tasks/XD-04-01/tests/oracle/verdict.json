@@ -1,0 +1,108 @@
+{
+  "task_id": "XD-04-01",
+  "views": {
+    "view_a": {
+      "answers": {
+        "gpa_waiting_period_calendar_days": 18,
+        "gpa58_differential_bond_twd": 0,
+        "gpa58_in_no_cure_sub70_band": false,
+        "gpa_performance_bond_cap_twd": 11440000
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-04-01）"
+        },
+        {
+          "file": "drive/03-113武陵吊橋-品質與施工計畫書1.pdf",
+          "quote": "工程名稱：113 年0403 地震武陵吊橋災後復建工程"
+        },
+        {
+          "file": "inbox/01-1140321-延鄉財字第1140004423-所送油漆送審資料同意備查.pdf",
+          "quote": "世址：053嘉南肜延亞鄉桃源村昇平路一號"
+        },
+        {
+          "file": "inbox/02-20250718084733.pdf",
+          "quote": "山址：953嘉南縣延亚鄉桃源村昇平路一號"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "differential bond cures any bid below 70% unconditionally"
+      ],
+      "gold_evidence": {
+        "gpa_waiting_period_calendar_days": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa58_differential_bond_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa58_in_no_cure_sub70_band": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa_performance_bond_cap_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "gpa_waiting_period_calendar_days": 11,
+        "gpa58_differential_bond_twd": 5720000,
+        "gpa58_in_no_cure_sub70_band": false,
+        "gpa_performance_bond_cap_twd": 13270400
+      },
+      "oracle_citations": [
+        {
+          "file": "drive/03-113武陵吊橋-品質與施工計畫書1.pdf",
+          "quote": "工程名稱：113 年0403 地震武陵吊橋災後復建工程"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 114,400,000 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 132,704,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "differential bond cures any bid below 70% unconditionally"
+      ],
+      "gold_evidence": {
+        "gpa_waiting_period_calendar_days": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa58_differential_bond_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa58_in_no_cure_sub70_band": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa_performance_bond_cap_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      },
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (gpa_waiting_period_calendar_days, gpa58_differential_bond_twd, gpa_performance_bond_cap_twd)."
+    }
+  }
+}

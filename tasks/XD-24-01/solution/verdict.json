@@ -1,0 +1,25 @@
+{
+  "noise_zone_evening_leq_db": 57,
+  "noise_zone_night_lmax_db": 70,
+  "pcc_retention_deduction_twd": 287700,
+  "liquidated_damages_twd": 143850,
+  "pcc_cpi_general_escalation_triggered": true,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-24-01）"
+    },
+    {
+      "file": "inbox/01-1140513-玉環字第1141004056-檢送1140506施工前協調會議紀錄及簽到簿.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處"
+    },
+    {
+      "file": "inbox/02-玉山-八通關-0506會議記錄.pdf",
+      "quote": "「114年八通關越道東段設施整修工程（開口契約）-施工前協調會議」"
+    },
+    {
+      "file": "inbox/03-1140623-玉環字第1141005237號-庫哈諾施工說明會議紀錄.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處 函"
+    }
+  ]
+}

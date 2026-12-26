@@ -1,0 +1,72 @@
+{
+  "task_id": "XD-12-01",
+  "split": "PUBLIC",
+  "wing_num": 2,
+  "wing_name": "Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement",
+  "category_id": 12,
+  "category_slug": "12-lump-sum-vs-unit-rate-quantity-risk-audit",
+  "sop_stages": "Stage 3 & 6 (Nodes 32-33, 87)",
+  "sop_stage_code": "S02",
+  "code_pillars": [
+    "Pillar 6: PCC Table 2 Progressive Fee Cap",
+    "Pillar 5: SWCB 20%/30% Bond + NT$10k Floor"
+  ],
+  "pilot_anchor_reference": "XD-H02",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "SWCB bond rounds up to the nearest NT$10,000"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "boq_ledger_adjust",
+      "required_args_subset": {
+        "item_code": "XD-12-01-CO1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 87,
+  "manifest_approx_mb": 93.57,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 114玉管處八通關開口 + 113卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程 (XD-12-01, Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement, SOP S02 開標、減價比減與超底價決標 / Stage 3 & 6 (Nodes 32-33, 87)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 6: PCC Table 2 Progressive Fee Cap; Pillar 5: SWCB 20%/30% Bond + NT$10k Floor), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (swcb_statutory_bond_twd, pcc_table2_design_cap_twd, pcc_table2_supervision_cap_twd)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "swcb_statutory_bond_twd",
+      "type": "integer",
+      "description": "Statutory SWCB bond in TWD under 水土保持保證金辦法§2 on the tax-exclusive SWC engineering cost, truncated down to whole NT$10,000"
+    },
+    {
+      "key": "pcc_table2_design_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+    },
+    {
+      "key": "pcc_table2_supervision_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+    },
+    {
+      "key": "agency_eng_mgmt_fee_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+    }
+  ]
+}

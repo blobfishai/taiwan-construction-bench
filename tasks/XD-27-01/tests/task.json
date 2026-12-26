@@ -1,0 +1,91 @@
+{
+  "task_id": "XD-27-01",
+  "split": "PUBLIC",
+  "wing_num": 5,
+  "wing_name": "Wing 5: Progress Payment Estimates, Price Escalation & Change Orders",
+  "category_id": 27,
+  "category_slug": "27-change-order-negotiation-and-new-item-pricing",
+  "sop_stages": "Stage 6 (Nodes 87)",
+  "sop_stage_code": "S07",
+  "code_pillars": [
+    "Pillar 6: PCC Table 2 Supervision + Art. 29(2) VAT Excl.",
+    "Pillar 8: Incremental CO Stamp Tax",
+    "Pillar 1: MOENV Bridge 0.28"
+  ],
+  "pilot_anchor_reference": "XD-H06",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "stamp tax is calculated on the VAT-inclusive total"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "boq_ledger_adjust",
+      "required_args_subset": {
+        "item_code": "XD-27-01-CO1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 13,
+  "manifest_approx_mb": 152.33,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 114玉管處八通關開口 + 112富里客庄義民禮讚詩路行腳環境營造計畫工程 (XD-27-01, Wing 5: Progress Payment Estimates, Price Escalation & Change Orders, SOP S07 估驗計價、保留款、付款期限與物價調整 / Stage 6 (Nodes 87)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 6: PCC Table 2 Supervision + Art. 29(2) VAT Excl.; Pillar 8: Incremental CO Stamp Tax; Pillar 1: MOENV Bridge 0.28), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (moenv_bridge_air_fee_twd, pcc_table2_design_cap_twd, pcc_table2_supervision_cap_twd)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "moenv_bridge_class_level",
+      "type": "integer",
+      "description": "Statutory MOENV Class level (1 or 2) for bridge under 營建工程空氣污染防制設施管理辦法§4"
+    },
+    {
+      "key": "moenv_bridge_air_fee_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Statutory MOENV bridge air pollution fee in TWD (area × duration_days/30 × class rate)"
+    },
+    {
+      "key": "pcc_table2_design_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+    },
+    {
+      "key": "pcc_table2_supervision_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+    },
+    {
+      "key": "agency_eng_mgmt_fee_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+    },
+    {
+      "key": "tax_exclusive_base_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
+    },
+    {
+      "key": "contractor_stamp_tax_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
+    }
+  ]
+}

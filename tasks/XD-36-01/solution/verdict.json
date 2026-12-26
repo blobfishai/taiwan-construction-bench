@@ -1,0 +1,25 @@
+{
+  "pcc03310_required_concrete_test_sets": 2,
+  "pcc03310_min_single_set_strength_kgf_cm2": 210,
+  "pcc_retention_deduction_twd": 36700,
+  "liquidated_damages_twd": 117900,
+  "pcc_cpi_general_escalation_triggered": false,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-36-01）"
+    },
+    {
+      "file": "drive/01-調整後-_契約書_卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程1130124_ap_cnt.xlsx",
+      "quote": "花蓮縣政府 4.3.1000.218"
+    },
+    {
+      "file": "drive/02-20250306_144352.png",
+      "quote": "华溪鄉古凰村奇天秀出射耳場周邊設施改善工程"
+    },
+    {
+      "file": "drive/03-20250306_144411.png",
+      "quote": "花蓮縣政府 （Hualien County Government）"
+    }
+  ]
+}

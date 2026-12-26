@@ -1,0 +1,81 @@
+{
+  "task_id": "XD-46-01",
+  "split": "PUBLIC",
+  "wing_num": 8,
+  "wing_name": "Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout",
+  "category_id": 46,
+  "category_slug": "46-typhoon-damage-photo-and-insurance-claim",
+  "sop_stages": "Stage 6-7 (Nodes 64, 88)",
+  "sop_stage_code": "S08",
+  "code_pillars": [
+    "Pillar 12: Force Majeure Notice & Extension Proof",
+    "Pillar 4: Crane 10 m/s Strong-Wind Threshold"
+  ],
+  "pilot_anchor_reference": "XD-H09",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "liquidated damages exclude weekends and national holidays"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-46-01-RFI1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 4,
+  "manifest_approx_mb": 2.79,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 1,
+  "prompt": "As licensed Taiwan public-works specialist auditing 雜項/各類工程相簿 (XD-46-01, Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout, SOP S08 異議、申訴與履約爭議處理時效 / Stage 6-7 (Nodes 64, 88)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 12: Force Majeure Notice & Extension Proof; Pillar 4: Crane 10 m/s Strong-Wind Threshold), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (osha_required_specialists_count, wbgt_rest_protocol_triggered, pcc_retention_deduction_twd)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "osha_fulltime_level1_unit_required",
+      "type": "boolean",
+      "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
+    },
+    {
+      "key": "osha_required_specialists_count",
+      "type": "integer",
+      "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
+    },
+    {
+      "key": "wbgt_rest_protocol_triggered",
+      "type": "boolean",
+      "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
+    },
+    {
+      "key": "pcc_retention_deduction_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
+    },
+    {
+      "key": "liquidated_damages_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
+    },
+    {
+      "key": "pcc_cpi_general_escalation_triggered",
+      "type": "boolean",
+      "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
+    }
+  ]
+}

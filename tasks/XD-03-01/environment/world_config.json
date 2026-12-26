@@ -1,0 +1,54 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-03-01",
+  "view_id": "view_a",
+  "as_of_date": "2025-11-15",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-03-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-11-15",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "gpa_waiting_period_calendar_days",
+        "type": "integer",
+        "description": "Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9"
+      },
+      {
+        "key": "gpa58_differential_bond_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)"
+      },
+      {
+        "key": "gpa58_in_no_cure_sub70_band",
+        "type": "boolean",
+        "description": "Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)"
+      },
+      {
+        "key": "gpa_performance_bond_cap_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

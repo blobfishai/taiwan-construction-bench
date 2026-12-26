@@ -1,0 +1,71 @@
+{
+  "task_id": "XD-03-01",
+  "split": "PUBLIC",
+  "wing_num": 1,
+  "wing_name": "Wing 1: Bid Qualification, Tender Review & Bonding Compliance",
+  "category_id": 3,
+  "category_slug": "03-bid-bond-and-invalid-tender-defects",
+  "sop_stages": "Stage 3-4 (Nodes 44, 48, 57-58)",
+  "sop_stage_code": "S03",
+  "code_pillars": [
+    "Pillar 9: Bid Bond <=5% / 50M Cap & +30d Validity",
+    "Pillar 9: GPA §31 Forfeiture"
+  ],
+  "pilot_anchor_reference": "XD-H01",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "differential bond cures any bid below 70% unconditionally"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-03-01-RFI1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 5,
+  "manifest_approx_mb": 0.15,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 1130813開標-武陵吊橋災後復建 + 114玉管處八通關開口 (XD-03-01, Wing 1: Bid Qualification, Tender Review & Bonding Compliance, SOP S03 估價備標、押標金與履約保證金 / Stage 3-4 (Nodes 44, 48, 57-58)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 9: Bid Bond <=5% / 50M Cap & +30d Validity; Pillar 9: GPA §31 Forfeiture), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (gpa_waiting_period_calendar_days, gpa58_differential_bond_twd, gpa58_in_no_cure_sub70_band)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "gpa_waiting_period_calendar_days",
+      "type": "integer",
+      "description": "Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9"
+    },
+    {
+      "key": "gpa58_differential_bond_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)"
+    },
+    {
+      "key": "gpa58_in_no_cure_sub70_band",
+      "type": "boolean",
+      "description": "Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)"
+    },
+    {
+      "key": "gpa_performance_bond_cap_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15"
+    }
+  ]
+}

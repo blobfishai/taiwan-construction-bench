@@ -1,0 +1,22 @@
+{
+  "site_superintendent_mandatory": true,
+  "qc_staffing_min_fulltime_engineers": 1,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-02-01）"
+    },
+    {
+      "file": "drive/01-投標廠商資格審查表.docx",
+      "quote": "農業部農村發展及水土保持署花蓮分署"
+    },
+    {
+      "file": "drive/02-9.投標廠商資格審查表.docx",
+      "quote": "投標廠商資格審查表(本文件應放入證件封內、各項資格證明文件均用影印本並填妥廠商基本資料)"
+    },
+    {
+      "file": "drive/03-9.投標廠商資格審查表.docx",
+      "quote": "投標廠商資格審查表(本文件應放入證件封內、各項資格證明文件均用影印本並填妥廠商基本資料)"
+    }
+  ]
+}

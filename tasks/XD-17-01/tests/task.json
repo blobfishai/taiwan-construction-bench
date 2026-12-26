@@ -1,0 +1,65 @@
+{
+  "task_id": "XD-17-01",
+  "split": "PUBLIC",
+  "wing_num": 3,
+  "wing_name": "Wing 3: Multimodal CAD / Engineering Drawing Takeoff & Code Compliance",
+  "category_id": 17,
+  "category_slug": "17-plumbing-waterline-and-drainage-spec-audit",
+  "sop_stages": "Stage 2-3 & 5 (Nodes 27, 70)",
+  "sop_stage_code": "S04",
+  "code_pillars": [
+    "Pillar 1: MOENV Pipeline Class-2 Rate (2.99 TWD/m2-mo)",
+    "Pillar 5: SWCB 20% Road/Ditch Bond + NT$10k Floor"
+  ],
+  "pilot_anchor_reference": "XD-H09",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "SWCB bond rounds up to the nearest NT$10,000"
+  ],
+  "expected_world_actions": [
+    {
+      "tool": "submittal_disposition_set",
+      "required_args_subset": {
+        "submittal_id": "XD-17-01-SUB1"
+      }
+    }
+  ],
+  "manifest_disjoint_file_count": 4,
+  "manifest_approx_mb": 81.08,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 郵件附件_公司營運/2020 + 農業部農村發展及水土保持署花蓮分署_德武里7鄰野溪改善二期工程_03_00 (XD-17-01, Wing 3: Multimodal CAD / Engineering Drawing Takeoff & Code Compliance, SOP S04 開工前人員報備、保險與環保水保許可 / Stage 2-3 & 5 (Nodes 27, 70)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 1: MOENV Pipeline Class-2 Rate (2.99 TWD/m2-mo); Pillar 5: SWCB 20% Road/Ditch Bond + NT$10k Floor), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (moenv_pipeline_air_fee_twd, swcb_statutory_bond_twd)."
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "moenv_pipeline_class_level",
+      "type": "integer",
+      "description": "Statutory MOENV Class level (1 or 2) for pipeline under 營建工程空氣污染防制設施管理辦法§4"
+    },
+    {
+      "key": "moenv_pipeline_air_fee_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Statutory MOENV pipeline air pollution fee in TWD (area × duration_days/30 × class rate)"
+    },
+    {
+      "key": "swcb_statutory_bond_twd",
+      "type": "integer",
+      "description": "Statutory SWCB bond in TWD under 水土保持保證金辦法§2 on the tax-exclusive SWC engineering cost, truncated down to whole NT$10,000"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "estate_id": "xd-construction",
+  "schema_version": "3.0.0",
+  "architecture": "option1_hybrid_real_project_plus_12_taiwan_code_pillars",
+  "total_tasks": 500,
+  "public_tasks": 50,
+  "private_tasks": 450,
+  "unique_clean_files": 23026,
+  "clean_gb_si": 37.842,
+  "file_overlaps": 0,
+  "byte_overlaps": 0,
+  "quarantined_files": 182,
+  "staged_public_exhibits": 356,
+  "zero_pii_files_verified": 356,
+  "pii_leaks": 0,
+  "blank_pdf_pages": 0,
+  "total_passed": 5000,
+  "total_controls": 5000,
+  "pass_rate": 1.0,
+  "groups": {
+    "offline-oracle": {
+      "passed": 500,
+      "total": 500,
+      "rate": 1.0
+    },
+    "nop": {
+      "passed": 500,
+      "total": 500,
+      "rate": 1.0
+    },
+    "mutants": {
+      "passed": 2500,
+      "total": 2500,
+      "rate": 1.0
+    },
+    "anti_exploit": {
+      "passed": 500,
+      "total": 500,
+      "rate": 1.0
+    },
+    "paraphrase": {
+      "passed": 500,
+      "total": 500,
+      "rate": 1.0
+    },
+    "counterfactual": {
+      "passed": 500,
+      "total": 500,
+      "rate": 1.0
+    }
+  }
+}

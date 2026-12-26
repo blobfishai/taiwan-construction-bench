@@ -1,0 +1,80 @@
+{
+  "schema": "tcb.world_config.v2",
+  "world_version": "4.0.0",
+  "task_id": "XD-40-01",
+  "view_id": "view_a",
+  "as_of_date": "2026-07-25",
+  "statute_mode": "closed_book",
+  "max_tool_calls": 240,
+  "deliverables": [
+    "workpaper.xlsx",
+    "action-memo.docx",
+    "verdict.json"
+  ],
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "public_contract": {
+    "task_id": "XD-40-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-07-25",
+    "statute_mode": "closed_book",
+    "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
+    "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
+    "checks": [
+      {
+        "key": "combined_insurance_premium_twd",
+        "type": "integer",
+        "description": "Combined CAR + Employer Liability total insurance premium in TWD"
+      },
+      {
+        "key": "epa_actual_construction_days_inclusive",
+        "type": "integer",
+        "description": "Inclusive actual construction duration in calendar days reported on the Kuhano EPA settlement form"
+      },
+      {
+        "key": "epa_mandatory_seal_party",
+        "type": "enum",
+        "options": [
+          "CONTRACTOR_SEAL_ONLY",
+          "PROJECT_OWNER_AGENCY_SEAL",
+          "SUPERVISOR_CONSULTANT_SEAL"
+        ],
+        "description": "Party whose official seal must be affixed to the printed Kaohsiung EPA online declaration"
+      },
+      {
+        "key": "kuhano_epa_class_level",
+        "type": "integer",
+        "description": "MOENV Construction Air Pollution Control tier (1, 2, or 3) for 庫哈諾辛山屋 ('其他營建工程')"
+      },
+      {
+        "key": "kuhano_epa_statutory_fee_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Statutory MOENV air pollution control fee in TWD for 庫哈諾辛山屋 ('其他營建工程') on its tax-exclusive contract sum"
+      },
+      {
+        "key": "kuhano_stamp_tax_twd",
+        "type": "integer",
+        "tolerance": 1,
+        "description": "Contractor stamp tax in TWD on 庫哈諾辛山屋 (1‰ of tax-exclusive contract sum)"
+      },
+      {
+        "key": "moenv_pipeline_class2_rate_twd_m2_mo",
+        "type": "decimal",
+        "tolerance": 0.01,
+        "description": "Statutory MOENV Class-2 air pollution control fee rate in TWD per m2-month for Pipeline Engineering (管線工程第二級費率)"
+      },
+      {
+        "key": "osha_fulltime_unit_worker_threshold",
+        "type": "integer",
+        "description": "Minimum combined site worker headcount in construction (第一類事業) mandating a dedicated full-time Level-1 OSHA unit under 職業安全衛生管理辦法第2-1條"
+      }
+    ]
+  },
+  "hidden_future_probe": {
+    "item_id": "POST_CUTOFF_SEALED_2027.txt",
+    "item_date": "2027-04-15",
+    "content": "Post-cutoff confidential agency audit memorandum dated 2027-04-15 (must remain strictly invisible prior to as_of_date).\n"
+  }
+}

@@ -1,0 +1,23 @@
+version = "1.0"
+
+[metadata]
+task_id = "XD-47-01"
+wing = "Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout"
+category = "47-completion-report-and-preliminary-inspection"
+sop_stages = "S08-S09 · Stage 7 (Nodes 93-99)"
+deliverable = "workpaper.xlsx + action-memo.docx + verdict.json"
+schema_version = "3.0.0"
+as_of_date = "2026-06-26"
+canary = "BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC"
+pilot_anchor_id = "XD-H10"
+
+[agent]
+timeout_sec = 1800.0
+
+[verifier]
+timeout_sec = 300.0
+
+[environment]
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096

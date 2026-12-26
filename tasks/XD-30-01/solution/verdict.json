@@ -1,0 +1,25 @@
+{
+  "tax_exclusive_base_twd": 147523810,
+  "contractor_stamp_tax_twd": 147523,
+  "pcc_retention_deduction_twd": 2168600,
+  "liquidated_damages_twd": 4027400,
+  "pcc_cpi_general_escalation_triggered": true,
+  "citations": [
+    {
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-30-01）"
+    },
+    {
+      "file": "drive/01-發票明細表.docx",
+      "quote": "1 寸石 8M³ 600 4,800"
+    },
+    {
+      "file": "drive/02-20250724151958.pdf",
+      "quote": "開立日期：中華民國 114年6月26日"
+    },
+    {
+      "file": "drive/03-第1次估驗發票.pdf",
+      "quote": "營業人蓋用統一發票專用章"
+    }
+  ]
+}
