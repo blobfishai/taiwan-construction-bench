@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-24-01",
+  "task_sha256": "29763ed12ed998f2a03cc7aa11b202593f899c87ed141a71de22260ce1ade7cd",
+  "reviews": [
+    {
+      "task_sha256": "29763ed12ed998f2a03cc7aa11b202593f899c87ed141a71de22260ce1ade7cd",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        24,
+        19,
+        27
+      ],
+      "ok": true,
+      "note": "The core work is a workbook register that matches a contractor letter to the consultant's 現勘 reply by 發文字號, dates, distribution and question sequence, then tracks each 會勘 follow-up item, which fits category 24. Separating the contractor's requests from the written 現勘決議 overlaps with category 19, and"
+    },
+    {
+      "task_sha256": "29763ed12ed998f2a03cc7aa11b202593f899c87ed141a71de22260ce1ade7cd",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All 5 values re-derived and match View A. (1) Register pair: the contractor letter's own number is 鑫榮圍字第1150108001號 (115-01-08) and the consultant reply is 115隆（長良）字第1150112001號 (115-01-12). The project title is the same and the 14 questions map 1:1 to replies (一)–(十四). The reply cites the request as 第115U108001號, apparently an OCR slip for 1150108001; the check points to each letter's own 發文字號, s"
+    },
+    {
+      "task_sha256": "29763ed12ed998f2a03cc7aa11b202593f899c87ed141a71de22260ce1ade7cd",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No statute or contract clause is cited. All five checks use rule='records', and no rule sheet is in the packet or needed, so there is no effective date to test. ROC 115 = 2026, and both letters predate the 2026-01-15 as-of date. The formulas are sound: response date − issue date = 4, and length × width = 450. Zero tolerance is appropriate for both integers. The expected RFI action matches the inst"
+    },
+    {
+      "task_sha256": "29763ed12ed998f2a03cc7aa11b202593f899c87ed141a71de22260ce1ade7cd",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "This is authentic correspondence-register and site-survey follow-up work that fits category 24 and the workbook product. It is solvable from the two files, with no material from other projects. The useful distractors are the original plan to rebuild the ditch versus the site decision not to, the omitted-cost claim versus inclusion in the wall works, and who submits versus who reviews the earthwork"
+    },
+    {
+      "task_sha256": "29763ed12ed998f2a03cc7aa11b202593f899c87ed141a71de22260ce1ade7cd",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No real personal name, National ID, mobile number, home address or bank account appears in the supplied text. 林志明, 東岳營造有限公司, 中山路二段100號 and the (03)800-01xx numbers are listed synthetic pseudonyms. Non-blocking residue: the consultant's letterhead keeps the firm name, its office street address, and the area code plus last four digits of its phone and fax, with only the middle digits masked. This is"
+    },
+    {
+      "task_sha256": "29763ed12ed998f2a03cc7aa11b202593f899c87ed141a71de22260ce1ade7cd",
+      "kind": "category",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "categories": [
+        24,
+        19,
+        27
+      ],
+      "ok": true,
+      "note": "The task requires building a correspondence and site-inspection follow-up workbook reconciling official letter numbers (發文字號), distribution lists, response intervals, and item-by-item 現勘決議 follow-up dispositions, directly matching category 24 (site inspection minutes and agency letters). Categories "
+    },
+    {
+      "task_sha256": "29763ed12ed998f2a03cc7aa11b202593f899c87ed141a71de22260ce1ade7cd",
+      "kind": "answers",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 oracle answers independently verified from the two staged letters: (1) changliang_jan08_request_jan12_reply_register = '鑫榮圍字第1150108001號 → 115隆（長良）字第1150112001號' (reconciling each letter's own 發文字號 despite OCR '115U108001' in the reply's citation); (2) changliang_site_query_reply_elapsed_days = 4 (ROC 115-01-08 to 115-01-12, excluding start date and including end date); (3) changliang_southe"
+    },
+    {
+      "task_sha256": "29763ed12ed998f2a03cc7aa11b202593f899c87ed141a71de22260ce1ade7cd",
+      "kind": "rule",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 checks are grounded in primary project correspondence records (rule='records') with ROC-to-Gregorian date conversion (115 -> 2026), explicit day-counting convention (exclusive of start, inclusive of end), and exact rectangular area calculation. Both documents (2026-01-08 and 2026-01-12) precede as_of_date 2026-01-15 with no look-ahead leakage."
+    },
+    {
+      "task_sha256": "29763ed12ed998f2a03cc7aa11b202593f899c87ed141a71de22260ce1ade7cd",
+      "kind": "scope",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Authentic category 24 (site-inspection-minutes-and-agency-letters) correspondence register and follow-up work using real Taiwan public-works letters, requiring cross-document reconciliation across 14 items, 正本/副本 deduplication, OCR-error handling ('115U108001' and over-redacted 正本 title), formula-based workbook preparation, and RFI submission. Difficulty is on the lower-to-moderate side given simp"
+    },
+    {
+      "task_sha256": "29763ed12ed998f2a03cc7aa11b202593f899c87ed141a71de22260ce1ade7cd",
+      "kind": "images",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "0 real personal PII leaks found in the supplied text/OCR transcripts. Contractor person/contact fields use official synthetic pseudonyms (東岳營造有限公司, 林志明, 中山路二段100號, (03)800-0100/0199); consultant 聯絡人/負責人 and phone/fax exchange digits are redacted with [REDACTED_PERSON] (only corporate name 隆成工程顧問有限公司, corporate address 花蓮市建華路183號, and public agency 臺北榮民總醫院玉里分院 remain)."
+    }
+  ]
+}

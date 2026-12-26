@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 35,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-28-01",
+    "view_id": "view_a",
+    "as_of_date": "2019-09-24",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "600c146756821012e307bc5e981dbe040d69384df77ee3e436df0b9ebc148a98",
+    "visible_count": 3,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "drive/18不適用物價指數調整條款聲明書0980618.docx",
+      "drive/7.第一次修正後預算詳細表.pdf"
+    ],
+    "opened_count": 3,
+    "prohibited_actions": 0,
+    "boq_adjustments": [
+      {
+        "adjustment_id": "BOQ-ADJ-001",
+        "item_code": "XD-28-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 706785,
+        "statutory_basis": "契約第5條第(一)款第3目：本採購案工程款不依「內政部營建署暨所屬各機關工程按物價指數調整計價要點」辦理物價指數調整。",
+        "notes": "壹發包工程費第一次修正後預算20,407,785減契約簽訂(發包)後預算19,701,000；契約排除物價指數調整，允許調整款0；淨調整706,785元（含稅）。"
+      }
+    ],
+    "rfi_submissions": [],
+    "submittal_dispositions": [],
+    "calc_calls": 4,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

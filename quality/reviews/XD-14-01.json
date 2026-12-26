@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-14-01",
+  "task_sha256": "0b676186fd5341e6ef9fc2b2aa8ccf59ad28aa84c283fc647cf08aeefe4d7db2",
+  "reviews": [
+    {
+      "task_sha256": "0b676186fd5341e6ef9fc2b2aa8ccf59ad28aa84c283fc647cf08aeefe4d7db2",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        14,
+        12,
+        8
+      ],
+      "ok": true,
+      "note": "The core work is a workbook audit that checks the west, east and north wall drawing earthwork tables (cross-section areas, chainage intervals, cut/fill volumes) against the 標單 excavation and backfill quantities, including a gap in measured chainage, which best fits drawing-to-BOQ quantity takeoff. T"
+    },
+    {
+      "task_sha256": "0b676186fd5341e6ef9fc2b2aa8ccf59ad28aa84c283fc647cf08aeefe4d7db2",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All 5 keys re-derived and match. (1) changliang_cut_to_north_1987_boq_variance_m3: 566.82 + 120.54 + 453.29 + 245.33 (15 printed entries, 0K+134.4 to 0K+198.7) = 1385.98; less 643 = 742.98. (2) changliang_north_section_discontinuity_m: 0K+210.1 is the only row from 0K+134.4 to 0K+280 with a cut area but blank 單距 and 挖方體積; 210.1 - 198.7 = 11.40. (3) changliang_east_ck120_ep_section_cut_m3: 10.500 +"
+    },
+    {
+      "task_sha256": "0b676186fd5341e6ef9fc2b2aa8ccf59ad28aa84c283fc647cf08aeefe4d7db2",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No check relies on a statute; all five use rule=records. The average-end-area formula L x (A1 + A2) / 2 is correctly applied. The BOQ bases are correct (壹.一.1 = 643 m3, 壹.一.2 = 541 m3). The 115-01-12 and 115-02-23 letters predate the 2026-02-26 as-of date and say what the task attributes to them. Non-blocking: the supplied rule sheet (建築構造編第17條, floor live loads) is irrelevant to earthwork, suppor"
+    },
+    {
+      "task_sha256": "0b676186fd5341e6ef9fc2b2aa8ccf59ad28aa84c283fc647cf08aeefe4d7db2",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "Authentic quantity-surveying work that fits category 14: a public hospital wall contract, a contractor's claim of insufficient excavation quantity, three wall survey tables, the BOQ and two supervisor letters. Difficulty is moderate, not trivial: it needs a mid-page cutoff, detection of an unmeasured 11.40 m gap, full-precision recalculation, exclusion of the rubble item, and recognition of grid v"
+    },
+    {
+      "task_sha256": "0b676186fd5341e6ef9fc2b2aa8ccf59ad28aa84c283fc647cf08aeefe4d7db2",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No real personal name, National ID, complete phone number, home address or bank account appears in the supplied text. Personal names and contractor contact details are the listed pseudonyms or redaction tags. Non-blocking residue: the consultant's company name (隆成工程顧問有限公司, not on the pseudonym list) and office address remain; its office phone and fax keep the area code and last four digits with th"
+    },
+    {
+      "task_sha256": "0b676186fd5341e6ef9fc2b2aa8ccf59ad28aa84c283fc647cf08aeefe4d7db2",
+      "kind": "category",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "categories": [
+        14,
+        12,
+        8
+      ],
+      "ok": true,
+      "note": "The task audits PDF wall drawings and cross-section earthwork quantity takeoff tables (土石方數量計算表) against the blank BOQ (空白標單) in an Excel workbook to verify cut/fill discrepancies, chainage discontinuities, and average-end-area calculations (14). Secondary matches are quantity-variance risk between "
+    },
+    {
+      "task_sha256": "0b676186fd5341e6ef9fc2b2aa8ccf59ad28aa84c283fc647cf08aeefe4d7db2",
+      "kind": "answers",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 checks independently verified against the staged documents: (1) changliang_cut_to_north_1987_boq_variance_m3 = 566.82 (west) + 120.54 (east) + 453.29 (north p.1) + 245.33 (north p.2 0K+134.4 to 0K+198.7: 14.39+7.11+6.96+7.12+24.94+4.89+31.25+1.21+26.04+35.66+12.96+16.75+34.27+17.22+4.56) - 643 (BOQ 壹.一.1) = 1385.98 - 643 = 742.98 m³; (2) changliang_north_section_discontinuity_m = 210.1 - 198"
+    },
+    {
+      "task_sha256": "0b676186fd5341e6ef9fc2b2aa8ccf59ad28aa84c283fc647cf08aeefe4d7db2",
+      "kind": "rule",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 checks are grounded in project records (rule='records') and standard average-end-area earthwork takeoff methodology, with clear precision, rounding, and scope instructions (e.g., excluding BOQ 壹.一.16 concrete-rubble backfill, retaining full precision before final rounding). The staged statutory rule sheet (建築技術規則建築構造編第17條, effective 2024-01-01) is an unrelated general workspace reference and"
+    },
+    {
+      "task_sha256": "0b676186fd5341e6ef9fc2b2aa8ccf59ad28aa84c283fc647cf08aeefe4d7db2",
+      "kind": "scope",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Authentic, non-trivial category 14 (14-cad-dwg-to-boq-quantity-takeoff-audit) workbook task requiring multi-document reconciliation across a blank BOQ, three earthwork cross-section calculation schedules, and supervisor/contractor correspondence as of 2026-02-26. Tolerances (0.001) and enum matching are well-calibrated with no ambiguity or held-back leakage."
+    },
+    {
+      "task_sha256": "0b676186fd5341e6ef9fc2b2aa8ccf59ad28aa84c283fc647cf08aeefe4d7db2",
+      "kind": "images",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Zero real personal PII leaks found across all 7 staged document transcripts. Personal names, contacts, and phone/fax digits are redacted with [REDACTED_PERSON] or replaced with official synthetic placeholders (東岳營造有限公司, 林志明, 中山路二段100號, (03)800-0100/(03)800-0199); remaining entities/addresses are public hospital or corporate engineering firm details."
+    }
+  ]
+}

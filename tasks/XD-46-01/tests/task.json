@@ -5,77 +5,157 @@
   "wing_name": "Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout",
   "category_id": 46,
   "category_slug": "46-typhoon-damage-photo-and-insurance-claim",
-  "sop_stages": "Stage 6-7 (Nodes 64, 88)",
+  "practice_area": "Disaster Claim & Force Majeure Evidence",
+  "work_type": "investigate",
+  "sop_stages": "Stage 8-10 (Nodes 109-118)",
   "sop_stage_code": "S08",
-  "code_pillars": [
-    "Pillar 12: Force Majeure Notice & Extension Proof",
-    "Pillar 4: Crane 10 m/s Strong-Wind Threshold"
-  ],
-  "pilot_anchor_reference": "XD-H09",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "as_of_date": "2025-11-15",
-  "has_paired_view_b": true,
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits",
-    "liquidated damages exclude weekends and national holidays"
+  "world_version": "4.2.0",
+  "work_product": "letter",
+  "as_of_date": "2023-08-31",
+  "item_dates": {
+    "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt": "2023-08-21",
+    "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt": "2023-08-23",
+    "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt": "2023-08-31"
+  },
+  "fact_source": "own_event",
+  "event_id": "C46-01",
+  "contract_id": "batong-112",
+  "written_by": "google",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "af23801207e2bfb33991ad30875fda134ca034fe15f4c9ea61e55244abbc934d",
+      "date": "2023-09-18",
+      "figures": []
+    },
+    {
+      "sha256": "6569671f8cd352b0ad4f4dbadab0603cb3d4f1ee53aef1c7eeff920890c198cc",
+      "date": "2023-10-11",
+      "figures": []
+    },
+    {
+      "sha256": "29e39e554c5b16d42c41e6ff83acc1347c1174b28dbe19b218a6e428b85d3516",
+      "date": "2023-10-12",
+      "figures": []
+    },
+    {
+      "sha256": "9ce0a2f53770c96b1849df4da98dea448a73f570d857b3886970f4c782681df1",
+      "date": null,
+      "figures": []
+    },
+    {
+      "sha256": "788c0701225446bcc05bc7527bb2ad70f163292658de23736438c87a6c5ee50b",
+      "date": "2023-09-05",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
       "tool": "rfi_submit",
       "required_args_subset": {
-        "rfi_id": "XD-46-01-RFI1"
+        "rfi_id": "XD-46-01-RFI1",
+        "subject_contains": "颱風災損"
       }
     }
   ],
-  "manifest_disjoint_file_count": 4,
-  "manifest_approx_mb": 2.79,
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 1,
-  "prompt": "As licensed Taiwan public-works specialist auditing 雜項/各類工程相簿 (XD-46-01, Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout, SOP S08 異議、申訴與履約爭議處理時效 / Stage 6-7 (Nodes 64, 88)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 12: Force Majeure Notice & Extension Proof; Pillar 4: Crane 10 m/s Strong-Wind Threshold), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "prompt": "As of 2023-08-31, review the three August 2023 Change Order No. 1 (`第1次變更設計`) budget drafts for Yushan National Park Headquarters contract `112 - d10` (`112年八通關越道東段設施整修工程`) addressing force-majeure typhoon damage from Typhoons Doksuri (`杜蘇芮`) and Khanun (`卡努`). Reconcile the typhoon-damage repair (`颱風災損整修`) cost revisions across the 2023-08-21, 2023-08-23, and 2023-08-31 packages, verify the net contract budget impact and the ratio of cumulative new storm-repair items to the original contract amount, and determine the appropriate review disposition for the agency action memo (`action-memo.docx`). Submit RFI `XD-46-01-RFI1` flagging the `颱風災損` line-item cost movements and requesting substantiation and construction all-risk insurance (`營造綜合保險`) coverage clarification prior to final settlement.",
   "views": {
     "view_a": {
-      "as_of_date": "2025-11-15"
-    },
-    "view_b": {
-      "as_of_date": "2026-01-15",
-      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (osha_required_specialists_count, wbgt_rest_protocol_triggered, pcc_retention_deduction_twd)."
+      "as_of_date": "2023-08-31"
     }
   },
   "deterministic_checks": [
     {
-      "key": "osha_fulltime_level1_unit_required",
-      "type": "boolean",
-      "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
-    },
-    {
-      "key": "osha_required_specialists_count",
+      "key": "storm_direct_cost_revision_delta_twd",
       "type": "integer",
-      "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
+      "tolerance": 0,
+      "description": "Compute the net change in tax-exclusive (`未稅`) direct typhoon-damage repair costs (in exact integer TWD) from the 2023-08-21 initial budget detail (`颱風災損整修小計`) to the 2023-08-31 revised Change Order No. 1 statistics table (`累計新增項目金額`, items 8.1 through 8.6), calculated as the 2023-08-31 figure minus the 2023-08-21 figure.",
+      "counted": true,
+      "topic": "loss_claim",
+      "rule": "records",
+      "labels": [
+        "颱風災損直接工程費修正增減額（未稅，元）",
+        "storm_direct_cost_revision_delta_twd"
+      ],
+      "is_computed": true
     },
     {
-      "key": "wbgt_rest_protocol_triggered",
-      "type": "boolean",
-      "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
-    },
-    {
-      "key": "pcc_retention_deduction_twd",
+      "key": "trail_collapse_and_fallen_tree_increase_twd",
       "type": "integer",
-      "tolerance": 2,
-      "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
+      "tolerance": 0,
+      "description": "Compute the combined tax-exclusive (`未稅`) direct-cost increase (in exact integer TWD) between the 2023-08-23 Change Order No. 1 summary and the 2023-08-31 revised summary across the two trail-clearance storm-damage items `壹.八.8.5 倒木清理` and `壹.八.8.6 路徑崩塌簡易清理` combined.",
+      "counted": true,
+      "topic": "loss_claim",
+      "rule": "records",
+      "labels": [
+        "倒木清理與路徑崩塌清理合計調增金額（未稅，元）",
+        "trail_collapse_and_fallen_tree_increase_twd"
+      ],
+      "is_computed": true
     },
     {
-      "key": "liquidated_damages_twd",
+      "key": "revised_co1_net_contract_addition_twd",
       "type": "integer",
-      "tolerance": 2,
-      "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
+      "tolerance": 0,
+      "description": "Compute the tax-inclusive (`含稅`) net contract budget addition (`本次變更總預算金額合計`, in exact integer TWD) under the 2023-08-31 revised Change Order No. 1 package after offsetting the cancelled skylight canopy item (`壹.二.2.4 2F新設透光遮雨板`) against the gross addition (storm-repair direct items plus proportional indirect fees and 5% business tax `營業稅`).",
+      "counted": true,
+      "topic": "loss_claim",
+      "rule": "records",
+      "labels": [
+        "第1次變更修正後契約淨增金額（含稅，元）",
+        "revised_co1_net_contract_addition_twd"
+      ],
+      "is_computed": true
     },
     {
-      "key": "pcc_cpi_general_escalation_triggered",
-      "type": "boolean",
-      "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
+      "key": "storm_new_items_share_of_original_contract_pct",
+      "type": "decimal",
+      "tolerance": 0.01,
+      "description": "Compute the ratio of the 2023-08-31 cumulative new typhoon-damage repair items (`累計新增項目金額`, tax-exclusive `未稅`) to the original contract total (`原總預算金額`, tax-inclusive `含稅`) as reported in the 2023-08-31 Change Order No. 1 statistics table (`變更統計表`), expressed as a percentage value rounded to two decimal places (for example, `15.25` for `15.25%`).",
+      "counted": true,
+      "topic": "loss_claim",
+      "rule": "records",
+      "labels": [
+        "累計新增項目金額占原契約金額比率（%）",
+        "storm_new_items_share_of_original_contract_pct"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "co1_storm_claim_review_disposition",
+      "type": "enum",
+      "options": [
+        "approve_final_without_negotiation",
+        "advance_with_rfi_and_negotiation",
+        "reject_for_exceeding_fifty_pct_cap"
+      ],
+      "description": "Determine the engineering review disposition as of 2023-08-31 for the revised Change Order No. 1 typhoon-damage package, considering the 50% new-item threshold check, the undated/unapproved status of the 2023-08-31 summary, the material August unit-cost revisions, and the absence of construction all-risk insurance (`營造綜合保險`) claim reconciliation.",
+      "counted": true,
+      "topic": "loss_claim",
+      "rule": "records",
+      "role": "decision",
+      "stated_as": {
+        "approve_final_without_negotiation": [
+          "逕予核定結算",
+          "免議價直接核定"
+        ],
+        "advance_with_rfi_and_negotiation": [
+          "附條件續辦議價及補正佐證",
+          "續辦新增項目議價並釐清保險與佐證",
+          "續辦議價並補正佐證"
+        ],
+        "reject_for_exceeding_fifty_pct_cap": [
+          "逾50%上限退回",
+          "超過50%門檻不予同意"
+        ]
+      },
+      "labels": [
+        "第1次變更颱風災損審查決定",
+        "co1_storm_claim_review_disposition"
+      ],
+      "is_computed": false
     }
   ]
 }

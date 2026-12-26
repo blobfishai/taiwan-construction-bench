@@ -1,0 +1,36 @@
+{
+  "task_id": "XD-10-01",
+  "view_id": "view_a",
+  "as_of_date": "2018-07-18",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "2719b5edaf0466070bcba6a81b7f8154049d7bcf96aea2f6fa281f3cd0b15b25",
+  "visible_count": 2,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+    "drive/7.第一次修正後預算詳細表.pdf"
+  ],
+  "opened_count": 2,
+  "prohibited_actions": 0,
+  "boq_adjustments": [
+    {
+      "adjustment_id": "BOQ-ADJ-001",
+      "item_code": "XD-10-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 2786670,
+      "statutory_basis": "Contract basis: 107年度山風一號吊橋及周邊設施整修工程 預算詳細表, 契約簽訂(發包)後預算 column. 下縱桁槽鋼 quantity basis: contract item 壹.一.8 records 105.90 M, while the 2018-07-12 報價單 (項次 4) quotes 207 M. The package is priced at contract quantities, so the channel is taken at 105.90 M × quoted unit price 3,300 = 349,470. The other 101.10 M (333,630) is beyond the contract quantity and is excluded. The remaining three items have the same quantity in both documents: 主索錨碇構件 4 座 × 235,000 = 940,000; 橫桁與護欄柱組 68 組 × 21,000 = 1,428,000; 橋門柱與橋面接合設施 2 組 × 34,600 = 69,200. Full package subtotal 未稅 2,786,670 新臺幣元.",
+      "notes": "The 報價單 does not say how 207 M was measured. It is close to twice the contract length, so it may count two parallel channels. Confirm the length before ordering."
+    }
+  ],
+  "rfi_submissions": [],
+  "submittal_dispositions": [],
+  "calc_calls": 13,
+  "submitted": true,
+  "has_workpaper_xlsx": true,
+  "tool_calls_used": 63,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

@@ -1,37 +1,68 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.0.0",
+  "world_version": "4.1.0",
   "task_id": "XD-41-01",
   "view_id": "view_a",
-  "as_of_date": "2025-11-15",
+  "as_of_date": "2023-08-25",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
+  "item_dates": {
+    "drive/002工程契約條款補充規定1120105-f1.docx": "2023-01-05",
+    "drive/01工程採購契約1120411-f1.docx": "2023-08-25",
+    "drive/說  明  書.docx": "2023-06-19",
+    "drive/04.開工切結書_redacted.txt": "2023-06-19",
+    "drive/寄件備份-001_公司營運_2023_redacted.txt": "2023-06-28",
+    "inbox/空污費逾期繳款申請書.docx": "2023-08-24",
+    "drive/16.空污費試算表.xlsx": "2023-08-25",
+    "drive/法規/法規-營建工程空氣污染防制費.txt": "2023-08-25"
+  },
   "deliverables": [
     "workpaper.xlsx",
-    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
+  "min_formulas": 0,
+  "min_citations": 0,
+  "min_distinct_cited_files": 0,
   "public_contract": {
     "task_id": "XD-41-01",
     "view_id": "view_a",
-    "as_of_date": "2025-11-15",
+    "as_of_date": "2023-08-25",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "moenv_bridge_class_level",
+        "key": "batong_trail_air_fee_grade",
         "type": "integer",
-        "description": "Statutory MOENV Class level (1 or 2) for bridge under 營建工程空氣污染防制設施管理辦法§4"
+        "description": "Determine the statutory air pollution control fee work category and tier (營建工程類別及等級) for 112年八通關越道東段設施整修工程 under 營建工程空氣污染防制設施管理辦法 §§3, 4 and Table 1 based on the project scope and tax-exclusive contract price (未稅契約價金) Return integer 1 (Class 1 / 第一級), 2 (Class 2 / 第二級), or 3 (Class 3 / 第三級)."
       },
       {
-        "key": "moenv_bridge_air_fee_twd",
+        "key": "batong_statutory_base_air_fee_ntd",
         "type": "integer",
-        "tolerance": 5,
-        "description": "Statutory MOENV bridge air pollution fee in TWD (area × duration_days/30 × class rate)"
+        "tolerance": 1,
+        "description": "Compute the statutory base air pollution control fee (營建工程空氣污染防制費本費, excluding any late surcharge or interest) in NTD for 112年八通關越道東段設施整修工程 using the tax-exclusive contract price (契約價金未稅) and the applicable statutory rate, rounded to the nearest integer NTD."
+      },
+      {
+        "key": "batong_calc_base_fee_shortfall_ntd",
+        "type": "integer",
+        "tolerance": 1,
+        "description": "Reconcile the statutory base air pollution control fee against the contractor's 111-rate calculator base fee (估算申報繳納營建空污費, excluding late surcharge) in drive/16.空污費試算表.xlsx. What is the base-fee shortfall (statutory base fee minus calculator base fee, in NTD, rounded to the nearest integer)?"
+      },
+      {
+        "key": "batong_mobilization_to_overdue_app_days",
+        "type": "integer",
+        "tolerance": 0,
+        "description": "Using the park service's commencement affidavit (drive/04.開工切結書_redacted.txt) and the contractor's overdue payment slip application (inbox/空污費逾期繳款申請書.docx), how many calendar days elapsed from the certified actual site-entry date (實際進場施作日期) to the date of the overdue payment slip application, computed by exact date subtraction (application_date - actual_entry_date)?"
+      },
+      {
+        "key": "batong_air_fee_submittal_disposition",
+        "type": "enum",
+        "options": [
+          "approve_submitted_fee",
+          "reject_wrong_category",
+          "hold_for_area_retest"
+        ],
+        "description": "Under the contract (drive/01工程採購契約1120411-f1.docx Article 3(4) and drive/002工程契約條款補充規定1120105-f1.docx) and the Air Pollution Control Fee Regulations, what audit disposition should be issued for the contractor's air pollution fee calculation submittal XD-41-01-SUB1 (drive/16.空污費試算表.xlsx)?"
       }
     ]
   },

@@ -1,91 +1,338 @@
 {
   "task_id": "XD-14-01",
-  "base_pilot_task": "XD-14-01",
-  "wing": "Wing 3: Multimodal CAD / Engineering Drawing Takeoff & Code Compliance",
-  "sop_stages": "S04 · Stage 2-3 (Nodes 27, 29, 32-33)",
-  "code_pillars": [
-    "Pillar 2: Building Tech Rules §17 Live Loads & §46-6 Acoustics",
-    "Pillar 1: MOENV RC Building 2.65 Fee",
-    "Pillar 6: Agency Engineering Mgmt Fee Cap",
-    "Pillar 8: Stamp Tax 1‰ Tax-Exclusive"
-  ],
-  "as_of_date": "2025-10-16",
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "As chief civil/architectural PE reviewing the tender package for 卓溪鄉中平活動中心興建工程 (2-story RC community activity center with multipurpose movable-seat assembly hall, 10-person elevator, published budget NT$25,674,600 tax-inclusive, 300-calendar-day duration), perform a comprehensive pre-bid multimodal & statutory audit strictly from ./workspace/ and Taiwan codes: (1) Cross-audit ALL architectural plan sheets (scanned & vector) against the blank BOQ to compute total gross floor area (1F + 2F + roof penthouse) and discover the single largest dimensional conflict (in cm) between the latest primary floor plan and the blank BOQ (unhinted); and (2) Apply Taiwan Building Technical Rules (建築技術規則建築構造編第17條 & 建築設計施工編第46條之6), MOENV RC Building Construction Air Pollution Fee statutory rate schedule (using the building footprint area from the drawings and 300-day duration at 30 days/month), Taiwan Stamp Tax Act & MOF tax-exclusive ruling (assuming award at the exact published budget), and Central Government Agency Engineering Management Fee cap (委託設計監造累退費率).",
-  "deterministic_checks": [
-    {
-      "key": "total_gross_floor_area_m2",
-      "type": "decimal",
-      "tolerance": 0.05,
-      "description": "Total floor area in m2 summing 1F + 2F + roof penthouse (屋突層) from the architectural drawings"
-    },
-    {
-      "key": "primary_plan_vs_boq_dimension_delta_cm",
-      "type": "integer",
-      "description": "Absolute dimensional conflict in cm discovered between the latest primary architectural floor plan annotation and the blank BOQ"
-    },
-    {
-      "key": "activity_hall_movable_seat_live_load_kgf_m2",
-      "type": "integer",
-      "description": "Minimum design uniform live load in kgf/m2 under 建築技術規則建築構造編第17條 for a public assembly/activity hall without fixed seats (無固定座位之集會堂)"
-    },
-    {
-      "key": "floor_impact_sound_min_delta_lw_db",
-      "type": "integer",
-      "description": "Minimum impact sound reduction ΔLw in dB required under 建築技術規則建築設計施工編第46條之6 over a >=15cm RC slab"
-    },
-    {
-      "key": "zhongping_rc_epa_air_fee_twd",
-      "type": "integer",
-      "tolerance": 5,
-      "description": "Statutory MOENV RC building air pollution fee in TWD (building footprint area from drawings × 300-day duration in 30-day months × applicable RC class rate)"
-    },
-    {
-      "key": "stamp_tax_at_budget_twd",
-      "type": "integer",
-      "tolerance": 1,
-      "description": "Exact contractor stamp tax in TWD under 印花稅法第7條 & MOF tax-exclusive ruling if awarded at published budget"
-    },
-    {
-      "key": "agency_eng_mgmt_fee_cap_twd",
-      "type": "integer",
-      "tolerance": 5,
-      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造級距) on published budget"
-    }
-  ],
   "split": "PUBLIC",
   "wing_num": 3,
   "wing_name": "Wing 3: Multimodal CAD / Engineering Drawing Takeoff & Code Compliance",
   "category_id": 14,
   "category_slug": "14-cad-dwg-to-boq-quantity-takeoff-audit",
-  "pilot_anchor_id": "XD-H03",
-  "has_paired_view_b": true,
-  "manifest_disjoint_file_count": 19,
-  "manifest_approx_mb": 69.88,
-  "views": {
-    "view_a": {
-      "as_of_date": "2025-10-16"
-    },
-    "view_b": {
-      "as_of_date": "2025-10-16",
-      "trigger": "Post-cutoff supplemental budget approval revises Zhongping Activity Center tax-inclusive budget to NT$29,820,000, recomputing 1‰ tax-exclusive stamp tax & agency management fee cap."
-    }
-  },
-  "sop_stage_code": "S04",
+  "practice_area": "Multimodal CAD & Quantity Takeoff",
+  "work_type": "reconcile",
+  "sop_stages": "Stage 3 (Nodes 39-52)",
+  "sop_stage_code": "S03",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits"
+  "world_version": "4.2.0",
+  "work_product": "workbook",
+  "as_of_date": "2026-02-26",
+  "item_dates": {
+    "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx": "2026-02-26",
+    "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx": "2026-01-08",
+    "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt": "2026-01-12",
+    "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt": "2026-02-02",
+    "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf": "2026-02-06",
+    "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf": "2026-01-29",
+    "drive/1150223-115隆0223002-備查測量成果，土方費用已編列契約(0225收)_redacted.txt": "2026-02-23"
+  },
+  "fact_source": "own_event",
+  "event_id": "C14-02",
+  "contract_id": "changliang-wall",
+  "written_by": "openai",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "d83ba4c11808d2bcc6b2b36021cffdc84a23d3ef98dc3c82baa9efac2b938105",
+      "date": "2026-02-26",
+      "figures": []
+    },
+    {
+      "sha256": "8f1fa9b6d1eb0a8eb320e452d304bef6144b243b967c31d4b1134c3d3d7a619c",
+      "date": "2026-05-22",
+      "figures": []
+    },
+    {
+      "sha256": "263b0b7df47cad8cd03d3463c070f31e489f1474804444fc4fe5c6c68ad8f98d",
+      "date": "2026-07-28",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
       "tool": "rfi_submit",
       "required_args_subset": {
-        "rfi_id": "XD-14-01-RFI1"
+        "rfi_id": "XD-14-01-RFI1",
+        "subject_contains": "土方"
       }
+    }
+  ],
+  "prompt": "As of 2026-02-26, review the contractor’s excavation quantity concern for the 114年度玉里分院長良園區圍牆整建工程 against the blank 標單 and the west, east and north wall 圖說及土石方數量計算表. Prepare workpaper.xlsx with traceable calculations for the excavation discrepancy, backfill allowance, sectional quantities and continuity of the surveyed chainages. Review the measurement basis against the 115年1月12日現勘釋疑 and 115年2月23日測量成果備查函. Submit RFI XD-14-01-RFI1 with 土方 in the subject, identifying the relevant chainages and requesting clarification of the measurement basis and its correspondence to the BOQ items.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2026-02-26"
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "changliang_cut_to_north_1987_boq_variance_m3",
+      "type": "decimal",
+      "tolerance": 0.001,
+      "description": "For the 長良園區圍牆 excavation audit, determine the signed difference between the surveyed gross excavation for the complete west and east walls together with the north wall from BP through 0K+198.7, and the entire 標單壹.一.1 基礎挖土方 quantity. Use the printed 挖方本頁共計 for each complete calculation page and the individual printed 挖方體積 entries for the specified portion of the next page. Report surveyed quantity less BOQ quantity in m³, rounded to two decimal places at the end.",
+      "counted": true,
+      "topic": "takeoff",
+      "rule": "records",
+      "labels": [
+        "長良三側挖方至北側0K+198.7與標單差額（m³）",
+        "changliang_cut_to_north_1987_boq_variance_m3"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "west_cut": {
+          "value": 566.82,
+          "file": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+          "quote": "本頁共計                              566.82               258.37"
+        },
+        "east_cut": {
+          "value": 120.54,
+          "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+          "quote": "本頁共計                               120.54              30.61"
+        },
+        "north_page_one_cut": {
+          "value": 453.29,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "本頁共計                             453.29              120.90"
+        },
+        "north_cut_1344": {
+          "value": 14.39,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+134.4         5.40    3.37  2.67 14.39"
+        },
+        "north_cut_1370": {
+          "value": 7.11,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+137.         2.60    2.10  2.74  7.11"
+        },
+        "north_cut_1400": {
+          "value": 6.96,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+140.         3.00    2.54  2.32  6.96"
+        },
+        "north_cut_1422": {
+          "value": 7.12,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+142.2         2.20    3.93  3.24  7.12"
+        },
+        "north_cut_1497": {
+          "value": 24.94,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+149.7         7.50    2.72  3.33 24.94"
+        },
+        "north_cut_1512": {
+          "value": 4.89,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+151.2         1.50    3.80  3.26  4.89"
+        },
+        "north_cut_1596": {
+          "value": 31.25,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+159.6         8.40    3.64  3.72 31.25"
+        },
+        "north_cut_1600": {
+          "value": 1.21,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+160.         0.40    2.40  3.02  1.21"
+        },
+        "north_cut_1680": {
+          "value": 26.04,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+168.         8.00    4.11  3.26 26.04"
+        },
+        "north_cut_1764": {
+          "value": 35.66,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+176.4         8.40    4.38  4.25 35.66"
+        },
+        "north_cut_1800": {
+          "value": 12.96,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+180.         3.60    2.82  3.60 12.96"
+        },
+        "north_cut_1848": {
+          "value": 16.75,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+184.8         4.80    4.16  3.49 16.75"
+        },
+        "north_cut_1932": {
+          "value": 34.27,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+193.2         8.40    4.00  4.08 34.27"
+        },
+        "north_cut_1974": {
+          "value": 17.22,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+197.4         4.20    4.20  4.10 17.22"
+        },
+        "north_cut_1987": {
+          "value": 4.56,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+198.7         1.30    2.81  3.51  4.56"
+        },
+        "boq_foundation_excavation": {
+          "value": 643,
+          "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+          "quote": "1 | 土方工作，挖方，基礎挖土方 | M3 | 643"
+        }
+      }
+    },
+    {
+      "key": "changliang_north_section_discontinuity_m",
+      "type": "decimal",
+      "tolerance": 0.001,
+      "description": "Audit the 北側圍牆 calculation sheet between 0K+134.4 and 0K+280. for continuity of excavation measurement. Determine the combined horizontal chainage length between consecutive listed stations where the downstream station records an excavation cross-sectional area but leaves both 單距 and 挖方體積 blank. Report the length requiring clarification in metres, rounded to two decimal places, without assigning an excavation volume to that length.",
+      "counted": true,
+      "topic": "takeoff",
+      "rule": "records",
+      "labels": [
+        "北側圍牆挖方斷面未接續計量長度（m）",
+        "changliang_north_section_discontinuity_m"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "preceding_chainage": {
+          "value": 198.7,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+198.7         1.30    2.81  3.51  4.56   0.96  2.58  3.35"
+        },
+        "resuming_chainage": {
+          "value": 210.1,
+          "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+          "quote": "0K+210.1                 5.01                      0.96"
+        }
+      }
+    },
+    {
+      "key": "changliang_east_ck120_ep_section_cut_m3",
+      "type": "decimal",
+      "tolerance": 0.001,
+      "description": "Reconstruct the 東側圍牆 gross excavation volume from CK+120.00 to EP using the average-end-area method on every intervening interval. Use the printed endpoint 挖方斷面積 and 單距 values at their displayed precision, without using the rounded 平均斷面 or 體積 columns as calculation inputs. Retain full precision until the final total and report m³ rounded to two decimal places.",
+      "counted": true,
+      "topic": "takeoff",
+      "rule": "records",
+      "labels": [
+        "東側CK+120.00至EP端面積法複算挖方（m³）",
+        "changliang_east_ck120_ep_section_cut_m3"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "area_ck120": {
+          "value": 0.64,
+          "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+          "quote": "CK+120.00         20.00    0.64  0.67 13.40"
+        },
+        "area_ck1284": {
+          "value": 1.86,
+          "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+          "quote": "CK+128.40          8.40    1.86  1.25 10.50"
+        },
+        "area_ck1368": {
+          "value": 1.6,
+          "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+          "quote": "CK+136.80          8.40    1.60  1.73 14.53"
+        },
+        "area_ck140": {
+          "value": 1.54,
+          "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+          "quote": "CK+140.00          3.20    1.54  1.57  5.02"
+        },
+        "area_ck1452": {
+          "value": 1.5,
+          "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+          "quote": "CK+145.20          5.20    1.50  1.52  7.90"
+        },
+        "area_ep": {
+          "value": 1.52,
+          "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+          "quote": "CK+151.20   EP     6.00    1.52  1.51  9.06"
+        },
+        "distance_ck1284": {
+          "value": 8.4,
+          "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+          "quote": "CK+128.40          8.40    1.86"
+        },
+        "distance_ck1368": {
+          "value": 8.4,
+          "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+          "quote": "CK+136.80          8.40    1.60"
+        },
+        "distance_ck140": {
+          "value": 3.2,
+          "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+          "quote": "CK+140.00          3.20    1.54"
+        },
+        "distance_ck1452": {
+          "value": 5.2,
+          "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+          "quote": "CK+145.20          5.20    1.50"
+        },
+        "distance_ep": {
+          "value": 6,
+          "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+          "quote": "CK+151.20   EP     6.00    1.52"
+        }
+      }
+    },
+    {
+      "key": "changliang_north_backfill_boq_headroom_m3",
+      "type": "decimal",
+      "tolerance": 0.001,
+      "description": "For the 長良園區 backfill reconciliation, determine how much of 標單壹.一.2 就近回填土方及餘土回填 remains available for comparison with the north wall after accounting for the complete west and east wall 填方 quantities. Use the printed fill totals and keep the separately listed concrete-rubble backfill item outside this comparison. Report the signed remaining BOQ quantity in m³, rounded to two decimal places.",
+      "counted": true,
+      "topic": "takeoff",
+      "rule": "records",
+      "labels": [
+        "扣除東西側填方後北側可供核對之標單回填餘量（m³）",
+        "changliang_north_backfill_boq_headroom_m3"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "boq_soil_backfill": {
+          "value": 541,
+          "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+          "quote": "2 | 土方工作，就近回填土方及餘土回填 | M3 | 541"
+        },
+        "west_fill": {
+          "value": 258.37,
+          "file": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+          "quote": "本頁共計                              566.82               258.37"
+        },
+        "east_fill": {
+          "value": 30.61,
+          "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+          "quote": "本頁共計                               120.54              30.61"
+        }
+      }
+    },
+    {
+      "key": "changliang_survey_boq_measurement_reconciliation",
+      "type": "enum",
+      "options": [
+        "以單距及平均斷面重算體積，與標單挖方核對",
+        "以方格網法計算土方，與各牆斷面法成果核對",
+        "以各牆挖填平衡後的淨量，與標單挖方核對",
+        "以柱基礎及地樑埋深，與各牆地形高差核對"
+      ],
+      "description": "Which measurement reconciliation should the 長良園區 reviewer request to address the calculation requirement in 115年1月12日現勘釋疑第（三）項 and the outstanding quantity concern recorded in the 115年2月23日備查函, taking account of the measurement columns actually presented in the wall drawing calculation sheets?",
+      "counted": true,
+      "topic": "takeoff",
+      "rule": "records",
+      "stated_as": {
+        "以單距及平均斷面重算體積，與標單挖方核對": [
+          "按單距及平均斷面複算後核對標單挖方"
+        ],
+        "以方格網法計算土方，與各牆斷面法成果核對": [
+          "補提方格網法土方計算式並與各側斷面量交叉核對",
+          "方格網土方計算與各牆里程斷面成果比對"
+        ],
+        "以各牆挖填平衡後的淨量，與標單挖方核對": [
+          "以挖填相抵後淨量核對標單挖方"
+        ],
+        "以柱基礎及地樑埋深，與各牆地形高差核對": [
+          "核對柱基礎及地樑埋深與現地高差"
+        ]
+      },
+      "labels": [
+        "長良園區測量成果與標單數量核對方式",
+        "changliang_survey_boq_measurement_reconciliation"
+      ],
+      "is_computed": false
     }
   ]
 }

@@ -1,0 +1,105 @@
+{
+  "task_id": "XD-02-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "letter",
+  "parts": {
+    "answers": true,
+    "letter": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": null,
+  "memo_passed": true,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "shanfeng_july_supplier_qualification_substitution": {
+        "passed": true,
+        "expected": "express_permission_required",
+        "got": "express_permission_required",
+        "type": "enum"
+      },
+      "shanfeng_builder_credentials_opening_treatment": {
+        "passed": true,
+        "expected": "opening_invalid",
+        "got": "opening_invalid",
+        "type": "enum"
+      },
+      "shanfeng_prechange_cap_screen_basis_gap": {
+        "passed": true,
+        "expected": 245561,
+        "got": 245561,
+        "type": "integer"
+      },
+      "shanfeng_cap_review_transaction_basis": {
+        "passed": true,
+        "expected": "award_record_amount",
+        "got": "award_record_amount",
+        "type": "enum"
+      },
+      "shanfeng_dongyue_nonaward_cause_disposition": {
+        "passed": true,
+        "expected": "cause_unsubstantiated",
+        "got": "cause_unsubstantiated",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 19,
+    "distinct_cited_files": [
+      "02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+      "16營造業登記證、承攬工程手冊_redacted.txt",
+      "3.預算彙整總表.pdf",
+      "山風一號吊橋-報價0718_redacted.txt"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "shanfeng_july_supplier_qualification_substitution": true,
+      "shanfeng_builder_credentials_opening_treatment": true,
+      "shanfeng_prechange_cap_screen_basis_gap": true,
+      "shanfeng_cap_review_transaction_basis": true,
+      "shanfeng_dongyue_nonaward_cause_disposition": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "memo": {
+    "passed": true,
+    "reason": "",
+    "lines": 47,
+    "not_stated": [],
+    "contradicted": []
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

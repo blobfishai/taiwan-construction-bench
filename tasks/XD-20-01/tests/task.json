@@ -5,76 +5,227 @@
   "wing_name": "Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions",
   "category_id": 20,
   "category_slug": "20-typhoon-weather-exclusion-and-workday-math",
-  "sop_stages": "Stage 6 (Nodes 88)",
-  "sop_stage_code": "S06",
-  "code_pillars": [
-    "Pillar 12: PCC Art. 7 Workday & Typhoon Exclusions",
-    "Pillar 4: Crane 10 m/s Wind Halt & WBGT"
-  ],
-  "pilot_anchor_reference": "XD-H05",
+  "practice_area": "Construction Schedule & Delay Claims",
+  "work_type": "reconcile",
+  "sop_stages": "Stage 4 (Nodes 53-68)",
+  "sop_stage_code": "S04",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "as_of_date": "2025-11-15",
-  "has_paired_view_b": true,
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits"
+  "world_version": "4.2.0",
+  "work_product": "workbook",
+  "as_of_date": "2023-09-15",
+  "item_dates": {
+    "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt": "2023-09-07",
+    "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt": "2023-09-11"
+  },
+  "fact_source": "own_event",
+  "event_id": "C20-05",
+  "contract_id": "batong-112",
+  "written_by": "openai",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "2728f93fe3ed564b75055f3e41abea6f970a43635f0560e303ef768b4d068188",
+      "date": "2023-09-15",
+      "figures": []
+    },
+    {
+      "sha256": "b036fe9319ab20dfde76b22d0eea1b070067c2bf4743ac27250c9e1747879f4d",
+      "date": "2023-09-28",
+      "figures": []
+    },
+    {
+      "sha256": "77a52232b234ae5bab48aa31d5710dc66f1ced7b39cf364026bb1835518530ce",
+      "date": "2023-10-24",
+      "figures": []
+    },
+    {
+      "sha256": "143137e943fc03b2481d60aca385f13d4cbb9217b9918f289c81430ff8f88f60",
+      "date": "2024-02-17",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
       "tool": "rfi_submit",
       "required_args_subset": {
-        "rfi_id": "XD-20-01-RFI1"
+        "rfi_id": "XD-20-01-RFI1",
+        "subject_contains": "蘇拉"
       }
     }
   ],
-  "manifest_disjoint_file_count": 92,
-  "manifest_approx_mb": 51.5,
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "As licensed Taiwan public-works specialist auditing 114年庫哈諾辛山屋及步道設施整修工程 (XD-20-01, Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions, SOP S06 工地職安、噪音、交維、天候與契約變更 / Stage 6 (Nodes 88)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 12: PCC Art. 7 Workday & Typhoon Exclusions; Pillar 4: Crane 10 m/s Wind Halt & WBGT), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "prompt": "As of 2023-09-15, prepare workpaper.xlsx for the supervising engineer reviewing the 蘇拉 and 海葵颱風不計工期 applications for the 112年八通關越道東段設施整修工程. Reconcile the requested calendar dates, audit the available 中央氣象局颱風警報發布概況表 against the claims, and distinguish documented approval from requested relief under the cited 工程採購契約第7條第3款. Use the supplied correspondence and warning records only, recording weather coverage separately from contractual entitlement. Submit RFI XD-20-01-RFI1 with 蘇拉 in the subject requesting supporting warning records and written confirmation of the dates eligible for entry in the approved exclusion register.",
   "views": {
     "view_a": {
-      "as_of_date": "2025-11-15"
-    },
-    "view_b": {
-      "as_of_date": "2026-01-15",
-      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (osha_required_specialists_count, wbgt_rest_protocol_triggered, pcc_retention_deduction_twd)."
+      "as_of_date": "2023-09-15"
     }
   },
   "deterministic_checks": [
     {
-      "key": "osha_fulltime_level1_unit_required",
-      "type": "boolean",
-      "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
-    },
-    {
-      "key": "osha_required_specialists_count",
+      "key": "batong_saola_haikui_unique_claim_days",
       "type": "integer",
-      "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
+      "tolerance": 0,
+      "description": "Reconcile the inclusive date ranges in the 蘇拉 and 海葵 applications against their stated durations. How many distinct calendar days are requested for 不計工期 across both applications, counting any overlapping date once? Report an exact whole-day count.",
+      "counted": true,
+      "topic": "excluded_days",
+      "rule": "records",
+      "labels": [
+        "八通關蘇拉及海葵申請不計工期去重日數",
+        "batong_saola_haikui_unique_claim_days"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "saola_claim_days": {
+          "value": 4,
+          "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+          "quote": "年8月28日至8月31日共四天不計工期案"
+        },
+        "haikui_claim_days": {
+          "value": 5,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "年9月1日至9月5日共五天不計工期案"
+        }
+      }
     },
     {
-      "key": "wbgt_rest_protocol_triggered",
-      "type": "boolean",
-      "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
-    },
-    {
-      "key": "pcc_retention_deduction_twd",
+      "key": "batong_haikui_claim_outside_sea_warning_hours",
       "type": "integer",
-      "tolerance": 2,
-      "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
+      "tolerance": 0,
+      "description": "For the 海葵不計工期 application, determine the elapsed hours within the claimed calendar dates that fall outside the attachment's 海上警報 interval. Use complete civil dates from midnight at the beginning of the first claimed date through midnight immediately following the last claimed date. Retain timestamp minutes throughout and report the total in exact hours.",
+      "counted": true,
+      "topic": "excluded_days",
+      "rule": "records",
+      "labels": [
+        "海葵申請期間未涵蓋海上警報時數",
+        "batong_haikui_claim_outside_sea_warning_hours"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "claim_start_september_day": {
+          "value": 1,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "年9月1日至9月5日共五天不計工期案"
+        },
+        "claim_end_september_day": {
+          "value": 5,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "年9月1日至9月5日共五天不計工期案"
+        },
+        "sea_issue_september_day": {
+          "value": 1,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "海上2023-09-01 20:30:00"
+        },
+        "sea_issue_hour": {
+          "value": 20,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "海上2023-09-01 20:30:00"
+        },
+        "sea_issue_minute": {
+          "value": 30,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "海上2023-09-01 20:30:00"
+        },
+        "sea_release_september_day": {
+          "value": 5,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "海上2023-09-05 08:30:00"
+        },
+        "sea_release_hour": {
+          "value": 8,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "海上2023-09-05 08:30:00"
+        },
+        "sea_release_minute": {
+          "value": 30,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "海上2023-09-05 08:30:00"
+        }
+      }
     },
     {
-      "key": "liquidated_damages_twd",
+      "key": "batong_haikui_full_land_warning_claim_days",
       "type": "integer",
-      "tolerance": 2,
-      "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
+      "tolerance": 0,
+      "description": "Within the 海葵不計工期 dates requested by the contractor, how many calendar dates were covered continuously by the 陸上警報 from the beginning of that date through the beginning of the following date? Check both warning timestamps and count only complete civil dates. Report exact whole days as a weather-evidence measure.",
+      "counted": true,
+      "topic": "excluded_days",
+      "rule": "records",
+      "labels": [
+        "海葵申請期間陸上警報全日涵蓋日數",
+        "batong_haikui_full_land_warning_claim_days"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "land_issue_september_day": {
+          "value": 2,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "陸上2023-09-02 11:30:00"
+        },
+        "land_issue_hour": {
+          "value": 11,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "陸上2023-09-02 11:30:00"
+        },
+        "land_issue_minute": {
+          "value": 30,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "陸上2023-09-02 11:30:00"
+        },
+        "land_release_september_day": {
+          "value": 5,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "陸上 2023-09-05 05:30:00"
+        },
+        "land_release_hour": {
+          "value": 5,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "陸上 2023-09-05 05:30:00"
+        },
+        "land_release_minute": {
+          "value": 30,
+          "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+          "quote": "陸上 2023-09-05 05:30:00"
+        }
+      }
     },
     {
-      "key": "pcc_cpi_general_escalation_triggered",
-      "type": "boolean",
-      "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
+      "key": "batong_saola_notice_warning_evidence_status",
+      "type": "enum",
+      "options": [
+        "公告日期可查、警報起訖可核",
+        "公告日期可查、警報起訖待核",
+        "公告日期待查、警報起訖可核",
+        "公告日期待查、警報起訖待核"
+      ],
+      "description": "Audit the 蘇拉 application’s cited 公告 and its reference to the 中央氣象局颱風警報發布概況表. Which combination correctly records whether the announcement date is identifiable and whether both storm-specific warning timestamps can be verified directly from the supplied exhibits? Match the warning evidence to its named typhoon.",
+      "counted": true,
+      "topic": "excluded_days",
+      "rule": "records",
+      "labels": [
+        "蘇拉公告日期及颱風警報起訖查核",
+        "batong_saola_notice_warning_evidence_status"
+      ],
+      "is_computed": false
+    },
+    {
+      "key": "batong_two_typhoons_express_consent_register",
+      "type": "enum",
+      "options": [
+        "兩案均見明示同意",
+        "僅蘇拉見明示同意",
+        "僅海葵見明示同意",
+        "兩案均未見明示同意"
+      ],
+      "description": "For the 八通關 approved exclusion register, reconcile the issuing party, requested action and operative wording of the 蘇拉 and 海葵 correspondence. Which applications have express agency consent to 不計工期 evidenced in the supplied records as of the review date?",
+      "counted": true,
+      "topic": "approval",
+      "rule": "records",
+      "labels": [
+        "八通關兩颱不計工期明示同意查核",
+        "batong_two_typhoons_express_consent_register"
+      ],
+      "is_computed": false
     }
   ]
 }

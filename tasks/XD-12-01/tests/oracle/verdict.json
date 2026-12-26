@@ -2,103 +2,93 @@
   "task_id": "XD-12-01",
   "views": {
     "view_a": {
+      "as_of_date": "2023-09-28",
       "answers": {
-        "swcb_statutory_bond_twd": 10870000,
-        "pcc_table2_design_cap_twd": 2763381,
-        "pcc_table2_supervision_cap_twd": 2154571,
-        "agency_eng_mgmt_fee_cap_twd": 771000
+        "batong_86_august_repricing_delta": 56680,
+        "batong_second_reach_original_basis": 164690,
+        "batong_second_reach_revised_extension": 209118,
+        "batong_86_rounding_exposure": 57,
+        "batong_86_quantity_pricing_disposition": "revised_change_estimate"
       },
-      "oracle_citations": [
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "工程專案審核基本資料表（XD-12-01）"
-        },
-        {
-          "file": "drive/01-材料詢價單.docx",
-          "quote": "公司：東岳營造有限公司"
-        },
-        {
-          "file": "drive/02-紅磚粉粒詢價單.docx",
-          "quote": "地址：花蓮縣玉里鎮中山路二段100號"
-        },
-        {
-          "file": "drive/03-東岳-八通關_送審.pdf",
-          "quote": "工程名稱：114年八通關越道東段設"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits",
-        "SWCB bond rounds up to the nearest NT$10,000"
-      ],
       "gold_evidence": {
-        "swcb_statutory_bond_twd": [
+        "batong_86_august_repricing_delta": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "壹.八.8.6 路徑崩塌簡易清                                                      增加金額 = 209,840元                  本項變更非屬設"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "增加金額=401,800元\n減少金額=0元\n增加金額=120,874元\n減少金額=0元\n增加金額=48,760元\n減少金額=0元\n增加金額=31,320元\n減少金額=0元\n增加金額=94,080元\n減少金額=0元\n增加金額=266.520元"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "累計新增項目金額=\n累計新增項目金額/原契約金額%＜50%\n累計增帳+丨累計減帳|=\n契約變更百分比=（累計增帳+| 累計減帳|）/原契約金額=\n確認：承攬廠商：\n日期：112年8月\n90,432\n362,700\n963,354"
           }
         ],
-        "pcc_table2_design_cap_twd": [
+        "batong_second_reach_original_basis": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "壹.八.8.6 路徑崩塌簡易清                                                      增加金額 = 209,840元                  本項變更非屬設"
+          },
+          {
+            "file": "inbox/112八通關-第二次變更(1120918(用印_redacted.txt",
+            "quote": "【第二次變更設計預算書】"
           }
         ],
-        "pcc_table2_supervision_cap_twd": [
+        "batong_second_reach_revised_extension": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "增加金額=94,080元\n減少金額=0元\n增加金額=266.520元\n減少金額=0元\n增加金額=90,432元"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "90,432\n362,700\n963,354\n12.23% OK"
+          },
+          {
+            "file": "inbox/112八通關-第二次變更(1120918(用印_redacted.txt",
+            "quote": "【第二次變更設計預算書】"
           }
         ],
-        "agency_eng_mgmt_fee_cap_twd": [
+        "batong_86_rounding_exposure": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ]
-      }
-    },
-    "view_b": {
-      "answers": {
-        "swcb_statutory_bond_twd": 20220000,
-        "pcc_table2_design_cap_twd": 3324592,
-        "pcc_table2_supervision_cap_twd": 2585269,
-        "agency_eng_mgmt_fee_cap_twd": 908040
-      },
-      "oracle_citations": [
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "契約總價（含5%營業稅）：新台幣 57,100,000 元"
-        },
-        {
-          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
-          "quote": "修正後契約總價（含5%營業稅）：新台幣 70,804,000 元"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits",
-        "SWCB bond rounds up to the nearest NT$10,000"
-      ],
-      "gold_evidence": {
-        "swcb_statutory_bond_twd": [
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "增加金額=401,800元\n減少金額=0元\n增加金額=120,874元\n減少金額=0元\n增加金額=48,760元\n減少金額=0元\n增加金額=31,320元\n減少金額=0元\n增加金額=94,080元\n減少金額=0元\n增加金額=266.520元"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "inbox/112八通關-第二次變更(1120918(用印_redacted.txt",
+            "quote": "【第二次變更設計預算書】"
           }
         ],
-        "pcc_table2_design_cap_twd": [
+        "batong_86_quantity_pricing_disposition": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "pcc_table2_supervision_cap_twd": [
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "原定數量        變更後數量       增減數量     原定合價         變更後合價            增減合價"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "agency_eng_mgmt_fee_cap_twd": [
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "壹.八.8.6路徑崩塌簡易清\n因受「杜蘇芮」及「卡努」颱風影響，山區持續降雨，\n土石鬆軟，造成路徑多處崩塌，嚴重影響通行安全，故\n理\n需先行清理修復。"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "增加金額=94,080元\n減少金額=0元\n增加金額=266.520元\n減少金額=0元\n增加金額=90,432元"
+          },
+          {
+            "file": "inbox/112八通關-第二次變更(1120918(用印_redacted.txt",
+            "quote": "【第二次變更設計預算書】"
           }
         ]
       },
-      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (swcb_statutory_bond_twd, pcc_table2_design_cap_twd, pcc_table2_supervision_cap_twd)."
+      "expected_world_actions": [
+        {
+          "tool": "boq_ledger_adjust",
+          "required_args_subset": {
+            "item_code": "XD-12-01-ADJ1",
+            "field": "amount",
+            "proposed_value": 209118,
+            "statutory_basis_contains": "路徑崩塌簡易清理"
+          }
+        }
+      ]
     }
   }
 }

@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-30-01",
+  "task_sha256": "12aabe2abe259156bdca71cff0c00513e974d5e3987636b8c867a1c9e4558f97",
+  "reviews": [
+    {
+      "task_sha256": "12aabe2abe259156bdca71cff0c00513e974d5e3987636b8c867a1c9e4558f97",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        30,
+        11,
+        26
+      ],
+      "ok": true,
+      "note": "The core task is verifying a supplier's billing (stamped quotation vs. sales slip/invoice, revised freight, 5% tax) and deciding its payment voucher disposition, which best fits subcontractor pay-app auditing (30). The billed item is a temporary site-fence quotation (11), and the headroom check reli"
+    },
+    {
+      "task_sha256": "12aabe2abe259156bdca71cff0c00513e974d5e3987636b8c867a1c9e4558f97",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All five values re-derive exactly. Freight reduction: 18,000 - 17,000 = 1,000. Tax-inclusive saving: (151,500 + 7,575) - 158,025 = 1,050. Verified payable: 300 x 445 + 17,000 = 150,500, plus 5% tax of 7,525 = 158,025, which equals both 銷貨總額 and 未清金額 on the sales slip. Headroom: item 二-6 is 742 M x 679 = 503,818. Its Period 1 cumulative amount is 0, confirmed because the other eight lines foot to 小"
+    },
+    {
+      "task_sha256": "12aabe2abe259156bdca71cff0c00513e974d5e3987636b8c867a1c9e4558f97",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All five checks are rule='records' and their formulas hold. Tax is 5% added to the pre-tax subtotal (151,500 gives 7,575; 150,500 gives 7,525) with no rounding needed, consistent with 營業稅法 Art. 10 and the 5% rate on the rule sheet. 施行細則 Art. 32-1 covers sales to non-business buyers, so it does not govern this business-to-business sale, and no check relies on it. The sheet gives one date (2011-06-2"
+    },
+    {
+      "task_sha256": "12aabe2abe259156bdca71cff0c00513e974d5e3987636b8c867a1c9e4558f97",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "This is authentic category 30 work: reconciling a supplier quotation, sales slip and prime valuation before releasing payment. It is solvable from the staged files. Difficulty is on the low side, because the descriptions name the exact documents and lines and the arithmetic is one-step. The printed versus handwritten figures, the pre-tax versus tax-inclusive bases and the column-ordered BOQ OCR ke"
+    },
+    {
+      "task_sha256": "12aabe2abe259156bdca71cff0c00513e974d5e3987636b8c867a1c9e4558f97",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "I found no real personal name, National ID, personal phone, home address or private bank account in the supplied text. Two non-personal residuals are worth cleaning up. (1) The quotation's seal text still shows an 8-digit 統一編號, apparently the supplier's: the H-prefixed string after '统一编到'. It passes the business-number checksum and is too short to be a National ID. It also shows that seal text sur"
+    },
+    {
+      "task_sha256": "12aabe2abe259156bdca71cff0c00513e974d5e3987636b8c867a1c9e4558f97",
+      "kind": "category",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "categories": [
+        30,
+        11,
+        26
+      ],
+      "ok": true,
+      "note": "The primary task is auditing a supplier payment voucher by reconciling revised freight, tax, and the verified payable amount. Temporary fencing quotation analysis and the prime contract’s cumulative progress valuation provide secondary matches."
+    },
+    {
+      "task_sha256": "12aabe2abe259156bdca71cff0c00513e974d5e3987636b8c867a1c9e4558f97",
+      "kind": "answers",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "All five oracle answers reconcile. Freight reduction = 18,000 − 17,000 = 1,000. Original quotation = 300 × 445 + 18,000 + 7,575 = 159,075. Revised subtotal = 300 × 445 + 17,000 = 150,500. Tax = 150,500 × 5% = 7,525. Verified payable = 158,025. Tax-inclusive saving = 159,075 − 158,025 = 1,050. BOQ 二-6 headroom = 742 × 679 − 0 − 150,500 = 353,318. The revised stamped quotation and sales slip support"
+    },
+    {
+      "task_sha256": "12aabe2abe259156bdca71cff0c00513e974d5e3987636b8c867a1c9e4558f97",
+      "kind": "rule",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "All five checks use records. The supplied Article 10 and Ministry of Finance excerpt support the 5% rate. Enforcement Rules Article 32-1 expressly concerns sales to non-business purchasers and is inapplicable to this business-to-business transaction. No graded calculation depends on that provision. The separately stated tax amounts reconcile exactly without rounding. The supplied 2011-06-22 effect"
+    },
+    {
+      "task_sha256": "12aabe2abe259156bdca71cff0c00513e974d5e3987636b8c867a1c9e4558f97",
+      "kind": "scope",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "Authentic supplier-payment reconciliation requiring interpretation of handwritten revisions, noisy OCR, tax bases, cumulative valuation columns, workbook formulas and a ledger action. The prescribed BOQ calculation is reproducible, although rental fencing measured in metres and purchased fencing measured in sets are not independently established as equivalent scopes. Approval verifies the billed p"
+    },
+    {
+      "task_sha256": "12aabe2abe259156bdca71cff0c00513e974d5e3987636b8c867a1c9e4558f97",
+      "kind": "images",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "No actual personal PII identified in the supplied text or OCR. Listed personal names, telephone numbers and delivery address are authorized synthetic placeholders. The supplier bank account is redacted. The visible tender deposit account belongs to the public hospital operating fund and is not a private account. No residual personal National ID, private telephone number, home address or private ba"
+    }
+  ]
+}

@@ -1,0 +1,1095 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "70d97089cdbb8ee3cf5033742cc068141f4e854a9b0253674d49db1820643ba1"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "9380411d240da4fb7146b10caf5fa419cceed6811fe2dde4f92ff2245ba331d0"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/長良-工程結算書.pdf",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1f64d5fb19150a85a0c73097f9d33b14001caf6811da8b40fe59a8692d18bbb0"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "17b386c15c1dda052f6d395951c2a712d71038a3d1b5671f0ccf2ff6837535b7"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3d73acf5c1cb48414b62306d1e8849c2f9491ffa45cb62592c539f2cc606f8aa"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "第三條",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8f9a1dbe5543d59910b84eaf5729564c7013a99542c63a69a863823669edc901"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "減價收受",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "60abb249d68a4e852b19c4dc91059cd49654a670aff7ff625614165bc7210de7"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "實際施作",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9825fb3521178bcdfeee217cc8677da04150a07283c88801c1e256e6e65abc32"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "locator": "line:130",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fe74f187e18332da071a60938cc38678b482f21b1648c12f842f004988a14492"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 140,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "18af44fd5aa1b48a6e3eb92f88658c2b9924b458a651816affb4d6d8128c00ab"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/長良-工程結算書.pdf",
+      "page": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e79ce73bbbc9f1deb4a5af725b35e61a4d58df37db911888d3384cc9088ada67"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/長良-工程結算書.pdf",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1cf287cd444a5d2fa0c4535098f809aa673b1f6fb65fe1cb1269969ed9de852d"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/長良-工程結算書.pdf",
+      "page": 4
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "473f380ad1034ada839685222d06fb92be4ad414dd5a5c47eb804d95a10ba545"
+  },
+  {
+    "seq": 16,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n 'item1': 25077-23088,\n 'item2': 14607-13781,\n 'item4': 94672-71392,\n 'item5': 110968-98164,\n 'item6': 1354896-1271088,\n 'item7': 409552-369384,\n 'item8': 776776-545916,\n 'item9': 714995-594703,\n 'item10': 197240-164056,\n 'item16': 148216-117021,\n 'panel': 2444400-2330328,\n}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "599010d7801478989b039dc2c19e4e8d7ab8b608cadcc1e13dec5c9d0efece4a"
+  },
+  {
+    "seq": 17,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "east = 1989+826+23280+12804+83808+40168+230860+120292+33184+31195\npanel = 114072\nsection1_contract_lines = 25077+14607+25488+94672+110968+1354896+409552+776776+714995+197240+371880+28800+2444400+452020+186984+148216+46568+20952\nsection1_settle_lines = 23088+13781+25488+71392+98164+1271088+369384+545916+594703+164056+371880+28800+2330328+452020+186984+117021+46568+20952\nsection1_contract_book = 7424091\nsection1_settle_book = 6731613\n{\n 'east': east,\n 'panel': panel,\n 'east_plus_panel': east+panel,\n 'section1_book_diff': section1_contract_book-section1_settle_book,\n 'section1_contract_lines': section1_contract_lines,\n 'section1_settle_lines': section1_settle_lines,\n 'contract_vs_book': section1_contract_lines - section1_contract_book,\n 'settle_vs_book': section1_settle_lines - section1_settle_book,\n 'east_from_section': (section1_contract_book-section1_settle_book)-panel,\n}"
+    },
+    "ok": false,
+    "error": "calc_error:invalid syntax (<unknown>, line 1)",
+    "output_sha256": "c5f8ca11296addf00103c5613a24afc0e35a4eada81721f565fa2dc2fa6dd0fd"
+  },
+  {
+    "seq": 18,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n'east': 1989+826+23280+12804+83808+40168+230860+120292+33184+31195,\n'panel': 2444400-2330328,\n'section1_book_diff': 7424091-6731613,\n'section1_contract_lines': 25077+14607+25488+94672+110968+1354896+409552+776776+714995+197240+371880+28800+2444400+452020+186984+148216+46568+20952,\n'section1_settle_lines': 23088+13781+25488+71392+98164+1271088+369384+545916+594703+164056+371880+28800+2330328+452020+186984+117021+46568+20952\n}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fc78eaa5f2b1cd734da93ed1f48c910bb7f093d968178b9301df7f72df8debf4"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/長良-工程結算書.pdf",
+      "page": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1ef5c56bced56b69edb243a1ff5e29c9ec2eac4b0db929bd129a0aa3a77f4da0"
+  },
+  {
+    "seq": 20,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n'fence_payable_exact': Decimal('503818')*Decimal('146')/Decimal('150'),\n'fence_deduct_exact': Decimal('503818')*Decimal('4')/Decimal('150'),\n'fence_payable_round': int((Decimal('503818')*Decimal('146')/Decimal('150')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)),\n'fence_deduct_from_rounded_payable': 503818 - int((Decimal('503818')*Decimal('146')/Decimal('150')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)),\n'fence_deduct_round': int((Decimal('503818')*Decimal('4')/Decimal('150')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)),\n'panel_pct': Decimal('58.8')/Decimal('1260'),\n'direct_deduct': 8151044-7445131,\n'total_deduct': 9680000-8833969,\n'cascade': (9680000-8833969)-(8151044-7445131),\n'indirect_sum': (33956-16273)+(114480-104565)+(146496-133809)+(44628-44628)+(677544-617998)+(50900-50900)+(460952-420665)\n}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "239b84197a9e4e8378df2ca34f7edb7c704f0fe3853234bab119230c719cbac1"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "圍籬",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b559ca101701e43ae61f6ed5216587282156b10d5aa4338af71eca6a7ea7a392"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "逾30%",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c652d7ee0e1d372cae3d01a8a9f46c1dded98b227b0969092fb2d0db8c19ac96"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "逾3%",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "85d3a01dfdcc0793452125083a65c39c51ca261e245d941636b74a29b9ae0ee1"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/長良-工程結算書.pdf",
+      "page": 5,
+      "box": [
+        0.55,
+        0.25,
+        0.98,
+        0.75
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "40ac5bae8a54114d7fc4196f34b4e68786db3f22f20e32d4423742faf1102fce"
+  },
+  {
+    "seq": 25,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n'q4_settle_ratio': (Decimal('7445131')/Decimal('8151044')*Decimal('114480')).quantize(Decimal('1'), rounding=ROUND_HALF_UP),\n'q4_deduct_ratio': 114480 - int((Decimal('7445131')/Decimal('8151044')*Decimal('114480')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)),\n'q5_settle_ratio': int((Decimal('7445131')/Decimal('8151044')*Decimal('146496')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)),\n'q7_base_contract': 8490604,\n'q7_base_settle': 7744406,\n'q7_settle_ratio': int((Decimal('7744406')/Decimal('8490604')*Decimal('677544')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)),\n'vat_base_contract': 9219048,\n'vat_base_settle': 8413304,\n'vat': int((Decimal('8413304')*Decimal('0.05')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)),\n'q4_note_implied_num': (Decimal('9915')*Decimal('8151044')/Decimal('114480')),\n'note4': (Decimal('1379591')/Decimal('8151044')*Decimal('114480')).quantize(Decimal('1'), rounding=ROUND_HALF_UP),\n'note5': (Decimal('1379591')/Decimal('8151044')*Decimal('146496')).quantize(Decimal('1'), rounding=ROUND_HALF_UP),\n'note7': (Decimal('1451453')/Decimal('8490604')*Decimal('677544')).quantize(Decimal('1'), rounding=ROUND_HALF_UP),\n'direct_red': 8151044-7445131,\n'one_to_six_contract': 8490604,\n'one_to_six_settle': 7744406,\n'one_to_six_red': 8490604-7744406\n}"
+    },
+    "ok": false,
+    "error": "calc_error:expression_ast_too_complex",
+    "output_sha256": "c6796ac564b1c1dfa701be1fddfb1217eea26a02cbe91fffa22785a89447411a"
+  },
+  {
+    "seq": 26,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n'q4': int((Decimal('7445131')/Decimal('8151044')*Decimal('114480')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)),\n'q5': int((Decimal('7445131')/Decimal('8151044')*Decimal('146496')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)),\n'q7': int((Decimal('7744406')/Decimal('8490604')*Decimal('677544')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)),\n'vat': int((Decimal('8413304')*Decimal('0.05')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)),\n'note4': int((Decimal('1379591')/Decimal('8151044')*Decimal('114480')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)),\n'one_to_six_red': 8490604-7744406,\n'direct_red': 8151044-7445131\n}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b471d8635a80c88487eb4c3d56f3e81ffdccc2dc76edfd056803f5c96e177908"
+  },
+  {
+    "seq": 27,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n'q4_exact': Decimal('7445131')/Decimal('8151044')*Decimal('114480'),\n'q4_deduct_exact': Decimal('705913')/Decimal('8151044')*Decimal('114480'),\n'q5_exact': Decimal('7445131')/Decimal('8151044')*Decimal('146496'),\n'q3': Decimal('0.560')*Decimal('33956'),\n'q3b': Decimal('19455')/Decimal('35000')*Decimal('33956')\n}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8b3297bbcd157930bfc583ecf88d4cb675f7b8915e18fe8f3a2e51fb8de9a29d"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "2,444,400",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "55110f1de0e84db073f6cb508a85afe0ca6c85965a5cd944de3717322fda5717"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "490,383",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7056736f2c62c411bd58474b24dcd529c2475a9119688f875b8c5fb4f36b506b"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "(846,031)",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1e4c9de0991a85c45c304cce74a2f957a81e3930e8b6aae02008d3e7be4b04d0"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "8,151,044",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ca5c0b4bc4ed460e4f95f12f1442c817f7247c8a942c815ea2aee4c2d25b85b7"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "減做東側排水溝",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "306ec08a34697213d813efb8a597c9aba4b7d802675e1658b65f4060599ac17d"
+  },
+  {
+    "seq": 33,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n'f': 1201.2*1940,\n'f_round': round(1201.2*1940),\n'd': str((Decimal('1201.2')*Decimal('1940')))\n}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3e5c3c81a1d83ef62ecc1f202fb4f2797ce5919b1bc2d5962fe2eea626430d76"
+  },
+  {
+    "seq": 34,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n'pay': 503818*146/150,\n'pay_round': round(503818*146/150),\n'ded': 503818*4/150,\n'ded_round': round(503818*4/150)\n}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5bc22e1e97c05814a62c2c730ef7e560225c47b9f912a72aba013a75a6af0f58"
+  },
+  {
+    "seq": 35,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n'i2c': 541*27,\n'i2s': 510.4*27,\n'i7s': 187.6*1969,\n'i16s': 301.6*388,\n'i7c': 208*1969,\n'i16c': 382*388\n}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e6944ae9a5f083c91c6ef7d6209cd45f2f4a0c3a779ed8b019cf33fe9f63656d"
+  },
+  {
+    "seq": 36,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-48-01-RFI1",
+      "recipient_role": "AGENCY_PM",
+      "ruling_code": "ART3-ACTUAL-QTY-PRORATA",
+      "subject": "YL1141029C結算：壹.一.13預鑄輕質水泥板與壹.二.6工程圍籬依契約第3條實作實算及按日比例計價，不適用第4條減價收受",
+      "rationale": "截至2026-09-07，契約YL1141029C第3條第(一)款已勾選「依實際施作或供應之項目及數量結算」，未勾選總價結算。壹.一.13預鑄式輕質水泥板實作1,201.2m2，較契約數量1,260m2減少58.8m2（約4.67%，未逾30%）。115年8月10日會議決議依第3條第(一)款按實作數量及原契約單價1,940元結算，契約複價2,444,400元減結算複價2,330,328元，直接費扣減114,072元（未稅）。不適用第3條第(二)款3%死區（僅總價結算）、第3條第(三)款減少逾30%之單價重議，亦不適用第4條減價收受及違約金。壹.一主體設施工程追減692,478元中，扣除上述板材後，減做東側排水溝直接費扣減578,406元（未稅）。壹.二.6工程圍籬契約金額503,818元，115年8月6日會議核定履約期限150日曆天中4日未設置，按146/150比例計價得490,383元（四捨五入），直接費扣減13,435元，無另計第4條違約金。結算總表含稅總扣減846,031元減一至二小計未稅直接工程扣減705,913元，壹.三至壹.八間接費及營業稅5%連動扣減140,118元。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9c1773dab79e5a2e5033132082762e101491aea0dcbd8fd9c678bb7d58662f3e"
+  },
+  {
+    "seq": 37,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "alc_panel_settlement_deduction_twd": 114072,
+        "east_drain_omission_direct_deduction_twd": 578406,
+        "fence_prorated_settlement_deduction_twd": 13435,
+        "indirect_and_tax_cascaded_deduction_twd": 140118,
+        "changliang_settlement_contract_mechanism": "art3_actual_quantity_and_prorated_settlement",
+        "citations": [
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "預鑄式輕質水泥板(厚度8~10cm)加工及組立"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "2,444,400"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "2,330,328"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "依據115.8.10會議紀錄，實際施作數量結算"
+          },
+          {
+            "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+            "quote": "1201.2m2,較原契約數量 1260m2 減少58.8 m2(減少比例約"
+          },
+          {
+            "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+            "quote": "定辦理,按實際施作數量1201.2m2及原契約單價辦理結算給付。"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "依據會議記錄減做東側排水溝，扣除該工項數"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "7,424,091"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "6,731,613"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "(692,478)"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "25,077"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "23,088"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "14,607"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "13,781"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "94,672"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "71,392"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "110,968"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "98,164"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "1,354,896"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "1,271,088"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "409,552"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "369,384"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "776,776"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "545,916"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "714,995"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "594,703"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "197,240"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "164,056"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "148,216"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "117,021"
+          },
+          {
+            "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+            "quote": "本工程履約期限為 150 日曆天;「施工圍籬」工項契約數量"
+          },
+          {
+            "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+            "quote": "為新臺幣 503,818 元。"
+          },
+          {
+            "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+            "quote": "實際計價天數:150天-4天=146天"
+          },
+          {
+            "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+            "quote": "= 新臺幣 490,383 元(四捨五入)"
+          },
+          {
+            "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+            "quote": "13,435 元整於本期估驗款與竣工結算中予以扣減。"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "契約工期150日曆天，其中4日曆天未設置圍籬，本工項依146日"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "(13,435)"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "(一至二)小計"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "8,151,044"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "7,445,131"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "9,680,000"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "8,833,969"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "(846,031)"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "(17,683)"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "(9,915)"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "(12,687)"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "(59,546)"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "(40,287)"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "■依實際施作或供應之項目及數量結算,以契約中所列履約標的項目"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "(二)採契約價金總額結算給付之部分:"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "分,依原契約單價以契約變更增減契約價金。未逾3%者,契約價金"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "不予增減。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "(三)採實際施作或供應之項目及數量結算給付之部分:"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "2.工程之個別項目實作數量較契約所定數量減少逾30%時,依原契約單"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "者,得於必要時減價收受。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "1.採減價收受者,按不符項目標的之契約單價20%(由機關視需要於招"
+          },
+          {
+            "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+            "quote": "• 查本工程契約第3條第(一)款已明確勾選「依實際施作或供應"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Lines",
+          "rows": [
+            [
+              "Item",
+              "Class",
+              "ContractQty",
+              "UnitPrice",
+              "SettleQty",
+              "ContractAmt",
+              "SettleAmt",
+              "LineDeduction",
+              "QtyPriceCheck"
+            ],
+            [
+              "壹.一.1 挖方",
+              "east_drain",
+              "643",
+              "39",
+              "592",
+              "25077",
+              "23088",
+              "=F2-G2",
+              "=ROUND(C2*D2,0)-ROUND(E2*D2,0)"
+            ],
+            [
+              "壹.一.2 回填",
+              "east_drain",
+              "541",
+              "27",
+              "510.4",
+              "14607",
+              "13781",
+              "=F3-G3",
+              "=ROUND(C3*D3,0)-ROUND(E3*D3,0)"
+            ],
+            [
+              "壹.一.3 人工打除",
+              "unchanged",
+              "36",
+              "708",
+              "36",
+              "25488",
+              "25488",
+              "=F4-G4",
+              "=ROUND(C4*D4,0)-ROUND(E4*D4,0)"
+            ],
+            [
+              "壹.一.4 機械打除",
+              "east_drain",
+              "244",
+              "388",
+              "184",
+              "94672",
+              "71392",
+              "=F5-G5",
+              "=ROUND(C5*D5,0)-ROUND(E5*D5,0)"
+            ],
+            [
+              "壹.一.5 開挖機",
+              "east_drain",
+              "104",
+              "1067",
+              "92",
+              "110968",
+              "98164",
+              "=F6-G6",
+              "=ROUND(C6*D6,0)-ROUND(E6*D6,0)"
+            ],
+            [
+              "壹.一.6 模板",
+              "east_drain",
+              "1746",
+              "776",
+              "1638",
+              "1354896",
+              "1271088",
+              "=F7-G7",
+              "=ROUND(C7*D7,0)-ROUND(E7*D7,0)"
+            ],
+            [
+              "壹.一.7 混凝土140",
+              "east_drain",
+              "208",
+              "1969",
+              "187.6",
+              "409552",
+              "369384",
+              "=F8-G8",
+              "=ROUND(C8*D8,0)-ROUND(E8*D8,0)"
+            ],
+            [
+              "壹.一.8 混凝土210",
+              "east_drain",
+              "286",
+              "2716",
+              "201",
+              "776776",
+              "545916",
+              "=F9-G9",
+              "=ROUND(C9*D9,0)-ROUND(E9*D9,0)"
+            ],
+            [
+              "壹.一.9 商購鋼筋",
+              "east_drain",
+              "24655",
+              "29",
+              "20507",
+              "714995",
+              "594703",
+              "=F10-G10",
+              "=ROUND(C10*D10,0)-ROUND(E10*D10,0)"
+            ],
+            [
+              "壹.一.10 鋼筋加工",
+              "east_drain",
+              "24655",
+              "8",
+              "20507",
+              "197240",
+              "164056",
+              "=F11-G11",
+              "=ROUND(C11*D11,0)-ROUND(E11*D11,0)"
+            ],
+            [
+              "壹.一.11 衝接",
+              "unchanged",
+              "180",
+              "2066",
+              "180",
+              "371880",
+              "371880",
+              "=F12-G12",
+              "=ROUND(C12*D12,0)-ROUND(E12*D12,0)"
+            ],
+            [
+              "壹.一.12 高壓水柱",
+              "unchanged",
+              "600",
+              "48",
+              "600",
+              "28800",
+              "28800",
+              "=F13-G13",
+              "=ROUND(C13*D13,0)-ROUND(E13*D13,0)"
+            ],
+            [
+              "壹.一.13 預鑄輕質水泥板",
+              "panel",
+              "1260",
+              "1940",
+              "1201.2",
+              "2444400",
+              "2330328",
+              "=F14-G14",
+              "=ROUND(C14*D14,0)-ROUND(E14*D14,0)"
+            ],
+            [
+              "壹.一.14 水泥粉光",
+              "unchanged",
+              "1165",
+              "388",
+              "1165",
+              "452020",
+              "452020",
+              "=F15-G15",
+              "=ROUND(C15*D15,0)-ROUND(E15*D15,0)"
+            ],
+            [
+              "壹.一.15 PVC油漆",
+              "unchanged",
+              "742",
+              "252",
+              "742",
+              "186984",
+              "186984",
+              "=F16-G16",
+              "=ROUND(C16*D16,0)-ROUND(E16*D16,0)"
+            ],
+            [
+              "壹.一.16 構造物回填",
+              "east_drain",
+              "382",
+              "388",
+              "301.6",
+              "148216",
+              "117021",
+              "=F17-G17",
+              "=ROUND(C17*D17,0)-ROUND(E17*D17,0)"
+            ],
+            [
+              "壹.一.17 樹木",
+              "unchanged",
+              "1",
+              "46568",
+              "1",
+              "46568",
+              "46568",
+              "=F18-G18",
+              "=ROUND(C18*D18,0)-ROUND(E18*D18,0)"
+            ],
+            [
+              "壹.一.18 反光導標",
+              "unchanged",
+              "18",
+              "1164",
+              "18",
+              "20952",
+              "20952",
+              "=F19-G19",
+              "=ROUND(C19*D19,0)-ROUND(E19*D19,0)"
+            ],
+            [
+              "section1_subtotal",
+              "",
+              "",
+              "",
+              "",
+              "=SUM(F2:F19)",
+              "=SUM(G2:G19)",
+              "=F20-G20",
+              "=SUM(I2:I19)"
+            ]
+          ]
+        },
+        {
+          "name": "Checks",
+          "rows": [
+            [
+              "Check",
+              "Value",
+              "Note"
+            ],
+            [
+              "panel_contract_qty_m2",
+              "1260",
+              "Item 壹.一.13 contract quantity"
+            ],
+            [
+              "panel_unit_price_twd",
+              "1940",
+              "Original contract unit price"
+            ],
+            [
+              "panel_settle_qty_m2",
+              "1201.2",
+              "Actual quantity per 2026-08-10 minute"
+            ],
+            [
+              "panel_contract_amt_twd",
+              "=B2*B3",
+              "1260 x 1940"
+            ],
+            [
+              "panel_settle_amt_twd",
+              "=ROUND(B4*B3,0)",
+              "1201.2 x 1940"
+            ],
+            [
+              "alc_panel_settlement_deduction_twd",
+              "=B5-B6",
+              "Contract amount minus actual-quantity settled amount"
+            ],
+            [
+              "east_drain_omission_direct_deduction_twd",
+              "=SUMIF(Lines!B2:B19,\"east_drain\",Lines!H2:H19)",
+              "Section 壹.一 lines marked 減做東側排水溝, excluding the panel"
+            ],
+            [
+              "east_drain_crosscheck_section_minus_panel",
+              "=Lines!H20-B7",
+              "Section 壹.一 reduction minus panel deduction"
+            ],
+            [
+              "fence_contract_amt_twd",
+              "503818",
+              "Item 壹.二.6 contract amount"
+            ],
+            [
+              "fence_contract_calendar_days",
+              "150",
+              "Contract period"
+            ],
+            [
+              "fence_days_without_fence",
+              "4",
+              "26-29 Apr 2026"
+            ],
+            [
+              "fence_payable_twd",
+              "=ROUND(B10*(B11-B12)/B11,0)",
+              "503818 x 146/150, half-up"
+            ],
+            [
+              "fence_prorated_settlement_deduction_twd",
+              "=B10-B13",
+              "Contract amount minus prorated payable"
+            ],
+            [
+              "direct_12_contract_twd",
+              "8151044",
+              "一至二小計 contract"
+            ],
+            [
+              "direct_12_settle_twd",
+              "7445131",
+              "一至二小計 settlement"
+            ],
+            [
+              "direct_12_deduction_twd",
+              "=B15-B16",
+              "Tax-exclusive direct-works deduction"
+            ],
+            [
+              "grand_contract_twd",
+              "9680000",
+              "Tax-inclusive contract total"
+            ],
+            [
+              "grand_settle_twd",
+              "8833969",
+              "Tax-inclusive settlement total"
+            ],
+            [
+              "grand_deduction_twd",
+              "=B18-B19",
+              "Tax-inclusive settlement deduction"
+            ],
+            [
+              "indirect_and_tax_cascaded_deduction_twd",
+              "=B20-B17",
+              "Items 壹.三 through 壹.八 including VAT 5%"
+            ],
+            [
+              "item3_contract_twd",
+              "33956",
+              "材料試驗費"
+            ],
+            [
+              "item3_settle_twd",
+              "16273",
+              ""
+            ],
+            [
+              "item3_deduction_twd",
+              "=B22-B23",
+              ""
+            ],
+            [
+              "item4_contract_twd",
+              "114480",
+              "品質管制費"
+            ],
+            [
+              "item4_settle_twd",
+              "104565",
+              ""
+            ],
+            [
+              "item4_deduction_twd",
+              "=B25-B26",
+              ""
+            ],
+            [
+              "item5_contract_twd",
+              "146496",
+              "職業安全衛生"
+            ],
+            [
+              "item5_settle_twd",
+              "133809",
+              ""
+            ],
+            [
+              "item5_deduction_twd",
+              "=B28-B29",
+              ""
+            ],
+            [
+              "item6_contract_twd",
+              "44628",
+              "環境保護"
+            ],
+            [
+              "item6_settle_twd",
+              "44628",
+              ""
+            ],
+            [
+              "item6_deduction_twd",
+              "=B31-B32",
+              ""
+            ],
+            [
+              "item7_contract_twd",
+              "677544",
+              "利潤管理費"
+            ],
+            [
+              "item7_settle_twd",
+              "617998",
+              ""
+            ],
+            [
+              "item7_deduction_twd",
+              "=B34-B35",
+              ""
+            ],
+            [
+              "item7_1_contract_twd",
+              "50900",
+              "營造綜合保險"
+            ],
+            [
+              "item7_1_settle_twd",
+              "50900",
+              ""
+            ],
+            [
+              "item7_1_deduction_twd",
+              "=B37-B38",
+              ""
+            ],
+            [
+              "item8_contract_twd",
+              "460952",
+              "營業稅5%"
+            ],
+            [
+              "item8_settle_twd",
+              "420665",
+              ""
+            ],
+            [
+              "item8_deduction_twd",
+              "=B40-B41",
+              ""
+            ],
+            [
+              "indirect_components_sum_check",
+              "=B24+B27+B30+B33+B36+B39+B42",
+              "Must equal cascaded deduction"
+            ],
+            [
+              "direct_deduction_crosscheck",
+              "=B7+B8+B14",
+              "Panel plus east drain plus fence"
+            ],
+            [
+              "changliang_settlement_contract_mechanism",
+              "art3_actual_quantity_and_prorated_settlement",
+              "Article 3 actual quantity and day-prorated settlement"
+            ]
+          ]
+        }
+      ],
+      "deliverable_markdown_chars": 5206,
+      "deliverable_markdown_sha256": "3911843d8f923c4d149bc18ff1819ea8016d5cf339ae4ef68caca8a1ea62de54"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "52958fe7565078fe545a032f5a77bd1f253f495cab43e201c30675d265ddf7c3"
+  }
+]

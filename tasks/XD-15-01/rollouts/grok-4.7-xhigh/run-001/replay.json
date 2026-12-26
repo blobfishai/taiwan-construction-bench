@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 76,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-15-01",
+    "view_id": "view_a",
+    "as_of_date": "2018-12-22",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "10ab27c3d7ebb5e0277f68af938dd05cb8c8affba6c4e720406a5095b0c0a515",
+    "visible_count": 3,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+      "drive/44工程設計圖說_redacted.txt",
+      "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx"
+    ],
+    "opened_count": 3,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-15-01-RFI1",
+        "subject": "東側橋台格子梁擋土牆#6植筋深度（D-03註記25公分、D-06註記30公分；現場16、21、26公分）請書面指示適用深度及已植鋼筋處理",
+        "recipient_role": "SUPERVISOR",
+        "ruling_code": "5.07.03.99",
+        "rationale": "查核日期2018-12-22缺點10記載：原東側橋台基座下格子梁擋土牆遭破壞之#6植筋，現場埋深為16、21、26公分；D-03註記深度25公分，D-06註記深度30公分。兩圖尺寸不符。依圖說一般說明，尺寸有錯誤及不符之處應請示監造單位複算改正；有疑義應先請設計或監造單位釋疑，不得自行估算施作；圖說不明處依監造單位指示。請監造就下列二點給予書面指示：(1)本牆#6植筋適用埋置深度為D-03之25公分或D-06之30公分；(2)已安裝之16、21、26公分三點應如何處理。其中16公分與21公分低於兩圖註記，26公分符合D-03而低於D-06，為圖面衝突點。本請示不代為已採認任一圖為準。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 2,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

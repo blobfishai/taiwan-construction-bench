@@ -1,61 +1,65 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.0.0",
+  "world_version": "4.1.0",
   "task_id": "XD-28-01",
   "view_id": "view_a",
-  "as_of_date": "2025-11-15",
+  "as_of_date": "2019-09-24",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
+  "item_dates": {
+    "drive/01工程採購契約-國家公園1070108-0622-107山風.docx": "2019-09-24",
+    "drive/18不適用物價指數調整條款聲明書0980618.docx": "2019-09-24",
+    "drive/7.第一次修正後預算詳細表.pdf": "2019-09-24"
+  },
   "deliverables": [
     "workpaper.xlsx",
-    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
+  "min_formulas": 0,
+  "min_citations": 0,
+  "min_distinct_cited_files": 0,
   "public_contract": {
     "task_id": "XD-28-01",
     "view_id": "view_a",
-    "as_of_date": "2025-11-15",
+    "as_of_date": "2019-09-24",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "pcc_table2_design_cap_twd",
-        "type": "integer",
-        "tolerance": 5,
-        "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+        "key": "shanfeng_cpi_adjustment_eligibility",
+        "type": "enum",
+        "options": [
+          "excluded_by_contract_terms",
+          "eligible_due_to_blank_form",
+          "eligible_on_change_order_only",
+          "deferred_until_final_audit"
+        ],
+        "description": "Reconciling Contract Article 1(3)1 (document precedence) and Article 5(1)3 (物價指數調整) in 01工程採購契約-國家公園1070108-0622-107山風.docx against 18不適用物價指數調整條款聲明書0980618.docx and 7.第一次修正後預算詳細表.pdf, determine the governing price-index adjustment eligibility status for contract 107-d08."
       },
       {
-        "key": "pcc_table2_supervision_cap_twd",
+        "key": "shanfeng_rev1_non_construction_pool_twd",
         "type": "integer",
-        "tolerance": 5,
-        "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+        "tolerance": 0,
+        "description": "From 7.第一次修正後預算詳細表.pdf (First Revision Budget column 第一次修正後預算), compute the total non-construction indirect, fee, and tax pool outside direct construction cost (Item 壹 發包工程費 [tax-inclusive 含稅] minus Item 壹.一 施工費 [tax-exclusive 未稅], in TWD, exact integer), isolating the overhead, fee, and tax layer outside direct construction items for price-index adjustment (物價指數調整) cost-base review under Contract Article 5(1)4(3)."
       },
       {
-        "key": "agency_eng_mgmt_fee_cap_twd",
+        "key": "shanfeng_rev1_non_construction_delta_twd",
         "type": "integer",
-        "tolerance": 5,
-        "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+        "tolerance": 0,
+        "description": "From 7.第一次修正後預算詳細表.pdf (net change column 增減金額), compute the First Revision net increase attributable to non-construction indirect, fee, and tax items outside direct construction (Item 壹 發包工程費 [含稅] net change minus Item 壹.一 施工費 [未稅] net change, in TWD, exact integer), reconciling the non-construction budget change under Contract Article 3(1)1 without any price-index adjustment (物價指數調整) line."
       },
       {
-        "key": "pcc_retention_deduction_twd",
+        "key": "shanfeng_rev1_orig_direct_change_twd",
         "type": "integer",
-        "tolerance": 2,
-        "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
+        "tolerance": 0,
+        "description": "To separate bid-rate scope adjustments from newly negotiated change-order items (新增項目) in a price-index adjustment (物價指數調整) base audit, compute from 7.第一次修正後預算詳細表.pdf the First Revision net direct-construction change (增減金額) across original-contract items only (壹.一.1 through 壹.一.38, excluding 一.A 新增項目, tax-exclusive 未稅, in TWD, exact integer)."
       },
       {
-        "key": "liquidated_damages_twd",
+        "key": "shanfeng_rev1_net_contract_adj_twd",
         "type": "integer",
-        "tolerance": 2,
-        "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
-      },
-      {
-        "key": "pcc_cpi_general_escalation_triggered",
-        "type": "boolean",
-        "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
+        "tolerance": 0,
+        "description": "Compute the verified First Revision net contract price adjustment for BOQ ledger entry XD-28-01-ADJ1 (Item 壹 發包工程費 First Revision budget minus Awarded Contract budget 契約簽訂(發包)後預算, inclusive of any contractually allowable price-index adjustment 物價指數調整款 under Contract Article 5(1)3, tax-inclusive 含稅, in TWD, exact integer)."
       }
     ]
   },

@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-25-01",
+  "task_sha256": "efe50a2d8ac1a78ac574825f91a4af490f2d53630bae92bfaeebd8b3f41f53ad",
+  "reviews": [
+    {
+      "task_sha256": "efe50a2d8ac1a78ac574825f91a4af490f2d53630bae92bfaeebd8b3f41f53ad",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        25,
+        22,
+        27
+      ],
+      "ok": true,
+      "note": "The core deliverable is a letter fixing the chronology and authorization of typhoon storm-repair work (slope repair logged 2023-09-18, before the 2023-09-27 price negotiation) and the disposition of the repair items, which best fits 25. The defensible extension not attributable to the contractor (30"
+    },
+    {
+      "task_sha256": "efe50a2d8ac1a78ac574825f91a4af490f2d53630bae92bfaeebd8b3f41f53ad",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All 4 keys re-derived and match. (1) Net extension = 13: September sheet note 4 gives 6+6+4+2+12 = 30, less 17 for the cancelled 2F遮雨板. The 9/18 log agrees (變更後工期 163 = 150+13), as does the first-change calendar, which reaches day 163 on 11/27. The 20 days in the August papers and in stale note 3 have no itemised support. (2) Excluded days = 14: 7/24-7/30 is 7 and 8/2-8/8 is 7, with no overlap. Th"
+    },
+    {
+      "task_sha256": "efe50a2d8ac1a78ac574825f91a4af490f2d53630bae92bfaeebd8b3f41f53ad",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All checks are records-based. No statutory citation or rule sheet is supplied, so there is no statutory effective date to test. The contract text supports the method: Art. 7(1) sets 150 calendar days, Art. 7(2) leaves time for changed work to agreement between the parties, and Art. 7(3)1(2) and (4) list weather and design change as separate grounds, which supports keeping 14 and 13 apart. The cont"
+    },
+    {
+      "task_sha256": "efe50a2d8ac1a78ac574825f91a4af490f2d53630bae92bfaeebd8b3f41f53ad",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "Authentic public-works change-control work that fits category 25: conflicting versions, a stale note, and work started before price negotiation. All dated files precede 2023-10-11. Difficulty is modest, because 13, 7 and 7 are printed in the September sheet and the RFI instruction points towards the reconcile option. The stale 20, the August 4-day count, the second-change typhoon days and the 9/22"
+    },
+    {
+      "task_sha256": "efe50a2d8ac1a78ac574825f91a4af490f2d53630bae92bfaeebd8b3f41f53ad",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No real personal name, National ID, phone number, home address or bank account appears in the supplied text. Names and contacts are listed pseudonyms or [REDACTED_*] tags, and 水里鄉中山路一段515號 is the agency's public office. Low-severity residue: 郭建所字第112187號 in the xlsx appears to keep the real surname of an architect's firm in a document prefix. It is not a full personal name, but it is worth masking"
+    },
+    {
+      "task_sha256": "efe50a2d8ac1a78ac574825f91a4af490f2d53630bae92bfaeebd8b3f41f53ad",
+      "kind": "category",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "categories": [
+        27,
+        20,
+        25
+      ],
+      "ok": true,
+      "note": "The task centers on auditing a PCC Art. 20 first design change (變更概要表, item scope mapping, and restricted-tender 議價通知) before closing the change account (27), reconciling successive 工期計算表 for 杜蘇芮/卡努 typhoon 不計工期 and net calendar-day extensions (20), and assessing post-typhoon emergency repair chrono"
+    },
+    {
+      "task_sha256": "efe50a2d8ac1a78ac574825f91a4af490f2d53630bae92bfaeebd8b3f41f53ad",
+      "kind": "answers",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 4 oracle answers independently verified: (1) batong_typhoon_change_net_extension=13 (Sept 23 xlsx *註4: 6+6+4+2+12=30 added days minus 17 cancelled 2F遮雨板 days = 13, reconciled with cumulative 150->163 in xlsx and 變更後工期 163天 in Sept 18 log, superseding stale *註3/Aug 20-day claim); (2) batong_doksuri_khanun_excluded_days=14 (Sept 23 xlsx first-change section *註1 杜蘇芮 7/24-7/30 inclusive=7 + *註2 卡努"
+    },
+    {
+      "task_sha256": "efe50a2d8ac1a78ac574825f91a4af490f2d53630bae92bfaeebd8b3f41f53ad",
+      "kind": "rule",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Contract (01工程採購契約1120411-f1.docx, revised 2023-04-11) governs the 150-calendar-day performance period (Clause 7(一)), change-order duration adjustments (Clause 7(二)), weather/force-majeure non-counting days (Clause 7(三)), and provisional valuation/authorization rules (Clause 5(一)2.(5), Clause 20). All 7 staged documents are dated on or before 2023-09-23, strictly preceding as_of_date 2023-10-11 wi"
+    },
+    {
+      "task_sha256": "efe50a2d8ac1a78ac574825f91a4af490f2d53630bae92bfaeebd8b3f41f53ad",
+      "kind": "scope",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Authentic, non-trivial Taiwan public works post-typhoon change-order review fitting category 25 (25-emergency-typhoon-dispatch-chronology) and work_product=letter; requires multi-document reconciliation across xlsx, pdf, docx, and txt records to separate weather exclusions from net design-change extensions, detect pre-negotiation work execution, and identify silent item-list/renumbering discrepanc"
+    },
+    {
+      "task_sha256": "efe50a2d8ac1a78ac574825f91a4af490f2d53630bae92bfaeebd8b3f41f53ad",
+      "kind": "images",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Zero real personal PII (names, National IDs, phone numbers, home addresses, or bank accounts) found in supplied text/OCR transcripts. All visible contractor/contact details are official synthetic pseudonyms (東岳營造有限公司, 林志明, 03-800-0100/03-800-010000, contact@example.invalid, 花蓮縣玉里鎮中山路二段100號) or public agency/landmark names. Minor non-PII note: Sheet 3 of 112八通關工期計算表1120923修正.xlsx retains an archite"
+    }
+  ]
+}

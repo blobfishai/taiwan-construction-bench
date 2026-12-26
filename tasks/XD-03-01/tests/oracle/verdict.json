@@ -2,115 +2,120 @@
   "task_id": "XD-03-01",
   "views": {
     "view_a": {
+      "as_of_date": "2025-12-04",
       "answers": {
-        "gpa_waiting_period_calendar_days": 21,
-        "gpa58_differential_bond_twd": 4005765,
-        "gpa58_in_no_cure_sub70_band": false,
-        "gpa_performance_bond_cap_twd": 8012346
+        "changliang_wall_bank_security_term_days": 90,
+        "changliang_wall_cash_lodgement_channel_review": "cashier_and_remittance",
+        "changliang_wall_full_face_transfer_balance_twd": 469120,
+        "changliang_wall_dec04_security_closeout": "hold_for_reconciliation"
       },
-      "oracle_citations": [
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "工程專案審核基本資料表（XD-03-01）"
-        },
-        {
-          "file": "drive/01-5.審查表及退押標金及廠商資料查閱同意書.docx",
-          "quote": "113年0403地震武陵吊橋災後復建工程"
-        },
-        {
-          "file": "drive/02-5.審查表及退押標金及廠商資料查閱同意書.docx",
-          "quote": "113年0403地震武陵吊橋災後復建工程"
-        },
-        {
-          "file": "drive/03-退還押標金申請單F0.docx",
-          "quote": "退 還 押 標 金 申 請 單"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits",
-        "differential bond cures any bid below 70% unconditionally"
-      ],
       "gold_evidence": {
-        "gpa_waiting_period_calendar_days": [
+        "changliang_wall_bank_security_term_days": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "投標文件有效期：自投標時起至開標後 60 日止。如機關無法於前開\n      有效期內決標，得於必要時洽請廠商延長投標文件之有效期。至於押\n      標金有效期，依第 35 點辦理。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "廠商以銀行開發或保兌之不可撤銷\n     擔保信用狀、銀行之書面連帶保證或保險公司之保證保險單繳納押標\n     金者，除招標文件另有規定外，其有效期應較招標文件規定之報價有\n     效期長 30 日。"
+          },
+          {
+            "file": "drive/公開招標_redacted.txt",
+            "quote": "開標時間             114/11/27 14:00"
           }
         ],
-        "gpa58_differential_bond_twd": [
+        "changliang_wall_cash_lodgement_channel_review": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/公開招標_redacted.txt",
+            "quote": "是否須繳納押標金         是，尚未提供廠商線上繳納押標金"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "押標金繳納期限：截止投標期限前繳納(繳納證明放置標封內，現場\n     不收現金)。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "政府電子採購網 線上繳納。（距截 止投標期限不足 5 分鐘\n         時， 將無法使用本方式 繳納押標金，請廠 商提早作業）"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "至 玉里分 院出納"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "繳 納後， 並取\n               繳 納單據 置於標封 內 。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "理匯款或以金融機構轉帳繳納押標金"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "匯 款 或 存 款 之 客 戶 收 執 聯 或 繳 納 憑 據 由 廠 商 投 入\n               標 封內供 審標用。"
           }
         ],
-        "gpa58_in_no_cure_sub70_band": [
+        "changliang_wall_full_face_transfer_balance_twd": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/公開招標_redacted.txt",
+            "quote": "押標金額度：新台幣49萬8,880元"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "■(1)一定金額：新台幣 49 萬 8,880 元。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "履約保證金金額([REDACTED_PERSON]填)：一定 金額：                  ；■契 約金額\n     之 一定比 率： 10      %。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "廠商以押標金轉換為履約保證\n       金時，亦同。"
+          },
+          {
+            "file": "drive/2025-12-04_決標公告_redacted.txt",
+            "quote": "總決標金額           9,680,000元\n                      玖佰陸拾捌萬元"
           }
         ],
-        "gpa_performance_bond_cap_twd": [
+        "changliang_wall_dec04_security_closeout": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ]
-      }
-    },
-    "view_b": {
-      "answers": {
-        "gpa_waiting_period_calendar_days": 14,
-        "gpa58_differential_bond_twd": 0,
-        "gpa58_in_no_cure_sub70_band": true,
-        "gpa_performance_bond_cap_twd": 9294300
-      },
-      "oracle_citations": [
-        {
-          "file": "drive/01-5.審查表及退押標金及廠商資料查閱同意書.docx",
-          "quote": "113年0403地震武陵吊橋災後復建工程"
-        },
-        {
-          "file": "drive/01-5.審查表及退押標金及廠商資料查閱同意書.docx",
-          "quote": "113年0403地震武陵吊橋災後復建工程"
-        },
-        {
-          "file": "drive/01-5.審查表及退押標金及廠商資料查閱同意書.docx",
-          "quote": "113年0403地震武陵吊橋災後復建工程"
-        },
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "契約總價（含5%營業稅）：新台幣 80,123,456 元"
-        },
-        {
-          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
-          "quote": "修正後契約總價（含5%營業稅）：新台幣 92,943,000 元"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits",
-        "differential bond cures any bid below 70% unconditionally"
-      ],
-      "gold_evidence": {
-        "gpa_waiting_period_calendar_days": [
+            "file": "drive/2025-12-04_決標公告_redacted.txt",
+            "quote": "是否為中小企業    是"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "gpa58_differential_bond_twd": [
+            "file": "drive/2025-12-04_決標公告_redacted.txt",
+            "quote": "決標日期              114/11/27\n  料\n    決標公告日期            114/12/04"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "gpa58_in_no_cure_sub70_band": [
+            "file": "drive/2025-12-04_決標公告_redacted.txt",
+            "quote": "採購金額級距         公告金額以上未達查核金額"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "gpa_performance_bond_cap_twd": [
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "■ 行政院 公共工程 委員會 公共工程 金質獎 之得獎廠 商，減 收原\n      應 繳額度 之 50%。"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "詢/優良廠商名單/有效名單列表)，履約保證金予以減收金額：\n     ■ 行政院 公共工程 委員會 公共工程 金質獎 之得獎廠 商，減 收原\n       應 繳額度 之 50%。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "■ 廠商如以銀行之書面連帶保證或開發或保兌之不可撤銷擔保信用\n       狀繳納履約保證金者，機關得視該銀行之債信、過去履行連帶保證\n       之紀錄等，經機關審核後始予接受。廠商以押標金轉換為履約保證\n       金時，亦同。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "於決標次日起 7 個工作天內。但查核金額以上之採購，機關應訂定 14\n     個工作天以上之合理繳納期限。"
           }
         ]
       },
-      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (gpa_waiting_period_calendar_days, gpa58_differential_bond_twd, gpa58_in_no_cure_sub70_band)."
+      "expected_world_actions": [
+        {
+          "tool": "rfi_submit",
+          "required_args_subset": {
+            "rfi_id": "XD-03-01-RFI1",
+            "subject_contains": "押標金"
+          }
+        }
+      ]
     }
   }
 }

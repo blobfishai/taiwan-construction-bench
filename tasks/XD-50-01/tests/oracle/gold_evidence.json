@@ -1,37 +1,64 @@
 {
-  "gpa_waiting_period_calendar_days": [
+  "settled_price_discrepancy_twd": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/1150910001-修正保固金額_redacted.txt",
+      "quote": "計新臺幣 265，108元整（結算金額8,836,921 元*3%=265,108元）。"
+    },
+    {
+      "file": "drive/長良-保固切結書.pdf",
+      "quote": "結算金額 新台幣：捌佰捌拾參萬參仟玖佰陸拾玖元整"
     }
   ],
-  "gpa58_differential_bond_twd": [
+  "warranty_bond_corrected_twd": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/1150910001-修正保固金額_redacted.txt",
+      "quote": "計新臺幣 265，108元整（結算金額8,836,921 元*3%=265,108元）。"
+    },
+    {
+      "file": "drive/19.施工規範(merger)_redacted.txt",
+      "quote": "（二）保固金繳納：工程發包結算金額之3%。"
     }
   ],
-  "gpa58_in_no_cure_sub70_band": [
+  "warranty_bond_adjustment_delta_twd": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/1150910001-修正保固金額_redacted.txt",
+      "quote": "計新臺幣 265，108元整（結算金額8,836,921 元*3%=265,108元）。"
+    },
+    {
+      "file": "drive/長良-保固切結書.pdf",
+      "quote": "結算金額 新台幣：捌佰捌拾參萬參仟玖佰陸拾玖元整"
+    },
+    {
+      "file": "drive/19.施工規範(merger)_redacted.txt",
+      "quote": "（二）保固金繳納：工程發包結算金額之3%。"
     }
   ],
-  "gpa_performance_bond_cap_twd": [
+  "non_structural_warranty_period_gap_years": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/長良-保固切結書.pdf",
+      "quote": "非結構物驗收合格起2年"
+    },
+    {
+      "file": "drive/19.施工規範(merger)_redacted.txt",
+      "quote": "（一）保固責任期：工程竣工經正式驗收合格之翌日起算 1 年內。。"
     }
   ],
-  "pcc_retention_deduction_twd": [
+  "warranty_package_review_disposition": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-    }
-  ],
-  "liquidated_damages_twd": [
+      "file": "drive/長良-保固切結書.pdf",
+      "quote": "結算金額 新台幣：捌佰捌拾參萬參仟玖佰陸拾玖元整"
+    },
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-    }
-  ],
-  "pcc_cpi_general_escalation_triggered": [
+      "file": "drive/1150910001-修正保固金額_redacted.txt",
+      "quote": "本工程已於115年9月7日完成驗收程序，依約應繳納保固保證金"
+    },
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/1150910001-修正保固金額.docx",
+      "quote": "本工程已於115年9月10日完成驗收程序，依約應繳納保固保證金計新臺幣265,108元整(結算金額8,836,921元*3%=265,108元)。"
+    },
+    {
+      "file": "drive/03.工程契約_redacted.txt",
+      "quote": "1.招標文件內之投標須知及契約條款優於招標文件內之其他文件所附"
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 36,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-12-01",
+    "view_id": "view_a",
+    "as_of_date": "2023-09-28",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "ace8d1ee253f5de7de6a2077b0f982e0a23ae27604d05dbe76aded6d1135c1fc",
+    "visible_count": 3,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+      "inbox/112八通關-第二次變更(1120918(用印_redacted.txt"
+    ],
+    "opened_count": 3,
+    "prohibited_actions": 0,
+    "boq_adjustments": [
+      {
+        "adjustment_id": "BOQ-ADJ-001",
+        "item_code": "XD-12-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 209118,
+        "statutory_basis": "契約第20條（契約變更）；依據玉山國家公園管理處112年8月28日營玉環字第1121007995號函及第一次變更(1120831修正用印)辦理第二次變更設計預算書壹.八.8.6 路徑崩塌簡易清理新增383m工項（折算單價546元/m×383m=209,118元，未稅，不含依比例調整費用；非屬總價結算數量差異調整）",
+        "notes": ""
+      }
+    ],
+    "rfi_submissions": [],
+    "submittal_dispositions": [],
+    "calc_calls": 9,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

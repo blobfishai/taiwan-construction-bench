@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 19,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-36-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-05-14",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "03b803d271c166a304e792f4e31187f72adc00cacc1610ff44ee24d9c8e9ac47",
+    "visible_count": 3,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+      "drive/改善-長良.docx",
+      "inbox/1150313 北總玉醫秘字第1159902388號-1150429查核全院區路面及排水設施改善工程(B區)及114年度_redacted.txt"
+    ],
+    "opened_count": 3,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [],
+    "submittal_dispositions": [
+      {
+        "disposition_id": "SUB-001",
+        "submittal_id": "XD-36-01-SUB1",
+        "disposition": "REJECT",
+        "statutory_basis": "臺北榮民總醫院玉里分院北總玉醫秘字第1159904577號（2026-05-14）所列缺失改善成果報告函報要求（115年5月25日前），及國軍退除役官兵輔導委員會工程施工查核小組查核紀錄（114年度玉里分院長良園區圍牆整建工程，115年4月29日查核，76分乙等）。依缺點第4項（4.02.03.05，監造改善追蹤）、第6項（4.02.17.11，安全圍籬）、第7項（4.02.19，進度管理及趕工計畫）、第10至12項（4.03.05.01、4.03.05.02、4.03.06，材料檢驗、送審與缺失改善紀錄）審查。草稿僅分派改善工作，尚無足供逐項複查之改善成果，退回補正。",
+        "notes": "reject_incomplete_draft。東岳營造《改善-長良.docx》分派13項，仍在索取同角度改善前中後照片及修正進度資料，第20項載趕工計畫尚未核定。請補檢驗、送審、改善與複查紀錄及趕工計畫核定資料，由隆成工程顧問逐項查證，於2026-05-25前函報分院。查核優點第3項記載依規定取樣試驗，缺點第2項（4.02.03.03）為未檢送鋼筋試驗報告，卷內未見試驗不合格或要求複驗。"
+      }
+    ],
+    "calc_calls": 6,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "field": "amount",
+      "proposed_value": 6067610,
+      "statutory_basis": "預付款",
+      "item_code": "XD-29-01-ADJ1"
+    }
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "verdict": {
+    "batong113_cumulative_order_authority": "signed_terms",
+    "batong113_june_review_remaining_calendar": 193,
+    "batong113_framework_start_evidence": "簽約日起算且實際日期待查",
+    "batong113_order_rate_lock_support": "派工單價及物調適用條件待核",
+    "citations": [
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "公開招標 公告\n公告日：113/04/22"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "採 標案案號          113-d02\n購 標案名稱          113年八通關越道東段設施整修工程(開口契約)"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "採購金額          4,440,841元\n採購金額級距        公告金額以上未達查核金額"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "預算金額          4,440,841元\n預算金額是否公開      是\n後續擴充          否"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "本工程案是否已委託 是\n廠商提供技術服務    項次 委託廠商提供技術服務之決標資料            技術服務範疇\n（例如規劃、設計、\n1  決標公告案號: 113-a02            規劃\n監造等）\n技術服務採購案之招標機關與現招標機關不同，    設計\n技術服務採購案招標機關代碼: 3.1.2.9   監造"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "招 招標方式       公開招標\n標 決標方式\n最低標"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "招標狀態        第二次及以後公開招標\n機關自定公告日     113/04/22\n是否複數決標      否\n是否訂有底價      是"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "截止投標        113/04/30 10:00\n開標時間        113/04/30 14:30"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "履約期限        自機關簽約日起至113年12月31日止。"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "本案採購契約是否採 是\n用主管機關訂定之範\n本\n本案採購契約是否採 是\n用主管機關訂定之最\n新版範本"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "契約是否訂有依物價 是\n指數調整價金規定    依總指數漲跌幅調整幅度: 2.5%"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "8498cec672b3bed76f3e8e908fd121c1a7a824b069d4b84657a28270d2a6cd70",
+  "deliverable_markdown_chars": 1297,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

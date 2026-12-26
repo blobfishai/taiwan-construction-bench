@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 50,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-36-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-05-14",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "03b803d271c166a304e792f4e31187f72adc00cacc1610ff44ee24d9c8e9ac47",
+    "visible_count": 3,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+      "drive/改善-長良.docx",
+      "inbox/1150313 北總玉醫秘字第1159902388號-1150429查核全院區路面及排水設施改善工程(B區)及114年度_redacted.txt"
+    ],
+    "opened_count": 3,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [],
+    "submittal_dispositions": [
+      {
+        "disposition_id": "SUB-001",
+        "submittal_id": "XD-36-01-SUB1",
+        "disposition": "REJECT",
+        "statutory_basis": "政府採購法第70條；工程施工查核小組作業辦法；公共工程施工品質管理作業要點；國軍退除役官兵輔導委員會工程施工查核小組查核紀錄（查核日期115年4月29日，76分乙等，缺失碼4.02.*及4.03.*）；北總玉醫秘字第1159904577號（115年5月25日前檢附缺失改善成果報告函報本院）",
+        "notes": "reject_incomplete_draft. 改善-長良.docx is an internal work-allocation note for 13 contractor defects (items 8-20). It shows no finished rectification, no usable before/during/after photos, no cleared lightweight cement board (輕質水泥板) submittal and no approved acceleration plan (趕工計畫尚未核定). Items 1-7, recorded against the supervision unit, are unanswered. No failed material test is recorded, so a retest hold does not apply. A complete rectification report is due at the hospital by 2026-05-25."
+      }
+    ],
+    "calc_calls": 10,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

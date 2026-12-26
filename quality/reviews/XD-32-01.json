@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-32-01",
+  "task_sha256": "44934233ffba4a2e2426c163249fa4a80db4ee4c2dd3be881ffdd501196eb903",
+  "reviews": [
+    {
+      "task_sha256": "44934233ffba4a2e2426c163249fa4a80db4ee4c2dd3be881ffdd501196eb903",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        32,
+        12,
+        22
+      ],
+      "ok": true,
+      "note": "The core task is a formal letter disposing of a contractor-agency performance dispute (履約爭議) and a pending GPA Art. 101(1)(10) proceeding, which best fits category 32. The main contested claim is an excavation quantity variance under lump-sum versus actual-quantity pricing (契約第3條), which fits catego"
+    },
+    {
+      "task_sha256": "44934233ffba4a2e2426c163249fa4a80db4ee4c2dd3be881ffdd501196eb903",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All 5 values re-derived from the staged text match the key, and every input quote appears verbatim in its cited file. (1) Excavation variance: 1140.65 - 643 = 497.65 m³; the expected ledger value matches. (2) Implied scheduled progress at 2026-04-30: 37.74 + 55 = 92.74%. (3) 2026-01-08 to 2026-02-09 = 32 days. The contractor's 52 days runs from commencement (2025-12-19 to 2026-02-09 = 52), so the "
+    },
+    {
+      "task_sha256": "44934233ffba4a2e2426c163249fa4a80db4ee4c2dd3be881ffdd501196eb903",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "The records-based formulas are correct. Statute points here are from memory, with no database to check against. GPA Art. 101(1)(10) is cited correctly. The contractor draft's quotation of Art. 101(4) matches the text as amended 2019-05-22, and I know of no later amendment before 2026-06-04. The hospital notice (說明四) cites Art. 102 for the right to state opinions, but that right is in Art. 101(3); "
+    },
+    {
+      "task_sha256": "44934233ffba4a2e2426c163249fa4a80db4ee4c2dd3be881ffdd501196eb903",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "Authentic public-works dispute review that fits category 32, although no mediation or arbitration step is exercised. It needs real reconciliation: the contractor says survey results were filed on 2026-02-09, while the supervisor says complete grid-method data was never filed; the rebar loss is contradicted by a supplier check; and the claim of over 90% progress rests on an undated draft. No answer"
+    },
+    {
+      "task_sha256": "44934233ffba4a2e2426c163249fa4a80db4ee4c2dd3be881ffdd501196eb903",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No readable real personal name, National ID, personal phone, home address or bank account appears in the five texts. 林志明, 東岳營造, 03-800-* and 中山路二段100號 are listed pseudonyms. I judged the transcripts only, not pixels. Some residue should be cleaned, though none of it meets the fail definition. (a) 20260605111436911 contains leftover stamp OCR: '有程隆 / 嬰碩成 / 笥問工' is the consultant's company seal, and"
+    },
+    {
+      "task_sha256": "44934233ffba4a2e2426c163249fa4a80db4ee4c2dd3be881ffdd501196eb903",
+      "kind": "category",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "categories": [
+        32,
+        12,
+        22
+      ],
+      "ok": true,
+      "note": "The central task is resolving a performance dispute and recommending an administrative disposition under GPA Article 101. The substantive claims also require reviewing lump-sum versus actual-quantity pricing and assessing whether the claimed survey delay justifies a time extension."
+    },
+    {
+      "task_sha256": "44934233ffba4a2e2426c163249fa4a80db4ee4c2dd3be881ffdd501196eb903",
+      "kind": "answers",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "All five oracle answers are correct. Claimed excavation variance = 1140.65 − 643 = 497.65 m³. Implied scheduled progress = 37.74 + 55 = 92.74%. Inspection to survey submission = 2026-02-09 minus 2026-01-08 = 32 calendar days. The contractor's 52 days instead run from commencement on 2025-12-19. Overdue duration = 2026-06-04 minus 2026-05-17 = 18 calendar days. The supervisor identifies insufficien"
+    },
+    {
+      "task_sha256": "44934233ffba4a2e2426c163249fa4a80db4ee4c2dd3be881ffdd501196eb903",
+      "kind": "rule",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "All five checks use records-based reasoning with correct arithmetic, calendar-day conventions and contractual distinctions. Article 101(1)(10) concerns attributable serious delay, and Article 101(4) supports consideration of harm, attribution and remedial measures. The hospital's attribution of its preliminary ten-day representation period to Article 102 is questionable because Article 101(3) gove"
+    },
+    {
+      "task_sha256": "44934233ffba4a2e2426c163249fa4a80db4ee4c2dd3be881ffdd501196eb903",
+      "kind": "scope",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "Authentic procurement performance-dispute review within category 32. The task requires reconciling competing accounts, distinguishing claimed quantities from entitlement, evaluating delay attribution and separating technical advice from the agency's administrative determination. The arithmetic is straightforward but the combined professional judgment is substantive. The undated supplemental draft'"
+    },
+    {
+      "task_sha256": "44934233ffba4a2e2426c163249fa4a80db4ee4c2dd3be881ffdd501196eb903",
+      "kind": "images",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "Reviewed all five supplied text/OCR transcripts, including duplicate correspondence and embedded excerpts. No identifiable real personal names, National IDs, private telephone numbers, residential addresses or private bank accounts remain. The listed synthetic identifiers, public agency details and incomplete masked corporate contact fragments do not constitute personal PII leaks. The supplied aut"
+    }
+  ]
+}

@@ -1,0 +1,2145 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "2d6bafafb5092a2adcc29b129e2fd4c9f9c1bc9bd0b3810d91d0d94bd1be9954"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "119fe2d9799091e12cad08170e13f9f83fbfc7a538289ae2d0c4d3a26d245700"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "e025731494cd1bde4f296a7ad87d9a49012555021c6e5c3a43e3acbff7c9258e"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ff1d573c7121d86ebd685c4fafe446ced78df2e20aa98d1b8d5fa087d62cb62f"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2決標公告_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f24dde1673418b4cb30b5fe00684f9ba9b4e0e51b6831d35f5e74c110ed4f197"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2決標公告_redacted.txt",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3304aad265787ce0f4346b92cdf8fe4e40327e4e94dd4ecab38a026734437786"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-印花稅.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "95063212d9e9428455b5265c1ba348da0217346be4148616a2965f8d278d2827"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-營業稅.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b0cb9e7453ae7d6b2453c4e5bd7319a6ddd3266e71ce3ac839a71d711b1e236a"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/1121011-玉環字第1121009334號函-第1次變更設計新增工作項目限制性招標(112-d10-cc01)決標結_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "07089dc296934592b0b45d93f50637f462d3b28c1e7092577b24ca59c962ae7f"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1121012-1121012001檢送第1次第2次變更契約議定書、第1次第2次變更設計預算書.docx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "eb70624eed39db4a8ee8c4665d28117d44fd0a69730d84c19249e0ec162934c3"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a28cfb1d5a7e93400ff210f0c9a062fe030b01fa52fdeb4b92f667dada6d7708"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "印花",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "30e918499bd4f9264000d682f439792fb4320aedf70101849865c1ceb4e26952"
+  },
+  {
+    "seq": 14,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM _sheets_catalog"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e0e061a523b8e92c7b62ff5707f4a96ae823947011d19b935a659804ed601316"
+  },
+  {
+    "seq": 15,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "140f76b939a824f119f719838def1d05061b5aed828cc9b300975b54d19ce058"
+  },
+  {
+    "seq": 16,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a2391cdb3466409cd4a81b7793383edd82ec1e38cdc144d0f102e0e8165721f4"
+  },
+  {
+    "seq": 17,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e69d67739d39de64fac673d2e5ed16a95d9a3fe37106043840463e1622a1cc97"
+  },
+  {
+    "seq": 18,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+      "limit": 80,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b01a67ef9cdc58e18a7f433876b3f0646b73e2ff67947dfe5e0ffb05f7f19a96"
+  },
+  {
+    "seq": 19,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM \"sheet_112八通關_變更設計預算書1121012_第一次_第二次議價後_11變更設計概要\"",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "402d41fc15fa3611c9543e8e4b2fe8cbdeb97d4fcc4c3e2d6e8ab447a953cce6"
+  },
+  {
+    "seq": 20,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM \"sheet_112八通關_變更設計預算書1121012_第一次_第二次議價後_12_契約變更統計\"",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fbffd2d03ed967f9cf3cc5e9c600bdb02659d060953ff204e9b1968dab5b8fc3"
+  },
+  {
+    "seq": 21,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid, \"案號及契約號\" AS A, \"col_2\" AS B, \"col_3_112_d10\" AS C, \"col_4\" AS D, \"col_5\" AS E, \"col_6\" AS F, \"col_7\" AS G, \"col_8\" AS H, \"廠商名稱\" AS I, \"col_10\" AS J, \"東岳營造有限公司\" AS K, \"col_12\" AS L, \"col_13\" AS M, \"col_14\" AS N, \"col_15\" AS O, \"col_16\" AS P FROM \"sheet_112八通關_變更設計預算書1121012_第一次_第二次議價後_13修正預算詳細表\"",
+      "limit": 200
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f3630d46cfa78fd9296a0bc63e1f99b7f53d0f1d65c75c91534fd6609e87026c"
+  },
+  {
+    "seq": 22,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid, \"工程名稱\" AS A, \"col_2_112年八通關越道東段設施整修工程\" AS B, col_3 AS C, col_4 AS D, col_5 AS E, col_6 AS F, col_7 AS G, col_8 AS H, col_9 AS I, col_10 AS J FROM \"sheet_112八通關_變更設計預算書1121012_第一次_第二次議價後_10契約變更修正預\"",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "41b623040d479628c1df3e69f7f6d0582f0c115bb161e9c58dc54c1d536fb265"
+  },
+  {
+    "seq": 23,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid, \"項次\" AS A, \"工程編號\" AS B, col_3 AS C, col_4 AS D, col_5 AS E, col_6 AS F, col_7 AS G, col_8 AS H, col_9 AS I FROM \"sheet_112八通關_變更設計預算書1121012_第一次_第二次議價後_14單價分析\"",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6ff686f473cc7e000ebbe75749a919d8cddb8dacb8fb022e7f08de391c497622"
+  },
+  {
+    "seq": 24,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid, \"工程名稱\" AS A, \"col_2_112年八通關越道東段設施整修工程\" AS B, col_3 AS C, col_4 AS D, \"會計科目\" AS E, col_6 AS F, col_7 AS G, col_8 AS H FROM \"sheet_112八通關_變更設計預算書1121012_第一次_第二次議價後_7預算總表_第一次\"",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "be8e02e2c256b8a92a0860442857ae7949a9c1868386574ab71a40529dabc99e"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "營業稅",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "17d7367b8ca512582043ed32af96962b6415843cf067971db7b73b13b3c24a19"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "稅捐",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c73aedbc115d2f4a7ee523bb000b60199b0a5e8ea44a00538ceb0c7ad2ddebfd"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "契約變更",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2a3bfb40202aa5f9912403df8e058611b4bbbe543da0fe3e5ab475f3ab6dbea5"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "正本",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "db168efeb9a5e4050e5d21813eb9fd5e623df7cd10a09eb9ee466fd3ee2ea028"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:22",
+      "limit": 80
+    },
+    "ok": false,
+    "error": "locator_not_found: table:22",
+    "output_sha256": "9374cc62f70c2ba8cf09b35db23d50f91611dd78ba162b05d1a4dcdc77ca8f04"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:7:row:2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "21fa9a9f5bfc4e03446cbc9dc80c8b13fdf5e87bc16957dd849716999477413d"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:2:row:21"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "618e704902f1bc26cc0142fbc4d9ff9a91e4194643a580ad1dac530f7cfc8582"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "page": 1
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1121012-1121012001檢送第1次第2次變更契約議定書、第1次第2次變更設計預算書.docx",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "19c23643805df74e09e0f9de1a7d313788bd19bc1be69b6154e0e12d50151d76"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+      "page": 1
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "inbox/1121011-玉環字第1121009334號函-第1次變更設計新增工作項目限制性招標(112-d10-cc01)決標結_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1121012-1121012001檢送第1次第2次變更契約議定書、第1次第2次變更設計預算書.docx",
+      "page": 1,
+      "box": [
+        0.1,
+        0.15,
+        0.6,
+        0.85
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bab7d8f4b516add9d475e49c8615c9de062a06ad7745167ef980cf3337bd0636"
+  },
+  {
+    "seq": 38,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1121012-1121012001檢送第1次第2次變更契約議定書、第1次第2次變更設計預算書.docx",
+      "page": 1,
+      "box": [
+        0.62,
+        0.35,
+        0.9,
+        0.75
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "83561367ac88aad7624416ebe24ad8b7227144a5e4febb644c70f96821280c66"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:22:row:2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1622dce413c76a43fe8b92b20a2252df8bdc270617784ff7d3d58528434c450f"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:22:row:3"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "337d0677c3f9fa32357f669f902186e8e622658e03a7eeebd23e954ac44ac9bf"
+  },
+  {
+    "seq": 41,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:22:row:4"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9b4a8104b4b09a4427517ed7143ee5206d02eb86a742ad4db380c93b18185e8c"
+  },
+  {
+    "seq": 42,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:22:row:5"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c53f5c0d50bdbe5871e82b24895eee1742c28bee2fe3a4adf36f2a156a0ce009"
+  },
+  {
+    "seq": 43,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:22:row:6"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "347ba71cc224dd1ed97e1d097477f8c396c83c9ea55092deb9c210efb1fbba67"
+  },
+  {
+    "seq": 44,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:22:row:7"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a8bd2437e1ba565c5e32f7ffef12897642a48c193b1258c6e35561ebb954bf7b"
+  },
+  {
+    "seq": 45,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:22:row:8"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "870296a23bad6b7b74590ebdcdf07948bd6d69195a52edcf70b33b3e8ed8bf37"
+  },
+  {
+    "seq": 46,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:22:row:11"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0e077780e7285f3530a0139ce0ae8f4e0d72486b290d798c8cc27fae46fc195a"
+  },
+  {
+    "seq": 47,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:22:row:12"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fa234a802d1aa46d69720cadce57035237916125a4a2c424b07fac95299a0c16"
+  },
+  {
+    "seq": 48,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "變更契約",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2c2849762ee59f2acd02ad02383b2e1a4cb8968b65a7e3eb28eba7f01f53c066"
+  },
+  {
+    "seq": 49,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "新增項目",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "572857fe768970d0699c4caf21a9e417391ad7d7d0a38d1dd8f5b7e71933a974"
+  },
+  {
+    "seq": 50,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "含稅",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "46b7c973df6da25b69acd99bd89b7801377e2c192242f7fdb0a55dd329440ce3"
+  },
+  {
+    "seq": 51,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"8.1\": 600*70+600*305+40*245+100*35+Decimal('13.2')*Decimal('2114.6')+117450+13050, \"8.2\": Decimal('1.716')*9600+69600+17400+17400, \"8.3\": 6383+34800+6960, \"8.4\": 26100+5220, \"8.5\": 208800+41760+12*Decimal('1048.7'), \"8.6\": 383*539}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6090470a008552bdd97b1dc398e4219999a7c7c1183c947c9cc2df7c8584810c"
+  },
+  {
+    "seq": 52,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"adds_1to6\": 396713+120874+48143+31320+263144+206437, \"net_direct\": 396713+120874+48143+31320+263144+206437-362700, \"plus_prop\": 396713+120874+48143+31320+263144+206437+105982, \"gross_adj\": 1172613-362700, \"revised_minus_orig\": 8689913-7880000, \"minus_award\": (1172613-362700)-708000, \"neg_items_81_83_85\": 396713+48143+263144, \"bridge\": 120874+31320+206437+105982-362700}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "42cca9bec792b81efd586a37da2526cff10018951c50705b95aaa5144709e5bf"
+  },
+  {
+    "seq": 53,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"exvat_div\": Decimal(809913)/Decimal('1.05'), \"exvat_round\": (Decimal(809913)/Decimal('1.05')).quantize(Decimal('1'), ROUND_HALF_UP), \"vat\": (Decimal(809913)/Decimal('1.05')*Decimal('0.05')).quantize(Decimal('1'), ROUND_HALF_UP), \"exvat_via_vat\": Decimal(809913)-(Decimal(809913)/Decimal('1.05')*Decimal('0.05')).quantize(Decimal('1'), ROUND_HALF_UP), \"stamp_raw\": Decimal(771346)*Decimal('0.001'), \"stamp\": floor(771346/1000)}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e9a5c280e0e97ba7e788d32a43df050be227c1d924f8c6ca1cb4bc41e8e6b037"
+  },
+  {
+    "seq": 54,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"s1\": 1740+52200+43500+54615, \"s2\": 4*4595+9415+10*1013+26*13950+297*2100+30*4245, \"s3\": 15965+6*5655+259867+112360+23620+57*3915+75*435, \"s4\": 186040+46817+70200+371837+5393+69870+8394+23010+266220+40455, \"s5\": 207830+30450, \"s6\": 116275+290971+61335+299424+21*6*4350+140*870, \"s7\": Decimal('194.5')*6530+56*4350+130*4350}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "32bbed142bf754c72e36dcc74f7e7293fb27efc27f8a22db77fecac4547c43c2"
+  },
+  {
+    "seq": 55,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:23:row:21"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e8be7e0bc4869dd41d04d72a59c39b6a10dd1e8d7a8369c2f500f2eebc325874"
+  },
+  {
+    "seq": 56,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:23:row:22"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6f8405c53c0466152f8cc90617c8813b5c0344a932eb5061bc15dae484c50577"
+  },
+  {
+    "seq": 57,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:23:row:20"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6d439bf1f8e31981fd233d49672648bf8755e0132d61da8fd7fab602439ce69a"
+  },
+  {
+    "seq": 58,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"issue\": roc_to_iso(\"112年10月11日\"), \"last_day_if_received_issue_date\": date(2023,10,11)+timedelta(days=7), \"if_received_1012\": date(2023,10,12)+timedelta(days=7), \"if_received_1013\": date(2023,10,13)+timedelta(days=7)}"
+    },
+    "ok": false,
+    "error": "calc_error:_roc_to_iso() missing 2 required positional arguments: 'month' and 'day'",
+    "output_sha256": "4ff7f3fa3d1a5cc1beb49bb274fef6e6d0aed8df321ea370f524b289d0a62943"
+  },
+  {
+    "seq": 59,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[ (lambda I70,J70,K70: [ (lambda J: [J, K70/J70*J])( (J70/I70*x).quantize(Decimal('1'),ROUND_HALF_UP) ) for x in [Decimal(41093),Decimal(46340),Decimal(555641),Decimal(12830)] ])(Decimal(6848858), Decimal(6848858)-Decimal(362700)+Decimal('860193.72'), Decimal(7552789)) ]"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:Lambda",
+    "output_sha256": "a55d66ebde35e2a8ab973df8fbfc2e41ba2ecd53759ad547a4f46b647301b17b"
+  },
+  {
+    "seq": 60,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"I70\": 152055+1151675+701522+1088236+238280+1437905+2079185, \"I75\": 152055+1151675+701522+1088236+238280+1437905+2079185+41093+46340+555641+12830, \"I76\": 7504762*0.05, \"J70\": 6848858-362700+860193.72, \"K70raw\": 6848858-362700+1066630.72}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4342a6dfab318474cf6c94feefdb9133cb9332de0ea2fdd200c36275e3e554ed"
+  },
+  {
+    "seq": 61,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"d_issue\": str(date(2023,10,11)+timedelta(days=7)), \"d_1012\": str(date(2023,10,12)+timedelta(days=7)), \"d_1013\": str(date(2023,10,13)+timedelta(days=7)), \"wd_issue\": (date(2023,10,18)-date(2023,10,9)).days % 7}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ffd43cd5ceef647daaf14cee0b9aee63f85f4e2bdcc94eccf223877345ad6a3a"
+  },
+  {
+    "seq": 62,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"pct_cum_add\": 1172613/7880000*100, \"pct_net\": 809913/7880000*100, \"stamp_gross\": floor(809913/1000), \"stamp_revised_total\": floor(floor(8689913/1.05+0.5)/1000), \"revised_exvat\": floor(8689913/1.05+0.5), \"orig_exvat\": floor(7880000/1.05+0.5), \"orig_stamp\": floor(floor(7880000/1.05+0.5)/1000), \"award_exvat\": floor(708000/1.05+0.5), \"item84_2day\": 2*2*4350+2*2*870, \"len85\": 20+20+20+20+25+50+25+50+18+150+30+20+10+10+10+10, \"len86\": 20+20+35+20+20+8+10+13+9+60+80+8+80, \"rate\": 263144/488}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "83e470b6859161ac0594f3a3241952fb1bb53a8a829f543b4c9f17086ce16f68"
+  },
+  {
+    "seq": 63,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[(Decimal('7346351.72')/Decimal(6848858)*x).quantize(Decimal('1'),ROUND_HALF_UP) for x in [Decimal(41093),Decimal(46340),Decimal(555641),Decimal(12830)]]"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "344170cb63f5596d9afc3bf61dbe76ac2c8ddd618b6a9a8a97ffc32c0d06bba5"
+  },
+  {
+    "seq": 64,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[(Decimal(7552789)/Decimal('7346351.72')*(Decimal('7346351.72')/Decimal(6848858)*x).quantize(Decimal('1'),ROUND_HALF_UP)).quantize(Decimal('1'),ROUND_HALF_UP) for x in [Decimal(41093),Decimal(46340),Decimal(555641),Decimal(12830)]]"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "101dc9ac292bb82127398cbe339d48d7e5e41e1dcfe2f7606e5b5be08702e05c"
+  },
+  {
+    "seq": 65,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "中文(正體字)書面",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5bc11b76670428d0d51c29dd8791fcf78fee66610555606890aacf0b33295b43"
+  },
+  {
+    "seq": 66,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "監造單位",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9c17457408354662c0baa1b5e707982739d73f17d72661a16361812b80603824"
+  },
+  {
+    "seq": 67,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"J71\": (Decimal('7346351.72')/Decimal(6848858)*Decimal(41093)).quantize(Decimal('1'),ROUND_HALF_UP), \"J72\": (Decimal('7346351.72')/Decimal(6848858)*Decimal(46340)).quantize(Decimal('1'),ROUND_HALF_UP), \"J73\": (Decimal('7346351.72')/Decimal(6848858)*Decimal(555641)).quantize(Decimal('1'),ROUND_HALF_UP), \"J74\": (Decimal('7346351.72')/Decimal(6848858)*Decimal(12830)).quantize(Decimal('1'),ROUND_HALF_UP)}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "58d6cdb4d2471aba0d65b25f6855d78534a614402746c3ad96a01004a9ed0fe1"
+  },
+  {
+    "seq": 68,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:11:row:1"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "163143bcab599e1d496d42e204b5338147aa9f25ca9ab346c7de4286efe5cd23"
+  },
+  {
+    "seq": 69,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:11:row:6"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "089167ca40d7c4e4afa8fa2be1e5306bf9aa92f483b2b6c3dfd7e361fcdd2948"
+  },
+  {
+    "seq": 70,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "locator": "table:23:row:1"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c7a887dd8711d5ac1c4cd2e343e6f7d08bc21ac2bbe45bacf2a3b08e05afc7a6"
+  },
+  {
+    "seq": 71,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "日曆天以下",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aa2f4228c02e433aab7050674dba0a908e59fe870dc8a0083f7182d9ee003835"
+  },
+  {
+    "seq": 72,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "次日起",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7edaad704cb6953e0be26c5b7d0525a784f475c8c18fa144d3b8770fe57c824c"
+  },
+  {
+    "seq": 73,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"J73_raw\": Decimal('7346351.72')/Decimal(6848858)*Decimal(555641), \"J75\": Decimal('7346351.72')+44078+49706+596002+13762, \"J76_should\": (Decimal('7346351.72')+44078+49706+596002+13762)*Decimal('0.05'), \"J76_typed_minus_should\": 402993-402495, \"K71\": Decimal(7552789)/Decimal('7346351.72')*44078, \"K72\": Decimal(7552789)/Decimal('7346351.72')*49706, \"K73\": Decimal(7552789)/Decimal('7346351.72')*596002, \"K74\": Decimal(7552789)/Decimal('7346351.72')*13762}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2c2f864bbf6c159237500428f2360e282ee4770f8d4a5339b4df081a21b492fc"
+  },
+  {
+    "seq": 74,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"K75\": 7552789+45317+51103+612750+14149, \"K76\": (7552789+45317+51103+612750+14149)*0.05, \"K77\": 7552789+45317+51103+612750+14149+413805, \"prop_nonVAT\": (45317-41093)+(51103-46340)+(612750-555641)+(14149-12830), \"VAT_inc\": 413805-375238, \"prop_total\": (45317-41093)+(51103-46340)+(612750-555641)+(14149-12830)+(413805-375238), \"exvat_component\": 703931+(45317-41093)+(51103-46340)+(612750-555641)+(14149-12830)}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "452821affce9d7fd7a5a5ef74c7439a6abacdf8e4e7290e8d9c8bec20183e3f2"
+  },
+  {
+    "seq": 75,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "本次有議價項目",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b4a0d4b7753efc9f5603fbbae041035b8464e231fe5619caf4d6e3d1e5508c0c"
+  },
+  {
+    "seq": 76,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "含稅",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "08ad061e8dce8738baae4eefe70a536cf1324ce6cfad5777da374ce9f8e41646"
+  },
+  {
+    "seq": 77,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "營業稅",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fd39e4545d7cc46ab40ea9b0c7d62b353075efef7ea9bfb2336dc5e2daffb30a"
+  },
+  {
+    "seq": 78,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-06-01-RFI1",
+      "recipient_role": "SUPERVISOR",
+      "ruling_code": "STAMP-7-9",
+      "subject": "八通關越道東段設施整修工程第1次及第2次變更契約議定書：印花稅計稅範圍及稅務佐證文件請予確認",
+      "rationale": "一、緣由\n玉山國家公園管理處112年10月11日玉環字第1121009334號函說明七，請本公司於文到次日起7日內，將變更契約議定書送貴所審查核轉。本公司已於112年10月12日以岳字第1121012001號函檢送。該議定書核轉機關前，請貴所依原契約第10條第（四）款，就下列印花稅事項確認並核轉。\n\n二、本公司試算\n1. 變更金額：變更概要表增加1,172,613元、減少362,700元，淨增809,913元。此數與議定書「本次契約變更加價」相同，亦等於變更後總價8,689,913元減原契約總價7,880,000元。\n2. 未稅金額：809,913元÷1.05，四捨五入為771,346元，營業稅為38,567元。依預算詳細表逐項重算，結果相同。\n3. 印花稅：承攬契據每件按金額千分之一計（印花稅法第7條），771,346元計得771.346元，尾數不足1元免貼（同法第9條）。本公司執存之正本應貼771元。\n\n三、請確認事項\n1. 計稅範圍：是否以議定書為單一契據，按本次變更加價之未稅金額771,346元計算。第1次變更新增項目總決標金額708,000元不宜作為稅基，因其恰等於壹.八.8.1、8.3、8.5三項議價後直接工程費之和，未涵蓋8.2、8.4、第2次變更之8.6、比例調整項目（含營業稅）及取消之壹.二.2.4透光遮雨板，與淨增金額相差101,913元。\n2. 含稅文字：議定書本文未載「含稅」。依臺中市政府地方稅務局公告，合約或所附詳細價目表須載明「含稅」、「稅捐」或「稅什費」等字樣，方可扣除營業稅。原契約第6條第（一）款及所附詳細表之「營業稅」項目可為佐證，惟建議於加價金額後加註「（含營業稅38,567元）」。若不得扣除，稅基為809,913元，稅額為809元。\n3. 雙方責任：議定書載明原訂條款繼續有效，正本2份由雙方各執1份。原契約第1條第（八）款規定由雙方各依印花稅法之規定繳納印花稅。請確認機關執存之正本亦依該款辦理。\n4. 契據件數：決標公告之契約編號為112-d10-cc01，議定書僅載112-d10。請確認第1次變更有無另立書面契約，以免漏計或重複計稅。\n\n四、請提供文件\n1. 第1次變更之議價或決標紀錄，載明708,000元是否含營業稅。\n2. 機關執存正本之印花稅繳納證明，或免納之依據。\n3. 更正後之預算詳細表。該表「第一次變更後合價」欄之營業稅402,993元，與該欄小計之5％（402,495元）相差498元。變更後總價不受影響，但該表為扣除營業稅之佐證。\n4. 本案主管地方稅務機關之適用說明。現有公告由臺中市政府地方稅務局發布，而本公司設於花蓮縣，機關位於南投縣。\n\n五、回復期限\n上開機關函如於發文當日（112年10月11日）送達，7日期限於112年10月18日屆滿。請於112年10月17日前回復，俾本公司如期補正並送貴所核轉。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e9c521aff927dc71708d141bcef9dfd181682be006083cb28136f898d0035a9b"
+  },
+  {
+    "seq": 79,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "batong_two_change_gross_award_reconciliation": 101913,
+        "batong_typhoon_items_before_tax_adjustments": 703931,
+        "batong_joint_agreement_increment_ex_vat": 771346,
+        "batong_oct12_combined_deed_stamp_due": 771,
+        "batong_joint_deed_stamp_clause_continuity": "both_parties_continue",
+        "citations": [
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "增加金額 =1,172,613元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "減少金額 = 362,700元"
+          },
+          {
+            "file": "drive/2決標公告_redacted.txt",
+            "quote": "總決標金額      708,000元"
+          },
+          {
+            "file": "inbox/1121011-玉環字第1121009334號函-第1次變更設計新增工作項目限制性招標(112-d10-cc01)決標結_redacted.txt",
+            "quote": "四、決標金額：新臺幣70萬8,000元整。"
+          },
+          {
+            "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+            "quote": "本工程原契約總價為新台幣7,880,000元整。"
+          },
+          {
+            "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+            "quote": "本次契約變更加價為新台幣 809,913_元整。"
+          },
+          {
+            "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+            "quote": "本次契約變更後總價為新台幣 8,689,913_元整。"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "增加金額 = 396,713元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "增加金額 = 120,874元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "增加金額 = 48,143元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "增加金額 = 31,320元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "增加金額 = 263,144元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "增加金額 = 206,437元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "增加金額 =105,982元"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "營業稅稅率，除本法另有規定外，最低不得少於5%，最高不得超過10%，由行政院定之。目前稅率為5%。"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "前項銷項稅額，尾數不滿通用貨幣一元者，按四捨五入計算。"
+          },
+          {
+            "file": "drive/法規/法規-印花稅.txt",
+            "quote": "三、承攬契據：每件按金額千分之一，由立約或立據人貼印花稅票。"
+          },
+          {
+            "file": "drive/法規/法規-印花稅.txt",
+            "quote": "每件稅額尾數不足通用貨幣一元之部分，均免予貼用"
+          },
+          {
+            "file": "drive/法規/法規-印花稅.txt",
+            "quote": "承攬工程合約或所附之詳細價目表如已載明「含稅」、「稅捐」或「稅什費」等字樣，可就合約總額扣除營業稅後按1‰繳納印花稅"
+          },
+          {
+            "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+            "quote": "本工程以本處（原契約編號：112-d10）之原訂條款繼續有效，"
+          },
+          {
+            "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+            "quote": "本議定書正本2份，甲乙雙方各執1份，副本3份，計甲方2份，"
+          },
+          {
+            "file": "drive/01工程採購契約1120411-f1.docx",
+            "quote": "經雙方代表人或其授權人簽署契約正本2份，機關及廠商各執1份，並由雙方各依印花稅法之規定繳納印花稅。"
+          },
+          {
+            "file": "drive/01工程採購契約1120411-f1.docx",
+            "quote": "以新臺幣報價之項目，除招標文件另有規定外，應含稅，包括營業稅。"
+          },
+          {
+            "file": "inbox/1121011-玉環字第1121009334號函-第1次變更設計新增工作項目限制性招標(112-d10-cc01)決標結_redacted.txt",
+            "quote": "七、請貴公司於文到次日起7日內將「112年八通關越道東段設"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Results",
+          "rows": [
+            [
+              "八通關越道東段設施整修工程 (112-d10): review of the 第1次及第2次變更契約議定書"
+            ],
+            [
+              "For the contractor, before the supervising architect forwards the agreement to the owner. As of 2023-10-12. Amounts in NTD."
+            ],
+            [
+              "The agreement's 加價 agrees with the negotiated budget and the contract totals. The original tax terms still apply, so each party is responsible for 印花稅 on the original it holds."
+            ],
+            [
+              ""
+            ],
+            [
+              "Result",
+              "Value",
+              "Unit",
+              "How it is worked out",
+              "Source"
+            ],
+            [
+              "batong_two_change_gross_award_reconciliation: combined 含稅 change less first-change 總決標金額",
+              "=(B13-B14)-B15",
+              "NTD",
+              "Additions less deductions, less the award. A positive figure means the combined change is larger.",
+              "變更概要表 row 15; 決標公告 line 165"
+            ],
+            [
+              "batong_typhoon_items_before_tax_adjustments: items 8.1 to 8.6 less the cancelled 透光遮雨板",
+              "=B19+B20+B21+B22+B23+B24-B25",
+              "NTD",
+              "Direct work only. The proportional row that includes 營業稅 is left out.",
+              "變更概要表 rows 7 to 13"
+            ],
+            [
+              "batong_joint_agreement_increment_ex_vat: 未稅 amount of 本次契約變更加價",
+              "=ROUND(B16/(1+B27/100),0)",
+              "NTD",
+              "含稅 amount divided by 1 plus the 營業稅 rate, rounded half up.",
+              "議定書 line 18; 法規-營業稅 lines 13 to 19"
+            ],
+            [
+              "batong_oct12_combined_deed_stamp_due: 印花稅 on the contractor's own original",
+              "=ROUNDDOWN(B8*B28/1000,0)",
+              "NTD",
+              "未稅 amount times the rate for 承攬契據, with the fraction dropped.",
+              "法規-印花稅 第7條 and 第9條"
+            ],
+            [
+              "batong_joint_deed_stamp_clause_continuity: who is responsible for 印花稅",
+              "=IF(B29<>\"Y\",\"both_parties_suspended\",IF(AND(B30=\"Y\",B31=\"Y\",B32=\"Y\",B33=\"Y\"),\"both_parties_continue\",IF(AND(B31=\"Y\",B33=\"Y\"),\"contractor_only_continues\",IF(AND(B30=\"Y\",B32=\"Y\"),\"agency_only_continues\",\"both_parties_suspended\"))))",
+              "Position",
+              "Follows from the five yes/no inputs in rows 29 to 33.",
+              "議定書 lines 10 and 22; 契約 Article 1(8)"
+            ],
+            [
+              ""
+            ],
+            [
+              "Input",
+              "Value",
+              "Unit",
+              "Recorded wording or note",
+              "Source"
+            ],
+            [
+              "變更概要表 合計: additions",
+              "1172613",
+              "NTD",
+              "增加金額 =1,172,613元",
+              "Budget file, sheet 11變更設計概要, row 15"
+            ],
+            [
+              "變更概要表 合計: deductions",
+              "362700",
+              "NTD",
+              "減少金額 = 362,700元",
+              "Budget file, sheet 11變更設計概要, row 15"
+            ],
+            [
+              "First-change new items: 總決標金額",
+              "708000",
+              "NTD",
+              "總決標金額 708,000元",
+              "決標公告 line 165; owner letter 1121009334, item 四"
+            ],
+            [
+              "Agreement: 本次契約變更加價",
+              "809913",
+              "NTD",
+              "本次契約變更加價為新台幣 809,913_元整",
+              "議定書 line 18"
+            ],
+            [
+              "Agreement: 原契約總價",
+              "7880000",
+              "NTD",
+              "本工程原契約總價為新台幣7,880,000元整",
+              "議定書 line 16; 契約 Article 3"
+            ],
+            [
+              "Agreement: 本次契約變更後總價",
+              "8689913",
+              "NTD",
+              "本次契約變更後總價為新台幣 8,689,913_元整",
+              "議定書 line 19"
+            ],
+            [
+              "壹.八.8.1 山風一號吊橋護坡修復",
+              "396713",
+              "NTD",
+              "First change. Marked 本次有議價項目.",
+              "變更概要表 row 8"
+            ],
+            [
+              "壹.八.8.2 既有16.3K棧橋損壞修復",
+              "120874",
+              "NTD",
+              "First change.",
+              "變更概要表 row 9"
+            ],
+            [
+              "壹.八.8.3 既有27.5K木梯損壞修復",
+              "48143",
+              "NTD",
+              "First change. Marked 本次有議價項目.",
+              "變更概要表 row 10"
+            ],
+            [
+              "壹.八.8.4 既有30.4K棧橋土石清理",
+              "31320",
+              "NTD",
+              "First change. See Open items, no. 5.",
+              "變更概要表 row 11"
+            ],
+            [
+              "壹.八.8.5 路徑崩塌簡易清理",
+              "263144",
+              "NTD",
+              "First change. Marked 本次有議價項目.",
+              "變更概要表 row 12"
+            ],
+            [
+              "壹.八.8.6 路徑崩塌簡易清理(海葵颱風災損)",
+              "206437",
+              "NTD",
+              "Second change.",
+              "變更概要表 row 13"
+            ],
+            [
+              "壹.二.2.4 2F新設透光遮雨板 (南安遊客中心), cancelled",
+              "362700",
+              "NTD",
+              "減少金額 = 362,700元. First change.",
+              "變更概要表 row 7"
+            ],
+            [
+              "Proportional items including 營業稅",
+              "105982",
+              "NTD",
+              "依比例調整. Not part of the direct-work subtotal.",
+              "變更概要表 row 14"
+            ],
+            [
+              "營業稅 rate",
+              "5",
+              "%",
+              "目前稅率為5%",
+              "法規-營業稅 line 13"
+            ],
+            [
+              "印花稅 rate for 承攬契據",
+              "1",
+              "per 1,000",
+              "每件按金額千分之一",
+              "法規-印花稅 line 13"
+            ],
+            [
+              "Does the agreement keep the original terms in force?",
+              "Y",
+              "Y/N",
+              "原訂條款繼續有效",
+              "議定書 line 10"
+            ],
+            [
+              "Does the owner hold an original of the agreement?",
+              "Y",
+              "Y/N",
+              "本議定書正本2份，甲乙雙方各執1份",
+              "議定書 line 22"
+            ],
+            [
+              "Does the contractor hold an original of the agreement?",
+              "Y",
+              "Y/N",
+              "本議定書正本2份，甲乙雙方各執1份",
+              "議定書 line 22"
+            ],
+            [
+              "Does Article 1(8) make the owner pay 印花稅?",
+              "Y",
+              "Y/N",
+              "由雙方各依印花稅法之規定繳納印花稅",
+              "契約 Article 1(8), table:2:row:21"
+            ],
+            [
+              "Does Article 1(8) make the contractor pay 印花稅?",
+              "Y",
+              "Y/N",
+              "由雙方各依印花稅法之規定繳納印花稅",
+              "契約 Article 1(8), table:2:row:21"
+            ]
+          ]
+        },
+        {
+          "name": "Tie-outs",
+          "rows": [
+            [
+              "Tie-outs, and the bridge from the first-change award to the agreement"
+            ],
+            [
+              ""
+            ],
+            [
+              "Tie-out",
+              "First figure",
+              "Second figure",
+              "Difference",
+              "Status",
+              "What it shows"
+            ],
+            [
+              "變更概要表 additions less deductions, against the agreement 加價",
+              "=Results!B13-Results!B14",
+              "=Results!B16",
+              "=B4-C4",
+              "=IF(D4=0,\"Agrees\",\"Differs\")",
+              "The negotiated budget supports the agreement amount."
+            ],
+            [
+              "變更後總價 less 原契約總價, against the agreement 加價",
+              "=Results!B18-Results!B17",
+              "=Results!B16",
+              "=B5-C5",
+              "=IF(D5=0,\"Agrees\",\"Differs\")",
+              "The agreement is consistent within itself."
+            ],
+            [
+              "變更概要表 item rows, against its 合計 additions",
+              "=Results!B19+Results!B20+Results!B21+Results!B22+Results!B23+Results!B24+Results!B26",
+              "=Results!B13",
+              "=B6-C6",
+              "=IF(D6=0,\"Agrees\",\"Differs\")",
+              "No item is missing from the total."
+            ],
+            [
+              "Cancelled item, against the 合計 deductions",
+              "=Results!B25",
+              "=Results!B14",
+              "=B7-C7",
+              "=IF(D7=0,\"Agrees\",\"Differs\")",
+              "The 透光遮雨板 is the only deduction."
+            ],
+            [
+              "Direct-work subtotal plus the proportional row, against the agreement 加價",
+              "=Results!B7+Results!B26",
+              "=Results!B16",
+              "=B8-C8",
+              "=IF(D8=0,\"Agrees\",\"Differs\")",
+              "The direct-work result reconciles to the agreement."
+            ],
+            [
+              "未稅 by division, against 含稅 less rounded 營業稅",
+              "=Results!B8",
+              "=Results!B16-ROUND(Results!B16/(1+Results!B27/100)*Results!B27/100,0)",
+              "=B9-C9",
+              "=IF(D9=0,\"Agrees\",\"Differs\")",
+              "Both methods give the same 未稅 amount."
+            ],
+            [
+              "未稅 by division, against the budget rebuilt item by item",
+              "=Results!B8",
+              "='Budget rebuild'!E41",
+              "=B10-C10",
+              "=IF(D10=0,\"Agrees\",\"Differs\")",
+              "Independent check from the budget's own quantities and prices."
+            ],
+            [
+              "未稅 revised total less 未稅 original total, against the 未稅 change",
+              "=ROUND(Results!B18/(1+Results!B27/100),0)-ROUND(Results!B17/(1+Results!B27/100),0)",
+              "=Results!B8",
+              "=B11-C11",
+              "=IF(D11=0,\"Agrees\",\"Differs\")",
+              "Rounding does not move the result."
+            ],
+            [
+              "First-change award, against the items marked 本次有議價項目 (8.1, 8.3, 8.5)",
+              "=Results!B15",
+              "=Results!B19+Results!B21+Results!B23",
+              "=B12-C12",
+              "=IF(D12=0,\"Agrees\",\"Differs\")",
+              "The award equals these three items at direct-work prices."
+            ],
+            [
+              ""
+            ],
+            [
+              "Bridge from the award to the agreement",
+              "Amount",
+              "Running total",
+              "Difference",
+              "Status",
+              "Note"
+            ],
+            [
+              "First-change new items 總決標金額",
+              "=Results!B15",
+              "=B15",
+              "",
+              "",
+              "Items 8.1, 8.3 and 8.5."
+            ],
+            [
+              "Add 8.2 既有16.3K棧橋損壞修復",
+              "=Results!B20",
+              "=C15+B16",
+              "",
+              "",
+              "First change. Not marked as a negotiated item."
+            ],
+            [
+              "Add 8.4 既有30.4K棧橋土石清理",
+              "=Results!B22",
+              "=C16+B17",
+              "",
+              "",
+              "First change. Not marked as a negotiated item."
+            ],
+            [
+              "Add 8.6 路徑崩塌簡易清理(海葵颱風災損)",
+              "=Results!B24",
+              "=C17+B18",
+              "",
+              "",
+              "Second change."
+            ],
+            [
+              "Add proportional items including 營業稅",
+              "=Results!B26",
+              "=C18+B19",
+              "",
+              "",
+              "Quality control, safety, management and profit, insurance, and 營業稅."
+            ],
+            [
+              "Less the cancelled 2F新設透光遮雨板",
+              "=-Results!B25",
+              "=C19+B20",
+              "",
+              "",
+              "First change."
+            ],
+            [
+              "Agreement 加價",
+              "=Results!B16",
+              "=C20",
+              "=B21-C21",
+              "=IF(D21=0,\"Agrees\",\"Differs\")",
+              "The bridge closes."
+            ],
+            [
+              "Bridging items in total, against the first result",
+              "=B16+B17+B18+B19+B20",
+              "=Results!B6",
+              "=B22-C22",
+              "=IF(D22=0,\"Agrees\",\"Differs\")",
+              "The difference mixes both changes. It is not the value of the second change."
+            ]
+          ]
+        },
+        {
+          "name": "Budget rebuild",
+          "rows": [
+            [
+              "Negotiated budget rebuilt from its own quantities and unit prices"
+            ],
+            [
+              "The budget file holds formulas without stored results, so the amounts below are recalculated."
+            ],
+            [
+              ""
+            ],
+            [
+              "Item",
+              "Line",
+              "Quantity",
+              "Unit price",
+              "Amount",
+              "Row in 14單價分析"
+            ],
+            [
+              "壹.八.8.1",
+              "PP抗UV編織袋",
+              "600",
+              "70",
+              "=C5*D5",
+              "9"
+            ],
+            [
+              "壹.八.8.1",
+              "砂包填充砂石及綁紮整理",
+              "600",
+              "305",
+              "=C6*D6",
+              "10"
+            ],
+            [
+              "壹.八.8.1",
+              "HDPE加固網",
+              "40",
+              "245",
+              "=C7*D7",
+              "11"
+            ],
+            [
+              "壹.八.8.1",
+              "竹節鋼筋或山型釘",
+              "100",
+              "35",
+              "=C8*D8",
+              "12"
+            ],
+            [
+              "壹.八.8.1",
+              "客土",
+              "13.2",
+              "2114.6",
+              "=C9*D9",
+              "13"
+            ],
+            [
+              "壹.八.8.1",
+              "施工費",
+              "1",
+              "117450",
+              "=C10*D10",
+              "14"
+            ],
+            [
+              "壹.八.8.1",
+              "伙食費",
+              "1",
+              "13050",
+              "=C11*D11",
+              "15"
+            ],
+            [
+              "壹.八.8.2",
+              "熱浸鍍鋅格柵板",
+              "1.716",
+              "9600",
+              "=C12*D12",
+              "21"
+            ],
+            [
+              "壹.八.8.2",
+              "高山人工搬運費",
+              "1",
+              "69600",
+              "=C13*D13",
+              "22"
+            ],
+            [
+              "壹.八.8.2",
+              "施工費",
+              "1",
+              "17400",
+              "=C14*D14",
+              "23"
+            ],
+            [
+              "壹.八.8.2",
+              "野地紮營器材租用及伙食費",
+              "1",
+              "17400",
+              "=C15*D15",
+              "24"
+            ],
+            [
+              "壹.八.8.3",
+              "木梯損壞修復(含施工用具)",
+              "1",
+              "6383",
+              "=C16*D16",
+              "30"
+            ],
+            [
+              "壹.八.8.3",
+              "施工費",
+              "1",
+              "34800",
+              "=C17*D17",
+              "31"
+            ],
+            [
+              "壹.八.8.3",
+              "野地紮營器材租用及伙食費",
+              "1",
+              "6960",
+              "=C18*D18",
+              "32"
+            ],
+            [
+              "壹.八.8.4",
+              "施工費",
+              "1",
+              "26100",
+              "=C19*D19",
+              "38"
+            ],
+            [
+              "壹.八.8.4",
+              "野地紮營器材租用及伙食費",
+              "1",
+              "5220",
+              "=C20*D20",
+              "39"
+            ],
+            [
+              "壹.八.8.5",
+              "施工費",
+              "1",
+              "208800",
+              "=C21*D21",
+              "45"
+            ],
+            [
+              "壹.八.8.5",
+              "野地紮營器材租用及伙食費",
+              "1",
+              "41760",
+              "=C22*D22",
+              "46"
+            ],
+            [
+              "壹.八.8.5",
+              "安全拉繩、扣環、吊帶租用",
+              "12",
+              "1048.7",
+              "=C23*D23",
+              "47"
+            ],
+            [
+              "壹.八.8.6",
+              "路徑崩塌簡易清理, per metre",
+              "383",
+              "539",
+              "=C24*D24",
+              "53"
+            ],
+            [
+              ""
+            ],
+            [
+              "Item",
+              "Rebuilt amount",
+              "Rounded",
+              "Recorded in 變更概要表",
+              "Difference",
+              "Status"
+            ],
+            [
+              "壹.八.8.1",
+              "=E5+E6+E7+E8+E9+E10+E11",
+              "=ROUND(B27,0)",
+              "=Results!B19",
+              "=C27-D27",
+              "=IF(E27=0,\"Agrees\",\"Differs\")"
+            ],
+            [
+              "壹.八.8.2",
+              "=E12+E13+E14+E15",
+              "=ROUND(B28,0)",
+              "=Results!B20",
+              "=C28-D28",
+              "=IF(E28=0,\"Agrees\",\"Differs\")"
+            ],
+            [
+              "壹.八.8.3",
+              "=E16+E17+E18",
+              "=ROUND(B29,0)",
+              "=Results!B21",
+              "=C29-D29",
+              "=IF(E29=0,\"Agrees\",\"Differs\")"
+            ],
+            [
+              "壹.八.8.4",
+              "=E19+E20",
+              "=ROUND(B30,0)",
+              "=Results!B22",
+              "=C30-D30",
+              "=IF(E30=0,\"Agrees\",\"Differs\")"
+            ],
+            [
+              "壹.八.8.5",
+              "=E21+E22+E23",
+              "=ROUND(B31,0)",
+              "=Results!B23",
+              "=C31-D31",
+              "=IF(E31=0,\"Agrees\",\"Differs\")"
+            ],
+            [
+              "壹.八.8.6",
+              "=E24",
+              "=ROUND(B32,0)",
+              "=Results!B24",
+              "=C32-D32",
+              "=IF(E32=0,\"Agrees\",\"Differs\")"
+            ],
+            [
+              "Total 8.1 to 8.6",
+              "=B27+B28+B29+B30+B31+B32",
+              "=ROUND(B33,0)",
+              "=D27+D28+D29+D30+D31+D32",
+              "=C33-D33",
+              "=IF(E33=0,\"Agrees\",\"Differs\")"
+            ],
+            [
+              ""
+            ],
+            [
+              "Contract total rebuilt",
+              "Original",
+              "After 第1次",
+              "After 第2次",
+              "Increase over original",
+              "Note"
+            ],
+            [
+              "壹 直接工程 合計",
+              "=B41-B37-B38-B39-B40",
+              "=B36-Results!B25+B27+B28+B29+B30+B31",
+              "=ROUND(B36-Results!B25+B33,0)",
+              "=D36-B36",
+              "Original is the recorded 壹至伍 合計 less items 貳 to 伍. Sections 一 to 七 of the original budget add up to the same figure."
+            ],
+            [
+              "貳 工程品質管制作業費",
+              "41093",
+              "=ROUND(C36/B36*B37,0)",
+              "=ROUND(D36/C36*C37,0)",
+              "=D37-B37",
+              "Moves in proportion to 壹, as in the budget file."
+            ],
+            [
+              "參 職業安全衛生管理費",
+              "46340",
+              "=ROUND(C36/B36*B38,0)",
+              "=ROUND(D36/C36*C38,0)",
+              "=D38-B38",
+              "Moves in proportion to 壹."
+            ],
+            [
+              "肆 承包商管理費及利潤",
+              "555641",
+              "=ROUND(C36/B36*B39,0)",
+              "=ROUND(D36/C36*C39,0)",
+              "=D39-B39",
+              "Moves in proportion to 壹."
+            ],
+            [
+              "伍 營造綜合保險",
+              "12830",
+              "=ROUND(C36/B36*B40,0)",
+              "=ROUND(D36/C36*C40,0)",
+              "=D40-B40",
+              "Moves in proportion to 壹."
+            ],
+            [
+              "壹至伍 合計 (未稅)",
+              "7504762",
+              "=C36+C37+C38+C39+C40",
+              "=D36+D37+D38+D39+D40",
+              "=D41-B41",
+              "The increase is the 未稅 change and equals the 未稅 figure on the Results sheet."
+            ],
+            [
+              "陸 營業稅",
+              "375238",
+              "=ROUND(C41*Results!B27/100,0)",
+              "=ROUND(D41*Results!B27/100,0)",
+              "=D42-B42",
+              "營業稅 rate times the line above. The 第1次 column is calculated here, not copied."
+            ],
+            [
+              "壹至陸 合計 (含稅)",
+              "=B41+B42",
+              "=C41+C42",
+              "=D41+D42",
+              "=D43-B43",
+              "The increase equals the agreement 加價."
+            ],
+            [
+              ""
+            ],
+            [
+              "Check",
+              "Rebuilt",
+              "Recorded",
+              "Difference",
+              "Status",
+              "Note"
+            ],
+            [
+              "Original contract total",
+              "=B43",
+              "=Results!B17",
+              "=B46-C46",
+              "=IF(D46=0,\"Agrees\",\"Differs\")",
+              "議定書 line 16"
+            ],
+            [
+              "Revised contract total",
+              "=D43",
+              "=Results!B18",
+              "=B47-C47",
+              "=IF(D47=0,\"Agrees\",\"Differs\")",
+              "議定書 line 19"
+            ],
+            [
+              "Proportional items including 營業稅",
+              "=E37+E38+E39+E40+E42",
+              "=Results!B26",
+              "=B48-C48",
+              "=IF(D48=0,\"Agrees\",\"Differs\")",
+              "變更概要表 row 14"
+            ],
+            [
+              "營業稅 in the 第1次 column",
+              "=C42",
+              "402993",
+              "=B49-C49",
+              "=IF(D49=0,\"Agrees\",\"Differs\")",
+              "The recorded figure is typed into the budget (13修正預算詳細表 row 76), not calculated, and is too high for its column. The revised total is not affected."
+            ]
+          ]
+        },
+        {
+          "name": "Stamp duty",
+          "rows": [
+            [
+              "印花稅 calculation and the bases not used"
+            ],
+            [
+              ""
+            ],
+            [
+              "Step",
+              "Amount",
+              "Unit",
+              "Rule or source"
+            ],
+            [
+              "含稅 change amount in the agreement",
+              "=Results!B16",
+              "NTD",
+              "議定書 line 18"
+            ],
+            [
+              "未稅 before rounding",
+              "=B4/(1+Results!B27/100)",
+              "NTD",
+              "目前稅率為5% (法規-營業稅 line 13)"
+            ],
+            [
+              "未稅 consideration, rounded half up",
+              "=ROUND(B5,0)",
+              "NTD",
+              "One transaction, rounded once"
+            ],
+            [
+              "營業稅 in the change amount",
+              "=B4-B6",
+              "NTD",
+              "含稅 less 未稅"
+            ],
+            [
+              "印花稅 before dropping the fraction",
+              "=B6*Results!B28/1000",
+              "NTD",
+              "印花稅法 第7條: 承攬契據，每件按金額千分之一"
+            ],
+            [
+              "印花稅 on the contractor's own original",
+              "=ROUNDDOWN(B8,0)",
+              "NTD",
+              "印花稅法 第9條: 尾數不足一元之部分，免予貼用"
+            ],
+            [
+              "Owner's original on the same basis, if assessed",
+              "=ROUNDDOWN(B8,0)",
+              "NTD",
+              "For scale only. No finding is made on whether the owner pays or is exempt."
+            ],
+            [
+              ""
+            ],
+            [
+              "Possible base",
+              "Base amount",
+              "印花稅",
+              "Difference from the figure used",
+              "Used?",
+              "Reason"
+            ],
+            [
+              "本次契約變更加價, 未稅",
+              "=B6",
+              "=ROUNDDOWN(B13*Results!B28/1000,0)",
+              "=C13-B9",
+              "Yes",
+              "The new consideration in this agreement, with 營業稅 taken out."
+            ],
+            [
+              "本次契約變更加價, 含稅",
+              "=B4",
+              "=ROUNDDOWN(B14*Results!B28/1000,0)",
+              "=C14-B9",
+              "No",
+              "Applies only if the tax office does not accept that the agreement or its price table states tax is included."
+            ],
+            [
+              "First-change award",
+              "=Results!B15",
+              "=ROUNDDOWN(B15*Results!B28/1000,0)",
+              "=C15-B9",
+              "No",
+              "Covers three negotiated items only. It leaves out 8.2, 8.4, the second change, the proportional items and the cancelled item."
+            ],
+            [
+              "Whole revised contract, 未稅",
+              "=ROUND(Results!B18/(1+Results!B27/100),0)",
+              "=ROUNDDOWN(B16*Results!B28/1000,0)",
+              "=C16-B9",
+              "No",
+              "Would count the original contract price again."
+            ],
+            [
+              "Additions only, 未稅",
+              "=ROUND(Results!B13/(1+Results!B27/100),0)",
+              "=ROUNDDOWN(B17*Results!B28/1000,0)",
+              "=C17-B9",
+              "No",
+              "Ignores the cancelled 透光遮雨板, which the agreement has already netted off."
+            ]
+          ]
+        },
+        {
+          "name": "Clause review",
+          "rows": [
+            [
+              "Do the original tax provisions still apply? Yes, for both parties."
+            ],
+            [
+              ""
+            ],
+            [
+              "Topic",
+              "Original contract (112-d10)",
+              "Change agreement (2023-10-12)",
+              "Conclusion",
+              "Source"
+            ],
+            [
+              "Original terms",
+              "第1條(一)4: 契約本文、契約附錄、附件及其變更或補充",
+              "原訂條款繼續有效",
+              "The agreement becomes part of the contract. It does not replace any tax term.",
+              "契約 table:2:row:3; 議定書 line 10"
+            ],
+            [
+              "Who pays 印花稅",
+              "第1條(八): 由雙方各依印花稅法之規定繳納印花稅",
+              "Does not mention 印花稅",
+              "Article 1(8) carries on for both parties.",
+              "契約 table:2:row:21"
+            ],
+            [
+              "Originals",
+              "第1條(八): 契約正本2份，機關及廠商各執1份",
+              "本議定書正本2份，甲乙雙方各執1份",
+              "The split is the same, so each party is responsible for its own original.",
+              "契約 table:2:row:21; 議定書 line 22"
+            ],
+            [
+              "Copies",
+              "第1條(八): 副本【 6 】份",
+              "副本3份，計甲方2份，乙方1份",
+              "Only the number of copies changes. The supplied rule sheets do not cover copies.",
+              "契約 table:2:row:21; 議定書 lines 22 to 23"
+            ],
+            [
+              "Tax in the price",
+              "第6條(一): 應含稅，包括營業稅",
+              "States the 加價 without the word 含稅. 營業稅 is a line in the attached detailed table.",
+              "Supports deducting 營業稅 before 印花稅. The agreement should say so directly.",
+              "契約 table:7:row:2; 13修正預算詳細表 row 76"
+            ],
+            [
+              "Proportional items",
+              "第3條(一)1: 應依結算總價與原契約價金總額比例增減之",
+              "變更概要表: 依比例調整",
+              "Supports the proportional row in the budget.",
+              "契約 table:4:row:4; 變更概要表 row 14"
+            ],
+            [
+              "Validity",
+              "第20條(九): 非經機關及廠商雙方合意，作成書面紀錄，並簽名或蓋章者，無效",
+              "Has signature blocks for both parties",
+              "The change binds only once both have signed or sealed. The text copy on file does not show whether they have.",
+              "契約 table:22:row:12; 議定書 lines 24 to 31"
+            ],
+            [
+              "Route",
+              "第10條(四): 均須送經監造單位/工程司核轉",
+              "Not mentioned",
+              "The agreement and the RFI go through the supervising architect.",
+              "契約 table:11:row:6"
+            ],
+            [
+              "印花稅 in claims",
+              "第21條(十五): 契約書裝訂成本費，含印花稅",
+              "Not mentioned",
+              "Applies only to certain termination claims. It does not change who pays here.",
+              "契約 table:23:rows 20 to 22"
+            ],
+            [
+              ""
+            ],
+            [
+              "This sheet covers the contractual position only. It makes no finding on actual payment or statutory exemption."
+            ]
+          ]
+        },
+        {
+          "name": "Open items",
+          "rows": [
+            [
+              "Points to settle before the agreement goes to the owner"
+            ],
+            [
+              ""
+            ],
+            [
+              "No.",
+              "Point",
+              "Effect",
+              "Suggested action",
+              "In RFI XD-06-01-RFI1?"
+            ],
+            [
+              "1",
+              "The agreement gives the 加價 without the word 含稅. Only the detailed price table shows 營業稅 as a line.",
+              "If the tax office does not accept the deduction, 印花稅 is worked out on the 含稅 amount (Stamp duty, row 14).",
+              "Add the 營業稅 amount in brackets after the 加價 in the agreement.",
+              "Yes"
+            ],
+            [
+              "2",
+              "The award notice gives contract number 112-d10-cc01. The agreement refers only to 112-d10.",
+              "A separate written contract for the first change would be a second document for 印花稅.",
+              "Ask whether one exists or is planned.",
+              "Yes"
+            ],
+            [
+              "3",
+              "The award equals the direct-work prices of 8.1, 8.3 and 8.5, and the budget adds 營業稅 on top. Contract Article 6(1) says NTD quotes include 營業稅 unless the tender documents say otherwise.",
+              "If the award was meant to include 營業稅, the agreement amount counts tax twice on those items.",
+              "Get the negotiation or award record that states the tax basis.",
+              "Yes"
+            ],
+            [
+              "4",
+              "The 第1次 column of the detailed budget has 營業稅 typed as 402,993. Five percent of its subtotal is 402,495.",
+              "The revised total is correct. A split between the two changes taken from this column would be wrong.",
+              "Correct the cell before the budget goes to the owner.",
+              "Yes"
+            ],
+            [
+              "5",
+              "Item 8.4 is priced on 3 days of work in 14單價分析 but 2 days in 15數量計算.",
+              "The recorded price follows 3 days. On 2 days the direct price would be lower (see below), and the 未稅 amount and 印花稅 would change too.",
+              "Settle the number of days before the owner reviews the budget.",
+              "No"
+            ],
+            [
+              "6",
+              "The note on item 8.6 says 16 places but lists 13. The listed lengths add up to 383 m, as priced.",
+              "No effect on the price.",
+              "Correct the note.",
+              "No"
+            ],
+            [
+              "7",
+              "10契約變更修正預算彙總表 says additions are 14.93% of the original contract.",
+              "The recorded amounts give a slightly lower share (see below).",
+              "Correct the percentage.",
+              "No"
+            ],
+            [
+              "8",
+              "The agreement gives typhoon damage as the only reason for the changes. The 透光遮雨板 was cancelled because the area no longer leaks.",
+              "The deduction has no stated reason in the agreement.",
+              "Add the reason for the cancellation.",
+              "No"
+            ],
+            [
+              "9",
+              "The transmittal letter sends one set of each document. The agreement calls for 2 originals and 3 copies.",
+              "The signing sets still have to be supplied.",
+              "Confirm with the architect when the full sets are due.",
+              "No"
+            ],
+            [
+              "10",
+              "The seal picture in the transmittal letter does not appear to read 東岳營造有限公司 or 林志明.",
+              "Contract Article 20(9) makes a change invalid unless both parties sign or seal it.",
+              "Check that the correct seals are used on the agreement.",
+              "No"
+            ],
+            [
+              "11",
+              "The receipt date of the owner's letter is not on file.",
+              "The seven days run from the day after receipt.",
+              "Check the receipt record. Plan on the earliest date below.",
+              "Yes"
+            ],
+            [
+              "12",
+              "The 印花稅 guidance supplied is from 臺中市. The contractor is in 花蓮縣 and the owner is in 南投縣.",
+              "The local tax office may take a different view.",
+              "Ask for the position of the tax office that handles this agreement.",
+              "Yes"
+            ],
+            [
+              ""
+            ],
+            [
+              "Supporting figure",
+              "Value",
+              "Unit",
+              "How it is worked out"
+            ],
+            [
+              "Item 8.4 as priced, on 3 days",
+              "=2*3*4350+2*3*870",
+              "NTD",
+              "2 workers for 3 days at 4,350 for labour and 870 for camping and meals"
+            ],
+            [
+              "Item 8.4 on 2 days",
+              "=2*2*4350+2*2*870",
+              "NTD",
+              "2 workers for 2 days at the same rates"
+            ],
+            [
+              "Difference in the direct price of 8.4",
+              "=B18-B19",
+              "NTD",
+              "Before proportional items"
+            ],
+            [
+              "Additions as a share of the original contract",
+              "=ROUND(Results!B13/Results!B17*100,2)",
+              "%",
+              "變更概要表 additions divided by 原契約總價"
+            ],
+            [
+              "Last day if the owner's letter arrived on 2023-10-11",
+              "=TEXT(DATE(2023,10,11)+7,\"yyyy-mm-dd\")",
+              "Date",
+              "Earliest possible, because the letter is dated 2023-10-11"
+            ],
+            [
+              "Last day if it arrived on 2023-10-12",
+              "=TEXT(DATE(2023,10,12)+7,\"yyyy-mm-dd\")",
+              "Date",
+              "The contractor's letter to the architect is dated 2023-10-12, within the window either way"
+            ]
+          ]
+        },
+        {
+          "name": "RFI",
+          "rows": [
+            [
+              "RFI XD-06-01-RFI1"
+            ],
+            [
+              ""
+            ],
+            [
+              "Field",
+              "Content"
+            ],
+            [
+              "To",
+              "Supervising architect (監造單位)"
+            ],
+            [
+              "Date",
+              "2023-10-12"
+            ],
+            [
+              "Subject",
+              "八通關越道東段設施整修工程第1次及第2次變更契約議定書：印花稅計稅範圍及稅務佐證文件請予確認"
+            ],
+            [
+              "Language",
+              "Traditional Chinese, as contract Article 1(5)3 requires for written communications"
+            ],
+            [
+              "Reply asked for by",
+              "2023-10-17, one day before the earliest end of the seven-day window"
+            ],
+            [
+              ""
+            ],
+            [
+              "Confirmation asked for",
+              "Why it matters"
+            ],
+            [
+              "印花稅 is assessed on the 未稅 change amount of this one agreement",
+              "The award and the whole revised contract are the wrong base"
+            ],
+            [
+              "營業稅 may be deducted, and the agreement will state the amount",
+              "The deduction depends on wording that tax is included"
+            ],
+            [
+              "The owner's original also follows Article 1(8)",
+              "The agreement keeps the original terms in force"
+            ],
+            [
+              "Whether a separate written contract exists for 112-d10-cc01",
+              "A second document would need its own assessment"
+            ],
+            [
+              ""
+            ],
+            [
+              "Document asked for",
+              "Use"
+            ],
+            [
+              "Negotiation or award record stating whether the award includes 營業稅",
+              "Settles open item 3"
+            ],
+            [
+              "Proof of payment, or the basis for exemption, for the owner's original",
+              "Records the owner's position. No finding is made here."
+            ],
+            [
+              "Corrected detailed budget table",
+              "Settles open item 4"
+            ],
+            [
+              "Position of the local tax office in charge",
+              "Settles open item 12"
+            ]
+          ]
+        }
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e7117db838cb1edd1f26d9e53949bb6c9076caed3b912c0b68758d17931cb639"
+  }
+]

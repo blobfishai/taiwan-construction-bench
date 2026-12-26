@@ -2,117 +2,76 @@
   "task_id": "XD-37-01",
   "views": {
     "view_a": {
+      "as_of_date": "2018-12-13",
       "answers": {
-        "workzone_required_diamond_sign_side_cm": 90,
-        "workzone_flashing_lamp_compliant": false,
-        "noise_zone_evening_leq_db": 47,
-        "noise_zone_night_lmax_db": 70
+        "shanfeng_board_posted_duration_days": 300,
+        "shanfeng_inspection_to_deadline_days": 10,
+        "shanfeng_accident_escalation_span_hours": 3,
+        "shanfeng_rectification_package_audit_finding": "missing_letter_and_wrong_agency_flow",
+        "shanfeng_rectification_submittal_disposition": "hold_for_supplement_and_recheck"
       },
-      "oracle_citations": [
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "工程專案審核基本資料表（XD-37-01）"
-        },
-        {
-          "file": "drive/01-廣原國小-品質與施工計畫書2.pdf",
-          "quote": "臺東縣海端鄉廣原國民小學"
-        },
-        {
-          "file": "drive/02-告示牌.pdf",
-          "quote": "臺東縣海端鄉廣原國民小學（（Titleof the Agency）"
-        },
-        {
-          "file": "drive/03-廣原國小-品質與施工計畫書2.docx",
-          "quote": "臺東縣海端鄉廣原國民小學"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits",
-        "nighttime construction Lmax limit is 80 dB for Class 2",
-        "no nighttime noise limit applies"
-      ],
       "gold_evidence": {
-        "workzone_required_diamond_sign_side_cm": [
+        "shanfeng_board_posted_duration_days": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+            "quote": "自民留107年8月13日至108年6月8日"
           }
         ],
-        "workzone_flashing_lamp_compliant": [
+        "shanfeng_inspection_to_deadline_days": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "檢送107年12月4日本處「107年度山風一號吊橋及周邊設"
+          },
+          {
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "請承商於107年12月14日前完成改善。"
           }
         ],
-        "noise_zone_evening_leq_db": [
+        "shanfeng_accident_escalation_span_hours": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+            "quote": "1 小時内工務段製\n作「勞工傷亡職業\n災寄通報單」電傳\n工程處劳安科"
+          },
+          {
+            "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+            "quote": "4 小時內屬重大職\n災事件由本局工務\n組勞安科將「勞工\n傷亡職業災害通報\n單」電傳及E-mail\n至交通部重大工程\n督導會報"
           }
         ],
-        "noise_zone_night_lmax_db": [
+        "shanfeng_rectification_package_audit_finding": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ]
-      }
-    },
-    "view_b": {
-      "answers": {
-        "workzone_required_diamond_sign_side_cm": 70,
-        "workzone_flashing_lamp_compliant": true,
-        "noise_zone_evening_leq_db": 67,
-        "noise_zone_night_lmax_db": 75
-      },
-      "oracle_citations": [
-        {
-          "file": "drive/01-廣原國小-品質與施工計畫書2.pdf",
-          "quote": "臺東縣海端鄉廣原國民小學"
-        },
-        {
-          "file": "drive/01-廣原國小-品質與施工計畫書2.pdf",
-          "quote": "臺東縣海端鄉廣原國民小學"
-        },
-        {
-          "file": "drive/01-廣原國小-品質與施工計畫書2.pdf",
-          "quote": "臺東縣海端鄉廣原國民小學"
-        },
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "契約總價（含5%營業稅）：新台幣 130,004,468 元"
-        },
-        {
-          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
-          "quote": "修正後契約總價（含5%營業稅）：新台幣 161,206,000 元"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits",
-        "nighttime construction Lmax limit is 80 dB for Class 2",
-        "no nighttime noise limit applies"
-      ],
-      "gold_evidence": {
-        "workzone_required_diamond_sign_side_cm": [
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "並以正式公文檢送改善完成結果及照片等資料至監造單位"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+            "quote": "4 小時內屬重大職\n災事件由本局工務\n組勞安科將「勞工\n傷亡職業災害通報\n單」電傳及E-mail\n至交通部重大工程\n督導會報"
           }
         ],
-        "workzone_flashing_lamp_compliant": [
+        "shanfeng_rectification_submittal_disposition": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "noise_zone_evening_leq_db": [
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "一、依旨揭工程契約第11條工程品管規定辦理。"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "noise_zone_night_lmax_db": [
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "請承商於107年12月14日前完成改善。"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "並以正式公文檢送改善完成結果及照片等資料至監造單位"
           }
         ]
       },
-      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (workzone_required_diamond_sign_side_cm, workzone_flashing_lamp_compliant, noise_zone_evening_leq_db)."
+      "expected_world_actions": [
+        {
+          "tool": "submittal_disposition_set",
+          "required_args_subset": {
+            "submittal_id": "XD-37-01-SUB1",
+            "disposition": "HOLD_FOR_RETEST",
+            "statutory_basis_contains": "契約第11條"
+          }
+        }
+      ]
     }
   }
 }

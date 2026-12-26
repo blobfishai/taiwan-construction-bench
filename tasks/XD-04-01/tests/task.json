@@ -5,67 +5,136 @@
   "wing_name": "Wing 1: Bid Qualification, Tender Review & Bonding Compliance",
   "category_id": 4,
   "category_slug": "04-award-method-and-abnormal-low-bid-defense",
-  "sop_stages": "Stage 3-4 (Nodes 40, 51-56)",
-  "sop_stage_code": "S02",
-  "code_pillars": [
-    "Pillar 9: GPA §58 (Base×80%)-Bid & <70% No-Cure Band",
-    "Pillar 9: §53 <=3 Reductions / <=8% Over-Base"
-  ],
-  "pilot_anchor_reference": "XD-H10",
+  "practice_area": "Public Procurement & Bidding Law",
+  "work_type": "reconcile",
+  "sop_stages": "Stage 1 (Nodes 1-20)",
+  "sop_stage_code": "S01",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "as_of_date": "2025-11-15",
-  "has_paired_view_b": true,
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits",
-    "differential bond cures any bid below 70% unconditionally"
+  "world_version": "4.2.0",
+  "work_product": "workbook",
+  "as_of_date": "2023-09-27",
+  "item_dates": {
+    "inbox/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt": "2023-09-22",
+    "drive/東岳-議價單1120927_redacted.txt": "2023-09-27"
+  },
+  "fact_source": "own_event",
+  "event_id": "C04-10",
+  "contract_id": "batong-112",
+  "written_by": "openai",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "f786cb2f302d3a8e68ebf8e2360482fc81ed36af164023bcaab6a609b99fb605",
+      "date": "2023-10-12",
+      "figures": []
+    },
+    {
+      "sha256": "6569671f8cd352b0ad4f4dbadab0603cb3d4f1ee53aef1c7eeff920890c198cc",
+      "date": "2023-10-11",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
-      "tool": "boq_ledger_adjust",
+      "tool": "rfi_submit",
       "required_args_subset": {
-        "item_code": "XD-04-01-CO1"
+        "rfi_id": "XD-04-01-RFI1",
+        "subject_contains": "議價金額"
       }
     }
   ],
-  "manifest_disjoint_file_count": 202,
-  "manifest_approx_mb": 123.94,
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "As licensed Taiwan public-works specialist auditing 1130813開標-武陵吊橋災後復建 (XD-04-01, Wing 1: Bid Qualification, Tender Review & Bonding Compliance, SOP S02 開標、減價比減與超底價決標 / Stage 3-4 (Nodes 40, 51-56)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 9: GPA §58 (Base×80%)-Bid & <70% No-Cure Band; Pillar 9: §53 <=3 Reductions / <=8% Over-Base), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "prompt": "As of 2023-09-27, prepare workpaper.xlsx for the procurement review of the 八通關越道東段設施整修工程第1次變更設計新增工作項目議價案. Reconcile the invitation and negotiation record, establish the documentary basis for reviewing the 底價 and 減價, and determine which price relationships can be certified from the available papers. Submit RFI XD-04-01-RFI1 with 議價金額 in the subject requesting the supporting price records needed to complete the award review.",
   "views": {
     "view_a": {
-      "as_of_date": "2025-11-15"
-    },
-    "view_b": {
-      "as_of_date": "2026-01-15",
-      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (gpa_waiting_period_calendar_days, gpa58_differential_bond_twd, gpa_performance_bond_cap_twd)."
+      "as_of_date": "2023-09-27"
     }
   },
   "deterministic_checks": [
     {
-      "key": "gpa_waiting_period_calendar_days",
+      "key": "batong_cc01_offer_preparation_calendar_days",
       "type": "integer",
-      "description": "Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9"
+      "tolerance": 0,
+      "description": "Calculate the elapsed calendar days available for preparing the first-change negotiated offer between the issuing date of the owner's 議價 invitation and the negotiation date documented in the signed-form record. Exclude the issuing date and include the negotiation date. Report whole calendar days.",
+      "counted": true,
+      "topic": "lowbid",
+      "rule": "records",
+      "labels": [
+        "八通關第一次變更新增項目議價報價準備日數",
+        "batong_cc01_offer_preparation_calendar_days"
+      ],
+      "is_computed": true
     },
     {
-      "key": "gpa58_differential_bond_twd",
+      "key": "batong_cc01_base_price_upper_places_twd",
       "type": "integer",
-      "tolerance": 5,
-      "description": "Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)"
+      "tolerance": 0,
+      "description": "Reconstruct the monetary subtotal supported by the legible 萬 and 仟 place groups in the first-change negotiation record's closing 底價 declaration. Exclude all positions below 仟 from this subtotal. Report exact whole TWD on the document's stated gross-price basis, without converting between 含稅 and 未稅 or rounding the full price.",
+      "counted": true,
+      "topic": "lowbid",
+      "rule": "records",
+      "labels": [
+        "八通關第一次變更底價萬位及仟位可核金額",
+        "batong_cc01_base_price_upper_places_twd"
+      ],
+      "is_computed": true
     },
     {
-      "key": "gpa58_in_no_cure_sub70_band",
-      "type": "boolean",
-      "description": "Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)"
+      "key": "batong_cc01_pricing_scope_reconciliation",
+      "type": "enum",
+      "options": [
+        "original_contract_competitive_award",
+        "first_change_new_work_negotiation",
+        "first_change_existing_rate_adjustment",
+        "entire_revised_contract_negotiation"
+      ],
+      "description": "Reconcile the owner's invitation subject with the negotiation record's 標的名稱及數量摘要 and 議價原則. Which procurement scope should govern the identification of the offer, reduction and base-price figures in this review?",
+      "counted": true,
+      "topic": "lowbid",
+      "rule": "records",
+      "labels": [
+        "八通關議價標價適用範圍核對",
+        "batong_cc01_pricing_scope_reconciliation"
+      ],
+      "is_computed": false
     },
     {
-      "key": "gpa_performance_bond_cap_twd",
-      "type": "integer",
-      "tolerance": 2,
-      "description": "Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15"
+      "key": "batong_cc01_reduction_sequence_audit",
+      "type": "enum",
+      "options": [
+        "initial_and_first_reduction_verifiable",
+        "first_and_second_reductions_verifiable",
+        "all_reduction_amounts_verifiable",
+        "no_complete_price_pair_verifiable"
+      ],
+      "description": "Audit the 標價 and successive 減價後之標價 fields against the negotiation narrative. Which sequence of consecutive monetary offers can be substantiated sufficiently to calculate an exact reduction in whole TWD on the same recorded price basis, without a 含稅 or 未稅 conversion?",
+      "counted": true,
+      "topic": "lowbid",
+      "rule": "records",
+      "labels": [
+        "八通關新增工作項目減價歷程可核性",
+        "batong_cc01_reduction_sequence_audit"
+      ],
+      "is_computed": false
+    },
+    {
+      "key": "batong_cc01_price_relationship_certification",
+      "type": "enum",
+      "options": [
+        "certify_negotiated_price_below_base",
+        "certify_negotiated_price_equal_base",
+        "certify_negotiated_price_above_base",
+        "defer_price_relationship_certification"
+      ],
+      "description": "Compare the 議定金額 field, the 議價過程 narrative and the closing 底價 declaration. Which disposition is supported for certifying the negotiated total's relationship to the base price using exact whole-TWD amounts on the same recorded tax basis, without inferring missing monetary characters or applying statutory thresholds?",
+      "counted": true,
+      "topic": "lowbid",
+      "rule": "records",
+      "labels": [
+        "八通關第一次變更議定總價與底價關係核認",
+        "batong_cc01_price_relationship_certification"
+      ],
+      "is_computed": false
     }
   ]
 }

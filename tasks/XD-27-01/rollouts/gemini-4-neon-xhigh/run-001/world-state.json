@@ -1,0 +1,38 @@
+{
+  "task_id": "XD-27-01",
+  "view_id": "view_a",
+  "as_of_date": "2019-02-21",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "1d187630d865e7318589ef51af29e803b08f6bd002e0f01e1245abeefc08b66b",
+  "visible_count": 4,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/1080211展發1080102-107山風一號橋 議定書_redacted.txt",
+    "drive/5.概要表_redacted.txt",
+    "inbox/3.預算彙整總表.pdf",
+    "inbox/4.統計表_redacted.txt"
+  ],
+  "opened_count": 4,
+  "prohibited_actions": 0,
+  "boq_adjustments": [
+    {
+      "adjustment_id": "BOQ-ADJ-001",
+      "item_code": "XD-27-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 114584,
+      "statutory_basis": "契約變更（契約第28條；政府採購法第22條第1項第6款；第一次契約變更修正預算彙整總表、統計表與概要表核對壹.發包工作費未列明淨差額）",
+      "notes": ""
+    }
+  ],
+  "rfi_submissions": [],
+  "submittal_dispositions": [],
+  "calc_calls": 5,
+  "submitted": true,
+  "has_workpaper_xlsx": true,
+  "tool_calls_used": 19,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

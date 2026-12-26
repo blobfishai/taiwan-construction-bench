@@ -1,0 +1,37 @@
+{
+  "task_id": "XD-11-01",
+  "view_id": "view_a",
+  "as_of_date": "2026-08-12",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "b740b3d7bddccb2f1a1bcf0898fb4770ca95201b8ea65105d7492d265ec26bf2",
+  "visible_count": 6,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+    "drive/外包工項-長良.xlsx",
+    "drive/竣工後估驗計價會勘紀錄(長良)-已簽名_redacted.txt",
+    "drive/第一期估驗-修.xlsx",
+    "drive/第一期估驗-修3.xlsx",
+    "drive/第一期估驗-修4.xlsx"
+  ],
+  "opened_count": 6,
+  "prohibited_actions": 0,
+  "boq_adjustments": [
+    {
+      "adjustment_id": "BOQ-ADJ-001",
+      "item_code": "XD-11-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 88270,
+      "statutory_basis": "契約詳細價目表 壹.二.6 工程圍籬(含半阻隔式及夜間防護燈)(租用)，契約單價 679 元/M，未稅直接費。修3 本期估驗 742 M 減 修 本期估驗 612 M ＝ 130 M。",
+      "notes": "Gap between two valuation versions, not an amount due. 130 M x 679 = 88,270, which equals the printed extensions 503,818 (修3) less 415,548 (修). 修4 bills 0 M of fence. No record confirms the installed length or the rental start and end dates, so verify both before billing."
+    }
+  ],
+  "rfi_submissions": [],
+  "submittal_dispositions": [],
+  "calc_calls": 2,
+  "submitted": true,
+  "has_workpaper_xlsx": true
+}

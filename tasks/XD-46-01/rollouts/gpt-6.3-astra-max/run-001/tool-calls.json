@@ -1,0 +1,499 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "9a432f597ea359120de9e140772efd8cc2b71a392469b1ed8a3246deebc381a0"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "42c08a703eaf98f2d4369b04bded985f1b2ed7af922d98967377d08e2955f9ab"
+  },
+  {
+    "seq": 3,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1a6d7802e480de84deb898718fba8b3f6fb678c88c4471c66bffdf0bc299dc77"
+  },
+  {
+    "seq": 4,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ff451c344991a682a31b1278ff69d990a24fa6b2cab789409b61a20b2b510907"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "98ee6919d274be2ae567acb15138e9f3d3bfd2ab4a871e49c2c38a64e52c00a9"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1729b584150f35e325320c2fb1e7924b66d1e359c854c124355cbfead6642074"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "17fc87373cf75445bdb813fe8dde4ae8694f16cfc3b4bf1ee08e5a09592ad50b"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "912f86f26c2bfe5fc6982fc6a5b752f9e4178475ff57f4dea4664922800571af"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+      "offset": 240,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7a818d4f94e1c59cf7e64ebf6e9b801f5408a6e3edc0f9dca91b8a246297de65"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+      "offset": 320,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e57e9fd2b6313f6907825816edb2bbbee76e6e96391534ba32b5ec0f34fe74b9"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "375f0fd4ea2712d63a8d3dac3702d27c8218a2eb4fe3a0e849e81265f4c4cbdd"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2d3ab488443808595d380993c27f6d909165882db55a130e89b2eba10dd312a4"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cb61fe9e524ada0dcd689d0eb0e982b2a2b0a3e68dcd2508b5f513d4bebb6afa"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+      "offset": 240,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b5b734c116cd52aa98c4960a4a930c1a923277d029ec87c21ace7f1f64febcd5"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+      "offset": 320,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2bb232a09f21eb8a7876e09cb1f9116f55b81239dc94e06430b723447add485a"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+      "offset": 400,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7eb8ac5ce7ea14364b693288fbca2577d8d517e2eeaae1469c40cb19ebdfa816"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+      "offset": 480,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c073e07ef0da6796d27fd3788ccdabe6b19e72af7a39c6ee9c6f712eb8c468bb"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+      "offset": 560,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6d67a3c8348388142b0ef9b34a3d7e3b593c4a2c2925e636d4eb8b74169a5a5a"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "理賠"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0f997d52b3788ad0b0a340a3f3df53684eb450d3c7aeed9a8f94ac4f0d708b7f"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "出險"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d55de57339d2c50efefe8725a3f8fed6aa1244b0ddd891ba0d1bcd1a6d202c29"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保單"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "532f9147b2eeeaf33b1823149b2c21ef61d55a34160f1e488538ff57fcba7e76"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "營造綜合保險"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9ee0358b5fdddf7bb64d7ba1445fc8527b39f9dbcfa07ba122ef0d2e0edce62b"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "奉准文號"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "192236d8a134e02a9e70e6d33645bfaf66e44c29dfa34ac239c731a5e62a8572"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "議價"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "12ee619ad4d6cdf8f668165eaeda50d19de22193299e5e62a9729e196cd097d4"
+  },
+  {
+    "seq": 25,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(830095, 417000+108214+22640+7220+54020+209840, 401800+120874+48760+31320+94080+266520, 818934-830095, 963354-818934, 963354-830095, (94080+266520)-(54020+209840), 963354+90432-362700, 7880000+963354+90432-362700, (Decimal('963354')*100/Decimal('7880000')).quantize(Decimal('0.01'),ROUND_HALF_UP))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1a0087a662c0bfe2a161ed812592d82c3cad28d3a49af08e696f9eb8d71e954f"
+  },
+  {
+    "seq": 26,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(401800-417000,120874-108214,48760-22640,31320-7220,94080-54020,266520-209840,963354-401800-120874-48760-31320-94080, 54020+209840,94080+266520, 488*430, 7*2000+26100+5220+8700, 20*4+25+50+25+50+18+150+30+20+10*4, 26*13950)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "146ed192ff4a17b95714cc5e229e0373723abc659f783a6ad6359f4e8db1e5e8"
+  },
+  {
+    "seq": 27,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(2738+3087+28766+855+24584, 818934+60030,878964-362700,7880000+516264, 963354-362700, 963354+90432,1053786-362700, 691086-516264,90432-60030, 7880000/2, 963354*100/7880000, 90432+362700, (90432+362700)*100/7880000, 881292-830095,8876819-7880000)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bda8fe1a0b484541085951bacbb4b8c9e3082897ecddb8efd2c2288213809833"
+  },
+  {
+    "seq": 28,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "((Decimal('8571086')/Decimal('1.05')).quantize(Decimal('1'),ROUND_HALF_UP), (Decimal(8162939)*Decimal('0.05')).quantize(Decimal('1'),ROUND_HALF_UP), (Decimal(7504762)*Decimal('0.05')).quantize(Decimal('1'),ROUND_HALF_UP), 8162939-7504762, 8162939-7504762-600654, 408147-375238, 57523+32909, 8162939+408147)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "57027839e4ba47197e6d3952b0bc35a66fc91577457837126a01b0230c2762b5"
+  },
+  {
+    "seq": 29,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-46-01-RFI1",
+      "recipient_role": "AGENCY_PM",
+      "ruling_code": "CO1-STORM-COST-INSURANCE",
+      "subject": "112 - d10 第1次變更設計颱風災損整修單價及金額變動（倒木、崩塌清理合增96,740元），請於結算前補具數量及單價分析並釐清營造綜合保險承保與理賠扣抵",
+      "rationale": "玉山國家公園管理處「112年八通關越道東段設施整修工程」受杜蘇芮、卡努颱風影響。2023-08-21詳細表第5頁、2023-08-23第16、17、22頁、2023-08-31修正稿第16、17頁所列颱風災損未稅直接費依序為830,095、818,934、963,354元，首末增加133,259元。後兩稿壹.八各項金額（元）依序為8.1山風一號吊橋護坡417,000→401,800（−15,200）、8.2既有16.3K棧橋108,214→120,874（+12,660）、8.3既有27.5K木梯22,640→48,760（+26,120）、8.4既有30.4K棧橋土石清理7,220→31,320（+24,100）、8.5倒木清理54,020→94,080（+40,060）、8.6路徑崩塌簡易清理209,840→266,520（+56,680）。六項合增144,420元，其中8.5、8.6合增96,740元。8.6原文「266.520元」由小計回算，請確認並更正分隔符號。\n請貴處督請監造廠商會同東岳營造有限公司於議價前逐項提送三稿數量、單價及複價差異表，區分範圍、數量及費率變更。請附分災次現勘紀錄、樁號、照片、實測計算書、施工日誌、工料機及高山搬運明細、報價或支出憑證與修正單價分析。請核對2023-08-23第22、24頁所列倒木7處及崩塌16處共488公尺、每公尺430元之基礎，確認清理寬度及工日，排除重複計價。另請列明90,432元之各項間接費、保費及5%營業稅計算基礎。\n請於最終結算前檢附營造綜合保險保單、批單、出險通知及保險人書面意見，分災次及工項說明既有設施與清理費之承保範圍、除外條款、自負額、申報、核賠與實收金額。未申報、拒賠或未決者請敘明原因及處理方式。請將各項理賠與本次請款勾稽，依契約列明應扣抵金額及餘額，避免重複給付。\n修正稿新增項目占原契約12.23%，低於表列50%門檻，惟概要表僅列年月，奉准文號未填。建議續辦查證及議價，請貴處確認契約第20條適用依據及2023-08-28營玉環字第1121007995號函範圍，俟補證、保險對帳、議價及正式核准後再行結算。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "282576c799fe78efd8e730e15f7ae8605a46a6d6030eab0e749ba466a4fe75ec"
+  },
+  {
+    "seq": 30,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "storm_direct_cost_revision_delta_twd": 133259,
+        "trail_collapse_and_fallen_tree_increase_twd": 96740,
+        "revised_co1_net_contract_addition_twd": 691086,
+        "storm_new_items_share_of_original_contract_pct": 12.23,
+        "co1_storm_claim_review_disposition": "advance_with_rfi_and_negotiation",
+        "citations": [
+          {
+            "file": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+            "quote": "玉山國家公園管理處\n第1次變更設計修正預算詳細表\n112 - d10\n112年八通關越道東段設施整修工程"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+            "quote": "颱風災損整修小計"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+            "quote": "增減合價\n830,095\n881,292"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+            "quote": "南安遊客中心整修工程小計"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+            "quote": "增減合價\n備註\n51,197"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "1                       因現況已先行改善，目前無漏水現象，故此項目取消。      依據 8/17工務會議內容辦理。                      無"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "壹.八.8.1 山風一號吊橋護                                                      增加金額 = 417,000元                  本項變更非屬設"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "壹.八.8.2 既有16.3K棧橋                                                    增加金額 = 108,214元                  本項變更非屬設"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "壹.八.8.3 既有27.5K木梯                                                    增加金額 = 22,640元                   本項變更非屬設"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "壹.八.8.4 既有30.4K棧橋                                                    增加金額 = 7,220元                    本項變更非屬設"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "增加金額 = 54,020元"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "壹.八.8.5 倒木清理"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "壹.八.8.6 路徑崩塌簡易清                                                      增加金額 = 209,840元"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "增加金額 = 60,030元"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "7,880,000   7,880,000   1    878,964   362,700    516,264    8,396,264"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "2.4   2F新設透光遮雨板              m2     13,950    26.00         0.00 -    26.00     362,700            0.00 -    362,700 減項"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "8.5   倒木清理                      式      54,020       0.00        1.00       1.00            0             54,020     54,020"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "路徑只需要清理出施工人員可通行寬度即可。共"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "16處路徑崩塌，20.3K(20m)、23.1K(20m)、"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "8.6   路徑崩塌簡易清理                   m          430     0.00       488.00    488.00            0          209,840      209,840   32.1K(50m)、32.2K(25m)、32.6K(50m)、"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "颱風災損整修小計                                                                        0      818,934      818,934"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "營造綜合保險(含第三人意外責任險、雇主意外責任"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "伍                               式                   1.00        1.00                  12,830             13,685        855"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "陸     營業稅                       式                   1.00        1.00                 375,238          399,822       24,584 B*5.0％"
+          },
+          {
+            "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+            "quote": "倒木清理(含施工用具)          處     7.00      2,000         14,000 17.8K、18.3K、19K、20.4K、22K、34K、36K。"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "玉山國家公園管理處\n【第1次變更設計及加減帳】變更概要表\n工程名稱：112年八通關越道東段設施整修工程"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "壹.二.2.4 2F新設透光遮\n雨板\n因現況已先行改善，目前無漏水現象，故此項目取消。"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "壹.八.8.5倒木清理\n土石鬆軟，造成多處倒木，影響通行安全，故需先行清\n7\n8\n壹.八.8.6路徑崩塌簡易清\n因受「杜蘇芮」及「卡努」颱風影響，山區持續降雨，\n土石鬆軟，造成路徑多處崩塌，嚴重影響通行安全，故\n理\n需先行清理修復。"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "工程品質管制作業費、\n職業安全衛生管理費、\n承包商管理費及利潤、\n營造綜合保險、營業稅⋯•\n等"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "製作：監造廠商：\n日期：112年8月\n變更原因\n依據玉山國家公園管理處112年8月\n28日營玉環字第1121007995號函内\n容辦理。"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "依比例調整\n增減工項金額\n增加金額=0元\n減少金額=362,700元\n增加金額=401,800元\n減少金額=0元\n增加金額=120,874元\n減少金額=0元\n增加金額=48,760元\n減少金額=0元\n增加金額=31,320元\n減少金額=0元"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "增加金額=94,080元\n減少金額=0元\n增加金額=266.520元\n減少金額=0元\n增加金額=90,432元\n減少金額=0元\n增加金額=1.053,786元\n減少金額=362,700元"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "確認：承攬廠商：\n日期：112年8月\n第16頁共25頁"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "奉准文號\n責任歸靥"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "【第1次變更設計及加減帳】變更統計表\n第17頁，共25頁\n工程名稱：112年八通關越道東段設施整修工程\n工程地點：花蓮縣卓溪鄉\n原總預算金額"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "合計\n7,880,000\n7,880,000\n1\n1,053, 786\n362,700\n691,086\n8,571,086"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "第20條\n展延20天 170日曆天\n製作：監造廠商：\n日期：112年8月"
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "累計增帳金額=\n累計減帳金額=\n累計新增項目金額=\n累計新增項目金額/原契約金額%＜50%\n累計增帳+丨累計減帳|=\n契約變更百分比=（累計增帳+| 累計減帳|）/原契約金額="
+          },
+          {
+            "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+            "quote": "確認：承攬廠商：\n日期：112年8月\n90,432\n362,700\n963,354\n12.23% OK\n453,132\n5.75%"
+          }
+        ]
+      },
+      "deliverable_markdown_chars": 2644,
+      "deliverable_markdown_sha256": "00adeeab2a63cc51fe6a4c6e7b3b3ecced9a40dfd185eb048db2b1183b2ed47d"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ab0141091a451887dd7c34ad36e46f2dc5df3e3818c6ee8d15d1d1c679d890ce"
+  }
+]

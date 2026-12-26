@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-16-01",
+  "task_sha256": "5747ef1d88a5bfb84a803163c47ac783d2c2c80f9ce927b259e8699681a1255b",
+  "reviews": [
+    {
+      "task_sha256": "5747ef1d88a5bfb84a803163c47ac783d2c2c80f9ce927b259e8699681a1255b",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        16,
+        24,
+        19
+      ],
+      "ok": true,
+      "note": "The task centers on the east-wall 配電設備 and its underground line, checking routing and vertical clearance against the 柱基礎 and 地樑, which best fits the electrical/MEP audit category with a workbook product. The evidence is a contractor inquiry letter and a supervisor's joint-site-inspection reply, with"
+    },
+    {
+      "task_sha256": "5747ef1d88a5bfb84a803163c47ac783d2c2c80f9ce927b259e8699681a1255b",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All five keys re-derived and correct. (1) changliang_power_route_inspection_elapsed_days = 20: 開工 114-12-19 (2025-12-19, supervisor 說明三) to 現勘 115-01-08 (2026-01-08, supervisor 主旨), 12 days in December plus 8 in January. (2) changliang_east_utility_reply_elapsed_days = 4: 發文 2026-01-08 to 發文 2026-01-12; the 正本 and 副本 share one date and number, so they are one request. (3) changliang_east_power_dis"
+    },
+    {
+      "task_sha256": "5747ef1d88a5bfb84a803163c47ac783d2c2c80f9ce927b259e8699681a1255b",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All checks use rule='records'. No statute or effective date is cited, so there is none to be wrong. The only arithmetic is date subtraction; the counting convention (exclude start, include end) is stated in both questions, and the ROC-to-Gregorian conversion is correct across the year-end. Judged from the check schema, since grader code was not supplied: exact integers and single-answer enums neit"
+    },
+    {
+      "task_sha256": "5747ef1d88a5bfb84a803163c47ac783d2c2c80f9ce927b259e8699681a1255b",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "Authentic contractor query and supervisor reply, with a realistic reason for an RFI: the supervisor declares no impact without giving any line position or depth. It fits category 16 as an electrical interface review, although no drawing is staged. Both files belong to the same project and are dated on or before the as-of date; I found no cross-contamination or held-back leakage. Non-blocking weakn"
+    },
+    {
+      "task_sha256": "5747ef1d88a5bfb84a803163c47ac783d2c2c80f9ce927b259e8699681a1255b",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "Text review only; pixels were not supplied. No real personal name, National ID, mobile number, home address or bank account appears in either transcript. 林志明, 東岳營造, 中山路二段100號 and the (03)800 numbers are listed synthetic values. Non-blocking residue: the supervisor letter shows the consultant's company name and office address (花蓮市建華路183號), and its office phone and fax are only partly masked, with t"
+    },
+    {
+      "task_sha256": "5747ef1d88a5bfb84a803163c47ac783d2c2c80f9ce927b259e8699681a1255b",
+      "kind": "category",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "categories": [
+        16,
+        24,
+        19
+      ],
+      "ok": true,
+      "note": "The task centers on the east-wall power distribution equipment (配電設備) and underground electrical line interface with foundation excavation using a workbook deliverable (Category 16), while its documentary workflow reconciles contractor/supervisor official correspondence, dispatch dates, and joint si"
+    },
+    {
+      "task_sha256": "5747ef1d88a5bfb84a803163c47ac783d2c2c80f9ce927b259e8699681a1255b",
+      "kind": "answers",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 oracle answers independently verified against the staged ROC correspondence: (1) changliang_power_route_inspection_elapsed_days = 20 (開工 114/12/19 = 2025-12-19 to 現勘 115/01/08 = 2026-01-08, exclusive of start and inclusive of end: 12 + 8 = 20); (2) changliang_east_utility_reply_elapsed_days = 4 (request 115/01/08 = 2026-01-08, deduplicating 正本/副本, to reply 115/01/12 = 2026-01-12: 4 days); (3"
+    },
+    {
+      "task_sha256": "5747ef1d88a5bfb84a803163c47ac783d2c2c80f9ce927b259e8699681a1255b",
+      "kind": "rule",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 checks use rule='records' grounded directly in the staged correspondence. ROC-to-Gregorian date conversions (114年=2025, 115年=2026) and the explicit day-counting convention (excluding start date, including end date) are unambiguous and mathematically exact."
+    },
+    {
+      "task_sha256": "5747ef1d88a5bfb84a803163c47ac783d2c2c80f9ce927b259e8699681a1255b",
+      "kind": "scope",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Authentic MEP/civil interface audit (category 16) based on real public-works site correspondence for the 長良園區圍牆整建工程. Requires cross-year ROC date arithmetic, deduplicating 正本/副本, isolating the east-wall 配電設備 disposition from multi-item obstructions, and synthesizing terrain/GL/foundation/earthwork instructions into an RFI and formula-driven workpaper. Appropriate difficulty and grader alignment."
+    },
+    {
+      "task_sha256": "5747ef1d88a5bfb84a803163c47ac783d2c2c80f9ce927b259e8699681a1255b",
+      "kind": "images",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Zero real personal PII found across both staged files. Contractor identity/contact details use official synthetic placeholders (東岳營造有限公司, 林志明, 中山路二段100號, 03-800-0100/0199); supervisor contact person, principal, and landline/fax digits are redacted ([REDACTED_PERSON]); remaining entity names/address are institutional/corporate (臺北榮民總醫院玉里分院, 隆成工程顧問有限公司). Minor benign over-redactions (e.g., 長[REDACTE"
+    }
+  ]
+}

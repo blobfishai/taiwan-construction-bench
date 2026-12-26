@@ -1,0 +1,172 @@
+{
+  "verdict": {
+    "changliang_nov_schedule_price_finding": "分院長良園區｜不足認定",
+    "changliang_purchased_rebar_change_kg": -29480,
+    "changliang_structural_concrete_net_change_m3": -703,
+    "changliang_panel_skilled_labour_change_gong": 34.26,
+    "changliang_boq_budget_variance_twd": 5671575,
+    "citations": [
+      {
+        "file": "inbox/公開招標_redacted.txt",
+        "quote": "公告日：114/11/17"
+      },
+      {
+        "file": "inbox/公開招標_redacted.txt",
+        "quote": "標案案號                YL1141029C"
+      },
+      {
+        "file": "inbox/公開招標_redacted.txt",
+        "quote": "標案名稱                114年度玉里分院長良園區圍牆整建工程"
+      },
+      {
+        "file": "inbox/公開招標_redacted.txt",
+        "quote": "預算金額             9,977,625元"
+      },
+      {
+        "file": "inbox/公開招標公告_redacted.txt",
+        "quote": "公告日：114/05/12"
+      },
+      {
+        "file": "inbox/公開招標公告_redacted.txt",
+        "quote": "標案案號              YL1140430C"
+      },
+      {
+        "file": "inbox/公開招標公告_redacted.txt",
+        "quote": "標案名稱              114年度玉里分院及長良園區圍牆整建工程"
+      },
+      {
+        "file": "inbox/公開招標公告_redacted.txt",
+        "quote": "預算金額           15,649,200元"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "114年度玉里分院長良園區圍牆整建工程"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "114年度玉里分院及長良園區圍牆整建工程"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "總價(總計)"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "總價(總計)"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "主體設施工程"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "主體設施工程"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "商購鋼筋"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "54135"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "鋼筋加工及組立"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "商購鋼筋"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "24655"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "鋼筋加工及組立"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "結構用混凝土，140kgf/cm2，預拌，含澆"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "199"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "結構用混凝土，預拌，210kgf/cm2，含澆"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "998"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "結構用混凝土，140kgf/cm2，預拌，含澆"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "208"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "結構用混凝土，預拌，210kgf/cm2，含澆"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "286"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "預鑄式輕質水泥板(厚度8~10cm)加工及組"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "807"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "其他技術工"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "0.02"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "普通工，小工"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "預鑄式輕質水泥板(厚度8~10cm)加工及組"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "1260"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "其他技術工"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "0.04"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+        "quote": "單 價"
+      },
+      {
+        "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+        "quote": "單 價"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "e096c9c2bcd3e912a922e0e9d7d6b737089319a062652130c8c094fd6c84ec25",
+  "deliverable_markdown_chars": 872,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "aabac2f1ce886a8276e0219363b5cf6ff73ce1e088218fc267bbade66a92b43c"
+}

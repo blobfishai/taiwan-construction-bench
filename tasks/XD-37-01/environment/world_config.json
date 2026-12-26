@@ -1,46 +1,68 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.0.0",
+  "world_version": "4.1.0",
   "task_id": "XD-37-01",
   "view_id": "view_a",
-  "as_of_date": "2025-11-15",
+  "as_of_date": "2018-12-13",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
+  "item_dates": {
+    "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt": "2018-12-10",
+    "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt": "2018-12-13"
+  },
   "deliverables": [
-    "workpaper.xlsx",
     "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
+  "min_formulas": 0,
+  "min_citations": 0,
+  "min_distinct_cited_files": 0,
   "public_contract": {
     "task_id": "XD-37-01",
     "view_id": "view_a",
-    "as_of_date": "2025-11-15",
+    "as_of_date": "2018-12-13",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "workzone_required_diamond_sign_side_cm",
+        "key": "shanfeng_board_posted_duration_days",
         "type": "integer",
-        "description": "Required diamond construction warning sign side length (cm: 70 standard, 90 high-speed/expressway >=60 km/h) under 道路交通標誌標線號誌設置規則§142"
+        "tolerance": 0,
+        "description": "Total posted construction duration (in integer calendar days, inclusive of both the posted start date and the posted completion date) shown on the Soil and Water Conservation notice board (水土保持設施施工告示牌) in Page 5 of the staged rectification attachment."
       },
       {
-        "key": "workzone_flashing_lamp_compliant",
-        "type": "boolean",
-        "description": "Whether the field-tested nighttime flashing warning lamp falls within the statutory 20-40 cd band under §144"
+        "key": "shanfeng_inspection_to_deadline_days",
+        "type": "integer",
+        "tolerance": 0,
+        "description": "Calendar-day interval from the site inspection date to the required rectification deadline specified under Contract Article 11 quality management (契約第11條工程品管規定) in official letter 營玉環字第1071003522號, calculated as deadline date minus inspection date (in integer calendar days)."
       },
       {
-        "key": "noise_zone_evening_leq_db",
+        "key": "shanfeng_accident_escalation_span_hours",
         "type": "integer",
-        "description": "Statutory evening (19:00-22:00) construction Leq limit in dB(A) for the governing Noise Control Zone under 噪音管制標準§6"
+        "tolerance": 0,
+        "description": "Escalation time span (in integer hours) in the staged accident reporting flowchart (圖20意外事故處理通報流程圖, Page 6) between the initial site-office written fax reporting deadline and the final ministry-level major occupational accident reporting deadline, calculated as final deadline hours minus initial deadline hours."
       },
       {
-        "key": "noise_zone_night_lmax_db",
-        "type": "integer",
-        "description": "Statutory nighttime construction Lmax limit in dB(A) for the governing Noise Control Zone under 噪音管制標準§6 (Class 1-2: 70 dB; Class 3-4: 75 dB)"
+        "key": "shanfeng_rectification_package_audit_finding",
+        "type": "enum",
+        "options": [
+          "complete_formal_package_verified",
+          "missing_letter_and_wrong_agency_flow",
+          "only_formwork_defect_addressed_no_board",
+          "deadline_expired_before_photo_submittal"
+        ],
+        "description": "Primary documentary and compliance audit finding when reconciling the staged rectification attachment against the submission requirements of official letter 營玉環字第1071003522號 and the project's contracting authority as of 2018-12-13."
+      },
+      {
+        "key": "shanfeng_rectification_submittal_disposition",
+        "type": "enum",
+        "options": [
+          "approve_rectification_closeout",
+          "hold_for_supplement_and_recheck",
+          "reject_and_assess_default_penalty"
+        ],
+        "description": "Supervision review disposition for rectification submittal XD-37-01-SUB1 as of 2018-12-13, based on the staged inspection letter and rectification attachment."
       }
     ]
   },

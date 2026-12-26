@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 75,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-41-01",
+    "view_id": "view_a",
+    "as_of_date": "2023-08-25",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "de6e26c040e73803b2fa62bb0aa3d16eae7cadefca7b008a59fa3ae560ed9d15",
+    "visible_count": 8,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/002工程契約條款補充規定1120105-f1.docx",
+      "drive/01工程採購契約1120411-f1.docx",
+      "drive/04.開工切結書_redacted.txt",
+      "drive/16.空污費試算表.xlsx",
+      "drive/寄件備份-001_公司營運_2023_redacted.txt",
+      "drive/法規/法規-營建工程空氣污染防制費.txt",
+      "drive/說  明  書.docx",
+      "inbox/空污費逾期繳款申請書.docx"
+    ],
+    "opened_count": 8,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [],
+    "submittal_dispositions": [
+      {
+        "disposition_id": "SUB-001",
+        "submittal_id": "XD-41-01-SUB1",
+        "disposition": "REJECT",
+        "statutory_basis": "營建工程空氣污染防制設施管理辦法第3條、第4條及附表一「其他營建工程」：工程合約經費（不含營業稅）達新臺幣180萬元者為第一級營建工程 (§§3, 4 and Table 1, Class 1)；營建工程空氣污染防制費收費費率附表「其他營建工程」第一級費率2.8‰；空氣污染防制法第16條第1項第1款；工程採購契約112-d10第3條第4款 (Article 3(4))、第6條第1款、第23條第11款；工程採購契約條款補充規定1120105有關空氣污染防制費申報繳納之規定",
+        "notes": "Wrong works category. The calculator (111年以後試算表) files the works as code 1, RC building: 589.32 m² × 5 months × 2.65 = NT$7,808. The works repair trail facilities, so code Z 其他營建工程 applies and the fee is charged on the contract price without business tax: 7,880,000 ÷ 1.05 = NT$7,504,762. That is above the NT$1,800,000 threshold, so the works are Class 1 at 2.8‰: base fee NT$21,013, shortfall NT$13,205. This category does not use floor area, so no area retest is needed. The overdue application of 2023-08-24 came 59 days after the certified site entry of 2023-06-26. Resubmit with code Z and the contract price without business tax, and attach the EPB payment slip. Late surcharge and interest are not assessed here."
+      }
+    ],
+    "calc_calls": 4,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  }
+}

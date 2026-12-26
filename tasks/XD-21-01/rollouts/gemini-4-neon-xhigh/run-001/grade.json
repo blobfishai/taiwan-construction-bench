@@ -1,0 +1,130 @@
+{
+  "task_id": "XD-21-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "workbook",
+  "parts": {
+    "answers": true,
+    "workbook": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": false,
+  "grounding_score": 0.2,
+  "workpaper_passed": true,
+  "memo_passed": null,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": false,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "batong_oct20_log_progress_variance_pp": {
+        "passed": true,
+        "expected": -9.8,
+        "got": -9.8,
+        "type": "decimal"
+      },
+      "batong_oct18_20_helper_cumulative_change": {
+        "passed": true,
+        "expected": -15,
+        "got": -15,
+        "type": "integer"
+      },
+      "batong_oct18_20_weather_activity_review": {
+        "passed": true,
+        "expected": "下午天氣改變，兩日均無記事",
+        "got": "下午天氣改變，兩日均無記事",
+        "type": "enum"
+      },
+      "batong_dafen_shanfeng_progress_change_pp": {
+        "passed": true,
+        "expected": -0.92,
+        "got": -0.92,
+        "type": "decimal"
+      },
+      "batong_oct20_remaining_duration_residual": {
+        "passed": true,
+        "expected": -21,
+        "got": -21,
+        "type": "integer"
+      }
+    },
+    "valid_citations": 3,
+    "distinct_cited_files": [
+      "0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "112八通關監造月報及記錄表(1121001-1121031)(用印_redacted.txt"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "batong_oct20_log_progress_variance_pp": false,
+      "batong_oct18_20_helper_cumulative_change": false,
+      "batong_oct18_20_weather_activity_review": true,
+      "batong_dafen_shanfeng_progress_change_pp": false,
+      "batong_oct20_remaining_duration_residual": false
+    },
+    "missing_claim_evidence": [
+      "batong_oct20_log_progress_variance_pp",
+      "batong_oct18_20_helper_cumulative_change",
+      "batong_dafen_shanfeng_progress_change_pp",
+      "batong_oct20_remaining_duration_residual"
+    ],
+    "grounding_ok": false,
+    "grounding_score": 0.2
+  },
+  "workpaper": {
+    "passed": true,
+    "totals_not_calculated": [],
+    "formula_count": 66,
+    "min_formulas": 0,
+    "error_cells": [],
+    "matched_live_formulas": {
+      "batong_oct20_log_progress_variance_pp": true,
+      "batong_oct18_20_helper_cumulative_change": true,
+      "batong_dafen_shanfeng_progress_change_pp": true,
+      "batong_oct20_remaining_duration_residual": true
+    },
+    "matched_any_cell": {
+      "batong_oct20_log_progress_variance_pp": true,
+      "batong_oct18_20_helper_cumulative_change": true,
+      "batong_dafen_shanfeng_progress_change_pp": true,
+      "batong_oct20_remaining_duration_residual": true
+    },
+    "labeled_row_matches": {
+      "batong_oct20_log_progress_variance_pp": true,
+      "batong_oct18_20_helper_cumulative_change": true,
+      "batong_dafen_shanfeng_progress_change_pp": true,
+      "batong_oct20_remaining_duration_residual": true
+    },
+    "require_labeled_rows": true,
+    "live_formula_hits": 4,
+    "min_live_formula_hits_required": 2,
+    "computed_checks_count": 4,
+    "live_formula_ratio": 1.0
+  },
+  "memo": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

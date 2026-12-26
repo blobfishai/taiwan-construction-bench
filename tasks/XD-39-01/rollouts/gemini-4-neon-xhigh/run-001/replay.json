@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 94,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-39-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-12-29",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "58fe75a1c027a7623c68e5d3c524ee9510e68b3d2179881c681cf8cb81aa0fdc",
+    "visible_count": 5,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/03.工程契約_redacted.txt",
+      "drive/19.施工規範(merger)_redacted.txt",
+      "drive/施工及品質計畫1218_redacted.txt",
+      "drive/職安計畫1218_redacted.txt",
+      "inbox/1141218-1141218001號-檢送計劃書.docx"
+    ],
+    "opened_count": 5,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [],
+    "submittal_dispositions": [
+      {
+        "disposition_id": "SUB-001",
+        "submittal_id": "XD-39-01-SUB1",
+        "disposition": "REJECT",
+        "statutory_basis": "補充施工說明書拾、一（相關工程人員設置規定：（四）品管人員1名不得兼任、（五）勞安衛生人員1名不得兼任、兼辦定義明定勞安衛生業務例外、工地負責人亦不得擔任品管工程或勞安衛生等人員、專任工程人員不得擔任上述任何一項職務）、玖、三及拾参、八、十二、十三、十四（計畫內容不符應予核退修正並限期重新提報，及作業環境測定與管理要求）；採購契約書第1條(三)5.（施工補充說明書優於施工規範）、第5條(一)2.(3)及(7)（每期估驗保留款5%，違反勞安或環保規定情節重大者得提高為原規定之2倍即10%）、第9條(三)（工地主任應專駐於工地且不得兼任工地其他職務）、第9條(四)1.及(五)、第11條(四)及(九)；政府採購法第70條、公共工程施工品質管理作業要點、營造業法第30條及第32條、職業安全衛生法第23條及第27條、職業安全衛生管理辦法第3條、職業安全衛生設施規則（高氣溫戶外作業熱危害預防）及加強公共工程職業安全衛生管理作業要點。",
+        "notes": ""
+      }
+    ],
+    "calc_calls": 3,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

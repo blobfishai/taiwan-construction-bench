@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-07-01",
+  "task_sha256": "fd4bdbe635f5e1823995f4cd2cacc1e4886b9c13f7555eaa67130b0e9aded33a",
+  "reviews": [
+    {
+      "task_sha256": "fd4bdbe635f5e1823995f4cd2cacc1e4886b9c13f7555eaa67130b0e9aded33a",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        7,
+        31,
+        1
+      ],
+      "ok": true,
+      "note": "The task sets up a 派工 control register for a 開口契約: the cumulative-order monetary ceiling, the dispatch window and commencement under the 履約期限, and whether dispatch unit prices are locked, which matches category 07 (上限金額、通報派工與單價鎖定). Category 31 is next because it also covers open-end dispatch ceiling"
+    },
+    {
+      "task_sha256": "fd4bdbe635f5e1823995f4cd2cacc1e4886b9c13f7555eaa67130b0e9aded33a",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All four keys were re-derived independently and match. (1) batong113_cumulative_order_authority = signed_terms: 採購金額 and 預算金額 are the same 4,440,841元, 後續擴充 is 否, and award is by 最低標 with a 底價. The notice therefore gives neither the award price nor any contractual cap, and adding the two figures would double-count. published_budget is the only tempting alternative, but a budget is not the contractu"
+    },
+    {
+      "task_sha256": "fd4bdbe635f5e1823995f4cd2cacc1e4886b9c13f7555eaa67130b0e9aded33a",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All four checks use rule='records'. No statute, effective date or external formula is asserted, and the contract logic and day-count convention are valid. The notice's own citation of 採購法第18條、第19條 fits an open tender in the 公告金額以上未達查核金額 band and is not graded. Every oracle value is in its option list, zero tolerance suits an exact day count, and the RFI id and 派工 subject match the instruction. Two"
+    },
+    {
+      "task_sha256": "fd4bdbe635f5e1823995f4cd2cacc1e4886b9c13f7555eaa67130b0e9aded33a",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "Authentic and within category 7: the source is a 開口契約 tender notice, and withholding the monetary cap, start date and unit rates from the dispatch register until the signed contract is checked is genuine contract-administration work. It is solvable from the single file, and no future-dated or held-back material is visible. Difficulty is low but not trivial: one three-page source, simple date arith"
+    },
+    {
+      "task_sha256": "fd4bdbe635f5e1823995f4cd2cacc1e4886b9c13f7555eaa67130b0e9aded33a",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No real personal PII found in the supplied transcript. The contact person is [REDACTED_PERSON], the e-mail is contact@example.invalid, the contact phone and fax are 03-800-* placeholders, and there are no national IDs, mobile numbers, home addresses or bank accounts. Some real digits survive redaction on page 3 (23565307, 2228888, 29177777, 0800286586). They are listed as complaint lines for 內政部採購"
+    },
+    {
+      "task_sha256": "fd4bdbe635f5e1823995f4cd2cacc1e4886b9c13f7555eaa67130b0e9aded33a",
+      "kind": "category",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "categories": [
+        7,
+        31,
+        28
+      ],
+      "ok": true,
+      "note": "The task directly reviews an open-end framework contract (開口契約) tender notice to establish the cumulative dispatch monetary ceiling, commencement authority, and dispatch rate-lock rules in a decision letter, matching category 7 exactly. Category 31 is the next closest open-end dispatch ceiling and p"
+    },
+    {
+      "task_sha256": "fd4bdbe635f5e1823995f4cd2cacc1e4886b9c13f7555eaa67130b0e9aded33a",
+      "kind": "answers",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 4 checks independently verified against drive/公開招標資訊_redacted.txt: (1) batong113_cumulative_order_authority='signed_terms' is correct because the staged record is only the 2024-04-22 tender notice (採購金額=預算金額=4,440,841元, 後續擴充=否, 最低標) with no award notice or signed contract establishing the actual contractual ceiling; (2) batong113_june_review_remaining_calendar=193 is exact for 2024-06-21 (excl"
+    },
+    {
+      "task_sha256": "fd4bdbe635f5e1823995f4cd2cacc1e4886b9c13f7555eaa67130b0e9aded33a",
+      "kind": "rule",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 4 checks use rule='records' grounded directly in the staged tender notice, standard Taiwan open-end procurement record logic, and exact calendar-day arithmetic (193 days). No statutory misapplication or formula error."
+    },
+    {
+      "task_sha256": "fd4bdbe635f5e1823995f4cd2cacc1e4886b9c13f7555eaa67130b0e9aded33a",
+      "kind": "scope",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Authentic category 7 (open-end framework contract dispatch rules) pre-activation review testing whether a tender notice alone supports ceiling authority, commencement recording, and dispatch rate locking, paired with an exact remaining-term calculation and RFI action."
+    },
+    {
+      "task_sha256": "fd4bdbe635f5e1823995f4cd2cacc1e4886b9c13f7555eaa67130b0e9aded33a",
+      "kind": "images",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Zero real personal PII found in drive/公開招標資訊_redacted.txt. Personal contact name is redacted ([REDACTED_PERSON]), agency contact numbers/emails use official synthetic placeholders (03-800-*, contact@example.invalid), and remaining addresses/hotlines belong strictly to public government agencies and complaint/audit offices."
+    }
+  ]
+}

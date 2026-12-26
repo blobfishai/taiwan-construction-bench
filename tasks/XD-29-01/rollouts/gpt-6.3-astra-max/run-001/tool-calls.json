@@ -1,0 +1,366 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "0e2818ad414443d15ef5d11d824c6c24c7b85323eb9d9a0b9cccb020ede1a0b4"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "d2072be162daadf60e99b0550e6b904bb8c65076ca0d8598e73e0a85a3835e10"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "211d4d884e7d3f2b11bd0c8be50b128884c161effbba40a3e2a5b040912916df"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6167afc6a7b321fbb3bc3400708a84a0798e1d7ab31a5d635cca2403714a05a5"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-營業稅.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "17609fac1de8c287d862be83dee38c1d21da5ab9607c6227c8f89349cfbf5d43"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/預付款使用計畫書-107山風.docx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7c7d4caf5fe984d9f7d85885bad36db850d9fed51694920e022a7f2ea26f7d37"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9efbc8828efba207672bde177eae1943550f6471a214620a8d6dcb701ff9ae8a"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fb8a23a2e79c530ecbde31a2ed0373b4f5296a320baecd0fc386269908cc8661"
+  },
+  {
+    "seq": 10,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ba4c86ffb31cfe58057b1b2704013ead374ab642e087fc8523efdc1bf8f8e12d"
+  },
+  {
+    "seq": 11,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c5c598bb4d85f994564e5a7b546269b6633923f8701165df676822f77928ae73"
+  },
+  {
+    "seq": 12,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT table_name,sheet_name,columns_json FROM _sheets_catalog"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c97d978f54ae91fe11222cdf1a138bbaa9880060454e85739bdbd7827429d504"
+  },
+  {
+    "seq": 13,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT \"工程名稱_107年度山風一號吊橋及周邊設施整修工程\" AS A,\"col_2\" AS B,\"col_3\" AS C,\"包商名稱_友商營造有限公司\" AS E,\"col_6\" AS F,\"會計科目\" AS H,\"col_10\" AS J,\"col_11\" AS K,\"col_13\" AS M FROM \"sheet_1080805_107山風吊橋_第3次估驗_預付款_請款單_第3次\" "
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "98ab247926af775c806c57b774050eb30932add57d634920d3b8a9de147cc5d0"
+  },
+  {
+    "seq": 14,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT \"工_程_名_稱\" AS A,\"col_2\" AS B,\"col_3_107年度山風一號吊橋及周邊設施整修工程\" AS C,\"col_4\" AS D,\"col_5\" AS E,\"col_6\" AS F,\"攬約編號\" AS G,\"col_8\" AS H,\"col_9_107_玉環契字第107_d08號\" AS I,\"col_10\" AS J,\"col_11\" AS K,\"col_12\" AS L,\"col_13\" AS M,\"col_14\" AS N,\"col_15\" AS O,\"col_16\" AS P FROM \"sheet_1080805_107山風吊橋_第3次估驗_預付款_估驗單_第3次\" "
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "209abd478f7d337f41daeaff365abdf9f8ab9b6acf255e4d396fa51b2cef71e2"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "預付款",
+      "limit": 55
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e858c58790e70bacdd327d71d176522440f4a8d34e7b656aae4b5c1acadac920"
+  },
+  {
+    "seq": 16,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT SUM(CASE WHEN col_6 IS NOT NULL THEN col_6 ELSE ROUND(col_4*col_5,0) END) AS gross, SUM(CASE WHEN 工_程_名_稱='七' THEN ROUND(col_4*col_5,0) ELSE 0 END) AS vat, SUM(CASE WHEN 工_程_名_稱 IN ('二','三','四','五','六','七') THEN 0 WHEN col_6 IS NOT NULL THEN col_6 ELSE ROUND(col_4*col_5,0) END) AS works, count(*) as lines FROM \"sheet_1080805_107山風吊橋_第3次估驗_預付款_估驗單_第3次\" WHERE typeof(col_4) IN ('integer','real') AND typeof(col_5) IN ('integer','real')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b0531737e710b79d9df1c8056edb1e3b3a5594d4e99f5fcf2688aebecb8846ba"
+  },
+  {
+    "seq": 17,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(11977910-19701000*30//100, 5910300*50//100, 971799*1-938143, (Decimal(19701000)/Decimal(\"1.05\")).quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP), (Decimal(19701000)/Decimal(\"1.05\")*Decimal(\"0.05\")).quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4260dc12f50021e2879eaa1f713d6c1f33fcdea013edc777a8390bea606fe97c"
+  },
+  {
+    "seq": 18,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(207382+151786+911772+1953644+87168+42525+1386656+283706+883947+384446+18540+543908+74388+67094+1669327+144720+878168+731808+2188000+141420+95460+370546+638535+209340+298844+290754+291390+453881+30366+155077+148344+8500+44502+51424+66753+198773+128561+249208+0+0+0+0+0+0+0+493760+41202+329613+1387619+30000+938143, 20407785-19701000, 19701000-938143, 20407785-971799, 11977910-5910300, 11977910/19701000)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ffc0ba640ea6235b09a78e5e27d9473522d0d0dc0c3c376135ed56681f174d11"
+  },
+  {
+    "seq": 19,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "11977910"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "df9a02ab3ac2a5bc84b297506efb5302d35630f4b2c3c5eccccfd7a0ba0801b1"
+  },
+  {
+    "seq": 20,
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "item_code": "XD-29-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 6067610,
+      "statutory_basis": "內政部營建署暨所屬各機關工程預付款作業規定第3點（第三點，2017-10-30 修訂）「本工程預付款為契約總價〔30％〕以下，金額上限及項目另依補充施工說明辦理。」第7、9、10點規範扣回及增價後之比較。工程採購契約第5條第1款第1目納入本規定，依同款第2目（1）F 一次通知補正。",
+      "notes": "107-d08｜2019-08-08｜第3期。請款單(第3次) C7 以前累計工程預付款 11,977,910 元，減 2018 年 11 月預付款使用計畫書所列 19,701,000 × 30%＝5,910,300 元，高列 6,067,610 元（含稅，以正數記差額）。退請核對原核撥、專戶及歷期扣回憑證，更正 C7 及連動扣款。差額僅為基數高列，尚未核定溢領或本期扣款。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ec623de1283313f24f3ea3e902dcf4513d494a460544899b9c3ecd5264d6cd7c"
+  },
+  {
+    "seq": 21,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "shanfeng107_advance_base_overstatement_twd": 6067610,
+        "shanfeng107_guarantee_half_release_threshold_twd": 2955150,
+        "shanfeng107_revised_vs_orig_vat_delta_twd": 33656,
+        "shanfeng107_contract_tax_excl_base_twd": 18762857,
+        "shanfeng107_claim3_advance_audit_disposition": "return_for_advance_base_correction",
+        "citations": [
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "108年8月8日"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "施工地點：花蓮縣卓溪鄉 | 契約編號：(107 )玉環契字第107-d08號 | 請款期數：第3期"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "項           目 | 以 前 累 計 款 額 | 本 期 款 額 | 截 止 本 期 累 計 款 額"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "工程預付款 | 11977910 |  [='估驗單(第3次)'!J63] |  [=E7+C7]"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "預付款扣回％(應自估驗金額達契約總額20%起至80%止，隨估驗計價逐期平均扣回。) | 0 |  [=-ROUND(M10,0)] |  [=E10+C10] |  [=J8-20%] |  [=C7/(60%)*(J10)]"
+          },
+          {
+            "file": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+            "quote": "1. ■預付款：依「內政部營建署暨所屬各機關工程預付款作業規定」"
+          },
+          {
+            "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+            "quote": "中華民國106年10月30日營署工務字第1061016207號函修訂"
+          },
+          {
+            "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+            "quote": "三、本工程預付款為契約總價〔30％〕以下，金額上限及項目另依補充施工說明辦理。"
+          },
+          {
+            "file": "inbox/預付款使用計畫書-107山風.docx",
+            "quote": "中華民國107年11月"
+          },
+          {
+            "file": "inbox/預付款使用計畫書-107山風.docx",
+            "quote": "預付款金額：依契約規定本工程預付款為契約總價[30%]以下。本工程契約價金計新台幣19,701,000元整。"
+          },
+          {
+            "file": "inbox/預付款使用計畫書-107山風.docx",
+            "quote": "計算式：19,701,000*30%=5,910,300元"
+          },
+          {
+            "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+            "quote": "四、預付款應於雙方簽定契約，由廠商向機關提出書面申請，廠商辦妥履約各項保證，依規定提送施工計畫並完成預付款保證作業，經機關核可後撥付。"
+          },
+          {
+            "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+            "quote": "八、預付款之保證，其保證金或保證書，廠商得於該項預付款償還達50％以上時，向機關申請解除50％之保證責任，其餘部分應俟該預付款全部清償後，一次解除保證責任。"
+          },
+          {
+            "file": "inbox/預付款使用計畫書-107山風.docx",
+            "quote": "七 | 加值型營業稅(約一~六之5%) | 式 | 1.000 | 938,143 | 938,143 | 1.000 | 295,953"
+          },
+          {
+            "file": "inbox/預付款使用計畫書-107山風.docx",
+            "quote": " | 總價(總計) |  |  |  | 19,701,000 | - | 6,215,013"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "項 | 項　　目 | 單 | 合約單價 | 合 約 計 數 | 以 前 完 成 | 本 期 完 成 | 合 計 完 成"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "七 | 加值型營業稅(約一~六之5%) | 式 | 971799 | 1 |  [=ROUND(D62*E62,0)] | 0.45 |  [=L62-J62] |  [=I57] |  [=ROUND(N61*0.05,0)] |  [=I62+G62] |  [=J62] | ok"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "發包工作費\n合計(一~七) |  [=F56+F57+F58+F59+F60+F61+F62] |  [=H56+H57+H58+H59+H60+H61+H62] |  [=J56+J57+J58+J59+J60+J61+J62] |  [=L56+L57+L58+L59+L60+L61+L62]"
+          },
+          {
+            "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+            "quote": "七、預付款之扣回方式，應自估驗金額達契約價金總額20％起至80％止，隨估驗計價逐期平均扣回。"
+          },
+          {
+            "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+            "quote": "九、減少契約總價，雙方應即依變更設計修正契約總價表（議價後）重新核算工程進度，其未返還之付款占原契約總價之百分比為基準比較，而將超出部分之預付款返還機關。"
+          },
+          {
+            "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+            "quote": "十、增加契約總價，雙方亦依前目方式辦理比較工程進度後，暫停自估驗計價款中扣回預付款作業，至未扣回之預付款占變更後契約總價之百分比達到前款基準百分比時方續行扣回預付款作業。"
+          },
+          {
+            "file": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+            "quote": "(四)契約價金，除另有規定外，含廠商及其人員依中華民國法令應繳納之稅捐、規費及強制性保險之保險費。"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "加值型及非加值型營業稅法第10條、同法施行細則第32條之1（節錄）"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "營業稅稅率，除本法另有規定外，最低不得少於百分之五，最高不得超過百分之十；其徵收率，由行政院定之。"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "營業稅稅率，除本法另有規定外，最低不得少於5%，最高不得超過10%，由行政院定之。目前稅率為5%。"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "銷項稅額＝當期開立統一發票總額÷ （1 ＋徵收率）× 徵收率"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "銷售額＝當期開立統一發票總額－銷項稅額"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "前項銷項稅額，尾數不滿通用貨幣一元者，按四捨五入計算。"
+          },
+          {
+            "file": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+            "quote": "如發現廠商有文件不符、不足或有疑義而需補正或澄清者，機關應一次通知澄清或補正，不得分次辦理。其審核及付款期限，自資料澄清或補正之次日重新起算；機關並應先就無爭議且可單獨計價之部分辦理付款。"
+          },
+          {
+            "file": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+            "quote": "該項估驗款每期均應扣除5%作為保留款（有預付款之扣回時一併扣除）。"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "估驗計價款額 | 0 |  [='估驗單(第3次)'!J56] |  [=E8+C8] |  [=ROUND(E8/'估驗單(第3次)'!F56,4)] | 本期估驗金額占總契約金額之百分比"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "小計(一.1~45) |  [=SUM(F11:F55)] |  [=SUM(H11:H55)] |  [=SUM(J11:J55)] |  [=SUM(L11:L55)] |  [=ROUND(J56/F56,2)]"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "本期估驗數 |  [=J63] | 本期實付數 |  [='[2]請款單(第2次)'!F18] | 累前實付累計數 |  [=G64+11977910]"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "6 | 舊主索與夾具回收成抗風索 | 式 | 42525 | 1 | 0 | 0 |  [=L16-J16] | 0 |  [=ROUND(D16*I16,0)] |  [=I16+G16] |  [=ROUND(D16*K16,0)] |  [='單價分析表(估驗)(第二次舊)'!F272] |  [=M16/D16] | 0 | ok | 未回收"
+          }
+        ]
+      },
+      "workpaper_xlsx_b64_chars": 98716,
+      "workpaper_xlsx_sha256": "4c8bdebfbb219949eb59091662109c928a2a453202f4e9b90821b0b89fcb1951"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e87be47ff603cbd11b376acaef9821523da3ca4f21555344e6f3400be2e44ff8"
+  }
+]

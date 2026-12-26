@@ -1,96 +1,137 @@
 {
   "task_id": "XD-31-01",
-  "base_pilot_task": "XD-31-01",
-  "wing": "Wing 5: Progress Payment Estimates, Price Escalation & Change Orders",
-  "sop_stages": "Stage 6-8 (Nodes 83-85, 94-95, 105)",
-  "code_pillars": [
-    "Pillar 1: MOENV Other Construction 2.8‰",
-    "Pillar 6: PCC Table 2 Design Cap (Art. 29)",
-    "Pillar 8: Stamp Tax"
-  ],
-  "as_of_date": "2026-05-10",
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "Reconcile the combined final settlement and liquidated damages for contractor 東岳營造有限公司 across Dispatch #1 and Dispatch #2 of Contract 114-d04 (114年八通關越道東段設施整修工程（開口契約）) in ./workspace/ (strictly excluding any third-party supervising consultant acceptance record in the bundle), AND apply Taiwan statutory rate schedules to that combined settled contractor amount: (1) Determine combined contractor settlement, net contractor payable after LD, and the agency's disposition of the 115/01/06 Dispatch #2 completion filing; and (2) Removing 5% VAT to obtain the tax-exclusive construction base, compute: (a) statutory MOENV 'Other Construction' (其他營建工程) air pollution fee, (b) contractor stamp tax (1‰), (c) maximum non-building Design & Tender Assist fee cap under 機關委託技術服務廠商評選及計費辦法 附表二 (Art. 29(2) tax-exclusive base), and (d) maximum agency engineering management fee cap (委託設計監造級距) on the combined tax-inclusive settlement.",
-  "deterministic_checks": [
-    {
-      "key": "combined_contractor_settlement_twd",
-      "type": "integer",
-      "description": "Combined final settlement price in TWD for 東岳營造有限公司 across Dispatch #1 + Dispatch #2 ONLY (excluding consultant contract 113-a02)"
-    },
-    {
-      "key": "net_contractor_payable_after_ld_twd",
-      "type": "integer",
-      "description": "Net combined contractor settlement in TWD after deducting combined liquidated damages"
-    },
-    {
-      "key": "dispatch2_jan06_completion_status",
-      "type": "enum",
-      "options": [
-        "ACCEPTED_ON_JAN06",
-        "REJECTED_UNDER_GPA_RULE_92",
-        "WAIVED_BY_SUPERVISOR"
-      ],
-      "description": "Agency disposition of the contractor's 115/01/06 Dispatch #2 completion filing"
-    },
-    {
-      "key": "batongguan_epa_class1_fee_twd",
-      "type": "integer",
-      "tolerance": 5,
-      "description": "Statutory MOENV air pollution fee in TWD for 'Other Construction' (其他營建工程) computed on the tax-exclusive combined contractor settlement"
-    },
-    {
-      "key": "batongguan_stamp_tax_twd",
-      "type": "integer",
-      "tolerance": 2,
-      "description": "Contractor stamp tax in TWD (1‰ of tax-exclusive combined settlement, truncated per Stamp Tax practice)"
-    },
-    {
-      "key": "batongguan_pcc_table2_design_cap_twd",
-      "type": "integer",
-      "tolerance": 5,
-      "description": "Maximum non-building Design & Tender Assist fee cap in TWD under 附表二 applied to the Art. 29(2) tax-exclusive combined settlement"
-    },
-    {
-      "key": "batongguan_agency_mgmt_fee_cap_twd",
-      "type": "integer",
-      "tolerance": 5,
-      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造級距) on the combined settled contractor total"
-    }
-  ],
   "split": "PUBLIC",
   "wing_num": 5,
   "wing_name": "Wing 5: Progress Payment Estimates, Price Escalation & Change Orders",
   "category_id": 31,
   "category_slug": "31-open-end-dispatch-cost-proration-audit",
-  "pilot_anchor_id": "XD-H07",
-  "has_paired_view_b": true,
-  "manifest_disjoint_file_count": 10,
-  "manifest_approx_mb": 3.24,
-  "views": {
-    "view_a": {
-      "as_of_date": "2026-05-10"
-    },
-    "view_b": {
-      "as_of_date": "2026-05-10",
-      "trigger": "Post-cutoff settlement reconciliation revises Batongguan combined settlement to NT$11,760,000 tax-inclusive, updating MOENV Class-1 fee, stamp tax, PCC Table 2 design cap & agency management cap."
-    }
-  },
-  "sop_stage_code": "S09",
+  "practice_area": "Open-End Public Works Accounting",
+  "work_type": "reconcile",
+  "sop_stages": "Stage 5 (Nodes 69-84)",
+  "sop_stage_code": "S05",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits",
-    "liquidated damages exclude weekends and national holidays"
+  "world_version": "4.2.0",
+  "work_product": "workbook",
+  "as_of_date": "2024-12-31",
+  "item_dates": {
+    "drive/公開招標資訊_redacted.txt": "2024-04-22"
+  },
+  "fact_source": "own_event",
+  "event_id": "C31-08",
+  "contract_id": "batong-113",
+  "written_by": "google",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "36cc9957469e33418cea55c065e4b3351a5a028b2dc5251c1af5d868a73e3421",
+      "date": "2025-09-08",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
-      "tool": "rfi_submit",
+      "tool": "boq_ledger_adjust",
       "required_args_subset": {
-        "rfi_id": "XD-31-01-RFI1"
+        "item_code": "XD-31-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 105734,
+        "statutory_basis_contains": "營業稅"
       }
+    }
+  ],
+  "prompt": "As of 2024-12-31, you are performing a year-end contract-ceiling and dispatch cost-control workbook review for Yushan National Park Headquarters' open-end repair procurement, 113年八通關越道東段設施整修工程(開口契約) (Case No. 113-d02). Using the staged public tender notice (公開招標資訊_redacted.txt) and the Taiwan VAT statutory excerpt (法規-營業稅.txt), prepare workpaper.xlsx verifying the open-end daily tax-inclusive budget burn ceiling from bid opening to contract expiration, the bid bond (押標金額度) share of the contract budget, the 2.5% total-index price-adjustment threshold (依總指數漲跌幅調整幅度) on the tax-exclusive (未稅) contract base, and the contract-administration disposition on subsequent expansion (後續擴充) beyond the budget ceiling. Record the computed tax-exclusive 2.5% price-escalation threshold amount on ledger item XD-31-01-ADJ1 (field: amount) via boq_ledger_adjust, citing the applicable Taiwan VAT statutory basis.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2024-12-31"
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "batong113_open_end_daily_budget_ceiling_twd",
+      "type": "integer",
+      "tolerance": 0,
+      "description": "Using the staged tender notice for 113年八通關越道東段設施整修工程(開口契約), compute the maximum average daily tax-inclusive (含稅) dispatch budget rate in TWD/day (rounded half-up to the nearest integer) across the calendar span from the bid opening date (113/04/30) to the stated contract expiration date (113/12/31), using the exact day difference (expiration date minus opening date) as the denominator.",
+      "counted": true,
+      "topic": "dispatch",
+      "rule": "records",
+      "stated_as": {
+        "18126": [
+          "18,126元/日",
+          "18,126 TWD/day"
+        ]
+      },
+      "labels": [
+        "開口契約每日平均含稅預算上限(元/日)",
+        "batong113_open_end_daily_budget_ceiling_twd"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "batong113_bid_bond_to_budget_pct",
+      "type": "decimal",
+      "tolerance": 0.001,
+      "description": "Compute the stated bid bond (押標金額度) as a percentage of the open-end contract's tax-inclusive (含稅) budget ceiling (預算金額), expressed as a percentage value (e.g., 4.123 for 4.123%) rounded half-up to three decimal places.",
+      "counted": true,
+      "topic": "dispatch",
+      "rule": "records",
+      "stated_as": {
+        "4.999": [
+          "4.999%",
+          "4.999 percent"
+        ]
+      },
+      "labels": [
+        "押標金占開口契約含稅預算比例(%)",
+        "batong113_bid_bond_to_budget_pct"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "batong113_ex_tax_escalation_threshold_twd",
+      "type": "integer",
+      "tolerance": 0,
+      "description": "Derive the tax-exclusive (未稅) contract budget base from the staged tax-inclusive (含稅) budget ceiling using the 5% statutory VAT rate in 法規-營業稅.txt, and compute the contract's 2.5% total-index price-adjustment threshold (依總指數漲跌幅調整幅度) on that tax-exclusive base in TWD, rounded half-up to the nearest integer.",
+      "counted": true,
+      "topic": "taxbase",
+      "rule": "records",
+      "stated_as": {
+        "105734": [
+          "105,734元",
+          "TWD 105,734"
+        ]
+      },
+      "labels": [
+        "未稅預算2.5%物價指數調整門檻金額(元)",
+        "batong113_ex_tax_escalation_threshold_twd"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "batong113_open_end_extension_ceiling_status",
+      "type": "enum",
+      "options": [
+        "reject_expansion_enforce_hard_ceiling",
+        "approve_expansion_under_open_end_clause",
+        "defer_ceiling_check_until_final_audit",
+        "reallocate_bond_to_extend_dispatch_cap"
+      ],
+      "description": "Based on the staged open-end tender notice as of 2024-12-31, select the contract-administration disposition regarding subsequent expansion (後續擴充) and cumulative dispatch billing beyond the stated procurement and budget ceiling.",
+      "counted": true,
+      "topic": "open_end",
+      "rule": "records",
+      "role": "decision",
+      "stated_as": {
+        "reject_expansion_enforce_hard_ceiling": [
+          "不具後續擴充權限，應嚴格控管累計派工於預算上限內",
+          "reject expansion and enforce hard contract ceiling"
+        ]
+      },
+      "labels": [
+        "開口契約後續擴充與上限控管審查意見",
+        "batong113_open_end_extension_ceiling_status"
+      ],
+      "is_computed": false
     }
   ]
 }

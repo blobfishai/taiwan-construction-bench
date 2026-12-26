@@ -5,67 +5,146 @@
   "wing_name": "Wing 1: Bid Qualification, Tender Review & Bonding Compliance",
   "category_id": 3,
   "category_slug": "03-bid-bond-and-invalid-tender-defects",
-  "sop_stages": "Stage 3-4 (Nodes 44, 48, 57-58)",
-  "sop_stage_code": "S03",
-  "code_pillars": [
-    "Pillar 9: Bid Bond <=5% / 50M Cap & +30d Validity",
-    "Pillar 9: GPA §31 Forfeiture"
-  ],
-  "pilot_anchor_reference": "XD-H01",
+  "practice_area": "Public Procurement & Bidding Law",
+  "work_type": "analyze",
+  "sop_stages": "Stage 1 (Nodes 1-20)",
+  "sop_stage_code": "S01",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "as_of_date": "2025-11-15",
-  "has_paired_view_b": true,
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits",
-    "differential bond cures any bid below 70% unconditionally"
+  "world_version": "4.2.0",
+  "work_product": "letter",
+  "as_of_date": "2025-12-04",
+  "item_dates": {
+    "drive/公開招標_redacted.txt": "2025-11-17",
+    "drive/02.投標須知_redacted.txt": "2025-12-04",
+    "drive/2025-12-04_決標公告_redacted.txt": "2025-12-04"
+  },
+  "fact_source": "own_event",
+  "event_id": "C03-06",
+  "contract_id": "changliang-wall",
+  "written_by": "openai",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "ea521b80c2c693591cf7d72e3581610ad040ee43d2daa0fc41d76f5ad216ed80",
+      "date": "2025-12-03",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
       "tool": "rfi_submit",
       "required_args_subset": {
-        "rfi_id": "XD-03-01-RFI1"
+        "rfi_id": "XD-03-01-RFI1",
+        "subject_contains": "押標金"
       }
     }
   ],
-  "manifest_disjoint_file_count": 5,
-  "manifest_approx_mb": 0.15,
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "As licensed Taiwan public-works specialist auditing 1130813開標-武陵吊橋災後復建 + 114玉管處八通關開口 (XD-03-01, Wing 1: Bid Qualification, Tender Review & Bonding Compliance, SOP S03 估價備標、押標金與履約保證金 / Stage 3-4 (Nodes 44, 48, 57-58)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 9: Bid Bond <=5% / 50M Cap & +30d Validity; Pillar 9: GPA §31 Forfeiture), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "prompt": "As of 2025-12-04, prepare an action-memo.docx letter for the hospital procurement team reviewing the second tender for 玉里分院長良園區圍牆整建工程. Reconcile the 公開招標公告, 投標須知 and 決標公告 to audit the original 押標金 arrangements, quantify the balance under a full-face conversion to 履約保證金 and decide what the available records support for closing the security review. State your disposition on a 決定： line and submit RFI XD-03-01-RFI1 with 押標金 in the subject requesting confirmation of the conversion basis, applicable reduction eligibility and supporting payment evidence.",
   "views": {
     "view_a": {
-      "as_of_date": "2025-11-15"
-    },
-    "view_b": {
-      "as_of_date": "2026-01-15",
-      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (gpa_waiting_period_calendar_days, gpa58_differential_bond_twd, gpa58_in_no_cure_sub70_band)."
+      "as_of_date": "2025-12-04"
     }
   },
   "deterministic_checks": [
     {
-      "key": "gpa_waiting_period_calendar_days",
+      "key": "changliang_wall_bank_security_term_days",
       "type": "integer",
-      "description": "Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9"
+      "tolerance": 0,
+      "description": "For the 長良園區圍牆 tender, reconcile the original 投標文件有效期 with the additional validity required for a bank's written joint guarantee furnished as 押標金. How many calendar days after 開標 must the original guarantee remain effective, excluding the opening day and any subsequent extensions? Report exact whole days.",
+      "counted": true,
+      "topic": "bid_bond",
+      "rule": "records",
+      "labels": [
+        "長良圍牆銀行押標保證開標後有效日數",
+        "changliang_wall_bank_security_term_days"
+      ],
+      "is_computed": true
     },
     {
-      "key": "gpa58_differential_bond_twd",
-      "type": "integer",
-      "tolerance": 5,
-      "description": "Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)"
+      "key": "changliang_wall_cash_lodgement_channel_review",
+      "type": "enum",
+      "options": [
+        "portal_and_cashier",
+        "cashier_and_remittance",
+        "portal_and_remittance",
+        "opening_room_and_cashier"
+      ],
+      "description": "For the hospital wall tender, reconcile the case-specific online payment availability in 公開招標公告 with the cash 押標金 procedures and evidence-placement requirements in 投標須知. Which pair of payment channels can be supported for timely cash lodgement with proof enclosed in the tender envelope?",
+      "counted": true,
+      "topic": "bid_bond",
+      "rule": "records",
+      "stated_as": {
+        "portal_and_cashier": [
+          "採購網線上繳納及分院出納繳納"
+        ],
+        "cashier_and_remittance": [
+          "分院出納繳納及金融機構匯轉"
+        ],
+        "portal_and_remittance": [
+          "採購網線上繳納及金融機構匯轉"
+        ],
+        "opening_room_and_cashier": [
+          "開標現場收現及分院出納繳納"
+        ]
+      },
+      "labels": [
+        "長良圍牆現金押標金可採繳納管道",
+        "changliang_wall_cash_lodgement_channel_review"
+      ],
+      "is_computed": false
     },
     {
-      "key": "gpa58_in_no_cure_sub70_band",
-      "type": "boolean",
-      "description": "Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)"
+      "key": "changliang_wall_full_face_transfer_balance_twd",
+      "type": "integer",
+      "tolerance": 0,
+      "description": "Using the hospital's published 總決標金額 at its stated gross face value (含稅口徑，不另加減營業稅), the selected 履約保證金 provision and the full fixed 押標金 reconciled across the tender papers, calculate the additional amount required for full-face conversion before any preferential reduction. Report exact whole NT dollars without intermediate rounding or treating the calculated balance as proof of payment.",
+      "counted": true,
+      "topic": "bid_bond",
+      "rule": "records",
+      "labels": [
+        "長良圍牆押標金全額轉抵應補繳款",
+        "changliang_wall_full_face_transfer_balance_twd"
+      ],
+      "is_computed": true
     },
     {
-      "key": "gpa_performance_bond_cap_twd",
-      "type": "integer",
-      "tolerance": 2,
-      "description": "Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15"
+      "key": "changliang_wall_dec04_security_closeout",
+      "type": "enum",
+      "options": [
+        "close_standard_conversion",
+        "close_preferential_conversion",
+        "hold_for_reconciliation",
+        "reject_and_forfeit_security"
+      ],
+      "description": "As of the 長良園區圍牆 決標公告 date, what disposition is supported for the 押標金 conversion review after reconciling the awardee's disclosed enterprise status, the specifically selected reduction criteria, the conversion acceptance provision and the available evidence of actual settlement? Distinguish an amount calculated from the tender papers from an established payment or breach.",
+      "counted": true,
+      "topic": "bid_bond",
+      "rule": "records",
+      "role": "decision",
+      "stated_as": {
+        "close_standard_conversion": [
+          "按一般額度認定轉抵完成並結案",
+          "一般額度轉抵完成，准予結案"
+        ],
+        "close_preferential_conversion": [
+          "按優良廠商減收額度核准結案",
+          "適用優良廠商減收，准予結案"
+        ],
+        "hold_for_reconciliation": [
+          "暫緩結案，查核減收資格及轉抵繳款憑證",
+          "暫緩結案，核對減收資格及轉抵繳款資料"
+        ],
+        "reject_and_forfeit_security": [
+          "認定轉抵違約並不予發還押標金",
+          "認定繳納違約，押標金不予發還"
+        ]
+      },
+      "labels": [
+        "長良圍牆決標公告日押標金轉抵處置",
+        "changliang_wall_dec04_security_closeout"
+      ],
+      "is_computed": false
     }
   ]
 }

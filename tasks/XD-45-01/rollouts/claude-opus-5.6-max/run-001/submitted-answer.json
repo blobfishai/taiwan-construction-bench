@@ -1,0 +1,168 @@
+{
+  "verdict": {
+    "total_photo_deficient_line_items": 17,
+    "trail_clearing_length_missing_after_photos_m": 45,
+    "dafen_defect_items_missing_photos": [
+      "6.2",
+      "6.3",
+      "6.4"
+    ],
+    "rectification_photo_report_deadline": "2024-01-02",
+    "photo_qc_settlement_disposition": "withhold_acceptance_pending_photo_audit",
+    "citations": [
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "尚缺施工前中後照片"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "尚缺施工中後照片"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "尚缺施工後照片"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "山風2號吊橋、黃麻一號吊橋、黃麻二號吊橋尚缺施工後照片"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "瓦拉米吊橋施工後照片不清楚"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "減項(第一次變更)"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "0K登山口既有車阻移位"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "0K登山口新設水泥護欄"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "黃麻一號、二號吊橋橋板更新"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "14K瓦拉米山屋後側石板平台改善"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "14K瓦拉米山屋電力設施改善"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "14K瓦拉米山屋既有門扇增設門底擋條"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "14K瓦拉米山屋床墊更新"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "14K瓦拉米山屋通往廁所路徑改善"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "瓦拉米山屋(14k)相關材料高山人工搬運費"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "瓦拉米山屋(14k)相關材料搬運及施工過程伙食費"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "42.3K大分山屋電力設施改善"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "42.3K大分山屋熱水器檢測與管線改善"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "42.3K大分山屋廁所改善"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "既有吊橋設施表面清洗上油上漆"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "既有16.3K棧橋損壞修復"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "路徑崩塌簡易清理"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "路徑崩塌簡易清理(海葵颱風災損)"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "37K尚缺施工後照片"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "37K(10m)"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "24.7K尚缺施工後照片"
+      },
+      {
+        "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+        "quote": "24.7K(35m)"
+      },
+      {
+        "file": "drive/驗收缺失紀錄_redacted.txt",
+        "quote": "15. 缺失1：大分山屋廁所應改善，貓洞雖已施作完成，但廁所結構隔"
+      },
+      {
+        "file": "drive/驗收缺失紀錄_redacted.txt",
+        "quote": "16. 缺失2：大分山屋之電池更新後相關電力系統功能，廠商應報請監"
+      },
+      {
+        "file": "drive/驗收缺失紀錄_redacted.txt",
+        "quote": "17. 缺失3：大分山屋熱水器性能檢測，廠商應報請監造單位確認後再"
+      },
+      {
+        "file": "drive/驗收缺失紀錄_redacted.txt",
+        "quote": "18. 上述工程驗收抽驗缺失有3項，其他未抽驗或隱蔽部分應由廠商及"
+      },
+      {
+        "file": "drive/驗收缺失紀錄_redacted.txt",
+        "quote": "監造單位負責，施工廠商應於113年1月2日前以正式公文書函將"
+      },
+      {
+        "file": "drive/驗收缺失紀錄_redacted.txt",
+        "quote": "驗收缺失改善報告（含監造單位確核之改善照片等資料）送本處憑辦"
+      },
+      {
+        "file": "drive/驗收缺失紀錄_redacted.txt",
+        "quote": "相關缺失複驗事宜（收文日以本處正式掛號日為準）。上述公文如逾"
+      },
+      {
+        "file": "drive/驗收缺失紀錄_redacted.txt",
+        "quote": "期未辦理妥善或複驗仍不符規定者，本處依契約第15條規定，其"
+      },
+      {
+        "file": "drive/驗收缺失紀錄_redacted.txt",
+        "quote": "逾期改善或再次改善時間，以逾期論處，按日計算逾期罰款。"
+      },
+      {
+        "file": "drive/驗收缺失紀錄_redacted.txt",
+        "quote": "1. 經監造單位確認已繳交符合契約規定之出廠證明、試驗報告及每月施工日誌（含查驗"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "40a323475818fb4f4392ffe0923e5e28b9cd3437ea938ae1c3674699b8605427",
+  "deliverable_markdown_chars": 0,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "b2ea60f04ab0cb2489173826c18ec10dfbe02776bad11611f5b442c2139a217a"
+}

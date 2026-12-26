@@ -1,0 +1,1694 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "6ba0df068af1c37553cc81e6253e3e0ed4936cbdf114224d5a6a568372efdcfa"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "67b1e4b871ed83664d9385c7a30817933ad58f77f8081677a9b1bab3643f4f9a"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "66973fe67bc90de2c36d8e5bddd8e209d074a7915f985d0aa081b9c55f29828a"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aa28d9a03b2e0df55f3e7e4325789b4f6f8d2670a7e16274df10a71a6c54074c"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c4e66aabd74e96d42a84a0590cb768708d254d98ad38b067a5029e7251efbeaa"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150223-115隆0223002-備查測量成果，土方費用已編列契約(0225收)_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fab0021a8686c33f7a442539751af5752e3513899b2936045b0f7ed77ed1f19d"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ba5ed2ef4417477dccde4b55c697f124185cd9f7efae461e3a6bf3196661dca2"
+  },
+  {
+    "seq": 9,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM _sheets_catalog"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f9957bd8cf2f13482a2c78bd01bc15caabdd10eb400b88527ea6c84651c8585a"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b74848eb9fecc909daee8c6d6d3d1087bd01a7f4706d5b8732acdd77554af413"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bd6326a7e82e9369e59cad6f8a4a33ffa7253e9482c7f20e4baf93284d55bb5d"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2e2220e3476d5baf36422bf0a5721fea137612312fdf72d58ed7931901ca37d3"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bab3c9a7c437a59be3689fd4010fae31be87f1197c2acc7df87679f1d6570b7b"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6868899325e73d40d892096dc28f1506e4f26b2da974d15d3098268a8654e5fd"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+      "limit": 10,
+      "offset": 75
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b4a07cf304371e1adbd437b9928eb0d04dfdc4c412a134aa7f5485c3caa7133f"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "土石方"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d7943c4e75f2132327286a05c5982b50790a9dc49e0cc25e5aedce7957168559"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1b1b15aa5644a9f136bb82041468636a78cdbdaaf1f06c4d4113fc3e33804525"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a260fe75123316fc1f44d5a567c6cc01da7b9146bae44a3e9bc5a1f2586d059e"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 4
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9cc77306ab12fbb2611a7b6ed81e4317ecd501864ca498e6538a9d339a9a60dc"
+  },
+  {
+    "seq": 20,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2d7919ecb05a135071d4d197d1c3949bb42335a3a6ecd2464d122d821b57494b"
+  },
+  {
+    "seq": 21,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM 空白標單_114年度玉里分院長良園區圍牆整建工程_標單詳細表"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "439e2e0ed80e42d74eb42dd7ae60a196324f60a74f6cc43c8ff20a7bb4b51fe7"
+  },
+  {
+    "seq": 22,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 80,
+      "offset": 75
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7e93cb941fcfc1dbe27232b83f7f91b1dc1c7e3c1693835562bdbc972843e883"
+  },
+  {
+    "seq": 23,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "回填"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "748fd30a1f95f97d8ec167d0ccfef6f40e42302c0430dfe540f6798027fa52ec"
+  },
+  {
+    "seq": 24,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "挖土"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b89bcaac2b65b5cd5f4b96327f857036b0c2caa36791035fe049af840ce5d6a0"
+  },
+  {
+    "seq": 25,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "方格"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "737cdc664258a688e21af43d6a66b2e5402a5060975c29f187df904b71c0a479"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "方格"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "945cc111c697f9789b6580939e8e4820362b527b3e70e2af1ce40d8c8b886201"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "斷面"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d1854b1ebea7206c65c8c60ab63cd4924020e0af23683dee4afc405ff37f8f17"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "limit": 80,
+      "offset": 255
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "070ae90daf545c51d24071f0ad943c7168414da676bfa7f5d3f75eebde9f7633"
+  },
+  {
+    "seq": 29,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 30,
+      "locator": "sheet:標單單價分析表:row:230"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ca6570f53fd55d9db60e332c5925839c387f2c1866c7c58d6afa7b9d28e45700"
+  },
+  {
+    "seq": 30,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 30,
+      "locator": "sheet:標單單價分析表:row:294"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2fde65d4ea5b32675957b667e4e9b15072ee62d483d62a90cb3224bdc305a09f"
+  },
+  {
+    "seq": 31,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 30,
+      "locator": "sheet:標單單價分析表:row:400"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "11e23641303c40a301c189816dea07b64d11291b2cdcb96047158d37cf25c4e9"
+  },
+  {
+    "seq": 32,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "limit": 100,
+      "sql": "SELECT rowid, * FROM 空白標單_114年度玉里分院長良園區圍牆整建工程_標單單價分析表 WHERE rowid BETWEEN 190 AND 347"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cdc50581c284b1f45346f8579972b0537ad676c19afd3a67e2cf1cc24f15d1b4"
+  },
+  {
+    "seq": 33,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "limit": 100,
+      "sql": "SELECT rowid, * FROM 空白標單_114年度玉里分院長良園區圍牆整建工程_標單資源統計表 LIMIT 100"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0bc167e54a916a152622e1b5a327dfba1fca5ac6135a5d9d6e335834df7d2433"
+  },
+  {
+    "seq": 34,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "limit": 60,
+      "sql": "SELECT rowid, * FROM 空白標單_114年度玉里分院長良園區圍牆整建工程_標單單價分析表 WHERE rowid BETWEEN 135 AND 195"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0290391dab83a3a5bb99bc83c20f1829e7130f53cbcba0e099502d03bbfb275e"
+  },
+  {
+    "seq": 35,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n  'west_rows': [\n    ('0K+000.00', 0, Decimal('2.37'), None, Decimal('0'), Decimal('2.23'), None, Decimal('0')),\n    ('0K+005.00', Decimal('5.00'), Decimal('2.30'), Decimal('2.34'), Decimal('11.68'), Decimal('0.16'), Decimal('1.20'), Decimal('5.98')),\n    ('0K+007.00', Decimal('2.00'), Decimal('2.75'), Decimal('2.53'), Decimal('5.05'), Decimal('4.61'), Decimal('2.39'), Decimal('4.77')),\n    ('0K+016.80', Decimal('9.80'), Decimal('3.78'), Decimal('3.27'), Decimal('32.00'), Decimal('3.66'), Decimal('4.14'), Decimal('40.52')),\n    ('0K+020.00', Decimal('3.20'), Decimal('2.91'), Decimal('3.35'), Decimal('10.70'), Decimal('0.16'), Decimal('1.91'), Decimal('6.11')),\n    ('0K+033.60', Decimal('13.60'), Decimal('4.08'), Decimal('3.50'), Decimal('47.53'), Decimal('0.96'), Decimal('0.56'), Decimal('7.62')),\n    ('0K+040.00', Decimal('6.40'), Decimal('3.19'), Decimal('3.64'), Decimal('23.26'), Decimal('0.16'), Decimal('0.56'), Decimal('3.58')),\n    ('0K+043.70', Decimal('3.70'), Decimal('2.27'), Decimal('2.73'), Decimal('10.10'), Decimal('4.74'), Decimal('2.45'), Decimal('9.07')),\n    ('0K+048.50', Decimal('4.80'), Decimal('4.70'), Decimal('3.49'), Decimal('16.73'), Decimal('4.44'), Decimal('4.59'), Decimal('22.03')),\n    ('0K+049.10', Decimal('0.60'), Decimal('3.80'), Decimal('4.25'), Decimal('2.55'), Decimal('0.87'), Decimal('2.66'), Decimal('1.59')),\n    ('0K+049.50', Decimal('0.40'), Decimal('3.52'), Decimal('3.66'), Decimal('1.46'), Decimal('0.13'), Decimal('0.50'), Decimal('0.20')),\n    ('0K+050.30', Decimal('0.80'), Decimal('4.83'), Decimal('4.18'), Decimal('3.34'), Decimal('4.62'), Decimal('2.38'), Decimal('1.90')),\n    ('0K+050.40', Decimal('0.10'), Decimal('4.64'), Decimal('4.74'), Decimal('0.47'), Decimal('3.05'), Decimal('3.84'), Decimal('0.38')),\n    ('0K+057.20', Decimal('6.80'), Decimal('3.36'), Decimal('4.00'), Decimal('27.20'), Decimal('0.16'), Decimal('1.61'), Decimal('10.91')),\n    ('0K+060.00', Decimal('2.80'), Decimal('3.64'), Decimal('3.50'), Decimal('9.80'), Decimal('0.16'), Decimal('0.16'), Decimal('0.45')),\n    ('0K+067.20', Decimal('7.20'), Decimal('3.87'), Decimal('3.76'), Decimal('27.04'), Decimal('0.16'), Decimal('0.16'), Decimal('1.15')),\n    ('0K+073.70', Decimal('6.50'), Decimal('4.31'), Decimal('4.09'), Decimal('26.59'), Decimal('0.16'), Decimal('0.16'), Decimal('1.04')),\n    ('0K+075.00', Decimal('1.30'), Decimal('4.31'), Decimal('4.31'), Decimal('5.60'), Decimal('0.16'), Decimal('0.16'), Decimal('0.21')),\n    ('0K+080.00', Decimal('5.00'), Decimal('4.19'), Decimal('4.25'), Decimal('21.25'), Decimal('0.16'), Decimal('0.16'), Decimal('0.80')),\n    ('0K+084.00', Decimal('4.00'), Decimal('5.08'), Decimal('4.64'), Decimal('18.54'), Decimal('4.17'), Decimal('2.17'), Decimal('8.66')),\n    ('0K+100.00', Decimal('16.00'), Decimal('3.94'), Decimal('4.51'), Decimal('72.16'), Decimal('0.16'), Decimal('2.17'), Decimal('34.64')),\n    ('0K+100.80', Decimal('0.80'), Decimal('5.44'), Decimal('4.69'), Decimal('3.75'), Decimal('4.87'), Decimal('2.52'), Decimal('2.01')),\n    ('0K+117.60', Decimal('16.80'), Decimal('4.79'), Decimal('5.12'), Decimal('85.93'), Decimal('3.16'), Decimal('4.02'), Decimal('67.45')),\n    ('0K+120.00', Decimal('2.40'), Decimal('3.42'), Decimal('4.11'), Decimal('9.85'), Decimal('0.16'), Decimal('1.66'), Decimal('3.98')),\n    ('0K+131.10', Decimal('11.10'), Decimal('2.59'), Decimal('3.01'), Decimal('33.36'), Decimal('0.16'), Decimal('0.16'), Decimal('1.78')),\n    ('0K+134.40', Decimal('3.30'), Decimal('3.78'), Decimal('3.19'), Decimal('10.51'), Decimal('3.59'), Decimal('1.88'), Decimal('6.19')),\n    ('0K+140.00', Decimal('5.60'), Decimal('2.41'), Decimal('3.10'), Decimal('17.33'), Decimal('0.16'), Decimal('1.88'), Decimal('10.50')),\n    ('0K+142.00', Decimal('2.00'), Decimal('2.46'), Decimal('2.44'), Decimal('4.87'), Decimal('0.16'), Decimal('0.16'), Decimal('0.32')),\n    ('0K+150.00', Decimal('8.00'), Decimal('4.58'), Decimal('3.52'), Decimal('28.16'), Decimal('0.97'), Decimal('0.57'), Decimal('4.52')),\n  ]\n}['west_rows'] and None or (\n  sum(r[4] for r in [\n    ('0K+005.00', Decimal('5.00'), Decimal('2.30'), Decimal('2.34'), Decimal('11.68'), Decimal('0.16'), Decimal('1.20'), Decimal('5.98')),\n    ('0K+007.00', Decimal('2.00'), Decimal('2.75'), Decimal('2.53'), Decimal('5.05'), Decimal('4.61'), Decimal('2.39'), Decimal('4.77')),\n    ('0K+016.80', Decimal('9.80'), Decimal('3.78'), Decimal('3.27'), Decimal('32.00'), Decimal('3.66'), Decimal('4.14'), Decimal('40.52')),\n    ('0K+020.00', Decimal('3.20'), Decimal('2.91'), Decimal('3.35'), Decimal('10.70'), Decimal('0.16'), Decimal('1.91'), Decimal('6.11')),\n    ('0K+033.60', Decimal('13.60'), Decimal('4.08'), Decimal('3.50'), Decimal('47.53'), Decimal('0.96'), Decimal('0.56'), Decimal('7.62')),\n    ('0K+040.00', Decimal('6.40'), Decimal('3.19'), Decimal('3.64'), Decimal('23.26'), Decimal('0.16'), Decimal('0.56'), Decimal('3.58')),\n    ('0K+043.70', Decimal('3.70'), Decimal('2.27'), Decimal('2.73'), Decimal('10.10'), Decimal('4.74'), Decimal('2.45'), Decimal('9.07')),\n    ('0K+048.50', Decimal('4.80'), Decimal('4.70'), Decimal('3.49'), Decimal('16.73'), Decimal('4.44'), Decimal('4.59'), Decimal('22.03')),\n    ('0K+049.10', Decimal('0.60'), Decimal('3.80'), Decimal('4.25'), Decimal('2.55'), Decimal('0.87'), Decimal('2.66'), Decimal('1.59')),\n    ('0K+049.50', Decimal('0.40'), Decimal('3.52'), Decimal('3.66'), Decimal('1.46'), Decimal('0.13'), Decimal('0.50'), Decimal('0.20')),\n    ('0K+050.30', Decimal('0.80'), Decimal('4.83'), Decimal('4.18'), Decimal('3.34'), Decimal('4.62'), Decimal('2.38'), Decimal('1.90')),\n    ('0K+050.40', Decimal('0.10'), Decimal('4.64'), Decimal('4.74'), Decimal('0.47'), Decimal('3.05'), Decimal('3.84'), Decimal('0.38')),\n    ('0K+057.20', Decimal('6.80'), Decimal('3.36'), Decimal('4.00'), Decimal('27.20'), Decimal('0.16'), Decimal('1.61'), Decimal('10.91')),\n    ('0K+060.00', Decimal('2.80'), Decimal('3.64'), Decimal('3.50'), Decimal('9.80'), Decimal('0.16'), Decimal('0.16'), Decimal('0.45')),\n    ('0K+067.20', Decimal('7.20'), Decimal('3.87'), Decimal('3.76'), Decimal('27.04'), Decimal('0.16'), Decimal('0.16'), Decimal('1.15')),\n    ('0K+073.70', Decimal('6.50'), Decimal('4.31'), Decimal('4.09'), Decimal('26.59'), Decimal('0.16'), Decimal('0.16'), Decimal('1.04')),\n    ('0K+075.00', Decimal('1.30'), Decimal('4.31'), Decimal('4.31'), Decimal('5.60'), Decimal('0.16'), Decimal('0.16'), Decimal('0.21')),\n    ('0K+080.00', Decimal('5.00'), Decimal('4.19'), Decimal('4.25'), Decimal('21.25'), Decimal('0.16'), Decimal('0.16'), Decimal('0.80')),\n    ('0K+084.00', Decimal('4.00'), Decimal('5.08'), Decimal('4.64'), Decimal('18.54'), Decimal('4.17'), Decimal('2.17'), Decimal('8.66')),\n    ('0K+100.00', Decimal('16.00'), Decimal('3.94'), Decimal('4.51'), Decimal('72.16'), Decimal('0.16'), Decimal('2.17'), Decimal('34.64')),\n    ('0K+100.80', Decimal('0.80'), Decimal('5.44'), Decimal('4.69'), Decimal('3.75'), Decimal('4.87'), Decimal('2.52'), Decimal('2.01')),\n    ('0K+117.60', Decimal('16.80'), Decimal('4.79'), Decimal('5.12'), Decimal('85.93'), Decimal('3.16'), Decimal('4.02'), Decimal('67.45')),\n    ('0K+120.00', Decimal('2.40'), Decimal('3.42'), Decimal('4.11'), Decimal('9.85'), Decimal('0.16'), Decimal('1.66'), Decimal('3.98')),\n    ('0K+131.10', Decimal('11.10'), Decimal('2.59'), Decimal('3.01'), Decimal('33.36'), Decimal('0.16'), Decimal('0.16'), Decimal('1.78')),\n    ('0K+134.40', Decimal('3.30'), Decimal('3.78'), Decimal('3.19'), Decimal('10.51'), Decimal('3.59'), Decimal('1.88'), Decimal('6.19')),\n    ('0K+140.00', Decimal('5.60'), Decimal('2.41'), Decimal('3.10'), Decimal('17.33'), Decimal('0.16'), Decimal('1.88'), Decimal('10.50')),\n    ('0K+142.00', Decimal('2.00'), Decimal('2.46'), Decimal('2.44'), Decimal('4.87'), Decimal('0.16'), Decimal('0.16'), Decimal('0.32')),\n    ('0K+150.00', Decimal('8.00'), Decimal('4.58'), Decimal('3.52'), Decimal('28.16'), Decimal('0.97'), Decimal('0.57'), Decimal('4.52')),\n  ]),\n  sum(r[7] for r in [\n    ('0K+005.00', Decimal('5.00'), Decimal('2.30'), Decimal('2.34'), Decimal('11.68'), Decimal('0.16'), Decimal('1.20'), Decimal('5.98')),\n    ('0K+007.00', Decimal('2.00'), Decimal('2.75'), Decimal('2.53'), Decimal('5.05'), Decimal('4.61'), Decimal('2.39'), Decimal('4.77')),\n    ('0K+016.80', Decimal('9.80'), Decimal('3.78'), Decimal('3.27'), Decimal('32.00'), Decimal('3.66'), Decimal('4.14'), Decimal('40.52')),\n    ('0K+020.00', Decimal('3.20'), Decimal('2.91'), Decimal('3.35'), Decimal('10.70'), Decimal('0.16'), Decimal('1.91'), Decimal('6.11')),\n    ('0K+033.60', Decimal('13.60'), Decimal('4.08'), Decimal('3.50'), Decimal('47.53'), Decimal('0.96'), Decimal('0.56'), Decimal('7.62')),\n    ('0K+040.00', Decimal('6.40'), Decimal('3.19'), Decimal('3.64'), Decimal('23.26'), Decimal('0.16'), Decimal('0.56'), Decimal('3.58')),\n    ('0K+043.70', Decimal('3.70'), Decimal('2.27'), Decimal('2.73'), Decimal('10.10'), Decimal('4.74'), Decimal('2.45'), Decimal('9.07')),\n    ('0K+048.50', Decimal('4.80'), Decimal('4.70'), Decimal('3.49'), Decimal('16.73'), Decimal('4.44'), Decimal('4.59'), Decimal('22.03')),\n    ('0K+049.10', Decimal('0.60'), Decimal('3.80'), Decimal('4.25'), Decimal('2.55'), Decimal('0.87'), Decimal('2.66'), Decimal('1.59')),\n    ('0K+049.50', Decimal('0.40'), Decimal('3.52'), Decimal('3.66'), Decimal('1.46'), Decimal('0.13'), Decimal('0.50'), Decimal('0.20')),\n    ('0K+050.30', Decimal('0.80'), Decimal('4.83'), Decimal('4.18'), Decimal('3.34'), Decimal('4.62'), Decimal('2.38'), Decimal('1.90')),\n    ('0K+050.40', Decimal('0.10'), Decimal('4.64'), Decimal('4.74'), Decimal('0.47'), Decimal('3.05'), Decimal('3.84'), Decimal('0.38')),\n    ('0K+057.20', Decimal('6.80'), Decimal('3.36'), Decimal('4.00'), Decimal('27.20'), Decimal('0.16'), Decimal('1.61'), Decimal('10.91')),\n    ('0K+060.00', Decimal('2.80'), Decimal('3.64'), Decimal('3.50'), Decimal('9.80'), Decimal('0.16'), Decimal('0.16'), Decimal('0.45')),\n    ('0K+067.20', Decimal('7.20'), Decimal('3.87'), Decimal('3.76'), Decimal('27.04'), Decimal('0.16'), Decimal('0.16'), Decimal('1.15')),\n    ('0K+073.70', Decimal('6.50'), Decimal('4.31'), Decimal('4.09'), Decimal('26.59'), Decimal('0.16'), Decimal('0.16'), Decimal('1.04')),\n    ('0K+075.00', Decimal('1.30'), Decimal('4.31'), Decimal('4.31'), Decimal('5.60'), Decimal('0.16'), Decimal('0.16'), Decimal('0.21')),\n    ('0K+080.00', Decimal('5.00'), Decimal('4.19'), Decimal('4.25'), Decimal('21.25'), Decimal('0.16'), Decimal('0.16'), Decimal('0.80')),\n    ('0K+084.00', Decimal('4.00'), Decimal('5.08'), Decimal('4.64'), Decimal('18.54'), Decimal('4.17'), Decimal('2.17'), Decimal('8.66')),\n    ('0K+100.00', Decimal('16.00'), Decimal('3.94'), Decimal('4.51'), Decimal('72.16'), Decimal('0.16'), Decimal('2.17'), Decimal('34.64')),\n    ('0K+100.80', Decimal('0.80'), Decimal('5.44'), Decimal('4.69'), Decimal('3.75'), Decimal('4.87'), Decimal('2.52'), Decimal('2.01')),\n    ('0K+117.60', Decimal('16.80'), Decimal('4.79'), Decimal('5.12'), Decimal('85.93'), Decimal('3.16'), Decimal('4.02'), Decimal('67.45')),\n    ('0K+120.00', Decimal('2.40'), Decimal('3.42'), Decimal('4.11'), Decimal('9.85'), Decimal('0.16'), Decimal('1.66'), Decimal('3.98')),\n    ('0K+131.10', Decimal('11.10'), Decimal('2.59'), Decimal('3.01'), Decimal('33.36'), Decimal('0.16'), Decimal('0.16'), Decimal('1.78')),\n    ('0K+134.40', Decimal('3.30'), Decimal('3.78'), Decimal('3.19'), Decimal('10.51'), Decimal('3.59'), Decimal('1.88'), Decimal('6.19')),\n    ('0K+140.00', Decimal('5.60'), Decimal('2.41'), Decimal('3.10'), Decimal('17.33'), Decimal('0.16'), Decimal('1.88'), Decimal('10.50')),\n    ('0K+142.00', Decimal('2.00'), Decimal('2.46'), Decimal('2.44'), Decimal('4.87'), Decimal('0.16'), Decimal('0.16'), Decimal('0.32')),\n    ('0K+150.00', Decimal('8.00'), Decimal('4.58'), Decimal('3.52'), Decimal('28.16'), Decimal('0.97'), Decimal('0.57'), Decimal('4.52')),\n  ])\n)"
+    },
+    "ok": false,
+    "error": "calc_error:expression_too_long",
+    "output_sha256": "9d135e711ecfef259faebbe96c0bec1a923ebd4128de18667cff532cccf7fea0"
+  },
+  {
+    "seq": 36,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(\n  sum([Decimal('1.18'), Decimal('11.34'), Decimal('12.00'), Decimal('11.70'), Decimal('11.40'), Decimal('12.50'), Decimal('13.40'), Decimal('10.50'), Decimal('14.53'), Decimal('5.02'), Decimal('7.90'), Decimal('9.06')]),\n  sum([Decimal('0.38'), Decimal('2.17'), Decimal('2.20'), Decimal('2.10'), Decimal('2.20'), Decimal('2.30'), Decimal('2.40'), Decimal('3.19'), Decimal('5.17'), Decimal('1.89'), Decimal('3.07'), Decimal('3.54')]),\n  sum([Decimal('14.39'), Decimal('7.11'), Decimal('6.96'), Decimal('7.12'), Decimal('24.94'), Decimal('4.89'), Decimal('31.25'), Decimal('1.21'), Decimal('26.04'), Decimal('35.66'), Decimal('12.96'), Decimal('16.75'), Decimal('34.27'), Decimal('17.22'), Decimal('4.56')]),\n  Decimal('566.82') + Decimal('120.54') + Decimal('453.29') + sum([Decimal('14.39'), Decimal('7.11'), Decimal('6.96'), Decimal('7.12'), Decimal('24.94'), Decimal('4.89'), Decimal('31.25'), Decimal('1.21'), Decimal('26.04'), Decimal('35.66'), Decimal('12.96'), Decimal('16.75'), Decimal('34.27'), Decimal('17.22'), Decimal('4.56')]) - Decimal('643')\n)"
+    },
+    "ok": false,
+    "error": "calc_error:expression_ast_too_complex",
+    "output_sha256": "8dce2729fcf4d9522b12314aff5ddede92c5b331b9794fbd4751432cc35dd215"
+  },
+  {
+    "seq": 37,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(\n  # Check 3: East wall CK+120.00 to EP using average-end-area with printed endpoint cut areas and distances\n  ((Decimal('0.64') + Decimal('1.86')) / 2 * Decimal('8.40')) +\n  ((Decimal('1.86') + Decimal('1.60')) / 2 * Decimal('8.40')) +\n  ((Decimal('1.60') + Decimal('1.54')) / 2 * Decimal('3.20')) +\n  ((Decimal('1.54') + Decimal('1.50')) / 2 * Decimal('5.20')) +\n  ((Decimal('1.50') + Decimal('1.52')) / 2 * Decimal('6.00')),\n  # Also check each interval individually\n  [\n    ((Decimal('0.64') + Decimal('1.86')) / 2 * Decimal('8.40')),\n    ((Decimal('1.86') + Decimal('1.60')) / 2 * Decimal('8.40')),\n    ((Decimal('1.60') + Decimal('1.54')) / 2 * Decimal('3.20')),\n    ((Decimal('1.54') + Decimal('1.50')) / 2 * Decimal('5.20')),\n    ((Decimal('1.50') + Decimal('1.52')) / 2 * Decimal('6.00')),\n  ],\n  # Check 4: Backfill headroom\n  Decimal('541') - Decimal('258.37') - Decimal('30.61')\n)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a2652526d3359dd0544124bb84d44a5519772d1f93df4325a9972f6df8553a8c"
+  },
+  {
+    "seq": 38,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "Decimal('14.39')+Decimal('7.11')+Decimal('6.96')+Decimal('7.12')+Decimal('24.94')+Decimal('4.89')+Decimal('31.25')+Decimal('1.21')+Decimal('26.04')+Decimal('35.66')+Decimal('12.96')+Decimal('16.75')+Decimal('34.27')+Decimal('17.22')+Decimal('4.56')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b210d66f37e3a0227186b4f0c11810a78da981257fb2fa8f038ca0d46b566bf0"
+  },
+  {
+    "seq": 39,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "Decimal('566.82') + Decimal('120.54') + Decimal('453.29') + Decimal('245.33') - Decimal('643')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "08ccc2ce13f007dc5e0326b1f703802d186182a43a27e022ceb83cf8af160129"
+  },
+  {
+    "seq": 40,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "Decimal('1.18')+Decimal('11.34')+Decimal('12.00')+Decimal('11.70')+Decimal('11.40')+Decimal('12.50')+Decimal('13.40')+Decimal('10.50')+Decimal('14.53')+Decimal('5.02')+Decimal('7.90')+Decimal('9.06')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b7d605b774b9b858b2bb9e730994fb69a3b649837b4f56152b9485fd21d5b898"
+  },
+  {
+    "seq": 41,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "((Decimal('1.56')+Decimal('0.58'))/2*Decimal('1.10') + (Decimal('0.58')+Decimal('0.62'))/2*Decimal('18.90') + (Decimal('0.62')+Decimal('0.58'))/2*Decimal('20.00') + (Decimal('0.58')+Decimal('0.59'))/2*Decimal('20.00') + (Decimal('0.59')+Decimal('0.55'))/2*Decimal('20.00') + (Decimal('0.55')+Decimal('0.70'))/2*Decimal('20.00') + (Decimal('0.70')+Decimal('0.64'))/2*Decimal('20.00')) + Decimal('47.02')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ae5b9e6f249c3b2753d0d851fdab11c54c77fc857311100689aff260293a1828"
+  },
+  {
+    "seq": 42,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "Decimal('0.38')+Decimal('2.17')+Decimal('2.20')+Decimal('2.10')+Decimal('2.20')+Decimal('2.30')+Decimal('2.40')+Decimal('3.19')+Decimal('5.17')+Decimal('1.89')+Decimal('3.07')+Decimal('3.54')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6f1918414bd42f69a312470475796d6efd2c032b93e2f73ecfca5befeb95fc00"
+  },
+  {
+    "seq": 43,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "Decimal('210.1') - Decimal('198.7')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6b89fb629d56b93b37a8464c8d077915a1e36ca0e4134705dce0856dfbb8edfc"
+  },
+  {
+    "seq": 44,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([Decimal(s) for s in ['14.39','7.11','6.96','7.12','24.94','4.89','31.25','1.21','26.04','35.66','12.96','16.75','34.27','17.22','4.56','11.56','18.70','19.66','50.87','34.86','17.95','35.73','3.79','26.30','3.07','2.18','54.74','13.30','15.07','0.65','45.76','26.10','2.65','24.75','10.15','23.21','16.14','11.68']])"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "344170cb63f5596d9afc3bf61dbe76ac2c8ddd618b6a9a8a97ffc32c0d06bba5"
+  },
+  {
+    "seq": 45,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([Decimal(s) for s in ['11.68','5.05','32.00','10.70','47.53','23.26','10.10','16.73','2.55','1.46','3.34','0.47','27.20','9.80','27.04','26.59','5.60','21.25','18.54','72.16','3.75','85.93','9.85','33.36','10.51','17.33','4.87','28.16']])"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "101dc9ac292bb82127398cbe339d48d7e5e41e1dcfe2f7606e5b5be08702e05c"
+  },
+  {
+    "seq": 46,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([Decimal(s) for s in ['5.98','4.77','40.52','6.11','7.62','3.58','9.07','22.03','1.59','0.20','1.90','0.38','10.91','0.45','1.15','1.04','0.21','0.80','8.66','34.64','2.01','67.45','3.98','1.78','6.19','10.50','0.32','4.52']])"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "0b1488eb67907d950e8aaf2646afe471bcd66afa49738d654462bc4758deafc0"
+  },
+  {
+    "seq": 47,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([Decimal(s) for s in ['4.53','13.12','4.42','8.99','12.43','36.08','11.86','20.28','4.03','26.75','22.30','7.27','34.44','33.89','4.01','24.41','21.98','1.91','0.26','0.71','0.18','0.15','7.64','10.34','0.33','32.59','2.53','1.18','0.23','0.77','6.96','2.31','9.25','12.74','43.64','10.54','8.03','6.94','7.82']])"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "ddf94565b2ce8ef9137dee8ee1e2ac11a6d5b88180b3db92f1f1ebf5eed9e124"
+  },
+  {
+    "seq": 48,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([Decimal(s) for s in ['23.58','5.74','16.88','3.90','42.34','11.86','13.62','37.23','2.01','10.98','13.66']])"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "f8087654f05f739f5f941141ae06c7373e0bb794f6acee91a06e96e592ed57d7"
+  },
+  {
+    "seq": 49,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "Decimal('453.29') + Decimal('714.19') + Decimal('181.79')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "70cd05c93552a9f243050663dd676d69b9ac4b22f32f20945c0476fe0db0c9c7"
+  },
+  {
+    "seq": 50,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(sum([14.39,7.11,6.96,7.12,24.94,4.89,31.25,1.21,26.04,35.66,12.96,16.75,34.27,17.22,4.56,11.56,18.70,19.66,50.87,34.86,17.95,35.73,3.79,26.30,3.07,2.18,54.74,13.30,15.07,0.65,45.76,26.10,2.65,24.75,10.15,23.21,16.14,11.68]), 2)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3c410991427fbdd6cde28abd9048a53fe11ea01915e0abcf61d43d2093c40d45"
+  },
+  {
+    "seq": 51,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(sum([11.68,5.05,32.00,10.70,47.53,23.26,10.10,16.73,2.55,1.46,3.34,0.47,27.20,9.80,27.04,26.59,5.60,21.25,18.54,72.16,3.75,85.93,9.85,33.36,10.51,17.33,4.87,28.16]), 2)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ec48c3ba4c3ca23922d29fd82173e27f49a2681a174e4e35c34463e0756eece2"
+  },
+  {
+    "seq": 52,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(sum([5.98,4.77,40.52,6.11,7.62,3.58,9.07,22.03,1.59,0.20,1.90,0.38,10.91,0.45,1.15,1.04,0.21,0.80,8.66,34.64,2.01,67.45,3.98,1.78,6.19,10.50,0.32,4.52]), 2)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "026b71356e1f435ba3b5f9f9e1f54030c9ca421a57aacd79ac3e5ba55b6e4c0b"
+  },
+  {
+    "seq": 53,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(sum([4.53,13.12,4.42,8.99,12.43,36.08,11.86,20.28,4.03,26.75,22.30,7.27,34.44,33.89,4.01,24.41,21.98,1.91,0.26,0.71,0.18,0.15,7.64,10.34,0.33,32.59,2.53,1.18,0.23,0.77,6.96,2.31,9.25,12.74,43.64,10.54,8.03,6.94,7.82]), 2)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "311f4d206ca7259ac12ae0d7a67ec15b07accc2f6fc1b03ec86387265b04b1f4"
+  },
+  {
+    "seq": 54,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(sum([23.58,5.74,16.88,3.90,42.34,11.86,13.62,37.23,2.01,10.98,13.66]), 2)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2ecae7990ec018e0806e78d67c0a9a35f63c819734f6898942d837d143dbeb81"
+  },
+  {
+    "seq": 55,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(Decimal('566.82')+Decimal('120.54')+Decimal('1349.27'), Decimal('258.37')+Decimal('30.61')+Decimal('403.48'), Decimal('566.82')+Decimal('120.54')+Decimal('1349.27')-Decimal('643'), Decimal('541')-Decimal('258.37')-Decimal('30.61')-Decimal('403.48'))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f7d774ffe8de84888159871c5e6aa6e60db72ab8a63ac0d21a9725d79897018f"
+  },
+  {
+    "seq": 56,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(\n  round(sum([4.53,13.12,4.42,8.99,12.43,36.08,11.86,20.28,4.03,26.75,22.30,7.27,34.44,33.89,4.01,24.41,21.98,1.91,0.26,0.71]), 2),\n  round(sum([0.18,0.15,7.64,10.34,0.33,32.59,2.53,1.18,0.23,0.77,6.96,2.31,9.25,12.74,43.64,10.54,8.03,6.94,7.82]), 2),\n  round(sum([0.34,0.24,0.11,0.38,1.90,8.36,1.79,2.91,0.56,4.03,3.49,1.10,7.98,8.06,0.67,4.03,3.58,0.19,0.06,0.45,0.12,0.04,0.62,0.62,0.05,7.69,0.42,0.11,0.14,0.06,0.46,0.43,17.35,24.82,12.81,1.34,0.56,1.36,1.64]), 2)\n)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a3c1d3bd6c3454b4f1d2553fdf6d53360971018ada5b14731142ad7fd93944fa"
+  },
+  {
+    "seq": 57,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(sum([0.86,0.42,0.48,1.19,4.05,0.82,18.10,0.71,4.44,7.90,1.94,2.66,14.62,14.13,3.35,1.34,0.58,0.60,1.44,3.36,2.63,1.86,0.16,1.06,0.13,0.28,8.12,0.80,0.88,0.11,8.01,1.60,1.56,15.79,1.96,4.20,2.86,2.18]), 2)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8f9d51fdab8f6b9fcafcf5ecb52bf2a5d1b6a1ae7188fef3e3ea75fd0a3a433c"
+  },
+  {
+    "seq": 58,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(sum([13.83,3.66,1.44,2.28,27.09,31.96,34.06,21.42,1.17,0.72,7.77]), 2)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d9a9b2f924c340057e0378de6f378b7bb68599de641aff20d0ffb327adfba493"
+  },
+  {
+    "seq": 59,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(Decimal('120.90')+Decimal('137.18'), Decimal('120.90')+Decimal('137.18')+Decimal('145.40'))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "dbd744b455886021e36da28d665a9b020947b491d1b467e4e2a383de20bc4b0e"
+  },
+  {
+    "seq": 60,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[\n  round((1.96+3.37)/2*5.40, 2),\n  round((3.37+2.10)/2*2.60, 2),\n  round((2.10+2.54)/2*3.00, 2),\n  round((2.54+3.93)/2*2.20, 2),\n  round((3.93+2.72)/2*7.50, 2),\n  round((2.72+3.80)/2*1.50, 2),\n  round((3.80+3.64)/2*8.40, 2),\n  round((3.64+2.40)/2*0.40, 2),\n  round((2.40+4.11)/2*8.00, 2),\n  round((4.11+4.38)/2*8.40, 2),\n  round((4.38+2.82)/2*3.60, 2),\n  round((2.82+4.16)/2*4.80, 2),\n  round((4.16+4.00)/2*8.40, 2),\n  round((4.00+4.20)/2*4.20, 2),\n  round((4.20+2.81)/2*1.30, 2)\n]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "524c2d0758d006db13bcbe19d10b981ba281c53432ae257ca33227156563858c"
+  },
+  {
+    "seq": 61,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(\n  Decimal('14.39') + Decimal('7.11') + Decimal('6.96') + Decimal('7.12') + Decimal('24.94') +\n  Decimal('4.89') + Decimal('31.25') + Decimal('1.21') + Decimal('26.04') + Decimal('35.66') +\n  Decimal('12.96') + Decimal('16.75') + Decimal('34.27') + Decimal('17.22') + Decimal('4.56'),\n  Decimal('566.82') + Decimal('120.54') + Decimal('453.29') + Decimal('245.33'),\n  Decimal('1385.98') - Decimal('643')\n)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "67189f5bbc41bc524951d7190391ef2f9528d3aa023aa74f57c78649d88d85a7"
+  },
+  {
+    "seq": 62,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[\n  (134.4-129.0, 5.40), (137.0-134.4, 2.60), (140.0-137.0, 3.00), (142.2-140.0, 2.20),\n  (149.7-142.2, 7.50), (151.2-149.7, 1.50), (159.6-151.2, 8.40), (160.0-159.6, 0.40),\n  (168.0-160.0, 8.00), (176.4-168.0, 8.40), (180.0-176.4, 3.60), (184.8-180.0, 4.80),\n  (193.2-184.8, 8.40), (197.4-193.2, 4.20), (198.7-197.4, 1.30),\n  (210.1-198.7, None),\n  (212.5-210.1, 2.40), (216.1-212.5, 3.60), (220.0-216.1, 3.90), (229.3-220.0, 9.30),\n  (235.3-229.3, 6.00), (240.0-235.3, 4.70), (251.6-240.0, 11.60), (252.6-251.6, 1.00),\n  (259.2-252.6, 6.60), (260.0-259.2, 0.80), (260.5-260.0, 0.50), (275.0-260.5, 14.50),\n  (280.0-275.0, 5.00)\n]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bd2bb04b65e1f7445149d796c686a485fa8292ee4d1fbc33212b69cc263ea72"
+  },
+  {
+    "seq": 63,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[\n  (285.5-280.0, 5.50), (285.7-285.5, 0.20), (300.0-285.7, 14.30), (310.0-300.0, 10.00),\n  (310.9-310.0, 0.90), (320.0-310.9, 9.10), (323.5-320.0, 3.50), (331.0-323.5, 7.50),\n  (336.1-331.0, 5.10), (340.0-336.1, 3.90), (348.7-340.0, 8.70), (351.0-348.7, 2.30),\n  (360.0-351.0, 9.00), (361.3-360.0, 1.30), (373.9-361.3, 12.60), (380.0-373.9, 6.10),\n  (386.5-380.0, 6.50), (399.1-386.5, 12.60), (400.0-399.1, 0.90), (404.5-400.0, 4.50),\n  (407.91-404.5, 3.41)\n]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "95588b6e4bd881eee2ecd67b27562b6f3ce940be7ba5afdfb32b8523fa2bc64b"
+  },
+  {
+    "seq": 64,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4b99f412a031457b57e54c2175c650bc35573cc443a57710d443a1458e13a4a5"
+  },
+  {
+    "seq": 65,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3c5f45a51d77e8b1ac39da40e645976ed85820221f3ff061efa915654bb2d876"
+  },
+  {
+    "seq": 66,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "limit": 20,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "856d5a7f1214b5756102943c84c6e3eb29036e720f9db2e5ed64d1b737e8d3bc"
+  },
+  {
+    "seq": 67,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rationale": "本案「114年度玉里分院長良園區圍牆整建工程」截至2026-02-26止，針對承商（東岳營造有限公司）115年1月8日鑫榮圍字第1150108001號函及後續115年2月9日鑫榮圍字第1150209001號函提送之西、東、北三側圍牆測量成果暨土石方數量計算表，與監造／設計單位（隆成工程顧問有限公司）115年1月12日115隆（長良）字第1150112001號現勘釋疑函、115年2月23日115隆（長良）字第1150223002號備查函及空白標單核對結果，尚有以下關鍵計量及契約對應疑義須請釋疑確認：\n\n一、計量方法與現勘釋疑要求不一致：\n115年1月12日現勘釋疑第（三）項明載「請施工廠商以方格網法提供土方計算式，俾利設計單位核實現場土方」，惟承商提送之西側（2026/2/2）、東側（2026/2/6）及北側（2026/1/29）土石方數量計算表均採用里程、單距、斷面積、平均斷面及體積之「斷面法（平均端面積法）」計算，致115年2月23日備查函仍載明「對於現場土方數量差異迄今仍有疑慮」。爰請確認應由承商依釋疑決議「以方格網法計算土方，與各牆斷面法成果核對」，以釐清不同計量法間之差異來源。\n\n二、挖方數量與標單壹.一.1差異顯著及計算表內部異常：\n空白標單「壹.一.1 土方工作，挖方，基礎挖土方」編列數量為643 m³。僅計入完整西側圍牆（本頁共計566.82 m³）、完整東側圍牆（本頁共計120.54 m³）及北側圍牆自0K+000. BP至0K+198.7（第1頁本頁共計453.29 m³加計第2頁0K+134.4至0K+198.7共15筆印列挖方體積245.33 m³，合計698.62 m³），總計已達1,385.98 m³，較標單643 m³超出742.98 m³；若併計北側第2、3頁剩餘區段，三側印列連前共計總挖方達2,036.63 m³（超出標單1,393.63 m³）。另查北側第1頁各筆印列挖方體積加總為457.84 m³，與印列本頁共計453.29 m³相差4.55 m³，亦須核實修正。\n\n三、北側圍牆0K+198.7至0K+210.1里程斷面中斷（11.40 m）之計量歸屬：\n北側圍牆計算表第2頁於0K+134.4至0K+280.區段內，0K+210.1樁號雖列有挖方斷面積5.01 m²及填方斷面積0.96 m²，然其「單距」及「體積」欄均空白，致0K+198.7至0K+210.1間合計11.40 m未計入土方體積。在未確認該11.40 m是否係既有建築物／出入口扣除段或遺漏區段前，不應逕行推定體積，請設計及監造單位會同現場確認其施工範圍與計量處理方式。\n\n四、東側圍牆CK+120.00至EP（CK+151.20）平均端面積精度校核：\n東側圍牆CK+120.00至EP計5個區間（單距8.40、8.40、3.20、5.20、6.00 m，合計31.20 m），逕以印列端點挖方斷面積（0.64、1.86、1.60、1.54、1.50、1.52 m²）採平均端面積法保留完整精度重算，總挖方為47.02 m³（各段依序為10.5000、14.5320、5.0240、7.9040、9.0600 m³），較表列四捨五入體積加總47.01 m³多0.01 m³；全段BP至EP重算為120.537 m³，四捨五入為120.54 m³，與印列本頁共計一致。請確認契約結算時究採全精度加總後取兩位或逐段取兩位加總。\n\n五、回填土方餘裕與標單工項對應釐清：\n標單「壹.一.2 土方工作，就近回填土方及餘土回填」編列541 m³（不含另列之「壹.一.16 構造物回填，回填工區內打除混凝土塊石粒料(∮≦12cm)」382 m³）。扣除西側填方258.37 m³及東側填方30.61 m³（合計288.98 m³）後，僅餘252.02 m³可供與北側圍牆核對，然北側印列累積填方已達403.48 m³（且北側第3頁0K+348.7至0K+407.91多筆填方平均斷面及體積與端點斷面積不符）。請併予釋明現場整地開挖、基礎開挖與回填土方究如何對應標單壹.一.1（643 m³）、壹.一.2（541 m³）、壹.一.5（開挖機40型104時）、壹.一.16（混凝土塊石粒料回填382 m³）及壹.二.3（挖土機200型含土石方、環境整理覆土及卵塊石重整堆置24 HR）等工項之計價界線，俾免辦理履約爭議就地結算前仍有計量基準未明之虞。",
+      "recipient_role": "SUPERVISOR",
+      "rfi_id": "XD-14-01-RFI1",
+      "ruling_code": "PCC-02300",
+      "subject": "長良園區圍牆土方數量差異、北側0K+198.7至0K+210.1斷面中斷、東側CK+120.00至EP及方格網法與標單計量對應釋疑"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a9d7525ff0558af72e02eb93a3d251ea7e7481666a84d4e7ac15137dc64b4bd5"
+  },
+  {
+    "seq": 68,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "changliang_cut_to_north_1987_boq_variance_m3": 742.98,
+        "changliang_east_ck120_ep_section_cut_m3": 47.02,
+        "changliang_north_backfill_boq_headroom_m3": 252.02,
+        "changliang_north_section_discontinuity_m": 11.4,
+        "changliang_survey_boq_measurement_reconciliation": "以方格網法計算土方，與各牆斷面法成果核對",
+        "citations": [
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "土方工作，挖方，基礎挖土方"
+          },
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "土方工作，就近回填土方及餘土回填"
+          },
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "構造物回填，回填工區內打除混凝土塊石"
+          },
+          {
+            "file": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+            "quote": "本頁共計                              566.82               258.37"
+          },
+          {
+            "file": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+            "quote": "單距      斷面積 平均斷面 體積        斷面積 平均斷面 體積            備註"
+          },
+          {
+            "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+            "quote": "本頁共計\n120.54\n30.61"
+          },
+          {
+            "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+            "quote": "CK+120.00\n20.00\n0.64\n0.67\n13.40\n0.12\n0.12\n2.40\nCK+128.40\n8.40\n1.86\n1.25\n10.50\n0.64\n0.38\n3.19\nCK+136.80\n8.40\n1.60\n1.73\n14.53\n0.59\n0.62\n5.17\nCK+140.00\n3.20\n1.54\n1.57\n5.02\n0.59\n0.59\n1.89\nCK+145.20\n5.20\n1.50\n1.52\n7.90\n0.59\n0.59\n3.07\nCK+151.20\nEP\n6.00\n1.52\n1.51\n9.06\n0.59\n0.59\n3.54"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "本頁共計\n453.29\n120.90"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "0K+134.4\n5.40\n3.37\n2.67\n14.39\n0.16\n0.16\n0.86"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "0K+198.7\n1.30\n2.81\n3.51\n4.56\n0.96\n2.58\n3.35\n0K+210.1\n5.01\n0.96\n0K+212.5\n2.40\n4.62\n4.82\n11.56"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "本頁共計\n181.79\n145.40\n連前共計\n1,349.27\n403.48"
+          },
+          {
+            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+            "quote": "（三）土方挖數量明顯不足。"
+          },
+          {
+            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+            "quote": "覆：請施工廠商以方格網法提供土方計算式，俾利設計單"
+          },
+          {
+            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+            "quote": "位核實現場土方。據現勘土方將依現場整地平衡，儘量以"
+          },
+          {
+            "file": "drive/1150223-115隆0223002-備查測量成果，土方費用已編列契約(0225收)_redacted.txt",
+            "quote": "果報告資料，本公司備查，其中對於現場土方數量差異迄今仍有疑"
+          },
+          {
+            "file": "drive/1150223-115隆0223002-備查測量成果，土方費用已編列契約(0225收)_redacted.txt",
+            "quote": "慮，前期現場會勘皆已說明依現況整地作業後，再接續施作結構"
+          },
+          {
+            "file": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
+            "quote": "土方挖除數量明顯不足。"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Summary",
+          "rows": [
+            [
+              "Metric_Or_Check_Key",
+              "Value",
+              "Unit",
+              "Trace_And_Basis"
+            ],
+            [
+              "West_Wall_Printed_Cut_m3",
+              "=Wall_Totals!E2",
+              "m3",
+              "00-2西側 第1頁共1頁 printed 挖方本頁共計 (566.82)"
+            ],
+            [
+              "East_Wall_Printed_Cut_m3",
+              "=Wall_Totals!E3",
+              "m3",
+              "00-1東側 第1頁共1頁 printed 挖方本頁共計 (120.54)"
+            ],
+            [
+              "North_Wall_P1_Printed_Cut_m3",
+              "=Wall_Totals!E4",
+              "m3",
+              "00-3北側 第1頁共3頁 (BP~0K+129.) printed 挖方本頁共計 (453.29)"
+            ],
+            [
+              "North_Wall_P2_Cut_to_1987_m3",
+              "=North_Audit!K32",
+              "m3",
+              "00-3北側 第2頁共3頁 (0K+134.4~0K+198.7) 15 printed 挖方體積 entries (245.33)"
+            ],
+            [
+              "Surveyed_Gross_Cut_To_North_1987_m3",
+              "=ROUND(SUM(B2:B5),2)",
+              "m3",
+              "West + East + North BP..0K+198.7 = 1385.98 m3"
+            ],
+            [
+              "BOQ_1_1_1_Foundation_Cut_m3",
+              "=BOQ_Inputs!D2",
+              "m3",
+              "標單壹.一.1 土方工作，挖方，基礎挖土方 = 643 m3"
+            ],
+            [
+              "changliang_cut_to_north_1987_boq_variance_m3",
+              "=ROUND(B6-B7,2)",
+              "m3",
+              "Surveyed cut (1385.98) less BOQ 壹.一.1 (643) = 742.98 m3"
+            ],
+            [
+              "changliang_north_section_discontinuity_m",
+              "=ROUND(North_Audit!I33,2)",
+              "m",
+              "北側 0K+198.7 to 0K+210.1 where 0K+210.1 has cut area 5.01 m2 but blank 單距 & 體積 = 11.40 m"
+            ],
+            [
+              "changliang_east_ck120_ep_section_cut_m3",
+              "=ROUND(East_Section_Audit!H16,2)",
+              "m3",
+              "東側 CK+120.00 to EP full-precision average-end-area reconstruction = 47.02 m3"
+            ],
+            [
+              "BOQ_1_1_2_Backfill_Qty_m3",
+              "=BOQ_Inputs!D3",
+              "m3",
+              "標單壹.一.2 就近回填土方及餘土回填 = 541 m3 (excludes 壹.一.16 rubble 382 m3)"
+            ],
+            [
+              "West_And_East_Combined_Fill_m3",
+              "=Wall_Totals!F9",
+              "m3",
+              "West printed fill (258.37) + East printed fill (30.61) = 288.98 m3"
+            ],
+            [
+              "changliang_north_backfill_boq_headroom_m3",
+              "=ROUND(B11-B12,2)",
+              "m3",
+              "Remaining BOQ 壹.一.2 headroom for North wall = 541 - 288.98 = 252.02 m3"
+            ],
+            [
+              "changliang_survey_boq_measurement_reconciliation",
+              "以方格網法計算土方，與各牆斷面法成果核對",
+              "Enum",
+              "115/01/12現勘釋疑(三) requires 方格網法; submitted wall sheets use 斷面法; 115/02/23備查函 notes unresolved discrepancy"
+            ]
+          ]
+        },
+        {
+          "name": "BOQ_Inputs",
+          "rows": [
+            [
+              "BOQ_Item",
+              "Description",
+              "Unit",
+              "BOQ_Qty",
+              "Code",
+              "Audit_Treatment",
+              "Source_Ref"
+            ],
+            [
+              "壹.一.1",
+              "土方工作，挖方，基礎挖土方",
+              "M3",
+              "643",
+              "02300C0003-21",
+              "Included (Excavation Base)",
+              "標單詳細表 row 11"
+            ],
+            [
+              "壹.一.2",
+              "土方工作，就近回填土方及餘土回填",
+              "M3",
+              "541",
+              "02300000038",
+              "Included (Soil Backfill Base)",
+              "標單詳細表 row 14"
+            ],
+            [
+              "壹.一.16",
+              "構造物回填，回填工區內打除混凝土塊石粒料(∮<=12cm)",
+              "M3",
+              "382",
+              "0231700003-12",
+              "Excluded (Separate Rubble Backfill)",
+              "標單詳細表 row 35"
+            ],
+            [
+              "壹.一.5",
+              "開挖機，作業機40型",
+              "時",
+              "104",
+              "E000004400001-1",
+              "Reference (Equipment Hours)",
+              "標單詳細表 row 19"
+            ],
+            [
+              "壹.二.3",
+              "挖土機作業-作業機200型(含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆置)",
+              "HR",
+              "24",
+              "E12792120049-5",
+              "Reference (Equipment Hours)",
+              "標單詳細表 row 44"
+            ],
+            [
+              "壹.二.6",
+              "工程圍籬(含半阻隔式及夜間防護燈)(租用)",
+              "M",
+              "742",
+              "01572AL012",
+              "Reference (Perimeter Length)",
+              "標單詳細表 row 49"
+            ]
+          ]
+        },
+        {
+          "name": "Wall_Totals",
+          "rows": [
+            [
+              "Wall_Page",
+              "Source_File",
+              "Chainage_Range",
+              "Length_m",
+              "Printed_Cut_m3",
+              "Printed_Fill_m3",
+              "Audit_Notes"
+            ],
+            [
+              "West_P1",
+              "00-2西側",
+              "0K+000.00 BP - 0K+150.00 EP",
+              "150.00",
+              "566.82",
+              "258.37",
+              "第1頁共1頁 printed 本頁共計"
+            ],
+            [
+              "East_P1",
+              "00-1東側",
+              "CK+000.00 BP - CK+151.20 EP",
+              "151.20",
+              "120.54",
+              "30.61",
+              "第1頁共1頁 printed 本頁共計"
+            ],
+            [
+              "North_P1",
+              "00-3北側",
+              "0K+000. BP - 0K+129.",
+              "129.00",
+              "453.29",
+              "120.90",
+              "第1頁共3頁 printed 本頁共計 (row sum=457.84, diff=-4.55)"
+            ],
+            [
+              "North_P2",
+              "00-3北側",
+              "0K+134.4 - 0K+340.",
+              "211.00",
+              "714.19",
+              "137.18",
+              "第2頁共3頁 printed 本頁共計 (includes 11.40m gap)"
+            ],
+            [
+              "North_P3",
+              "00-3北側",
+              "0K+348.7 - 0K+407.91 EP",
+              "67.91",
+              "181.79",
+              "145.40",
+              "第3頁共3頁 printed 本頁共計 (fill avg-area anomalies)"
+            ],
+            [
+              "North_Total",
+              "00-3北側",
+              "0K+000. BP - 0K+407.91 EP",
+              "=ROUND(SUM(D4:D6),2)",
+              "=ROUND(SUM(E4:E6),2)",
+              "=ROUND(SUM(F4:F6),2)",
+              "Matches printed 連前共計 1349.27 / 403.48"
+            ],
+            [
+              "All_Walls_Total",
+              "West+East+North",
+              "Full Survey",
+              "=ROUND(SUM(D2:D6),2)",
+              "=ROUND(SUM(E2:E6),2)",
+              "=ROUND(SUM(F2:F6),2)",
+              "Gross cut 2036.63 / Gross fill 692.46"
+            ],
+            [
+              "West_East_Combined",
+              "West+East",
+              "Complete West & East",
+              "=ROUND(D2+D3,2)",
+              "=ROUND(E2+E3,2)",
+              "=ROUND(F2+F3,2)",
+              "West + East: cut 687.36 / fill 288.98"
+            ],
+            [
+              "Full_Cut_Variance_vs_BOQ",
+              "Reconciliation",
+              "All 3 Walls less BOQ 1.1.1",
+              "",
+              "=ROUND(E8-BOQ_Inputs!D2,2)",
+              "",
+              "2036.63 - 643 = +1393.63 m3"
+            ],
+            [
+              "North_Backfill_Headroom",
+              "Reconciliation",
+              "BOQ 1.1.2 less West+East Fill",
+              "",
+              "",
+              "=ROUND(BOQ_Inputs!D3-F9,2)",
+              "541 - 288.98 = 252.02 m3"
+            ],
+            [
+              "Full_Fill_Headroom_vs_BOQ",
+              "Reconciliation",
+              "BOQ 1.1.2 less All 3 Walls Fill",
+              "",
+              "",
+              "=ROUND(BOQ_Inputs!D3-F8,2)",
+              "541 - 692.46 = -151.46 m3"
+            ]
+          ]
+        },
+        {
+          "name": "North_Audit",
+          "rows": [
+            [
+              "Station",
+              "Chainage_m",
+              "Printed_Dist_m",
+              "Cut_Area_m2",
+              "Printed_Cut_Vol_m3",
+              "Fill_Area_m2",
+              "Printed_Fill_Vol_m3",
+              "Chainage_Diff_m",
+              "Discontinuity_m",
+              "In_1987_Scope",
+              "Scope_Cut_Vol_m3"
+            ],
+            [
+              "0K+129.",
+              "129.0",
+              "",
+              "1.96",
+              "",
+              "0.16",
+              "",
+              "",
+              "0",
+              "N",
+              "0"
+            ],
+            [
+              "0K+134.4",
+              "134.4",
+              "5.40",
+              "3.37",
+              "14.39",
+              "0.16",
+              "0.86",
+              "=ROUND(B3-B2,2)",
+              "=IF(AND(D3>0,C3=\"\",E3=\"\"),ROUND(B3-B2,2),0)",
+              "Y",
+              "=IF(J3=\"Y\",E3,0)"
+            ],
+            [
+              "0K+137.",
+              "137.0",
+              "2.60",
+              "2.10",
+              "7.11",
+              "0.16",
+              "0.42",
+              "=ROUND(B4-B3,2)",
+              "=IF(AND(D4>0,C4=\"\",E4=\"\"),ROUND(B4-B3,2),0)",
+              "Y",
+              "=IF(J4=\"Y\",E4,0)"
+            ],
+            [
+              "0K+140.",
+              "140.0",
+              "3.00",
+              "2.54",
+              "6.96",
+              "0.16",
+              "0.48",
+              "=ROUND(B5-B4,2)",
+              "=IF(AND(D5>0,C5=\"\",E5=\"\"),ROUND(B5-B4,2),0)",
+              "Y",
+              "=IF(J5=\"Y\",E5,0)"
+            ],
+            [
+              "0K+142.2",
+              "142.2",
+              "2.20",
+              "3.93",
+              "7.12",
+              "0.92",
+              "1.19",
+              "=ROUND(B6-B5,2)",
+              "=IF(AND(D6>0,C6=\"\",E6=\"\"),ROUND(B6-B5,2),0)",
+              "Y",
+              "=IF(J6=\"Y\",E6,0)"
+            ],
+            [
+              "0K+149.7",
+              "149.7",
+              "7.50",
+              "2.72",
+              "24.94",
+              "0.16",
+              "4.05",
+              "=ROUND(B7-B6,2)",
+              "=IF(AND(D7>0,C7=\"\",E7=\"\"),ROUND(B7-B6,2),0)",
+              "Y",
+              "=IF(J7=\"Y\",E7,0)"
+            ],
+            [
+              "0K+151.2",
+              "151.2",
+              "1.50",
+              "3.80",
+              "4.89",
+              "0.93",
+              "0.82",
+              "=ROUND(B8-B7,2)",
+              "=IF(AND(D8>0,C8=\"\",E8=\"\"),ROUND(B8-B7,2),0)",
+              "Y",
+              "=IF(J8=\"Y\",E8,0)"
+            ],
+            [
+              "0K+159.6",
+              "159.6",
+              "8.40",
+              "3.64",
+              "31.25",
+              "3.38",
+              "18.10",
+              "=ROUND(B9-B8,2)",
+              "=IF(AND(D9>0,C9=\"\",E9=\"\"),ROUND(B9-B8,2),0)",
+              "Y",
+              "=IF(J9=\"Y\",E9,0)"
+            ],
+            [
+              "0K+160.",
+              "160.0",
+              "0.40",
+              "2.40",
+              "1.21",
+              "0.15",
+              "0.71",
+              "=ROUND(B10-B9,2)",
+              "=IF(AND(D10>0,C10=\"\",E10=\"\"),ROUND(B10-B9,2),0)",
+              "Y",
+              "=IF(J10=\"Y\",E10,0)"
+            ],
+            [
+              "0K+168.",
+              "168.0",
+              "8.00",
+              "4.11",
+              "26.04",
+              "0.96",
+              "4.44",
+              "=ROUND(B11-B10,2)",
+              "=IF(AND(D11>0,C11=\"\",E11=\"\"),ROUND(B11-B10,2),0)",
+              "Y",
+              "=IF(J11=\"Y\",E11,0)"
+            ],
+            [
+              "0K+176.4",
+              "176.4",
+              "8.40",
+              "4.38",
+              "35.66",
+              "0.92",
+              "7.90",
+              "=ROUND(B12-B11,2)",
+              "=IF(AND(D12>0,C12=\"\",E12=\"\"),ROUND(B12-B11,2),0)",
+              "Y",
+              "=IF(J12=\"Y\",E12,0)"
+            ],
+            [
+              "0K+180.",
+              "180.0",
+              "3.60",
+              "2.82",
+              "12.96",
+              "0.16",
+              "1.94",
+              "=ROUND(B13-B12,2)",
+              "=IF(AND(D13>0,C13=\"\",E13=\"\"),ROUND(B13-B12,2),0)",
+              "Y",
+              "=IF(J13=\"Y\",E13,0)"
+            ],
+            [
+              "0K+184.8",
+              "184.8",
+              "4.80",
+              "4.16",
+              "16.75",
+              "0.95",
+              "2.66",
+              "=ROUND(B14-B13,2)",
+              "=IF(AND(D14>0,C14=\"\",E14=\"\"),ROUND(B14-B13,2),0)",
+              "Y",
+              "=IF(J14=\"Y\",E14,0)"
+            ],
+            [
+              "0K+193.2",
+              "193.2",
+              "8.40",
+              "4.00",
+              "34.27",
+              "2.53",
+              "14.62",
+              "=ROUND(B15-B14,2)",
+              "=IF(AND(D15>0,C15=\"\",E15=\"\"),ROUND(B15-B14,2),0)",
+              "Y",
+              "=IF(J15=\"Y\",E15,0)"
+            ],
+            [
+              "0K+197.4",
+              "197.4",
+              "4.20",
+              "4.20",
+              "17.22",
+              "4.20",
+              "14.13",
+              "=ROUND(B16-B15,2)",
+              "=IF(AND(D16>0,C16=\"\",E16=\"\"),ROUND(B16-B15,2),0)",
+              "Y",
+              "=IF(J16=\"Y\",E16,0)"
+            ],
+            [
+              "0K+198.7",
+              "198.7",
+              "1.30",
+              "2.81",
+              "4.56",
+              "0.96",
+              "3.35",
+              "=ROUND(B17-B16,2)",
+              "=IF(AND(D17>0,C17=\"\",E17=\"\"),ROUND(B17-B16,2),0)",
+              "Y",
+              "=IF(J17=\"Y\",E17,0)"
+            ],
+            [
+              "0K+210.1",
+              "210.1",
+              "",
+              "5.01",
+              "",
+              "0.96",
+              "",
+              "=ROUND(B18-B17,2)",
+              "=IF(AND(D18>0,C18=\"\",E18=\"\"),ROUND(B18-B17,2),0)",
+              "N",
+              "=IF(J18=\"Y\",E18,0)"
+            ],
+            [
+              "0K+212.5",
+              "212.5",
+              "2.40",
+              "4.62",
+              "11.56",
+              "0.16",
+              "1.34",
+              "=ROUND(B19-B18,2)",
+              "=IF(AND(D19>0,C19=\"\",E19=\"\"),ROUND(B19-B18,2),0)",
+              "N",
+              "=IF(J19=\"Y\",E19,0)"
+            ],
+            [
+              "0K+216.1",
+              "216.1",
+              "3.60",
+              "5.77",
+              "18.70",
+              "0.16",
+              "0.58",
+              "=ROUND(B20-B19,2)",
+              "=IF(AND(D20>0,C20=\"\",E20=\"\"),ROUND(B20-B19,2),0)",
+              "N",
+              "=IF(J20=\"Y\",E20,0)"
+            ],
+            [
+              "0K+220.",
+              "220.0",
+              "3.90",
+              "4.31",
+              "19.66",
+              "0.15",
+              "0.60",
+              "=ROUND(B21-B20,2)",
+              "=IF(AND(D21>0,C21=\"\",E21=\"\"),ROUND(B21-B20,2),0)",
+              "N",
+              "=IF(J21=\"Y\",E21,0)"
+            ],
+            [
+              "0K+229.3",
+              "229.3",
+              "9.30",
+              "6.63",
+              "50.87",
+              "0.16",
+              "1.44",
+              "=ROUND(B22-B21,2)",
+              "=IF(AND(D22>0,C22=\"\",E22=\"\"),ROUND(B22-B21,2),0)",
+              "N",
+              "=IF(J22=\"Y\",E22,0)"
+            ],
+            [
+              "0K+235.3",
+              "235.3",
+              "6.00",
+              "4.99",
+              "34.86",
+              "0.96",
+              "3.36",
+              "=ROUND(B23-B22,2)",
+              "=IF(AND(D23>0,C23=\"\",E23=\"\"),ROUND(B23-B22,2),0)",
+              "N",
+              "=IF(J23=\"Y\",E23,0)"
+            ],
+            [
+              "0K+240.",
+              "240.0",
+              "4.70",
+              "2.65",
+              "17.95",
+              "0.16",
+              "2.63",
+              "=ROUND(B24-B23,2)",
+              "=IF(AND(D24>0,C24=\"\",E24=\"\"),ROUND(B24-B23,2),0)",
+              "N",
+              "=IF(J24=\"Y\",E24,0)"
+            ],
+            [
+              "0K+251.6",
+              "251.6",
+              "11.60",
+              "3.51",
+              "35.73",
+              "0.16",
+              "1.86",
+              "=ROUND(B25-B24,2)",
+              "=IF(AND(D25>0,C25=\"\",E25=\"\"),ROUND(B25-B24,2),0)",
+              "N",
+              "=IF(J25=\"Y\",E25,0)"
+            ],
+            [
+              "0K+252.6",
+              "252.6",
+              "1.00",
+              "4.06",
+              "3.79",
+              "0.16",
+              "0.16",
+              "=ROUND(B26-B25,2)",
+              "=IF(AND(D26>0,C26=\"\",E26=\"\"),ROUND(B26-B25,2),0)",
+              "N",
+              "=IF(J26=\"Y\",E26,0)"
+            ],
+            [
+              "0K+259.2",
+              "259.2",
+              "6.60",
+              "3.91",
+              "26.30",
+              "0.16",
+              "1.06",
+              "=ROUND(B27-B26,2)",
+              "=IF(AND(D27>0,C27=\"\",E27=\"\"),ROUND(B27-B26,2),0)",
+              "N",
+              "=IF(J27=\"Y\",E27,0)"
+            ],
+            [
+              "0K+260.",
+              "260.0",
+              "0.80",
+              "3.77",
+              "3.07",
+              "0.16",
+              "0.13",
+              "=ROUND(B28-B27,2)",
+              "=IF(AND(D28>0,C28=\"\",E28=\"\"),ROUND(B28-B27,2),0)",
+              "N",
+              "=IF(J28=\"Y\",E28,0)"
+            ],
+            [
+              "0K+260.5",
+              "260.5",
+              "0.50",
+              "4.96",
+              "2.18",
+              "0.96",
+              "0.28",
+              "=ROUND(B29-B28,2)",
+              "=IF(AND(D29>0,C29=\"\",E29=\"\"),ROUND(B29-B28,2),0)",
+              "N",
+              "=IF(J29=\"Y\",E29,0)"
+            ],
+            [
+              "0K+275.",
+              "275.0",
+              "14.50",
+              "2.59",
+              "54.74",
+              "0.16",
+              "8.12",
+              "=ROUND(B30-B29,2)",
+              "=IF(AND(D30>0,C30=\"\",E30=\"\"),ROUND(B30-B29,2),0)",
+              "N",
+              "=IF(J30=\"Y\",E30,0)"
+            ],
+            [
+              "0K+280.",
+              "280.0",
+              "5.00",
+              "2.73",
+              "13.30",
+              "0.16",
+              "0.80",
+              "=ROUND(B31-B30,2)",
+              "=IF(AND(D31>0,C31=\"\",E31=\"\"),ROUND(B31-B30,2),0)",
+              "N",
+              "=IF(J31=\"Y\",E31,0)"
+            ],
+            [
+              "North_P2_Cut_0K1344_to_0K1987_m3",
+              "",
+              "=ROUND(SUM(C3:C17),2)",
+              "",
+              "",
+              "",
+              "",
+              "=ROUND(SUM(H3:H17),2)",
+              "",
+              "",
+              "=ROUND(SUM(K3:K31),2)"
+            ],
+            [
+              "North_Discontinuity_0K1344_to_0K280_m",
+              "",
+              "=ROUND(SUM(C3:C31),2)",
+              "",
+              "",
+              "",
+              "",
+              "=ROUND(SUM(H3:H31),2)",
+              "=ROUND(SUM(I3:I31),2)",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "East_Section_Audit",
+          "rows": [
+            [
+              "Station",
+              "Chainage_m",
+              "Printed_Dist_m",
+              "Cut_Area_m2",
+              "Printed_Avg_Area_m2",
+              "Printed_Cut_Vol_m3",
+              "Exact_Avg_Area_m2",
+              "Exact_Cut_Vol_m3",
+              "Printed_Minus_Exact_m3",
+              "CK120_EP_Scope"
+            ],
+            [
+              "CK+000.00 BP",
+              "0.00",
+              "",
+              "1.56",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "N"
+            ],
+            [
+              "CK+001.10",
+              "1.10",
+              "1.10",
+              "0.58",
+              "1.07",
+              "1.18",
+              "=(D2+D3)/2",
+              "=((D2+D3)/2)*C3",
+              "=F3-H3",
+              "N"
+            ],
+            [
+              "CK+020.00",
+              "20.00",
+              "18.90",
+              "0.62",
+              "0.60",
+              "11.34",
+              "=(D3+D4)/2",
+              "=((D3+D4)/2)*C4",
+              "=F4-H4",
+              "N"
+            ],
+            [
+              "CK+040.00",
+              "40.00",
+              "20.00",
+              "0.58",
+              "0.60",
+              "12.00",
+              "=(D4+D5)/2",
+              "=((D4+D5)/2)*C5",
+              "=F5-H5",
+              "N"
+            ],
+            [
+              "CK+060.00",
+              "60.00",
+              "20.00",
+              "0.59",
+              "0.59",
+              "11.70",
+              "=(D5+D6)/2",
+              "=((D5+D6)/2)*C6",
+              "=F6-H6",
+              "N"
+            ],
+            [
+              "CK+080.00",
+              "80.00",
+              "20.00",
+              "0.55",
+              "0.57",
+              "11.40",
+              "=(D6+D7)/2",
+              "=((D6+D7)/2)*C7",
+              "=F7-H7",
+              "N"
+            ],
+            [
+              "CK+100.00",
+              "100.00",
+              "20.00",
+              "0.70",
+              "0.63",
+              "12.50",
+              "=(D7+D8)/2",
+              "=((D7+D8)/2)*C8",
+              "=F8-H8",
+              "N"
+            ],
+            [
+              "CK+120.00",
+              "120.00",
+              "20.00",
+              "0.64",
+              "0.67",
+              "13.40",
+              "=(D8+D9)/2",
+              "=((D8+D9)/2)*C9",
+              "=F9-H9",
+              "N"
+            ],
+            [
+              "CK+128.40",
+              "128.40",
+              "8.40",
+              "1.86",
+              "1.25",
+              "10.50",
+              "=(D9+D10)/2",
+              "=((D9+D10)/2)*C10",
+              "=F10-H10",
+              "Y"
+            ],
+            [
+              "CK+136.80",
+              "136.80",
+              "8.40",
+              "1.60",
+              "1.73",
+              "14.53",
+              "=(D10+D11)/2",
+              "=((D10+D11)/2)*C11",
+              "=F11-H11",
+              "Y"
+            ],
+            [
+              "CK+140.00",
+              "140.00",
+              "3.20",
+              "1.54",
+              "1.57",
+              "5.02",
+              "=(D11+D12)/2",
+              "=((D11+D12)/2)*C12",
+              "=F12-H12",
+              "Y"
+            ],
+            [
+              "CK+145.20",
+              "145.20",
+              "5.20",
+              "1.50",
+              "1.52",
+              "7.90",
+              "=(D12+D13)/2",
+              "=((D12+D13)/2)*C13",
+              "=F13-H13",
+              "Y"
+            ],
+            [
+              "CK+151.20 EP",
+              "151.20",
+              "6.00",
+              "1.52",
+              "1.51",
+              "9.06",
+              "=(D13+D14)/2",
+              "=((D13+D14)/2)*C14",
+              "=F14-H14",
+              "Y"
+            ],
+            [
+              "East_Full_BP_to_EP_Total",
+              "",
+              "=ROUND(SUM(C3:C14),2)",
+              "",
+              "",
+              "=ROUND(SUM(F3:F14),2)",
+              "",
+              "=SUM(H3:H14)",
+              "=ROUND(F15-H15,4)",
+              ""
+            ],
+            [
+              "East_CK120_to_EP_Exact_Cut_m3",
+              "",
+              "=ROUND(SUM(C10:C14),2)",
+              "",
+              "",
+              "=ROUND(SUM(F10:F14),2)",
+              "",
+              "=SUM(H10:H14)",
+              "=ROUND(F16-H16,4)",
+              "Y"
+            ]
+          ]
+        }
+      ],
+      "deliverable_markdown_chars": 6563,
+      "deliverable_markdown_sha256": "1a12a6f474348dd0560097967161f09033630b04d69e4e7e56ecded602588138"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3b0ea73436ebde75fea41031908c00fdb62aaca59410195777e21273d793d2d9"
+  }
+]

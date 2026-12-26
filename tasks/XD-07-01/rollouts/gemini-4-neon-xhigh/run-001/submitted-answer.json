@@ -1,0 +1,71 @@
+{
+  "verdict": {
+    "batong113_cumulative_order_authority": "signed_terms",
+    "batong113_framework_start_evidence": "簽約日起算且實際日期待查",
+    "batong113_june_review_remaining_calendar": 193,
+    "batong113_order_rate_lock_support": "派工單價及物調適用條件待核",
+    "citations": [
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "公告日：113/04/22"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "113年八通關越道東段設施整修工程(開口契約)"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "採購金額          4,440,841元"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "預算金額          4,440,841元"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "後續擴充          否"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "◎以上招標公告內容如與招標文件不一致者，請依政府採購法第41條向招標機關反映。"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "最低標"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "招標狀態        第二次及以後公開招標"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "是否複數決標      否"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "是否訂有底價      是"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "開標時間        113/04/30 14:30"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "履約期限        自機關簽約日起至113年12月31日止。"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "本案採購契約是否採 是"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "指數調整價金規定    依總指數漲跌幅調整幅度: 2.5%"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "06886bb7c6a0a202902e652b5642e0509a70a13a01682f4ca8bd259c9848dec1",
+  "deliverable_markdown_chars": 4297,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

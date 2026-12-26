@@ -54,6 +54,9 @@ def main() -> int:
     task_dirs = sorted(p for p in tasks_root.iterdir() if p.is_dir() and p.name.startswith("XD-"))
     assert len(task_dirs) == 50, f"Expected 50 Public Harbor tasks, found {len(task_dirs)}"
     for td in task_dirs:
+        spec = json.loads((td / "tests" / "task.json").read_text(encoding="utf-8"))
+        wp = str(spec.get("work_product") or "workbook")
+        req_deliv = "solution/action-memo.docx" if wp == "letter" else "solution/workpaper.xlsx"
         for req in (
             "task.toml",
             "instruction.md",
@@ -65,8 +68,7 @@ def main() -> int:
             "environment/world_config.json",
             "solution/solve.sh",
             "solution/verdict.json",
-            "solution/workpaper.xlsx",
-            "solution/action-memo.docx",
+            req_deliv,
             "tests/test.sh",
             "tests/documents_sha256.json",
             "tests/task.json",

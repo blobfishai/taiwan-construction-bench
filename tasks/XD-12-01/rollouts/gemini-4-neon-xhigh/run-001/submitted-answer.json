@@ -1,0 +1,88 @@
+{
+  "verdict": {
+    "batong_86_august_repricing_delta": 56680,
+    "batong_86_quantity_pricing_disposition": "revised_change_estimate",
+    "batong_86_rounding_exposure": 57,
+    "batong_second_reach_original_basis": 164690,
+    "batong_second_reach_revised_extension": 209118,
+    "citations": [
+      {
+        "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+        "quote": "8.6   路徑崩塌簡易清理                   m          430     0.00       488.00    488.00            0          209,840      209,840   32.1K(50m)、32.2K(25m)、32.6K(50m)、"
+      },
+      {
+        "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+        "quote": "34.1K(10m)、37K(10m)，共488m。"
+      },
+      {
+        "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+        "quote": "累計新增項目金額=                                                  818,934"
+      },
+      {
+        "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+        "quote": "7,880,000   7,880,000   1    878,964   362,700    516,264    8,396,264        辦理，非屬設計[REDACTED_PERSON] 第20條             展延20天 170日曆天"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "壹.八.8.6路徑崩塌簡易清"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "增加金額=266.520元"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "增加金額=401,800元"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "增加金額=120,874元"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "增加金額=48,760元"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "增加金額=31,320元"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "增加金額=94,080元"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "增加金額=90,432元"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "963,354"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "28日營玉環字第1121007995號函內"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "第20條"
+      },
+      {
+        "file": "inbox/112八通關-第二次變更(1120918(用印_redacted.txt",
+        "quote": "【第二次變更設計預算書】"
+      },
+      {
+        "file": "inbox/112八通關-第二次變更(1120918(用印_redacted.txt",
+        "quote": "合約編號：112 - d10"
+      },
+      {
+        "file": "inbox/112八通關-第二次變更(1120918(用印_redacted.txt",
+        "quote": "編製日期：中華民國112年9月"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "1632f3a003ade5e3fa88b07d15553bd16e67b75fa336a486c285089bfffc5b25",
+  "deliverable_markdown_chars": 7431,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

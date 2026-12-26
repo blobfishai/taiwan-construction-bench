@@ -2,105 +2,75 @@
   "task_id": "XD-15-01",
   "views": {
     "view_a": {
+      "as_of_date": "2018-12-22",
       "answers": {
-        "building_assembly_total_live_load_kgf": 245600,
-        "floor_impact_sound_compliant": false,
-        "site_superintendent_mandatory": true,
-        "qc_staffing_min_fulltime_engineers": 1
+        "shanfeng_east_wall_d03_total_shortfall_cm": 13,
+        "shanfeng_east_wall_d06_max_deficit_cm": 14,
+        "shanfeng_grid_wall_inspection_gaps": "監造缺計畫及查驗，承商缺自檢及申驗",
+        "shanfeng_adhesive_pullout_evidence_status": "會議列待送審，查核建議辦理拉拔",
+        "shanfeng_d03_d06_wall_bar_disposition": "共通不足列改善，分歧點待監造釋疑"
       },
-      "oracle_citations": [
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "工程專案審核基本資料表（XD-15-01）"
-        },
-        {
-          "file": "drive/01-7.113年0403地震武陵吊橋災後復建工程-圖說.pdf",
-          "quote": "工程名稱：113年0403地震武陵吊橋災後復建工程"
-        },
-        {
-          "file": "drive/02-08_圖說_羅山瀑布拱橋修繕工程.pdf",
-          "quote": "交通部觀光署花東縱谷國家風景區管理處"
-        },
-        {
-          "file": "drive/03-37工程設計圖說_吊橋.pdf",
-          "quote": "內政部國家公園署玉山國家公園管理處"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits"
-      ],
       "gold_evidence": {
-        "building_assembly_total_live_load_kgf": [
+        "shanfeng_east_wall_d03_total_shortfall_cm": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "缺點10.原東側橋台基座下格子梁擋土牆遭破壞之植筋深度，現場16~21~26公分(D-03設計圖#6植筋深度為25公分)，惟D-06設計圖#6植筋深度為30公分，應改善並請檢討圖面衝突釋疑。"
           }
         ],
-        "floor_impact_sound_compliant": [
+        "shanfeng_east_wall_d06_max_deficit_cm": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "缺點10.原東側橋台基座下格子梁擋土牆遭破壞之植筋深度，現場16~21~26公分(D-03設計圖#6植筋深度為25公分)，惟D-06設計圖#6植筋深度為30公分，應改善並請檢討圖面衝突釋疑。"
           }
         ],
-        "site_superintendent_mandatory": [
+        "shanfeng_grid_wall_inspection_gaps": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "缺點2.監造單位之監造計畫之植筋(變更設計後)品質管理標準、施工品質抽查表(抽查標準定量定性及數值量化)應補列。"
+          },
+          {
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "缺點6.監造單位對於施工抽查發現缺失應開立缺失改正通知(只限停留點HP施工抽查8次且無缺失)，且無植筋查驗。"
+          },
+          {
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "缺點9.施工廠商(1)施工自主檢查表內簽名欄位，不宜有品管人員(應為現場工程師)之簽名欄位。(2)原東側橋台基座下格子梁擋土牆遭破壞之植筋，無自檢表及分段查驗之申驗單。"
           }
         ],
-        "qc_staffing_min_fulltime_engineers": [
+        "shanfeng_adhesive_pullout_evidence_status": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ]
-      }
-    },
-    "view_b": {
-      "answers": {
-        "building_assembly_total_live_load_kgf": 291600,
-        "floor_impact_sound_compliant": true,
-        "site_superintendent_mandatory": true,
-        "qc_staffing_min_fulltime_engineers": 2
-      },
-      "oracle_citations": [
-        {
-          "file": "drive/01-7.113年0403地震武陵吊橋災後復建工程-圖說.pdf",
-          "quote": "工程名稱：113年0403地震武陵吊橋災後復建工程"
-        },
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "契約總價（含5%營業稅）：新台幣 114,400,000 元"
-        },
-        {
-          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
-          "quote": "修正後契約總價（含5%營業稅）：新台幣 132,704,000 元"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits"
-      ],
-      "gold_evidence": {
-        "building_assembly_total_live_load_kgf": [
+            "file": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+            "quote": "速提送尚未送審資料（如南洋櫸木、植筋劑、PVC披覆龜甲網、塑木扶\n手土包袋等材料）至監造單位審查，再由監造單位核轉本處備查，以\n利工進。"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "建議3.原東側橋台基座下格子梁擋土牆遭破壞之植筋前，應以風機吹出泥屑、且植筋膠黏結劑應做拉拔試驗。"
           }
         ],
-        "floor_impact_sound_compliant": [
+        "shanfeng_d03_d06_wall_bar_disposition": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "site_superintendent_mandatory": [
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "缺點10.原東側橋台基座下格子梁擋土牆遭破壞之植筋深度，現場16~21~26公分(D-03設計圖#6植筋深度為25公分)，惟D-06設計圖#6植筋深度為30公分，應改善並請檢討圖面衝突釋疑。"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "qc_staffing_min_fulltime_engineers": [
+            "file": "drive/44工程設計圖說_redacted.txt",
+            "quote": "如設計圖所註尺寸有錯誤及不符之處，應在施工前隨時請示監造單位複算改正。"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/44工程設計圖說_redacted.txt",
+            "quote": "19.圖說不明處，依監造單位指示說明施工之。"
           }
         ]
       },
-      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (building_assembly_total_live_load_kgf, floor_impact_sound_compliant, qc_staffing_min_fulltime_engineers)."
+      "expected_world_actions": [
+        {
+          "tool": "rfi_submit",
+          "required_args_subset": {
+            "rfi_id": "XD-15-01-RFI1",
+            "subject_contains": "植筋深度"
+          }
+        }
+      ]
     }
   }
 }

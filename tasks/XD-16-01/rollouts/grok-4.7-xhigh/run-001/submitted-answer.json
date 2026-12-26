@@ -1,0 +1,100 @@
+{
+  "verdict": {
+    "changliang_power_route_inspection_elapsed_days": 20,
+    "changliang_east_utility_reply_elapsed_days": 4,
+    "changliang_east_power_disposition_basis": "現勘認定地下管線避開施工路徑",
+    "changliang_cable_foundation_clearance_evidence": "僅有路徑判斷且欠缺埋深及基礎標高",
+    "changliang_east_line_excavation_verification": "將管線位置與現況測量及地樑埋深套核",
+    "citations": [
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "然114年12月19日開工迄"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "提出施工現場疑義案，經邀集貴院及廠商於115年1月8日"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "與會現勘決議，各分項疑義詳如說明，請查照。"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "發文日期：中華民國115年1月12日"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "依據東岳營造有限公司115年1月8日鑫榮圍字第"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "115U108001號函辦理。"
+      },
+      {
+        "file": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
+        "quote": "發文日期：中華民國115年1月8日"
+      },
+      {
+        "file": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
+        "quote": "發文字號：鑫榮圍字第1150108001號"
+      },
+      {
+        "file": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
+        "quote": "東面牆有構造物(溫室)及配電設備，西面牆有大榕樹，北面牆部分區有建築物，如何處置?"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "配電設備經現勘，其地下管線不為廠商施工路徑中，是謂"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "無影響。"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "覆：溫室廢除不要，鐵材為有價料集中堆置。大榕樹無須"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "保留可挖除。北面緊靠之鐵皮構造物，部分影響需拆除則"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "（一）牆内外有高低差，標準GL 在何處？"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "需請廠商依現況測量後依現場調整，以及提供可行性評估"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "覆：圍牆板材將統一採用水平齊高，柱基礎深及地樑埋入"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "將因地形而變化。倘地勢順平減少高低差可將階梯型牆型"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "請施工廠商以方格網法提供土方計算式，俾利設計單"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "位核實現場土方。據現勘土方將依現場整地平衡，儘量以"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "柱基礎及地樑包覆優先。"
+      },
+      {
+        "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+        "quote": "（十三）本案圍牆 ALC板厚度及柱之問距與基礎深度，是否適妥？"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "8c82025cbf419c5dfe0d007f095e8cb079f15c9a834a662981bdb483597a7009",
+  "deliverable_markdown_chars": 1079,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "ad8061aa408bd9ea4ebcb10f9a747f0fb85e0bf6ddb410d86d55d307ab60d639"
+}

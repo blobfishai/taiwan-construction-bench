@@ -1,0 +1,35 @@
+{
+  "task_id": "XD-45-01",
+  "view_id": "view_a",
+  "as_of_date": "2023-12-27",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "3a07c27f1c52590499715995b7c564c82fa6d9c5f58ae9cfb8d14a858e55cf2a",
+  "visible_count": 2,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/112八通關-竣工數量查驗單1121225.xlsx",
+    "drive/驗收缺失紀錄_redacted.txt"
+  ],
+  "opened_count": 2,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [
+    {
+      "rfi_id": "XD-45-01-RFI1",
+      "subject": "契約112-d10竣工數量查驗尚缺施工照片及大分山屋驗收缺失改善照片補正",
+      "recipient_role": "監造單位及承攬廠商",
+      "ruling_code": "契約第15條",
+      "rationale": "契約112-d10（112年八通關越道東段設施整修工程，承商東岳營造有限公司）以民國112年12月25日竣工數量查驗單對民國112年12月27日驗收紀錄查核，施工照片證據仍不足，不得辦理全額竣工結算或終局驗收。查驗單「符合」欄空白、且備註2載明尚缺施工照片或施工後照片不清楚之有效項次共17項（不含減項項2.4）：3.1、3.2尚缺施工前中後照片；4.1、4.3、4.4、8.2尚缺施工後照片；4.5、4.6、4.8、6.3、6.4尚缺施工前中後照片；4.9、4.10、6.2尚缺施工中後照片；7.1山風號、黃麻一號、黃麻二號吊橋尚缺施工後照片，瓦拉米吊橋施工後照片不清楚；8.5之37K、8.6之24.7K尚缺施工後照片。台風路徑崩塌清理尚缺施工後照片之里程為37K的10m加24.7K的35m，合計45m。第六章大分山屋項6.4（廁所，缺失1）、6.2（電力設施／電池，缺失2）、6.3（熱水器，缺失3）均未勾記且缺照片，並為驗收紀錄缺失1至缺失3。請於民國113年1月2日（西元2024-01-02）前，以正式公文送驗收缺失改善報告（含監造單位確核之改善照片），並補正上開17項三階段施工照片。每月施工日誌已交不得撤銷缺照；期限尚未屆至，契約第15條係逾期改善按日計罰，現階段不解約。本日（112年12月27日）處分為暫緩驗收，待照片查核及缺失複驗合格後再辦結算。"
+    }
+  ],
+  "submittal_dispositions": [],
+  "calc_calls": 1,
+  "submitted": true,
+  "has_workpaper_xlsx": true,
+  "tool_calls_used": 17,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

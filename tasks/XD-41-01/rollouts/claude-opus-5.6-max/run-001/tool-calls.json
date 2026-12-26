@@ -1,0 +1,1540 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "f7eda3a9dd56147d06ab20f73e8248ceab30ee244f1d2d37682aae36e974b47d"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "4c3f6900fb45adcbd1b248b190eb0cbfeb2f0456fb8845e1e523809b87b6becb"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "2b28164077bbe9dd0089bb4eedf9c453bf15654a76d3efd0ceca0a528c92be3f"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/04.開工切結書_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d7520659d5a4aa4828d6b24e416914bbaef798c8604d7e44af87a844a7495fd7"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/空污費逾期繳款申請書.docx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6763f39ef4d8ffccd96d86be60b5789403a2de6580ee55180536cccaff36cffb"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/說  明  書.docx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5e5495a95b4724483d2f16901795269e5842607f76ace36a2f811d16479fe8b2"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-營建工程空氣污染防制費.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7d101eee498e882a8cd0d9a6f911eee077b9923f89aaa56d1f06aed6ea724111"
+  },
+  {
+    "seq": 9,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/16.空污費試算表.xlsx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e1b2892d0c05161e6cd6f294f2325e2c5d237a4f71e5a4fc188927f431eaa87e"
+  },
+  {
+    "seq": 10,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/16.空污費試算表.xlsx",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0f262187ea39d33acb554999d2c6acf35efc934b679b6b5828bf7249fbc00cfb"
+  },
+  {
+    "seq": 11,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/16.空污費試算表.xlsx",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "04b3cec679dcdbef8fefc39fa0dbfbcdad880cb8d94f5ba5587ebb22ba82ae91"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a28cfb1d5a7e93400ff210f0c9a062fe030b01fa52fdeb4b92f667dada6d7708"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ba9258a916a8d0097937b9381e9cb5081411c5f452e1584b07ddf6d892771a4a"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7ff078e316bf269f83f96700d3492140072f7c52226a4cc2a45bf7feaf0576fe"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "limit": 80,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ea82efc5f5b8624f34cbaa902c74e42413aef669f56bb925bc9b972aeb9854d8"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "limit": 80,
+      "offset": 320
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "505a02c814935c3479194c01f529955cf2ff814c70634dfb10cf149bbbf3dd6e"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "limit": 80,
+      "offset": 400
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "81548dbc71fb51ffe044e8a352579ae0f5d2945ee72a940e178d8ed3dbbcbf79"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/002工程契約條款補充規定1120105-f1.docx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "509b887f657c62b0d947e0fa6fd2a022058545238f24ef85b90a3e65f7aee38a"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/002工程契約條款補充規定1120105-f1.docx",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "14cd23c28c3f9e140981b9eb4a0c85fd6034d7f029e5239018690d68ad1bd404"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/寄件備份-001_公司營運_2023_redacted.txt",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9940e1f4f84f16d1fed86ba461562cc26fee1123a59fa8fa4b65266de3d2757e"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/寄件備份-001_公司營運_2023_redacted.txt",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3fa098183fc7781e479760c82fba75a17ed1cc43a41046a952355ae7395d8bd4"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/寄件備份-001_公司營運_2023_redacted.txt",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ec66260040ab59d1a4ae0c4399ee213821b3147f955abf6a9372aa996571bfe5"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/寄件備份-001_公司營運_2023_redacted.txt",
+      "limit": 80,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d18b9b3cb4a78ae50a6c1aae92d64de9c01f719c726132b561b8996620719ddf"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/寄件備份-001_公司營運_2023_redacted.txt",
+      "limit": 80,
+      "offset": 320
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f274795a1efa7bbb1db305effab1fad04db7c2837eb603739242bc3d997b5177"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/寄件備份-001_公司營運_2023_redacted.txt",
+      "limit": 80,
+      "offset": 400
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "55b3907de21a9c7e424d83360a93a6546fe3a8c1712bcd46decebab6847c6c68"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/寄件備份-001_公司營運_2023_redacted.txt",
+      "limit": 80,
+      "offset": 480
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2308305ad56027b9fbb4abf38536bbd93833f6f76d83b4b7f3790fe390bcf012"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/寄件備份-001_公司營運_2023_redacted.txt",
+      "limit": 80,
+      "offset": 560
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "34a38adcb9de570288e3f884072c1c8af68cf938526dd82c2c3ac4cc6ddac89c"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "inbox/空污費逾期繳款申請書.docx",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "293e7eb6316733c398ef0c6de8980652ac4a21d4808db77dc174523ea6429022"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/說  明  書.docx",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ef2075f179c49d35453813e3f0882fbec8ccc8e2fd6f79b23e079e99228eb955"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/16.空污費試算表.xlsx",
+      "page": 1
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "page": 1
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "inbox/空污費逾期繳款申請書.docx",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f313106c6e351a3716854f9c6507a09a2e7c3990ea97192b6a11134c7c379f67"
+  },
+  {
+    "seq": 33,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM _sheets_catalog",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "807f5bfa1cadbd2e2d09764d42fcb5323adbc9b5fab01070d268c28f9cdfa241"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "空氣污染防制費",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6f54650c46369d459b823a5c1960015ee4ad4e3b229493d3dfc2f07b95bda6ac"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "營業稅",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ae5711d12392a1b38eb00cbb47220df158049b01b6429eacec177d369f50b958"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "750,476"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c943dd44ae0e6f1c5f398a50864471c06e7c84ea801c55bc8cab795042c1230c"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "589.32"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5ca1fd775b9b5e0eb38abf06fe53171710197bdbf5dd25fcf7e7849743d51fb0"
+  },
+  {
+    "seq": 38,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "山屋"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "169a39543955e5046f4b2f3195916a07e4d9df15601ca8ad7760a747dd0d3e3d"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "步道"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ce22d1b7d53654f34937b5961ede410dd89ca7313742239a30e2fcce45b64e18"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "未稅"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d3d191063c507b66fdeca482d581a03733aeaa5f50e831bb94d69b98fba8c000"
+  },
+  {
+    "seq": 41,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "一級",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "133fad589fe038d32ac7a0f8e7e986dfdecc2036837d8c49e522d2441caba1a0"
+  },
+  {
+    "seq": 42,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "柒佰捌拾捌萬"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8b7faf208e2c121e2246c18f968ba4f716d1d8a35c43eecef6d53ef7f5967708"
+  },
+  {
+    "seq": 43,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "逾期繳款"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "521a5d0233e9c80ee8d8758d45e52acde40787e5a1e3101d164761c1ec1d82c0"
+  },
+  {
+    "seq": 44,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "進場",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d30bfa87daa8910ac32093ce6364232baac4c9d8d5fc7ff42aa36089ccb933e2"
+  },
+  {
+    "seq": 45,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(Decimal('7880000')/Decimal('1.05')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c8bf945758afac002697d28b039b5f4f9e7e70bb9846f8323dae626f22274735"
+  },
+  {
+    "seq": 46,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[str(Decimal('7504762')*Decimal('0.0028')), str(Decimal('7880000')/Decimal('1.05')*Decimal('0.0028')), str(Decimal('7504762')*Decimal('0.0035')), str(Decimal('7504762')*Decimal('0.0054')), str(Decimal('7880000')*Decimal('0.0028'))]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1b97f7a02acba9d2cde4f5201a65e725d7ceeef128eec8fc17ce1b6422a6a738"
+  },
+  {
+    "seq": 47,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[str(Decimal('589.32')*Decimal('150')/Decimal('30')), str(Decimal('589.32')*Decimal('150')/Decimal('30')*Decimal('2.65')), str(Decimal('21013')-Decimal('7808')), str(Decimal('7880000')/Decimal('1.05')*Decimal('0.0028')-Decimal('7808.49')), str(Decimal('750476')/Decimal('7504762')), str(Decimal('7808')/Decimal('21013'))]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "60ec983cf869ec63690a6fdafcee132b8cd98ca27cdf62baf2818276c2c972fd"
+  },
+  {
+    "seq": 48,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[(date(2023,8,24)-date(2023,6,26)).days, (date(2023,8,24)-date(2023,6,4)).days, (date(2023,8,24)-date(2023,6,28)).days, (date(2023,8,24)-date(2023,6,19)).days, (date(2023,10,31)-date(2023,6,4)).days+1, (date(2023,8,29)-date(2023,8,24)).days, (date(2023,6,4)-date(2023,5,30)).days]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5f5805f7fa6d762fb5cebb80b2f613368c2c97cbb7db409841b85ac63bdbb4cb"
+  },
+  {
+    "seq": 49,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "4.估算申報繳納營建空污費為新臺幣 | $7,808"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b513e46b9f7292edb0be93b0d356097cee33f1273565bff32ac2ea63a8dc81dd"
+  },
+  {
+    "seq": 50,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "建築面積\n或施工面積 | 589.32"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "251f5486f83c69818f04cddd19d4f9e55d69a0ffb46ce671f087e70a859d7862"
+  },
+  {
+    "seq": 51,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "1.本件營建工程屬 | 建築(房屋)工程(RC)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1c258abe9495b857d7a9c0223c3efcee4ea518e823cd91435b1d792c94d5140e"
+  },
+  {
+    "seq": 52,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "inbox/空污費逾期繳款申請書.docx",
+      "page": 1,
+      "box": [
+        0.55,
+        0.15,
+        1,
+        0.85
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4f3829bd2cc184d096f22ecc060b30297501032781618bc962441e97a84e3e31"
+  },
+  {
+    "seq": 53,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "inbox/空污費逾期繳款申請書.docx",
+      "page": 1,
+      "box": [
+        0,
+        0,
+        0.6,
+        1
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8ca16afb97aff1e90524bd1c547a8ed67436fa0b119e7d825f96739d5d8312e2"
+  },
+  {
+    "seq": 54,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "本工程契約價金計新台幣柒佰捌拾捌萬元整，詳如標單工程詳細表。",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c3161e38864ae41e3667b34acac23d7b1920a7c3268ebd3b3e1e57174ae25b5e"
+  },
+  {
+    "seq": 55,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "(一)以新臺幣報價之項目，除招標文件另有規定外，應含稅，包括營業稅。",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8f15367f2dcf93c4a8c76bb6dbe4d99ce9bc6d3a131f2450a808aa312131538a"
+  },
+  {
+    "seq": 56,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "依法令應以機關名義申請之許可或執照，由廠商備具文件代為申請者，其需繳納之規費(含空氣污染防制費)、審查評定費用不含於契約價金，由廠商代為繳納後機關覈實支付",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6ceb9e4c7eecfa8ea40b4bca4b112b6ee57849b45e1e9a4e76197887549d3143"
+  },
+  {
+    "seq": 57,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "2.廠商若違反營建工程空氣污染防制規定或因廠商原因逾期完工，其罰款或補繳費用應由廠商自行負責",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2d9f0d8c2a2245d13fcc1d4b2749ddbf6ac3ed613861e0bf3e352f1c55abd52d"
+  },
+  {
+    "seq": 58,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "廠商應於開工前備妥營建工程空氣污染防制費申報相關資料，送本處核章並代本處申報繳納後，向本處檢據核銷。",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "08fad5e85b438275763c29470070ccdbf3bf8bcb4efc7d4d8d838f22a4650321"
+  },
+  {
+    "seq": 59,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "「工項六、大分山屋(42.3k)前周邊整修工程」相關材料應於開工後100日曆天前搬運至工地現場",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7157d674c5625e6e7888e7cf7fd4a1dc85d5f75c91fe8509c34c9bd6ac12d469"
+  },
+  {
+    "seq": 60,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "第一級營建工程之工程類別及施工規模如附表一。第一級以外之營建工程，屬第二級營建工程。",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c5c4333c58d84099ec2174638883c0efa0382e39d8960164ce207e12308b459f"
+  },
+  {
+    "seq": 61,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "其他營建工程：工程合約經費，達新臺幣一百八十萬元者。（一、指非上述所列之其他土木工程、拆除工程、零星營建工程，或其他經直轄市、縣（市）主管機關指定者。二、工程合約經費不包括營業稅。",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a3f9b93441390f6cd37468c92926d811a9a74b413d77fc4f16532a55db9d0e1e"
+  },
+  {
+    "seq": 62,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "其他營建工程：第一級費率 2.8‰、第二級費率 3.5‰、第三級費率 5.4‰；費基：工程合約經費",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "77d3b788f92779f6525772cfb704cf5dabd4780b303f4024f409962061d64609"
+  },
+  {
+    "seq": 63,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "一、應申報繳納空氣污染防制費，其費額未達新臺幣二千元，且施工面積未達一萬平方公尺、工期未達一年者。",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c21b7d949fdc440cdd32edaa4bfda579d977fd4f0004eb012b0f6085e48fce88"
+  },
+  {
+    "seq": 64,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "前項第一款費額之試算，以營建工程空氣污染防制費收費費率第三級費率為基準。",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6629b7ed0ffbbdd2a060fc790ecdaac384a9130091e32c23becbf9d8f76b1218"
+  },
+  {
+    "seq": 65,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "實際進場施作日期112年6月26日",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "110ff629d028c5f137399a1adbd11f6b1730444ce8517760fdd1b11b67bae500"
+  },
+  {
+    "seq": 66,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "中   華  民   國  112  年  8  月  24  日",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3bc209f1c5078ad489b6b0147c098c912d7b520ceef638c70abde6446234f039"
+  },
+  {
+    "seq": 67,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "2.工程內容概述請改為步道相關設施整修工程，請修正系統",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "82d0713708cfd8527c8bba62f8acc3a59b027313b67bd56cc62e2fbf9b64643c"
+  },
+  {
+    "seq": 68,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "1.工程環保經費請改為750,476，請修正系統",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4ae762af89bb7ab5e7d90ecfb9ba927c63cdd65243e7368c87b1f7d54fb46c5f"
+  },
+  {
+    "seq": 69,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "實際開工進場日期應在112年6月26 日之後",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "eef74e6ff6a1b105d07280507535fc729c4906c13f8ef1b72b408268b7d6fb01"
+  },
+  {
+    "seq": 70,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "您的案件狀態「初審通過」，即可至平台下載繳費單繳納。",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0aa1a8b0eefb573a2f8cc1292f1f12f50c0e20c6277eb2f1e35ecb606cd30693"
+  },
+  {
+    "seq": 71,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "4.估算申報繳納營建空污費為新臺幣"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fce139b5511f926625d12684b24ae9ac7e78e68f2ca534baef26483ed91a6174"
+  },
+  {
+    "seq": 72,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "$7,808"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b9208d67043d065f142e0815eae593ac20ad83cb424419c7be7d87e32a0c7433"
+  },
+  {
+    "seq": 73,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "7808.49"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b38e40caaf4a8a16d7521d3609f89a5ca86a28e71fc4eb8ddee35e57c064fa10"
+  },
+  {
+    "seq": 74,
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "submittal_id": "XD-41-01-SUB1",
+      "disposition": "REJECT",
+      "statutory_basis": "營建工程空氣污染防制設施管理辦法第3條、第4條及附表一「其他營建工程」：工程合約經費（不含營業稅）達新臺幣180萬元者為第一級營建工程 (§§3, 4 and Table 1, Class 1)；營建工程空氣污染防制費收費費率附表「其他營建工程」第一級費率2.8‰；空氣污染防制法第16條第1項第1款；工程採購契約112-d10第3條第4款 (Article 3(4))、第6條第1款、第23條第11款；工程採購契約條款補充規定1120105有關空氣污染防制費申報繳納之規定",
+      "notes": "Wrong works category. The calculator (111年以後試算表) files the works as code 1, RC building: 589.32 m² × 5 months × 2.65 = NT$7,808. The works repair trail facilities, so code Z 其他營建工程 applies and the fee is charged on the contract price without business tax: 7,880,000 ÷ 1.05 = NT$7,504,762. That is above the NT$1,800,000 threshold, so the works are Class 1 at 2.8‰: base fee NT$21,013, shortfall NT$13,205. This category does not use floor area, so no area retest is needed. The overdue application of 2023-08-24 came 59 days after the certified site entry of 2023-06-26. Resubmit with code Z and the contract price without business tax, and attach the EPB payment slip. Late surcharge and interest are not assessed here."
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ef9111a76dea8334fcfd1fae3e7b05cfb87fefba752c74339b3a68c3a3852768"
+  },
+  {
+    "seq": 75,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "batong_trail_air_fee_grade": 1,
+        "batong_statutory_base_air_fee_ntd": 21013,
+        "batong_calc_base_fee_shortfall_ntd": 13205,
+        "batong_mobilization_to_overdue_app_days": 59,
+        "batong_air_fee_submittal_disposition": "reject_wrong_category",
+        "citations": [
+          {
+            "file": "drive/法規/法規-營建工程空氣污染防制費.txt",
+            "quote": "第一級營建工程之工程類別及施工規模如附表一。第一級以外之營建工程，屬第二級營建工程。"
+          },
+          {
+            "file": "drive/法規/法規-營建工程空氣污染防制費.txt",
+            "quote": "其他營建工程：工程合約經費，達新臺幣一百八十萬元者。（一、指非上述所列之其他土木工程、拆除工程、零星營建工程，或其他經直轄市、縣（市）主管機關指定者。二、工程合約經費不包括營業稅。"
+          },
+          {
+            "file": "drive/法規/法規-營建工程空氣污染防制費.txt",
+            "quote": "其他營建工程：第一級費率 2.8‰、第二級費率 3.5‰、第三級費率 5.4‰；費基：工程合約經費"
+          },
+          {
+            "file": "drive/法規/法規-營建工程空氣污染防制費.txt",
+            "quote": "一、應申報繳納空氣污染防制費，其費額未達新臺幣二千元，且施工面積未達一萬平方公尺、工期未達一年者。"
+          },
+          {
+            "file": "drive/寄件備份-001_公司營運_2023_redacted.txt",
+            "quote": "2.工程內容概述請改為步道相關設施整修工程，請修正系統"
+          },
+          {
+            "file": "drive/寄件備份-001_公司營運_2023_redacted.txt",
+            "quote": "1.工程環保經費請改為750,476，請修正系統"
+          },
+          {
+            "file": "drive/01工程採購契約1120411-f1.docx",
+            "quote": "本工程契約價金計新台幣柒佰捌拾捌萬元整，詳如標單工程詳細表。"
+          },
+          {
+            "file": "drive/01工程採購契約1120411-f1.docx",
+            "quote": "(一)以新臺幣報價之項目，除招標文件另有規定外，應含稅，包括營業稅。"
+          },
+          {
+            "file": "drive/01工程採購契約1120411-f1.docx",
+            "quote": "依法令應以機關名義申請之許可或執照，由廠商備具文件代為申請者，其需繳納之規費(含空氣污染防制費)、審查評定費用不含於契約價金，由廠商代為繳納後機關覈實支付"
+          },
+          {
+            "file": "drive/01工程採購契約1120411-f1.docx",
+            "quote": "2.廠商若違反營建工程空氣污染防制規定或因廠商原因逾期完工，其罰款或補繳費用應由廠商自行負責"
+          },
+          {
+            "file": "drive/002工程契約條款補充規定1120105-f1.docx",
+            "quote": "廠商應於開工前備妥營建工程空氣污染防制費申報相關資料，送本處核章並代本處申報繳納後，向本處檢據核銷。"
+          },
+          {
+            "file": "drive/002工程契約條款補充規定1120105-f1.docx",
+            "quote": "「工項六、大分山屋(42.3k)前周邊整修工程」相關材料應於開工後100日曆天前搬運至工地現場"
+          },
+          {
+            "file": "drive/16.空污費試算表.xlsx",
+            "quote": "建築(房屋)工程(RC)"
+          },
+          {
+            "file": "drive/16.空污費試算表.xlsx",
+            "quote": "4.估算申報繳納營建空污費為新臺幣"
+          },
+          {
+            "file": "drive/16.空污費試算表.xlsx",
+            "quote": "$7,808"
+          },
+          {
+            "file": "drive/04.開工切結書_redacted.txt",
+            "quote": "實際進場施作日期112年6月26日"
+          },
+          {
+            "file": "inbox/空污費逾期繳款申請書.docx",
+            "quote": "中   華  民   國  112  年  8  月  24  日"
+          },
+          {
+            "file": "drive/說  明  書.docx",
+            "quote": "實際開工進場日期應在112年6月26 日之後"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Summary",
+          "rows": [
+            [
+              "Air pollution control fee audit: submittal XD-41-01-SUB1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Project",
+              "112年八通關越道東段設施整修工程 (Contract No. 112-d10, Control No. U112UDZ018-1)",
+              "",
+              ""
+            ],
+            [
+              "Contractor",
+              "東岳營造有限公司",
+              "",
+              ""
+            ],
+            [
+              "Audit date",
+              "2023-08-25",
+              "",
+              ""
+            ],
+            [
+              "Decision",
+              "REJECT. The works are filed under the wrong category.",
+              "",
+              ""
+            ],
+            [
+              "Reason",
+              "The calculator treats the job as an RC building and charges by floor area. The job repairs trail facilities, so it belongs under 其他營建工程 (other construction works), which is charged on the contract price without business tax. At NT$7,504,762 that price is above the NT$1,800,000 threshold, so the works are Class 1 at 2.8‰.",
+              "",
+              ""
+            ],
+            [
+              "Law applied",
+              "營建工程空氣污染防制設施管理辦法 第3條, 第4條 and 附表一 (called 管理辦法 in this workbook), and 營建工程空氣污染防制費收費費率 (called 收費費率).",
+              "",
+              ""
+            ],
+            [
+              "Result",
+              "Value",
+              "Unit",
+              "Calculated in"
+            ],
+            [
+              "Statutory class",
+              "=Calculation!B22",
+              "class (第一級)",
+              "Calculation, row 22"
+            ],
+            [
+              "Statutory base fee",
+              "=Calculation!B24",
+              "NTD",
+              "Calculation, row 24"
+            ],
+            [
+              "Contractor's base fee",
+              "=Calculation!B26",
+              "NTD",
+              "Calculation, row 26"
+            ],
+            [
+              "Base-fee shortfall",
+              "=Calculation!B27",
+              "NTD",
+              "Calculation, row 27"
+            ],
+            [
+              "Certified site entry to overdue application",
+              "=Calculation!B28",
+              "days",
+              "Calculation, row 28"
+            ],
+            [
+              "What the contractor must resubmit",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Item 1",
+              "The calculator with category code Z 其他營建工程 and a 工程合約經費 of NT$7,504,762 in cell C30. Floor area is not used for this category, so no area retest is needed.",
+              "",
+              ""
+            ],
+            [
+              "Item 2",
+              "The payment slip from the Hualien County Environmental Protection Bureau (EPB, 花蓮縣環保局), showing the amount billed, the original deadline and any late surcharge.",
+              "",
+              ""
+            ],
+            [
+              "Item 3",
+              "The start report (開工報告) or daily logs (施工日誌) showing the actual site-entry date.",
+              "",
+              ""
+            ],
+            [
+              "Not assessed",
+              "Late surcharge and interest. The law extract on file has no late-payment rule, and the original payment deadline is not on file. The NT$976 surcharge in the calculator is based on the wrong fee and should not be used.",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "Calculation",
+          "rows": [
+            [
+              "Calculation",
+              "",
+              "",
+              ""
+            ],
+            [
+              "A. Inputs from the documents",
+              "Value",
+              "Unit",
+              "Source"
+            ],
+            [
+              "Contract price, business tax included",
+              "=7880000",
+              "NTD",
+              "Contract Art. 3: 新台幣柒佰捌拾捌萬元整. Art. 6(1): quoted prices include 營業稅"
+            ],
+            [
+              "Business tax (營業稅) rate",
+              "=5/100",
+              "ratio",
+              "Standard 5% rate. No supplied document states it; row 31 supports it"
+            ],
+            [
+              "Class 1 threshold for 其他營建工程, business tax excluded",
+              "=1800000",
+              "NTD",
+              "管理辦法 附表一"
+            ],
+            [
+              "Class 1 rate for 其他營建工程",
+              "=2.8/1000",
+              "of contract price",
+              "收費費率 附表, 2.8‰"
+            ],
+            [
+              "Class 2 rate for 其他營建工程",
+              "=3.5/1000",
+              "of contract price",
+              "收費費率 附表, 3.5‰"
+            ],
+            [
+              "Class 3 rate for 其他營建工程",
+              "=5.4/1000",
+              "of contract price",
+              "收費費率 附表, 5.4‰"
+            ],
+            [
+              "Small-works exemption limit, tested at the Class 3 rate",
+              "=2000",
+              "NTD",
+              "管理辦法 第3條"
+            ],
+            [
+              "Category code that applies",
+              "Z",
+              "code",
+              "Z = 其他營建工程. The works repair trail facilities; see the Evidence sheet"
+            ],
+            [
+              "Category code in the calculator",
+              "1",
+              "code",
+              "1 = 建築(房屋)工程(RC). 111年以後試算表, cell C3"
+            ],
+            [
+              "Floor area in the calculator",
+              "=589.32",
+              "m²",
+              "111年以後試算表, cell C17. No document on file supports it"
+            ],
+            [
+              "Works period in the calculator",
+              "=DATE(2023,10,31)-DATE(2023,6,4)+1",
+              "days",
+              "111年以後試算表, rows 9 and 10: 2023-06-04 to 2023-10-31, both days counted"
+            ],
+            [
+              "Days in a fee month",
+              "=30",
+              "days",
+              "附表一 備註: 「月」以「三十日」計"
+            ],
+            [
+              "RC building Class 2 rate in the calculator",
+              "=2.65",
+              "NTD per m² per month",
+              "111年以後試算表, cell J48"
+            ],
+            [
+              "Certified site-entry date",
+              "=DATE(112+1911,6,26)",
+              "=TEXT(B16,\"yyyy-mm-dd\")",
+              "開工切結書: 實際進場施作日期112年6月26日"
+            ],
+            [
+              "Overdue application date",
+              "=DATE(112+1911,8,24)",
+              "=TEXT(B17,\"yyyy-mm-dd\")",
+              "空污費逾期繳款申請書, dated 112年8月24日"
+            ],
+            [
+              "EPB figure for 工程環保經費",
+              "=750476",
+              "NTD",
+              "EPB review e-mail, 2023-06-28 16:31"
+            ],
+            [
+              "B. Results",
+              "Value",
+              "Unit",
+              "Method"
+            ],
+            [
+              "Contract price, business tax excluded",
+              "=ROUND(B3/(1+B4),0)",
+              "NTD",
+              "Row 3 ÷ (1 + row 4)"
+            ],
+            [
+              "Fee at the Class 3 rate",
+              "=ROUND(B20*B8,0)",
+              "NTD",
+              "Row 20 × row 8. It is above the row 9 limit, so the works are not exempt"
+            ],
+            [
+              "Statutory class (batong_trail_air_fee_grade)",
+              "=IF(B20-B5>=0,1,IF(B21-B9>=0,2,3))",
+              "class",
+              "1 if row 20 reaches row 5. Otherwise 2, or 3 if row 21 is under row 9"
+            ],
+            [
+              "Rate for that class",
+              "=CHOOSE(B22,B6,B7,B8)",
+              "of contract price",
+              "Picked from rows 6 to 8"
+            ],
+            [
+              "Statutory base fee, no late surcharge (batong_statutory_base_air_fee_ntd)",
+              "=ROUND(B20*B23,0)",
+              "NTD",
+              "Row 20 × row 23"
+            ],
+            [
+              "Calculator fee before rounding",
+              "=B12*B13/B14*B15",
+              "NTD",
+              "Row 12 × row 13 ÷ row 14 × row 15. Matches 7808.49 in cell K48"
+            ],
+            [
+              "Calculator base fee",
+              "=ROUND(B25,0)",
+              "NTD",
+              "Matches $7,808 in cell E36"
+            ],
+            [
+              "Base-fee shortfall (batong_calc_base_fee_shortfall_ntd)",
+              "=ROUND(B24-B26,0)",
+              "NTD",
+              "Row 24 minus row 26"
+            ],
+            [
+              "Days from certified site entry to overdue application (batong_mobilization_to_overdue_app_days)",
+              "=B17-B16",
+              "days",
+              "Row 17 minus row 16"
+            ],
+            [
+              "Submittal disposition (batong_air_fee_submittal_disposition)",
+              "=IF(B10&\"\"<>B11&\"\",\"reject_wrong_category\",IF(B27=0,\"approve_submitted_fee\",\"hold_for_area_retest\"))",
+              "decision",
+              "Rejected because the codes in rows 10 and 11 differ"
+            ],
+            [
+              "C. Checks",
+              "Value",
+              "Unit",
+              "What it shows"
+            ],
+            [
+              "EPB figure ÷ contract price, business tax excluded",
+              "=ROUND(B18/B20,4)",
+              "ratio",
+              "10%, which fits a 5% tax rate and a tax-included contract price. The EPB did not say how it set its figure"
+            ],
+            [
+              "Shortfall from unrounded amounts",
+              "=ROUND(B3/(1+B4)*B23-B25,0)",
+              "NTD",
+              "Same as row 27, so rounding does not change the answer"
+            ],
+            [
+              "Fee if the tax-included price were used by mistake",
+              "=ROUND(B3*B6,0)",
+              "NTD",
+              "Not the answer: 附表一 excludes 營業稅 from the contract price"
+            ]
+          ]
+        },
+        {
+          "name": "Reconciliation",
+          "rows": [
+            [
+              "Base fee reconciliation: contractor's calculator (111年以後試算表) against the audit",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Item",
+              "Calculator",
+              "Audit",
+              "Why they differ"
+            ],
+            [
+              "Works category",
+              "1 建築(房屋)工程(RC)",
+              "Z 其他營建工程",
+              "The project title covers trail facilities. The EPB asked for the scope to read 步道相關設施整修工程. The one work item named in the supplemental terms is the area in front of the 大分 hut. Nothing on file shows building work"
+            ],
+            [
+              "Fee base",
+              "=Calculation!B12*Calculation!B13/Calculation!B14",
+              "=Calculation!B20",
+              "Calculator: m² × months. Audit: contract price in NTD, business tax excluded"
+            ],
+            [
+              "Class 1 threshold for that category",
+              "=3500",
+              "=Calculation!B5",
+              "The calculator's fee base is under its threshold. The audit fee base is over its threshold"
+            ],
+            [
+              "Class",
+              "=IF(B4-B5>=0,1,2)",
+              "=Calculation!B22",
+              "Follows from the two rows above"
+            ],
+            [
+              "Rate",
+              "=Calculation!B15",
+              "=Calculation!B23",
+              "Calculator: NTD per m² per month. Audit: 2.8‰ of the price"
+            ],
+            [
+              "Base fee (NTD)",
+              "=ROUND(B4*B7,0)",
+              "=ROUND(C4*C7,0)",
+              "Fee base × rate"
+            ],
+            [
+              "Shortfall (NTD)",
+              "",
+              "=C8-B8",
+              "The contractor's base fee is too low by this amount"
+            ],
+            [
+              "Late surcharge shown in the calculator (NTD)",
+              "=976",
+              "",
+              "25 days at 0.5% a day on the wrong fee. Left out of the shortfall"
+            ],
+            [
+              "Total shown in the calculator (NTD)",
+              "=B8+B10",
+              "",
+              "Matches $8,784 in row 41"
+            ],
+            [
+              "Note on the contractor's workbook",
+              "",
+              "",
+              "Row 61 of the same tab already holds the right rule. By its formulas, code Z with NT$7,504,762 would return NT$21,013"
+            ],
+            [
+              "Tab not used",
+              "",
+              "",
+              "The 93年以後試算表 tab is an older version with different inputs (300 m², 2022 dates) and shows NT$9,673"
+            ]
+          ]
+        },
+        {
+          "name": "Timeline",
+          "rows": [
+            [
+              "Timeline",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Date",
+              "Event",
+              "Days from certified site entry",
+              "Source"
+            ],
+            [
+              "2023-05-30",
+              "Contract awarded",
+              "=DATE(2023,5,30)-Calculation!B16",
+              "說明書"
+            ],
+            [
+              "2023-06-04",
+              "Contract start date. The calculator uses this date, not the site-entry date",
+              "=DATE(2023,6,4)-Calculation!B16",
+              "開工切結書; calculator row 9"
+            ],
+            [
+              "2023-06-19",
+              "Affidavit and explanatory statement signed, before site entry",
+              "=DATE(2023,6,19)-Calculation!B16",
+              "開工切結書; 說明書"
+            ],
+            [
+              "2023-06-26",
+              "Certified site-entry date",
+              "=DATE(2023,6,26)-Calculation!B16",
+              "開工切結書"
+            ],
+            [
+              "2023-06-28",
+              "EPB passes the first review and says the payment slip can be downloaded",
+              "=DATE(2023,6,28)-Calculation!B16",
+              "寄件備份, EPB e-mail 17:13"
+            ],
+            [
+              "2023-08-24",
+              "Contractor applies for an overdue payment slip",
+              "=Calculation!B17-Calculation!B16",
+              "空污費逾期繳款申請書"
+            ],
+            [
+              "2023-08-29",
+              "Payment deadline written on that application",
+              "=DATE(2023,8,29)-Calculation!B16",
+              "空污費逾期繳款申請書"
+            ]
+          ]
+        },
+        {
+          "name": "Evidence",
+          "rows": [
+            [
+              "Evidence: exact wording relied on",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Supports",
+              "File",
+              "Location",
+              "Wording"
+            ],
+            [
+              "Works category and tax-excluded price",
+              "drive/法規/法規-營建工程空氣污染防制費.txt",
+              "line 33, 附表一",
+              "其他營建工程：工程合約經費，達新臺幣一百八十萬元者。（一、指非上述所列之其他土木工程、拆除工程、零星營建工程，或其他經直轄市、縣（市）主管機關指定者。二、工程合約經費不包括營業稅。"
+            ],
+            [
+              "Works category",
+              "drive/寄件備份-001_公司營運_2023_redacted.txt",
+              "line 382, EPB e-mail 2023-06-28 16:31",
+              "2.工程內容概述請改為步道相關設施整修工程，請修正系統"
+            ],
+            [
+              "Works category",
+              "drive/002工程契約條款補充規定1120105-f1.docx",
+              "paragraph 8",
+              "「工項六、大分山屋(42.3k)前周邊整修工程」相關材料應於開工後100日曆天前搬運至工地現場"
+            ],
+            [
+              "Class rule",
+              "drive/法規/法規-營建工程空氣污染防制費.txt",
+              "line 18, 管理辦法 第4條",
+              "第一級營建工程之工程類別及施工規模如附表一。第一級以外之營建工程，屬第二級營建工程。"
+            ],
+            [
+              "Exemption test",
+              "drive/法規/法規-營建工程空氣污染防制費.txt",
+              "line 11, 管理辦法 第3條",
+              "一、應申報繳納空氣污染防制費，其費額未達新臺幣二千元，且施工面積未達一萬平方公尺、工期未達一年者。"
+            ],
+            [
+              "EPB asked for Class 1 fencing",
+              "drive/寄件備份-001_公司營運_2023_redacted.txt",
+              "line 405, EPB e-mail 2023-06-28 16:31",
+              "9.防制設施設置期程計畫書及施工期程計畫表格APB-02請勾選第2項圍籬2.4公尺(一級)及防溢座(兩者皆須勾"
+            ],
+            [
+              "Rate",
+              "drive/法規/法規-營建工程空氣污染防制費.txt",
+              "line 54, 收費費率 附表",
+              "其他營建工程：第一級費率 2.8‰、第二級費率 3.5‰、第三級費率 5.4‰；費基：工程合約經費"
+            ],
+            [
+              "Contract price",
+              "drive/01工程採購契約1120411-f1.docx",
+              "第3條",
+              "本工程契約價金計新台幣柒佰捌拾捌萬元整，詳如標單工程詳細表。"
+            ],
+            [
+              "Price includes business tax",
+              "drive/01工程採購契約1120411-f1.docx",
+              "第6條第1款",
+              "(一)以新臺幣報價之項目，除招標文件另有規定外，應含稅，包括營業稅。"
+            ],
+            [
+              "Check on the tax-excluded price",
+              "drive/寄件備份-001_公司營運_2023_redacted.txt",
+              "line 380, EPB e-mail 2023-06-28 16:31",
+              "1.工程環保經費請改為750,476，請修正系統"
+            ],
+            [
+              "Calculator category",
+              "drive/16.空污費試算表.xlsx",
+              "111年以後試算表, row 33",
+              "建築(房屋)工程(RC)"
+            ],
+            [
+              "Calculator base fee",
+              "drive/16.空污費試算表.xlsx",
+              "111年以後試算表, row 36, cell E36",
+              "$7,808"
+            ],
+            [
+              "Site-entry date",
+              "drive/04.開工切結書_redacted.txt",
+              "line 6",
+              "實際進場施作日期112年6月26日"
+            ],
+            [
+              "Site-entry date not yet confirmed",
+              "drive/說  明  書.docx",
+              "paragraph 2",
+              "實際開工進場日期應在112年6月26 日之後"
+            ],
+            [
+              "Overdue application date",
+              "inbox/空污費逾期繳款申請書.docx",
+              "paragraph 11",
+              "中   華  民   國  112  年  8  月  24  日"
+            ],
+            [
+              "Headquarters reimburses the fee at cost",
+              "drive/01工程採購契約1120411-f1.docx",
+              "第3條第4款",
+              "依法令應以機關名義申請之許可或執照，由廠商備具文件代為申請者，其需繳納之規費(含空氣污染防制費)、審查評定費用不含於契約價金，由廠商代為繳納後機關覈實支付"
+            ],
+            [
+              "Contractor files and pays for the Headquarters",
+              "drive/002工程契約條款補充規定1120105-f1.docx",
+              "paragraph 69",
+              "廠商應於開工前備妥營建工程空氣污染防制費申報相關資料，送本處核章並代本處申報繳納後，向本處檢據核銷。"
+            ],
+            [
+              "Contractor bears fines or top-ups it causes",
+              "drive/01工程採購契約1120411-f1.docx",
+              "第23條第11款第2目",
+              "2.廠商若違反營建工程空氣污染防制規定或因廠商原因逾期完工，其罰款或補繳費用應由廠商自行負責"
+            ]
+          ]
+        },
+        {
+          "name": "Open points",
+          "rows": [
+            [
+              "Open points to settle before the file is closed",
+              "",
+              ""
+            ],
+            [
+              "Point",
+              "Why it matters",
+              "What to do"
+            ],
+            [
+              "The site-entry date is a forecast. The affidavit was signed on 2023-06-19, says work had not started, and certifies entry a week later. The explanatory statement of the same date says entry should be after 2023-06-26.",
+              "If the crew entered later, the delay is shorter than 59 days.",
+              "Confirm the date from the start report (開工報告) or daily logs (施工日誌)."
+            ],
+            [
+              "The EPB payment slip is not on file. The EPB said on 2023-06-28 that it could be downloaded. The overdue application gives no amount, and its payment deadline of 2023-08-29 is five days after the application itself.",
+              "The amount billed, the original deadline and the late surcharge are unknown.",
+              "Get the original slip from the contractor or the EPB before paying."
+            ],
+            [
+              "Who pays the late surcharge is undecided.",
+              "The Park Headquarters reimburses the base fee at cost. Fines or top-ups caused by the contractor are the contractor's (Contract Art. 23(11)). The Headquarters' statement says its contract documents were not ready for the 2023-06-04 start, but nothing explains the 57 days after the EPB's first review passed.",
+              "Ask the contractor to explain the delay, then decide before reimbursing."
+            ],
+            [
+              "The price list and drawings are not on file.",
+              "The category rests on the project title, the EPB's instruction and the supplemental terms. A bridge, building or pipeline item may need its own category. Equipment or material costs that the EPB agrees to exclude (附表一, note 3) would lower the fee.",
+              "Check the 詳細價目表."
+            ],
+            [
+              "The contract copy is unsigned and undated.",
+              "The NT$7,880,000 price comes from this copy. The EPB's 750,476 figure supports it.",
+              "Check the price against the signed contract or the 決標紀錄."
+            ],
+            [
+              "The seals on the overdue application and the explanatory statement do not appear to read as the typed contractor name and representative.",
+              "This may only be a side effect of redaction.",
+              "Compare with the original documents."
+            ]
+          ]
+        }
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c0f975fe90fc8985b43c1e843b934c07cfefcd5db4e96ea60806bd2a5361c7d6"
+  }
+]

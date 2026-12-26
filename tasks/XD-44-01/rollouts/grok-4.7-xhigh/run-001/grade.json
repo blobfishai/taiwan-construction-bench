@@ -1,0 +1,106 @@
+{
+  "task_id": "XD-44-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "letter",
+  "parts": {
+    "answers": true,
+    "letter": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": false,
+  "grounding_score": 0.8,
+  "workpaper_passed": null,
+  "memo_passed": true,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": false,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "collapse_clearing_unit_rate_revision_increase_twd": {
+        "passed": true,
+        "expected": 116,
+        "got": 116,
+        "type": "integer"
+      },
+      "typhoon_direct_restoration_net_shift_0821_to_0831_twd": {
+        "passed": true,
+        "expected": 133259,
+        "got": 133259,
+        "type": "integer"
+      },
+      "co1_revised_budget_delta_0823_to_0831_incl_tax_twd": {
+        "passed": true,
+        "expected": 174822,
+        "got": 174822,
+        "type": "integer"
+      },
+      "collapse_clearing_share_of_0831_typhoon_direct_pct": {
+        "passed": true,
+        "expected": 27.67,
+        "got": 27.67,
+        "type": "decimal"
+      },
+      "batongguan_co2_0918_submittal_disposition": {
+        "passed": true,
+        "expected": "return_for_boq_and_field_survey",
+        "got": "return_for_boq_and_field_survey",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 19,
+    "distinct_cited_files": [
+      "112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+      "112八通關-第二次變更(1120918(用印_redacted.txt",
+      "2023-09-15_營玉園字第1121008856號公告-開放八通關入園_redacted.txt"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "collapse_clearing_unit_rate_revision_increase_twd": true,
+      "typhoon_direct_restoration_net_shift_0821_to_0831_twd": false,
+      "co1_revised_budget_delta_0823_to_0831_incl_tax_twd": true,
+      "collapse_clearing_share_of_0831_typhoon_direct_pct": true,
+      "batongguan_co2_0918_submittal_disposition": true
+    },
+    "missing_claim_evidence": [
+      "typhoon_direct_restoration_net_shift_0821_to_0831_twd"
+    ],
+    "grounding_ok": false,
+    "grounding_score": 0.8
+  },
+  "workpaper": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "memo": {
+    "passed": true,
+    "reason": "",
+    "lines": 43,
+    "not_stated": [],
+    "contradicted": []
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

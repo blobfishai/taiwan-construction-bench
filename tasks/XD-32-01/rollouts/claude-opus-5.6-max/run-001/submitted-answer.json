@@ -1,0 +1,84 @@
+{
+  "verdict": {
+    "changliang_wall_claimed_excavation_overrun_m3": 497.65,
+    "changliang_wall_april30_implied_scheduled_progress_pct": 92.74,
+    "changliang_wall_post_inspection_survey_span_days": 32,
+    "changliang_wall_overdue_days_through_june4": 18,
+    "changliang_wall_dispute_and_art101_review_disposition": "reject_claims_and_monitor_before_art101",
+    "citations": [
+      {
+        "file": "inbox/1150522-回復有關停權之陳述意見（定稿）.docx",
+        "quote": "量測結果挖方數量為1140.65立方（詳附件一），與合約數量643立方有顯著差異"
+      },
+      {
+        "file": "drive/1150514 北總玉醫秘字第1150100321號 採購法101條第1項第10款，請於10日以書面或口述項機關陳述意見_redacted.txt",
+        "quote": "實際進度為37.74%，實與應達進度顯見大幅度落差"
+      },
+      {
+        "file": "drive/1150514 北總玉醫秘字第1150100321號 採購法101條第1項第10款，請於10日以書面或口述項機關陳述意見_redacted.txt",
+        "quote": "55％，顯已構成可歸責於廠商之履約重大遲延情形。"
+      },
+      {
+        "file": "inbox/1150522-回復有關停權之陳述意見（定稿）.docx",
+        "quote": "貴院於115年1月8日辦理現場三方會勘"
+      },
+      {
+        "file": "inbox/1150522-回復有關停權之陳述意見（定稿）.docx",
+        "quote": "本公司以115年2月9日鑫榮圍字第1150209001號函（附件一）陳報測量結果"
+      },
+      {
+        "file": "inbox/1150522-回復有關停權之陳述意見（定稿）.docx",
+        "quote": "本工程於114年12月19日開工，因測量作業至115年2月9日完成，影響土方開挖作業達52天。"
+      },
+      {
+        "file": "drive/1150514 北總玉醫秘字第1150100321號 採購法101條第1項第10款，請於10日以書面或口述項機關陳述意見_redacted.txt",
+        "quote": "限115年5月17日為工程竣工日，截至115年4月30日當日"
+      },
+      {
+        "file": "drive/20260605111436911_redacted.txt",
+        "quote": "發文日期：中華民國115年6月4日"
+      },
+      {
+        "file": "drive/20260605111436911_redacted.txt",
+        "quote": "提送完整方格網法計算資料及相關原始測量數據供核。"
+      },
+      {
+        "file": "drive/20260605111436911_redacted.txt",
+        "quote": "尚難認定現場實際挖方數量已明顯超出契約原編列合理範圍。"
+      },
+      {
+        "file": "drive/20260605111436911_redacted.txt",
+        "quote": "間尚未達廠商所述天數。"
+      },
+      {
+        "file": "drive/20260605111436911_redacted.txt",
+        "quote": "符，故目前無具體事證足認已有材料損失擴大情事。"
+      },
+      {
+        "file": "drive/20260605111436911_redacted.txt",
+        "quote": "（一）依目前履約狀況觀之，本案進度落後主要仍可歸責於廠商。"
+      },
+      {
+        "file": "drive/20260605111436911_redacted.txt",
+        "quote": "（二）惟是否已達「情節重大」程度，仍應由機關依契約履行情形、實"
+      },
+      {
+        "file": "drive/20260605111436911_redacted.txt",
+        "quote": "（二）惟廠商目前已進場施工並提出趕工規劃，後續仍應持續觀察其趕"
+      },
+      {
+        "file": "drive/1150528 北總玉醫秘字第1150002407號 逾期意見陳述，請進查明提出專業審查意見_redacted.txt",
+        "quote": "程度及事證資料，並兼顧程序正當性，爰有賴貴單位提"
+      },
+      {
+        "file": "drive/有關停權之補充陳述意見（V1）.docx",
+        "quote": "至今年5月底之進度已逾90％"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "29778d1478f9b0466fd417052ac47ae881fad1d340bdb22bc3fae2f79e5010f8",
+  "deliverable_markdown_chars": 3697,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

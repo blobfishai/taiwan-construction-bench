@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 29,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-17-01",
+    "view_id": "view_a",
+    "as_of_date": "2019-02-13",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "4c5f2e0330f2c2192cb8426f763c14fdc0610bab514c93c9b1d3a0f03d153a25",
+    "visible_count": 4,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/1080212展收1080462-(附件)玉山 107山風一號吊橋 水土保持申報案_redacted.txt",
+      "drive/1080213展發1080116-107山風一號_redacted.txt",
+      "drive/9.單價分析表.pdf",
+      "inbox/1080212展收1080462-玉山 107山風一號吊橋 水土保持申報案_redacted.txt"
+    ],
+    "opened_count": 4,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-17-01-RFI1",
+        "subject": "山風一號吊橋東岸臨時排水系統未完成構件、PVC埋管查證及現場腹地條件技術澄清（臨時排水）",
+        "recipient_role": "監造單位（勇霖工程顧問有限公司）及承攬廠商（友商營造有限公司）",
+        "ruling_code": "defer_pending_field_verification",
+        "rationale": "依據108年1月18日水保局花蓮分局水土保持施工監督檢查紀錄（案件編號SWCB-06-107-B-001-0，水保花保字第1082076517號函附）及契約單價分析表（項次壹.一.41及壹.一.41R），現勘記載臨時排水設施「已設置,尚未施作完成」，且其他注意事項明列「臨時排水溝30公尺及土包袋21公尺尚未施作完成,且工區截排水設施不完善,請改正。若因現場腹地不足,請設計單位辦理變更。」及「監造單位之監造紀錄,施作完成事項與現地不符,請改正。」。截至108年2月13日，承商友商營造有限公司展營字第1080000116號函僅為單頁函文，附件欄空白且未見改善對策及結果表實質內容與改善前中後照片，尚不足以佐證臨時截排水系統完成，故本案暫緩認可並待現場查證（defer_pending_field_verification）。請監造單位及承攬廠商就下列技術事項提出澄清與佐證資料，以利於玉管處108年2月14日及水保局花蓮分局108年2月20日期限前完成審查與彙報：(1) 補送完整「工程施工查核改善對策及結果表」及水保花保字第1082076517號、營玉環字第1080000462號函規定之「改善結果及缺失改善前中後照片」，逐項說明未完成之臨時排水溝30公尺及土包袋21公尺（累計未完成構件延米51公尺）之改善進度與現場實測數據；(2) 釐清契約單價分析表項次壹.一.41「臨時土包袋擋土牆」30 m與現勘未完成土包袋21 m之+9 m構件數量差額（不含按包計量之土包袋與裝土250包），並以現場量測確認實際施作位置與長度，不得僅以數量差額推認已施工長度；(3) 針對契約項次壹.一.41「PVC管D10\\\"*t7.0mm埋設」1組（分析表壹.一.41R含PVC管D10\\\"*t7.0mm材料3 M），因現勘紀錄僅於「2.沉砂設施」記載「已設置」（可對應臨時沉砂池1座），全案無可辨識埋設PVC管之現勘記載且行政監督檢查不含隱蔽部分，請補提埋管施工前中後照片、放樣位置、管徑D10\\\"與管厚t7.0mm出廠/進料證明及隱蔽工程抽查紀錄；(4) 說明監造紀錄所載完成事項與現地不符之原因並提出更正後監造紀錄與共同現勘複查安排；(5) 明確勘評東岸及工區現場是否確有「現場腹地不足」致無法依原核定計畫施作之條件，以判別應現場完成改善或改由設計單位啟動變更設計。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 3,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 4
+}

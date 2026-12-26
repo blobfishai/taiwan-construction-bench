@@ -1,0 +1,92 @@
+{
+  "verdict": {
+    "changliang_formwork_three_sides_raw_m2": 1638.24,
+    "changliang_formwork_balance_labour_gong": 16.2,
+    "changliang_formwork_support_quote_scope": "鋼管支撐架併入模板木料，拔釘清理刷油另列工料",
+    "changliang_fence_r3_over_r_rental_twd": 88270,
+    "changliang_ruimei_fence_rental_evidence": "可確認載運趟次，架設全長及租用起訖仍待查證",
+    "citations": [
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "東側:38*(0.3*0.8*3.2+0.4*4*2.9)+(36*3.8+1*2)*2*0.5=344.3m3"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "西側:37*(0.3*0.8*3.2+0.4*4*2.9)+(35*3.8+1*2)*2*0.5=335.1m3"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "北側:105*(0.3*0.8*3.2+0.4*4*2.9)+(102*3.8+1*2.2+1*1.2)*2*0.5=958.84m3"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "普通模板，製作及裝拆"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "M2"
+      },
+      {
+        "file": "drive/第一期估驗-修4.xlsx",
+        "quote": "累計估驗"
+      },
+      {
+        "file": "drive/第一期估驗-修4.xlsx",
+        "quote": "本期估驗"
+      },
+      {
+        "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+        "quote": "工作項目：普通模板，製作及裝拆"
+      },
+      {
+        "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+        "quote": "單位：M2"
+      },
+      {
+        "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+        "quote": "木料(新料)(含鋼管支撐架)"
+      },
+      {
+        "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+        "quote": "其他技術工，大工"
+      },
+      {
+        "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+        "quote": "普通工，小工"
+      },
+      {
+        "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+        "quote": "雜費，拔釘清理刷油工料"
+      },
+      {
+        "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+        "quote": "工程圍籬(含半阻隔式及夜間防護燈)(租用"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "=180m+412m+150m=512m"
+      },
+      {
+        "file": "drive/第一期估驗-修3.xlsx",
+        "quote": "=180m+412m+150m+130m=742m"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "營業稅(5%)"
+      },
+      {
+        "file": "drive/外包工項-長良.xlsx",
+        "quote": "圍籬載運(瑞美-長良)"
+      },
+      {
+        "file": "drive/外包工項-長良.xlsx",
+        "quote": "2趟"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "83c6b25a7b719111128ae727cf5939fcb10f4a52500296e7807e75e94529b9b6",
+  "deliverable_markdown_chars": 726,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "e4015be42ca58b59782fc992215d50e07d1ff76c45b6155c5d5420c8f6fb3512"
+}

@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-17-01",
+  "task_sha256": "c74d428c888965f7f180ed4c6777a99240a99c4a6ea04735e430dce87ad2c32b",
+  "reviews": [
+    {
+      "task_sha256": "c74d428c888965f7f180ed4c6777a99240a99c4a6ea04735e430dce87ad2c32b",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        17,
+        42,
+        36
+      ],
+      "ok": true,
+      "note": "The core work is a drainage specification audit: it checks the contract's temporary ditch, sediment basin, sandbag wall and buried PVC pipe (D10\" x t7.0mm) against field-inspected drainage status and outstanding lengths, ending in an engineering disposition letter and a 臨時排水 RFI. The evidence comes "
+    },
+    {
+      "task_sha256": "c74d428c888965f7f180ed4c6777a99240a99c4a6ea04735e430dce87ad2c32b",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All four oracle values match my own derivation. (1) 51: item 2 of 其他注意事項 in the inspection record lists 臨時排水溝 30 m and 土包袋 21 m as 尚未施作完成. (2) +9: contract item 壹.一.41 臨時土包袋擋土牆 30 m minus 21 m; the 250 包 fill line is excluded as instructed. (3) basin_only_verified: the contract specifies 臨時沉砂池 1 座 and a 10-inch x 7.0 mm PVC pipe, 1 組 (3 m). The record marks the temporary 沉砂設施 as 已設置 and never ment"
+    },
+    {
+      "task_sha256": "c74d428c888965f7f180ed4c6777a99240a99c4a6ea04735e430dce87ad2c32b",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All four checks use rule='records', so no statute or effective date is graded. The formulas (30 + 21, and contract minus inspection = 30 - 21, positive when the contract is larger) follow the check descriptions, and every quoted input appears in the named file. The only statutory reference in the files, in the Hualien branch letter, is over-redacted to 水土保持計畫審核[REDACTED_PERSON]第26條; no check depen"
+    },
+    {
+      "task_sha256": "c74d428c888965f7f180ed4c6777a99240a99c4a6ea04735e430dce87ad2c32b",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "Realistic work that fits category 17: reconcile an inspection record, a contract price analysis and a contractor transmittal, then issue a disposition and an RFI. All dated files fall on or before 2019-02-13 and no later outcome is leaked. 單價分析表 is undated, so its availability on that date cannot be confirmed from the text. Difficulty is at the easy end: both numeric checks are one step, and the d"
+    },
+    {
+      "task_sha256": "c74d428c888965f7f180ed4c6777a99240a99c4a6ea04735e430dce87ad2c32b",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No legible real personal name, national ID, personal phone, home address or bank account appears in the supplied text (text reviewed only, not pixels). Phone numbers, e-mail addresses and 80123456 match the synthetic list, and the street addresses shown belong to public agencies. Two non-blocking scrubs are recommended in the inspection record. (a) Its signature block keeps the garbled OCR fragmen"
+    },
+    {
+      "task_sha256": "c74d428c888965f7f180ed4c6777a99240a99c4a6ea04735e430dce87ad2c32b",
+      "kind": "category",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "categories": [
+        42,
+        36,
+        17
+      ],
+      "ok": true,
+      "note": "The task centers on a Soil and Water Conservation Bureau (水土保持局) 簡易水土保持申報案 supervision inspection record auditing temporary erosion-control and drainage measures (cat 42), while evaluating deficiency rectification against the contractor's 改善對策及結果表 transmittal (cat 36) and reconciling drainage/PVC pi"
+    },
+    {
+      "task_sha256": "c74d428c888965f7f180ed4c6777a99240a99c4a6ea04735e430dce87ad2c32b",
+      "kind": "answers",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 4 oracle answers independently re-derived and verified: (1) shanfeng_unfinished_drainage_component_metres = 51 (30 m unfinished temporary drainage ditch + 21 m unfinished sandbags from 2019-01-18 SWCB inspection record, Section 3 item 2); (2) shanfeng_sandbag_wall_scope_variance_m = 9 (30 m contract 臨時土包袋擋土牆 under item 壹.一.41 in 9.單價分析表.pdf minus 21 m unfinished sandbags in inspection record, "
+    },
+    {
+      "task_sha256": "c74d428c888965f7f180ed4c6777a99240a99c4a6ea04735e430dce87ad2c32b",
+      "kind": "rule",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 4 checks have rule='records' and directly audit the contract unit-price analysis (9.單價分析表.pdf), SWCB inspection record (108/01/18), agency letters (108/01/30, 108/01/31), and contractor transmittal (108/02/13). Arithmetic, sign convention, unit exclusions, and conditional redesign vs. field verification logic are completely valid; all document dates are on or before as_of_date 2019-02-13."
+    },
+    {
+      "task_sha256": "c74d428c888965f7f180ed4c6777a99240a99c4a6ea04735e430dce87ad2c32b",
+      "kind": "scope",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Authentic category-17 temporary drainage and water-conservation compliance audit work product (letter + RFI). Requires multi-document reconciliation across an 8-page BOQ price analysis PDF (with distractors like bag-measured soil fill and access-road sandbags) and 3 administrative/inspection records, providing realistic non-trivial difficulty with unambiguous rubrics and grader schemas."
+    },
+    {
+      "task_sha256": "c74d428c888965f7f180ed4c6777a99240a99c4a6ea04735e430dce87ad2c32b",
+      "kind": "images",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Zero real personal PII (no unredacted real personal names, National IDs, personal phone/mobile numbers, home addresses, or bank accounts). Personal names/addresses/contacts are properly replaced with [REDACTED_PERSON], [REDACTED_ADDRESS], and synthetic placeholders (03-800-0100, contact@example.invalid, 80123456, 友商營造有限公司). Minor non-PII observations: private engineering firm name/UBN (勇霖工程顧問有限公司,"
+    }
+  ]
+}

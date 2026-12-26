@@ -1,46 +1,33 @@
-# XD-35-01 — Taiwan Construction Bench (TCB)
+# XD-35-01
 
-- **Wing:** Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control
-- **SOP Stage:** Stage 5-6 (Nodes 65, 67, 76-79)
-- **As-Of Date (Temporal Cutoff):** `2025-11-15`
-- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 7: Three-Tier QC Staffing Thresholds (20M/200M), Pillar 4: OSHA Construction Staffing Tiers
-- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
+As of 2023-12-04, you are the supervising licensed civil engineer reviewing the contractor's corrective-action submittal (岳字第1121204002號, submittal ID XD-35-01-SUB1) for the 112年八通關越道東段設施整修工程 camping-deck (露營板) deficiency cited in the 2023-11-15 inspection notice (玉環字第1121011096號函). Reconcile the contractor's earlier self-inspection record (表3-2 露營板工程自主檢查表) against the 2023-12-04 deficiency-rectification package (施工查驗缺失改善), verify the elapsed rectification duration and nominal member-layout geometry from the inspection criteria, and issue a formal review letter (action-memo.docx) with your disposition on XD-35-01-SUB1.
 
----
+Today is 2023-12-04. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
 
-## Assignment
+## What to hand in
 
-As licensed Taiwan public-works specialist auditing 已完工 (XD-35-01, Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control, SOP S05 施工執行與三級品管人員配置 / Stage 5-6 (Nodes 65, 67, 76-79)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 7: Three-Tier QC Staffing Thresholds (20M/200M); Pillar 4: OSHA Construction Staffing Tiers), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
+1. Record your decision with `submittal_disposition_set`, under `submittal_id` `XD-35-01-SUB1`. These fields are graded: `disposition`, `statutory_basis`. Valid `disposition` values: `APPROVE`, `REJECT`, `HOLD_FOR_RETEST`.
+2. Hand in your work with `submit_final`:
+   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
+   - A letter, in `deliverable_markdown`. State the decision on a line that begins with `決定：` or `Decision:` (including the exact decision option code from below), and include a summary table or list giving each check key name from below alongside its verified value.
 
-## World Tools & Governance Rules
+Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
 
-1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
-2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
-3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
-4. **Temporal Isolation:** Only records dated on or before `2025-11-15` are legally effective; post-cutoff records are sealed.
+- `batong_rectification_elapsed_days` (whole number): Elapsed calendar days from the inspection deficiency notice letter (玉環字第1121011096號函) to the contractor's corrective-action submission letter (岳字第1121204002號), computed as submission date minus notice date (exact integer, in days).
+- `batong_wpc_board_center_pitch_mm` (whole number): Nominal center-to-center pitch (中心距, one board width plus one joint spacing) of adjacent WPC decking boards (塑木) per the 材料 and 安裝間距 criteria in 表3-2 露營板工程自主檢查表, in millimeters (mm, exact integer).
+- `batong_steel_tube_clear_gap_cm` (whole number): Nominal clear face-to-face gap (淨間距) between adjacent stainless steel square tubes (不鏽鋼方管) derived from the tube cross-sectional width under 材料 and center-to-center spacing under 安裝間距 in 表3-2 露營板工程自主檢查表, in centimeters (cm, exact integer).
+- `batong_deck_rectification_disposition` (one of `APPROVE`, `REJECT`, `HOLD_FOR_RETEST`): Disposition for the contractor's 2023-12-04 camping-deck deficiency rectification submittal (岳字第1121204002號, submittal ID XD-35-01-SUB1) under three-tier QC re-verification standards: APPROVE (accept and close deficiency), REJECT (reject repair and order rework), or HOLD_FOR_RETEST (hold pending re-inspection and verification records).
 
-## Visible Dossier Exhibits (4 files)
+## Rules
 
-- `drive/01-1151008-石牆-選色.pdf`
-- `drive/02-老闆修改.pdf`
-- `drive/03-2025_0912_093436.pdf`
-- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
+- The first `submit_final` is final.
+- Do not send e-mail: a call to `mail_send` fails the task.
+- You have 240 tool calls.
 
-## Required Deliverables (via `tool call submit_final`)
+## Files (2)
 
-Submit all three synchronized deliverables through `submit_final`:
-
-1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
-2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
-3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
-
-### Required Deterministic Check Keys
-
-- **`osha_fulltime_level1_unit_required`** (`boolean`): Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount
-- **`osha_required_specialists_count`** (`integer`): Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)
-- **`wbgt_rest_protocol_triggered`** (`boolean`): Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit
-- **`site_superintendent_mandatory`** (`boolean`): Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18
-- **`qc_staffing_min_fulltime_engineers`** (`integer`): Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4
+- `drive/3.1121204缺失改善_redacted.txt`
+- `drive/露營板自主檢查表1121015.pdf`
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

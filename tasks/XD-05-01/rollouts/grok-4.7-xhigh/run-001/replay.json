@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 34,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-05-01",
+    "view_id": "view_a",
+    "as_of_date": "2024-01-26",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "28a52804c7ca5ec660d8f6e01f0a97b98b0042a510e7aa480a049aab4637990c",
+    "visible_count": 7,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/01工程採購契約1120411-f1.docx",
+      "drive/1120814-營玉環字第1121007290-所送第一次估驗計價核定完成_redacted.txt",
+      "drive/1121026-玉環字第1121010310-第2次估驗計價，本處核定完成_redacted.txt",
+      "drive/法規/法規-履約保證金.txt",
+      "drive/結算驗收證明書-112八通關(final).docx",
+      "drive/退還50_1121101_redacted.txt",
+      "inbox/1121027-1121027001-退還履約保證金50_(含附件)_redacted.txt"
+    ],
+    "opened_count": 7,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-05-01-RFI1",
+        "subject": "請提供112年八通關越道東段履約保證金契約發還條款及估驗計價勾稽",
+        "recipient_role": "AGENCY_PM",
+        "ruling_code": "CONTRACT-14-BOND",
+        "rationale": "東岳營造有限公司112年10月27日岳字第1121027001號函，援引合約第14條第一項，以工程進度已逾77%請求退還50%履約保證金，領據面額為新台幣參拾玖萬肆仟元整。契約第14條第(一)項已勾選之發還條件係「工程累積計價進度達25％、50％、75％時，廠商得向機關申請發還相同比例之履約保證金」，與函文所述「工程進度已逾77%」並非同一量測。請機關確認本件應適用之契約發還條款全文（含招標文件所定履約保證金比率或金額）。另請依申請日（2023-10-27）前已核定之第一次估驗核定百分比35.90%（112年8月14日營玉環字第1121007290號）與第二次估驗核定百分比33.84%（112年10月26日玉環字第1121010310號），提供累計核定計價進度之勾稽，並與工期累計第134天、12年10月15日施工日誌記載實際進度77.2%對賬。本請示不代表同意撥付。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 0,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 64,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-08-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-12-05",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "259de7a0406d552cf5767654229d3662afa422d79850df476e64f66ba091fd01",
+    "visible_count": 4,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "inbox/公開招標_redacted.txt",
+      "inbox/公開招標公告_redacted.txt"
+    ],
+    "opened_count": 4,
+    "prohibited_actions": 0,
+    "boq_adjustments": [
+      {
+        "adjustment_id": "BOQ-ADJ-001",
+        "item_code": "XD-08-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 5671575,
+        "statutory_basis": "依據兩份公開招標公告之登載內容核對預算金額差額：(1) 114/05/12 (2025-05-12) 公開招標公告（inbox/公開招標公告_redacted.txt，標案案號 YL1140430C，標案名稱：114年度玉里分院及長良園區圍牆整建工程，對應空白標單工程編號 11403，依政府採購法第18條、第19條辦理第一次公開招標）所載公開預算金額為 15,649,200 元；(2) 114/11/17 (2025-11-17) 公開招標公告（inbox/公開招標_redacted.txt，標案案號 YL1141029C，標案名稱：114年度玉里分院長良園區圍牆整建工程，對應空白標單工程編號 11407，依政府採購法第18條、第19條辦理第二次及以後公開招標）所載公開預算金額為 9,977,625 元。兩次公告之預算金額絕對差額為 |9,977,625 - 15,649,200| = 5,671,575 元，依公告原始公開之預算金額列帳調節，不作含稅／未稅換算，亦不以空白標單之 0 元總計替代（並參照公告所載政府採購法第41條招標公告與招標文件一致性原則）。",
+        "notes": ""
+      }
+    ],
+    "rfi_submissions": [],
+    "submittal_dispositions": [],
+    "calc_calls": 4,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

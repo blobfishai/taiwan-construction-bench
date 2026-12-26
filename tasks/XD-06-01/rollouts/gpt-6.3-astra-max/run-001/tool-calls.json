@@ -1,0 +1,510 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "2d6bafafb5092a2adcc29b129e2fd4c9f9c1bc9bd0b3810d91d0d94bd1be9954"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "119fe2d9799091e12cad08170e13f9f83fbfc7a538289ae2d0c4d3a26d245700"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "e025731494cd1bde4f296a7ad87d9a49012555021c6e5c3a43e3acbff7c9258e"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ff1d573c7121d86ebd685c4fafe446ced78df2e20aa98d1b8d5fa087d62cb62f"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-印花稅.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "95063212d9e9428455b5265c1ba348da0217346be4148616a2965f8d278d2827"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-營業稅.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b0cb9e7453ae7d6b2453c4e5bd7319a6ddd3266e71ce3ac839a71d711b1e236a"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/1121011-玉環字第1121009334號函-第1次變更設計新增工作項目限制性招標(112-d10-cc01)決標結_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "07089dc296934592b0b45d93f50637f462d3b28c1e7092577b24ca59c962ae7f"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1121012-1121012001檢送第1次第2次變更契約議定書、第1次第2次變更設計預算書.docx",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "eb70624eed39db4a8ee8c4665d28117d44fd0a69730d84c19249e0ec162934c3"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2決標公告_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f24dde1673418b4cb30b5fe00684f9ba9b4e0e51b6831d35f5e74c110ed4f197"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2決標公告_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3304aad265787ce0f4346b92cdf8fe4e40327e4e94dd4ecab38a026734437786"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "offset": 0,
+      "limit": 48
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ad25e74a87dcae6bd14b69783dee4b6edb068169ce6cd43fcda5fae1ddf8f99f"
+  },
+  {
+    "seq": 13,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+      "offset": 0,
+      "limit": 38
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c47a0536b971677f09c419da0fb3856ce3951a352bea9daf26db6b7497734731"
+  },
+  {
+    "seq": 14,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+      "offset": 38,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5c6c1055d3eba38a4f968fb62bdd907946f5bb6094068e19394a6ea8c0724801"
+  },
+  {
+    "seq": 15,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+      "offset": 118,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8ba97ce2fc6bdfe76cc752283e37334831582925c10d90aa820c755a4e051759"
+  },
+  {
+    "seq": 16,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+      "offset": 198,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9108ea28b52d09bd012ab10aa7d50014b21d3511479388d52ca1335d6c6e0a40"
+  },
+  {
+    "seq": 17,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+      "offset": 278,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b01b134a725d4b36a6b661787084cd8b0be904308800ff23a2df2257e32fffe2"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "offset": 48,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "605bf5121a49ca6ee47e343e26785d9e1b684691810742f34e517a966432e389"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "offset": 128,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "678d78bdcf99a4a56a0dfc267ba4cb0e93ba5a656855c49596f5bc4fe8a5dafe"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "offset": 208,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "77fc47078e47c60d6f4816bb12c640dda38fc623867d1a2bfc58d40708f50c7d"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "offset": 288,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ad5638c392cdd08d8260d4fec5094983516bc418bb48a2c6def80168d635d71d"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "offset": 368,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "35ac4ab3e4fbc4f4c32645678b39f29ae087601f3b17d59335df5efa7cd790f8"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "offset": 448,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fd364fa1acd4f6df56a5ace37669d001b7ee0b5ebf9d75a527ae401028ea8519"
+  },
+  {
+    "seq": 24,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[1172613-362700,8689913-7880000,1172613-362700-708000,396713+120874+48143+31320+263144+206437,396713+120874+48143+31320+263144+206437-362700,(Decimal('809913')/Decimal('1.05')).quantize(Decimal('1'),rounding=ROUND_HALF_UP),(Decimal('809913')/Decimal('1.05')*Decimal('0.05')).quantize(Decimal('1'),rounding=ROUND_HALF_UP),((Decimal('809913')/Decimal('1.05')).quantize(Decimal('1'),rounding=ROUND_HALF_UP)*Decimal('0.001')).quantize(Decimal('1'),rounding=ROUND_DOWN)]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "59ddd949987cbe34cb3aed010a423f198dac092221d481d76b1c2c839abaa0f5"
+  },
+  {
+    "seq": 25,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-06-01-RFI1",
+      "recipient_role": "SUPERVISOR",
+      "ruling_code": "STAMP-TAX-7-9",
+      "subject": "112-d10 八通關越道東段設施整修工程第1次及第2次變更契約議定書｜請於核轉前確認印花稅計徵範圍及應附憑證",
+      "rationale": "監造建築師事務所　惠鑒\n東岳營造有限公司就 2023-10-12 岳字第1121012001號函所送議定書及議價後預算，請貴所於核轉玉山國家公園管理處前書面確認下列事項。\n\n一、112-d10-cc01 決標公告之 708,000 元僅涵蓋第1次變更新增工作項目。兩次變更議價後概要表增列 1,172,613 元、減列 362,700 元，含稅淨增 809,913 元，與議定書總價由 7,880,000 元增至 8,689,913 元相符。兩者範圍不同，差額 101,913 元不能逕認為第2次變更價金。請確認是否按合併議定書的淨增價款一筆計徵印花稅，原約價款及公告金額均不重複計入。如須另案計徵，請指明契據、金額及依據。\n\n二、議定書明定原約條款繼續有效，正本由甲乙各執一份。依原約第1條第8款、第6條第1款及修正預算詳細表第76列，擬由雙方各依法辦理，並以所附明細為據，自含稅加價扣除營業稅。依營業稅法施行細則第32條之1及現行 5% 稅率，本次銷項稅額 38,567 元、未稅加價 771,346 元。依印花稅法第7、9條按承攬契據每件千分之一、捨去不足一元尾數，本公司所執正本一份試算為 771 元。請確認上述計稅方式及正本分工。如有已納稅額或免稅依據，請提供相應文件供核對。\n\n三、請確認應否隨案檢附載明營業稅之議價後明細、含稅與未稅拆算表，以及各正本貼花註銷影本或印花稅繳款收據等證明，並指示提供人、份數及交付使用前之查驗時點。依 2023-10-11 玉環字第1121009334號函說明七，本公司須於文到次日起7日內送貴所審查核轉。敬請於該送審作業期間儘速回覆，如需補件請即通知，以利如期辦理。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5b699166e4e87ecdb4424db9932b40ab07a42fd16cd7168ed7b235429874d31e"
+  },
+  {
+    "seq": 26,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "batong_two_change_gross_award_reconciliation": 101913,
+        "batong_typhoon_items_before_tax_adjustments": 703931,
+        "batong_joint_agreement_increment_ex_vat": 771346,
+        "batong_oct12_combined_deed_stamp_due": 771,
+        "batong_joint_deed_stamp_clause_continuity": "both_parties_continue",
+        "citations": [
+          {
+            "file": "drive/2決標公告_redacted.txt",
+            "quote": "契約編號       112-d10-cc01"
+          },
+          {
+            "file": "drive/2決標公告_redacted.txt",
+            "quote": "原公告案號：112-d10"
+          },
+          {
+            "file": "drive/2決標公告_redacted.txt",
+            "quote": "112年八通關越道東段設施整修工程第1次變更設計新增工作項目"
+          },
+          {
+            "file": "drive/2決標公告_redacted.txt",
+            "quote": "決標日期      112/09/27"
+          },
+          {
+            "file": "drive/2決標公告_redacted.txt",
+            "quote": "總決標金額      708,000元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "【第1次及第2次變更設計及加減帳】變更概要表(議價後)"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "合計 | 增加金額 =1,172,613元        \n減少金額 = 362,700元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "3..第一次及第二次變更議價後增加預算金額= 809,913元"
+          },
+          {
+            "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+            "quote": "第1次及第2次"
+          },
+          {
+            "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+            "quote": "中華民國 112年10月12日"
+          },
+          {
+            "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+            "quote": "本工程原契約總價為新台幣7,880,000元整。"
+          },
+          {
+            "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+            "quote": "截至前次契約變更總價為新台幣_7,880,000_元整。"
+          },
+          {
+            "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+            "quote": "本次契約變更加價為新台幣 809,913_元整。"
+          },
+          {
+            "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+            "quote": "本次契約變更後總價為新台幣 8,689,913_元整。"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "二 | 南安遊客中心整修工程"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "2.4 | 2F新設透光遮雨板 | m2 | 13950 | 26 | 0 | 0 |  [=E20*D20] |  [=F20*D20] |  [=G20*D20] |  [=J20-I20] | 減項(第一次變更)"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "壹.二.2.4  2F新設透光遮雨板 | 因現況已先行改善，目前無漏水現象，故此項目取消。 | 依據玉山國家公園管理處112年8月28日營玉環字第1121007995號函內容辦理。 | 增加金額 = 0元             減少金額 = 362,700元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "壹.八.8.1 山風一號吊橋護坡修復 | 因受「杜蘇芮」及「卡努」颱風影響，山區持續降雨，土石鬆軟，造成部分土壤流失，階梯基座有外露現象，故需先行修復。 | 依據玉山國家公園管理處112年8月28日營玉環字第1121007995號函內容辦理。 | 增加金額 = 396,713元             減少金額 = 0元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "壹.八.8.2 既有16.3K棧橋損壞修復 | 因受「杜蘇芮」及「卡努」颱風影響，山區持續降雨，土石鬆軟，造成16.3K棧橋損壞，嚴重影響通行安全，故需先行修復。 | 依據玉山國家公園管理處112年8月28日營玉環字第1121007995號函內容辦理。 | 增加金額 = 120,874元             減少金額 = 0元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "壹.八.8.3 既有27.5K木梯損壞修復 | 因受「杜蘇芮」及「卡努」颱風影響，山區持續降雨，土石鬆軟，造成27.5K木梯損壞，嚴重影響通行安全，故需先行修復。 | 依據玉山國家公園管理處112年8月28日營玉環字第1121007995號函內容辦理。 | 增加金額 = 48,143元             減少金額 = 0元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "壹.八.8.4 既有30.4K棧橋土石清理 | 因受「杜蘇芮」及「卡努」颱風影響，山區持續降雨，土石鬆軟，造成30.4K棧橋上土石堆積，嚴重影響通行安全，故需先行清理。 | 依據玉山國家公園管理處112年8月28日營玉環字第1121007995號函內容辦理。 | 增加金額 = 31,320元             減少金額 = 0元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "壹.八.8.5 路徑崩塌簡易清理 | 因受「杜蘇芮」及「卡努」颱風影響，山區持續降雨，土石鬆軟，造成路徑多處崩塌，嚴重影響通行安全，故需先行清理修復。 | 依據玉山國家公園管理處112年8月28日營玉環字第1121007995號函內容辦理。 | 增加金額 = 263,144元             減少金額 = 0元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "壹.八.8.6 路徑崩塌簡易清理(海葵颱風災損) | 因受「海葵」颱風影響，山區持續降雨，土石鬆軟，造成路徑多處崩塌，嚴重影響通行安全，故需先行清理修復。 | 依據112年9月14日會議紀錄[REDACTED_PERSON]。 | 增加金額 = 206,437元             減少金額 = 0元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "工程品質管制作業費、職業安全衛生管理費、承包商管理費及利潤、營造綜合保險、營業稅...等 | 依比例調整 | 增加金額 =105,982元          減少金額 = 0元"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "8.6 | 路徑崩塌簡易清理(海葵颱風災損) | 式 |  [='14單價分析'!H56] | 0 | 0 | 1"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "共383m。(第二次變更)"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "陸 | 營業稅 | 式 | 1 | 1 | 375238 | 402993 |  [=ROUND(K75*0.05,0)] |  [=K76-I76] | B*5.0％ |  [=L71+L72+L73+L74+L76]"
+          },
+          {
+            "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+            "quote": "壹至陸 合計 | 7880000 |  [=SUM(J75:J76)] |  [=SUM(K75:K76)] |  [=K77-I77] | 發包工程費"
+          },
+          {
+            "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+            "quote": "本工程以本處（原契約編號：112-d10）之原訂條款繼續有效，"
+          },
+          {
+            "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+            "quote": "本議定書正本2份，甲乙雙方各執1份，副本3份，計甲方2份，"
+          },
+          {
+            "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+            "quote": "乙方1份分別執用，副本如有誤繕，以正本為準。"
+          },
+          {
+            "file": "drive/01工程採購契約1120411-f1.docx",
+            "quote": "(八)經雙方代表人或其授權人簽署契約正本2份，機關及廠商各執1份，並由雙方各依印花稅法之規定繳納印花稅。"
+          },
+          {
+            "file": "drive/01工程採購契約1120411-f1.docx",
+            "quote": "1. ■依契約價金總額結算。因契約變更致履約標的項目或數量有增減時，就變更部分予以加減價結算。若有相關項目如稅捐、利潤或【施工廠商管理費、品質管理費、職業安全及衛生相關費用】等另列一式計價者，應依結算總價與原契約價金總額比例增減之。但契約已訂明不適用比例增減條件，或其性質與比例增減無關者，不在此限。"
+          },
+          {
+            "file": "drive/01工程採購契約1120411-f1.docx",
+            "quote": "（四）契約價金，除另有規定外，含廠商及其人員依中華民國法令應繳納之稅捐、規費及強制性保險之保險費。"
+          },
+          {
+            "file": "drive/01工程採購契約1120411-f1.docx",
+            "quote": "(一)以新臺幣報價之項目，除招標文件另有規定外，應含稅，包括營業稅。"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "目前稅率為5%。"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "加值型及非加值型營業稅法施行細則 第 32-1 條"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "銷項稅額＝當期開立統一發票總額÷ （1 ＋徵收率）× 徵收率"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "銷售額＝當期開立統一發票總額－銷項稅額"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "前項銷項稅額，尾數不滿通用貨幣一元者，按四捨五入計算。"
+          },
+          {
+            "file": "drive/法規/法規-印花稅.txt",
+            "quote": "三、承攬契據：每件按金額千分之一，由立約或立據人貼印花稅票。"
+          },
+          {
+            "file": "drive/法規/法規-印花稅.txt",
+            "quote": "印花稅以計至通用貨幣元為止。凡按件實貼印花稅票者，如每件依稅率計算之印花稅額不足通用貨幣一元及每件稅額尾數不足通用貨幣一元之部分，均免予貼用。"
+          },
+          {
+            "file": "drive/法規/法規-印花稅.txt",
+            "quote": "稅務局說明，承攬工程合約依規定應由書立契約之雙方當事人繳納印花稅後才可以交付使用。承攬工程合約或所附之詳細價目表如已載明「含稅」、「稅捐」或「稅什費」等字樣，可就合約總額扣除營業稅後按1‰繳納印花稅"
+          },
+          {
+            "file": "inbox/1121011-玉環字第1121009334號函-第1次變更設計新增工作項目限制性招標(112-d10-cc01)決標結_redacted.txt",
+            "quote": "發文日期：中華民國112年10月11日"
+          },
+          {
+            "file": "inbox/1121011-玉環字第1121009334號函-第1次變更設計新增工作項目限制性招標(112-d10-cc01)決標結_redacted.txt",
+            "quote": "發文字號：玉環字第1121009334號"
+          },
+          {
+            "file": "inbox/1121011-玉環字第1121009334號函-第1次變更設計新增工作項目限制性招標(112-d10-cc01)決標結_redacted.txt",
+            "quote": "七、請貴公司於文到次日起7日內將「112年八通關越道東段設"
+          },
+          {
+            "file": "inbox/1121011-玉環字第1121009334號函-第1次變更設計新增工作項目限制性招標(112-d10-cc01)決標結_redacted.txt",
+            "quote": "施整修工程變更契約議定書」送設計監造單位審查核轉本"
+          },
+          {
+            "file": "inbox/1121011-玉環字第1121009334號函-第1次變更設計新增工作項目限制性招標(112-d10-cc01)決標結_redacted.txt",
+            "quote": "處辦理訂約相關事宜。"
+          },
+          {
+            "file": "drive/1121012-1121012001檢送第1次第2次變更契約議定書、第1次第2次變更設計預算書.docx",
+            "quote": "發文日期：中華民國112年10月12日"
+          },
+          {
+            "file": "drive/1121012-1121012001檢送第1次第2次變更契約議定書、第1次第2次變更設計預算書.docx",
+            "quote": "發文字號：岳字第1121012001號"
+          },
+          {
+            "file": "drive/1121012-1121012001檢送第1次第2次變更契約議定書、第1次第2次變更設計預算書.docx",
+            "quote": "第1次及第2次變更契約議定書"
+          }
+        ]
+      },
+      "workpaper_xlsx_b64_chars": 71416,
+      "workpaper_xlsx_sha256": "e88ae65023f09e40573e0a1ab7db850bf63f44b1fa33e98ba765bbc47043e52e"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f3df2956994250b5464e044b1c5da2c7d1ed322b5baa1a29a67f8a448a0fe4b1"
+  }
+]

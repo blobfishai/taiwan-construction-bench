@@ -1,0 +1,104 @@
+{
+  "verdict": {
+    "batong112_oct15_log_release_margin_pp": 27.2,
+    "batong112_oct27_approved_vs_log_gap_pp": 7.46,
+    "batong112_oct27_receipt_original_price_pct": 5,
+    "batong112_oct27_release_evidence_decision": "valuation_supports_log_distinct",
+    "batong112_original_price_bond_guideline_twd": 788000,
+    "citations": [
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "本工程契約價金計新台幣柒佰捌拾捌萬元整，詳如標單工程詳細表。"
+      },
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "契約價金，除另有規定外，含廠商及其人員依中華民國法令應繳納之稅捐、規費及強制性保險之保險費。"
+      },
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "以新臺幣報價之項目，除招標文件另有規定外，應含稅，包括營業稅。"
+      },
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "█工程累積計價進度達25％、50％、75％時，廠商得向機關申請發還相同比例之履約保證金，或依相同比例分段解除保證責任，俟全部完工，經機關驗收合格且無待解決事項後，廠商得申請發還餘額或解除全部保證責任，但履約保證書不予發還。"
+      },
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "（十八）履約保證金、差額保證金之繳納及保證依「內政部營建署暨所屬各機關工程採購投標須知」辦理。"
+      },
+      {
+        "file": "drive/法規/法規-履約保證金.txt",
+        "quote": "前項一定金額，以不逾預算金額或預估採購總額之百分之十為原則；一定比率，以不逾契約金額之百分之十為原則。"
+      },
+      {
+        "file": "inbox/1121027-1121027001-退還履約保證金50_(含附件)_redacted.txt",
+        "quote": "發文日期：中華民國112年10月27日"
+      },
+      {
+        "file": "inbox/1121027-1121027001-退還履約保證金50_(含附件)_redacted.txt",
+        "quote": "112年10月15日止工程進度已逾77%，請依照"
+      },
+      {
+        "file": "inbox/1121027-1121027001-退還履約保證金50_(含附件)_redacted.txt",
+        "quote": "合約第14條第一項規定退還50%履約保證金，請查照。"
+      },
+      {
+        "file": "inbox/1121027-1121027001-退還履約保證金50_(含附件)_redacted.txt",
+        "quote": "東段設施整修工程」，履約保證金計新台幣参拾玖萬肆仟元整。"
+      },
+      {
+        "file": "drive/退還50_1121101_redacted.txt",
+        "quote": "二、有關退還50%履約保證金，經本所審查通過，呈請 貴處核定。"
+      },
+      {
+        "file": "drive/退還50_1121101_redacted.txt",
+        "quote": "填報日期：112年10月15日"
+      },
+      {
+        "file": "drive/退還50_1121101_redacted.txt",
+        "quote": "實際進度（%）\n77.2%"
+      },
+      {
+        "file": "drive/1120814-營玉環字第1121007290-所送第一次估驗計價核定完成_redacted.txt",
+        "quote": "發文日期：中華民國112年8月14日"
+      },
+      {
+        "file": "drive/1120814-營玉環字第1121007290-所送第一次估驗計價核定完成_redacted.txt",
+        "quote": "三、旨揭案本處依約核定[REDACTED_PERSON]分比為35.90%，同意估驗金額"
+      },
+      {
+        "file": "drive/1120814-營玉環字第1121007290-所送第一次估驗計價核定完成_redacted.txt",
+        "quote": "為新臺幣（下同）282萬9,430元整，依約扣除5%作為保留"
+      },
+      {
+        "file": "drive/1121026-玉環字第1121010310-第2次估驗計價，本處核定完成_redacted.txt",
+        "quote": "發文日期：中華民國112年10月26日"
+      },
+      {
+        "file": "drive/1121026-玉環字第1121010310-第2次估驗計價，本處核定完成_redacted.txt",
+        "quote": "三、旨揭案本處依約核定[REDACTED_PERSON]分比為33.84%，同意估驗金額"
+      },
+      {
+        "file": "drive/1121026-玉環字第1121010310-第2次估驗計價，本處核定完成_redacted.txt",
+        "quote": "為新臺幣（下同）294萬480元整，依約扣除5%作為保留款，"
+      },
+      {
+        "file": "drive/結算驗收證明書-112八通關(final).docx",
+        "quote": "新臺幣柒佰捌拾捌萬元整(原契約金額7,880,000元)"
+      },
+      {
+        "file": "drive/結算驗收證明書-112八通關(final).docx",
+        "quote": "112.10.12 第1及2次變更契約議定書"
+      },
+      {
+        "file": "drive/結算驗收證明書-112八通關(final).docx",
+        "quote": "新臺幣捌佰陸拾參萬壹仟貳佰捌拾元整(8,631,218)"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "c23e3fb39eea52b7363d524667d2e6487c6e0fc06dd0cb0613d74fbfa2221e45",
+  "deliverable_markdown_chars": 7012,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

@@ -1,0 +1,92 @@
+{
+  "verdict": {
+    "batong_86_august_repricing_delta": 56680,
+    "batong_second_reach_original_basis": 164690,
+    "batong_second_reach_revised_extension": 209118,
+    "batong_86_rounding_exposure": 57,
+    "batong_86_quantity_pricing_disposition": "revised_change_estimate",
+    "citations": [
+      {
+        "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+        "quote": "增加金額 = 209,840元"
+      },
+      {
+        "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+        "quote": "8.6   路徑崩塌簡易清理                   m          430     0.00       488.00    488.00            0          209,840      209,840"
+      },
+      {
+        "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+        "quote": "34.1K(10m)、37K(10m)，共488m。"
+      },
+      {
+        "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+        "quote": "累計新增項目金額=                                                  818,934"
+      },
+      {
+        "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+        "quote": "颱風災損整修小計                                                                        0      818,934      818,934"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "增加金額=401,800元"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "增加金額=120,874元"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "增加金額=48,760元"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "增加金額=31,320元"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "增加金額=94,080元"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "增加金額=266.520元"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "963,354"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "90,432"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "12.23% OK"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "第20條"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "展延20天 170日曆天"
+      },
+      {
+        "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+        "quote": "八     颱風災損整修工程                                                                                                          新增項目"
+      },
+      {
+        "file": "inbox/112八通關-第二次變更(1120918(用印_redacted.txt",
+        "quote": "【第二次變更設計預算書】"
+      },
+      {
+        "file": "inbox/112八通關-第二次變更(1120918(用印_redacted.txt",
+        "quote": "編製日期：中華民國112年9月"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "8f89ed016a2e761984b2a1e3a88ea47f671044a9e946f27d8526b618823becd1",
+  "deliverable_markdown_chars": 2071,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

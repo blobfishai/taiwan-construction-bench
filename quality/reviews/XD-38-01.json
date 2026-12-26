@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-38-01",
+  "task_sha256": "25a1943ea1c5b1a79cf982f5247639c59538f5b898a58bf27131908b5d730443",
+  "reviews": [
+    {
+      "task_sha256": "25a1943ea1c5b1a79cf982f5247639c59538f5b898a58bf27131908b5d730443",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        38,
+        47,
+        26
+      ],
+      "ok": true,
+      "note": "The task turns on geotechnical monitoring evidence: ground-anchor load cells installed without a test report, anchors lacking acceptance tests, the monitoring plan's timing, and the drawing's monitoring-reading rule, all delivered as a workbook with a 監測 basis for the hold decision. The secondary ma"
+    },
+    {
+      "task_sha256": "25a1943ea1c5b1a79cf982f5247639c59538f5b898a58bf27131908b5d730443",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All four keys were re-derived and match. (1) 估驗單 item 31 shows contract 6, prior 0 + current 2 = 2 valued; completion report item 23 reports 6 組; (6-2) x 24,724 = 98,896. (2) Items 17-20 cumulative = 8 + 8 + 19 + 2 = 37, and every row is noted 驗收性未做. The 19 agrees with the 0.76 (19/25) quantities in the item 19 unit-price sheet. (3) 估驗日期 108年8月8日 = 2019-08-08; to the 2019-09-23 scan stamp in the P"
+    },
+    {
+      "task_sha256": "25a1943ea1c5b1a79cf982f5247639c59538f5b898a58bf27131908b5d730443",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All checks are rule='records', so there is no statute or effective date to verify; the formulas and record logic are valid. NON-P0 GAP TO FIX: the staged drawing file does not contain the monitoring rule its event note describes (two further readings, seven days apart). The supplied text covers only the cover, index, A01-A19, B01, B02 and B11, with no 監測, 荷重計 or reading-interval wording. By my cou"
+    },
+    {
+      "task_sha256": "25a1943ea1c5b1a79cf982f5247639c59538f5b898a58bf27131908b5d730443",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "This is realistic supervision work: testing a partial-completion claim against valued quantities, anchor test status and monitoring records on a public bridge project. Anchor load cells and a monitoring plan fit category 38. Difficulty is on the easy side, because the prompt names the rows, formulas and date sources, and check 4's phrase 'missing test/monitoring reports' points to the answer. It i"
+    },
+    {
+      "task_sha256": "25a1943ea1c5b1a79cf982f5247639c59538f5b898a58bf27131908b5d730443",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No real personal names, National IDs, phone numbers, home addresses or bank accounts appear in the supplied text. People appear as [REDACTED_PERSON] or the listed pseudonym 林志明, and the contractor is the placeholder 友商營造有限公司. The [TW_ID_REDACTED] tokens sit in the material-code column, so they look like over-redacted item codes rather than leaks, and they affect no answer. Limit: the workbook tran"
+    },
+    {
+      "task_sha256": "25a1943ea1c5b1a79cf982f5247639c59538f5b898a58bf27131908b5d730443",
+      "kind": "category",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "categories": [
+        38,
+        47,
+        26
+      ],
+      "ok": true,
+      "note": "The central engineering issue is ground-anchor load-cell monitoring and missing measurement reports, making category 38 the strongest match. The partial completion review and cumulative payment valuation reconciliation also directly support categories 47 and 26."
+    },
+    {
+      "task_sha256": "25a1943ea1c5b1a79cf982f5247639c59538f5b898a58bf27131908b5d730443",
+      "kind": "answers",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "All four oracle answers are supported. Item 23 reports 6 load-cell sets, while valuation Item 31 records 0 previous and 2 current at TWD 24,724 each, giving (6−2)×24,724 = 98,896. Items 17–20 all state 驗收性未做, giving (0+8)+(0+8)+(19+0)+(0+2) = 37 anchors. The valuation date 108年8月8日 converts to 2019-08-08, and the scan filename and metadata establish 2019-09-23, giving 46 elapsed days. The missing "
+    },
+    {
+      "task_sha256": "25a1943ea1c5b1a79cf982f5247639c59538f5b898a58bf27131908b5d730443",
+      "kind": "rule",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "All checks use project records. No external statutory provision or statutory effective date governs the scored calculations. The direct-cost formula correctly excludes indirect charges and VAT, the anchor calculation uses cumulative valued quantities, and the calendar-day subtraction is correct. The drawing event note mentions two further readings seven days apart, but that requirement cannot be i"
+    },
+    {
+      "task_sha256": "25a1943ea1c5b1a79cf982f5247639c59538f5b898a58bf27131908b5d730443",
+      "kind": "scope",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "Ground-anchor instrumentation, acceptance testing, valuation reconciliation and supervision disposition constitute authentic category-38 engineering work. The arithmetic is elementary, but distinguishing contract quantities from cumulative valuation, routine tests from acceptance tests, and monitoring plans from completed monitoring reports requires meaningful document reconciliation. The numerica"
+    },
+    {
+      "task_sha256": "25a1943ea1c5b1a79cf982f5247639c59538f5b898a58bf27131908b5d730443",
+      "kind": "images",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "No actual personal PII was identified in the supplied text or OCR. 林志明 and 友商營造有限公司 are covered by the declared synthetic substitutions. Redaction markers, agency names, construction-site locations, survey coordinates and engineering item codes are not personal disclosures. The supplied privacy-gate result reports zero pixel or seal leaks."
+    }
+  ]
+}

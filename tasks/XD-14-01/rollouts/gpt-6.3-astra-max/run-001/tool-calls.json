@@ -1,0 +1,756 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "6ba0df068af1c37553cc81e6253e3e0ed4936cbdf114224d5a6a568372efdcfa"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "67b1e4b871ed83664d9385c7a30817933ad58f77f8081677a9b1bab3643f4f9a"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "66973fe67bc90de2c36d8e5bddd8e209d074a7915f985d0aa081b9c55f29828a"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c4e66aabd74e96d42a84a0590cb768708d254d98ad38b067a5029e7251efbeaa"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150223-115隆0223002-備查測量成果，土方費用已編列契約(0225收)_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fab0021a8686c33f7a442539751af5752e3513899b2936045b0f7ed77ed1f19d"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ba5ed2ef4417477dccde4b55c697f124185cd9f7efae461e3a6bf3196661dca2"
+  },
+  {
+    "seq": 8,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "土方"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8a61739e7d8a78ccd724887c4f1d40820699f1ca8df3fabe31240219cdf773e8"
+  },
+  {
+    "seq": 9,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2d7919ecb05a135071d4d197d1c3949bb42335a3a6ecd2464d122d821b57494b"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b74848eb9fecc909daee8c6d6d3d1087bd01a7f4706d5b8732acdd77554af413"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aa28d9a03b2e0df55f3e7e4325789b4f6f8d2670a7e16274df10a71a6c54074c"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4b99f412a031457b57e54c2175c650bc35573cc443a57710d443a1458e13a4a5"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3c5f45a51d77e8b1ac39da40e645976ed85820221f3ff061efa915654bb2d876"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "offset": 240,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "74090cfd49daacdb9fc85bffdfc4f6e3736a50f77d59ea5c7579585a374c7b35"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "offset": 320,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d08c05e1ff01110dd03a51d152af21843ede26c38df3b0ddae41abbe695d433d"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bd6326a7e82e9369e59cad6f8a4a33ffa7253e9482c7f20e4baf93284d55bb5d"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6868899325e73d40d892096dc28f1506e4f26b2da974d15d3098268a8654e5fd"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2e2220e3476d5baf36422bf0a5721fea137612312fdf72d58ed7931901ca37d3"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bab3c9a7c437a59be3689fd4010fae31be87f1197c2acc7df87679f1d6570b7b"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1b1b15aa5644a9f136bb82041468636a78cdbdaaf1f06c4d4113fc3e33804525"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 4
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9cc77306ab12fbb2611a7b6ed81e4317ecd501864ca498e6538a9d339a9a60dc"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "73a5fcd5f295517ca1459d16c60d024f19cb48db8cd694ac8135c850d4dc8df7"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 6
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "941d87f55f39003b5b5759e805be07d49ad91264bf6138807c074f67b2c78bab"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 7
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "47c3bd8ff921cf81f7d33f83b242e452ff5aaa43310063b14a1ef1fc15114286"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 6,
+      "box": [
+        0.58,
+        0.24,
+        0.806,
+        0.865
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4ef0c147f6913ead1ed0a07e63b0b1fa8f82a0105b50269bf4c3b9bcc4b90245"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 13
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "75e617be92c5b1880ed8c28b5416f05063908d328339748427047b520bfff58f"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 14
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7e01d1ff7ea26223c5d7daaff3c5e9208da82aa562031af73300c6592c059c12"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 13,
+      "box": [
+        0.434,
+        0.255,
+        0.535,
+        0.331
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7c7d71815791f2cc23094228a8e4536b02a001d5e1b3098d29073bca87efe3a5"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a260fe75123316fc1f44d5a567c6cc01da7b9146bae44a3e9bc5a1f2586d059e"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "faf5ab7575b6d5065508b1b8323e05d3c71e5b485eeb24d46bb25cbc23dcc852"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 4
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "baad0ad5c3a7e3589dc4ff9ce27f4756338eb9b79b08b2b54ba317c0d65a5bc1"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e44b68374cfe056b879c8ca8de5902d68e4b59d04a03b4a4c7f1902918bb0f2c"
+  },
+  {
+    "seq": 33,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "offset": 80,
+      "limit": 35
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bf692f168479658fbe58b487ed18d1cd4224dd53df720bdcea8cd1a0e7f51f8a"
+  },
+  {
+    "seq": 34,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "打除混凝土塊石"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2c5ce95f1c1a3b6612fa4c2fb467630a4f17784ceb7644fae1bf6751b447c338"
+  },
+  {
+    "seq": 35,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "土石方"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "72124765f655c04e8de41bba493904126c0fe3db2f4388ed5fb0384e481d274b"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "方格網"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "eebfa9420bf3884bf3a756a748eb7f0e494dcdbeaac5f614e791d631db99685e"
+  },
+  {
+    "seq": 37,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "Decimal('4.53')+Decimal('13.12')+Decimal('4.42')+Decimal('8.99')+Decimal('12.43')+Decimal('36.08')+Decimal('11.86')+Decimal('20.28')+Decimal('4.03')+Decimal('26.75')+Decimal('22.30')+Decimal('7.27')+Decimal('34.44')+Decimal('33.89')+Decimal('4.01')+Decimal('24.41')+Decimal('21.98')+Decimal('1.91')+Decimal('0.26')+Decimal('0.71')+Decimal('0.18')+Decimal('0.15')+Decimal('7.64')+Decimal('10.34')+Decimal('0.33')+Decimal('32.59')+Decimal('2.53')+Decimal('1.18')+Decimal('0.23')+Decimal('0.77')+Decimal('6.96')+Decimal('2.31')+Decimal('9.25')+Decimal('12.74')+Decimal('43.64')+Decimal('10.54')+Decimal('8.03')+Decimal('6.94')+Decimal('7.82')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0ac2cb1f4aa9c0570916a6edfbe2f3df1f1410705e42ce4b3e8489ea3ed47aa2"
+  },
+  {
+    "seq": 38,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "Decimal('14.39')+Decimal('7.11')+Decimal('6.96')+Decimal('7.12')+Decimal('24.94')+Decimal('4.89')+Decimal('31.25')+Decimal('1.21')+Decimal('26.04')+Decimal('35.66')+Decimal('12.96')+Decimal('16.75')+Decimal('34.27')+Decimal('17.22')+Decimal('4.56')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ccdc3a7385859ae881e851d2778b618472ee00119eb837ebcd2c813236ecfdea"
+  },
+  {
+    "seq": 39,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(Decimal('0.64')+Decimal('1.86'))*Decimal('8.40')/2+(Decimal('1.86')+Decimal('1.60'))*Decimal('8.40')/2+(Decimal('1.60')+Decimal('1.54'))*Decimal('3.20')/2+(Decimal('1.54')+Decimal('1.50'))*Decimal('5.20')/2+(Decimal('1.50')+Decimal('1.52'))*Decimal('6.00')/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fcf025551c9b48d0266cb8ef21ba7508849b0ef0eafbba2a46bf55a0c346c285"
+  },
+  {
+    "seq": 40,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "541-Decimal('258.37')-Decimal('30.61')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7620df35b39638a33a1e695615f2cf44eada8df5dcd3a633b37efb818b3ccd27"
+  },
+  {
+    "seq": 41,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "Decimal('210.1')-Decimal('198.7')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "98d17e72651020602f44ecf5de6ead7095f6152ab3467e6bb659f6a7369cb48e"
+  },
+  {
+    "seq": 42,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "Decimal('566.82')+Decimal('120.54')+Decimal('453.29')+Decimal('14.39')+Decimal('7.11')+Decimal('6.96')+Decimal('7.12')+Decimal('24.94')+Decimal('4.89')+Decimal('31.25')+Decimal('1.21')+Decimal('26.04')+Decimal('35.66')+Decimal('12.96')+Decimal('16.75')+Decimal('34.27')+Decimal('17.22')+Decimal('4.56')-643"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bd3ca3f83fb757bfa2fb6dc93a77c522ef09debbc3b54bb522a04c41aa7c2bc6"
+  },
+  {
+    "seq": 43,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 3,
+      "box": [
+        0.05,
+        0.12,
+        0.84,
+        0.39
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a1e3d9ee7792d3bd55002e8cb8b45411826854935a76e7df39ca790a5a98766b"
+  },
+  {
+    "seq": 44,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 18
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "633b516ed403d5c1d48ad2ad80ab188cee9a1631956ea9be638858dd2b92676a"
+  },
+  {
+    "seq": 45,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 12
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1ee8b8a8a8622f503cc91242b94126aaf6e35f964042127b100e4cb6c66ff4cc"
+  },
+  {
+    "seq": 46,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "875cbfa05e1159e605dd69bd257e335456efdcb39e282a2622c92749f9f0effc"
+  },
+  {
+    "seq": 47,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 16
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "040cd95b4a0ebb4ce976bbbbf5a054efd875a4fcb65e177fb3643109eba2f1cd"
+  },
+  {
+    "seq": 48,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 8
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4bef7936007ee5b12dd0c8932cdd21a7a3424a0f08506173f2930eaae357da49"
+  },
+  {
+    "seq": 49,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 9
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8f935aeb1ac8e8b54c895ce20a231a7cffc47c6349bf77e7cbedd47f34fee13c"
+  },
+  {
+    "seq": 50,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "449df3bd1fdfa91000c6b04be8a87ab23c5070d7b1df2de5e37fe9e507afb313"
+  },
+  {
+    "seq": 51,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 11
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6c7eaa332b0c9020a17042dae76db57a04cf3b402edde0ca8ad9e3bd629b9696"
+  },
+  {
+    "seq": 52,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 17
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "87fd1ebfa29f0b48a23f0a15d57b34859565c8e0805d2d0b6efea826d2de89b9"
+  },
+  {
+    "seq": 53,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-14-01-RFI1",
+      "recipient_role": "SUPERVISOR",
+      "ruling_code": "BOQ-02300-MEASUREMENT",
+      "subject": "長良園區圍牆土方計量釋疑｜北側 0K+198.7～0K+210.1、東側 CK+120.00～EP 之測量依據及標單對應",
+      "rationale": "114年度玉里分院長良園區圍牆整建工程　2026-02-26\n\n東岳營造於 2026-01-08 提出挖方數量不足。隆成 2026-01-12 第1150112001號函說明二（三）要求施工廠商提供方格網法計算式。2026-02-23 第1150223002號函備查測量成果，仍載土方數量疑慮，並重申先整地再施作結構、費用已編列。請監造會同設計單位及主辦機關書面釐清下列事項。\n\n一、請承商補送同一座標、高程基準及施工界線的方格網圖、格距、原地盤與整地後標高、基礎底高程、逐格挖填及邊界格計算式。請按牆別及樁段對照現表的單距、斷面積、平均斷面及體積，說明差異、現場平衡及柱基礎與地樑包覆範圍，確認採用的計量方法與會測紀錄。\n\n二、西側 0K+000.00～0K+150.00、東側 CK+000.00～CK+151.20 全段及北側 BP～0K+198.7，按印列挖方合計 566.82＋120.54＋453.29＋245.33＝1,385.98 m³，較全案壹.一.1 基礎挖土方 643 m³ 多 742.98 m³。東側 CK+120.00～CK+151.20（EP）五段重算 47.02 m³，已在東側範圍內。請依 2026-01-12 函二（五）確認東側是否已剔除決議不施作的水溝。\n\n三、北側計算表第 2 頁 0K+134.4～0K+280. 間，0K+198.7 下一個列示樁號為 0K+210.1，挖方面積 5.01 m²，單距及挖方體積空白，至 0K+212.5 恢復計量。縱斷面圖一標示側門出口 0K+201.50、0K+207.40。請確認前述 11.40 m 是否扣除、另計或漏列，提供界線、依據及補正表，暫不推算體積。另請核對北側第 1 頁逐列挖方和 457.84 m³ 與本頁共計 453.29 m³ 的差異、0K+180 橫斷面圖六與表列挖方面積不符（2.33 與 2.82 m²），以及第 3 頁 0K+380 的填方平均斷面（兩端 0.96、0.16 m²，表列平均 5.24 m²）。\n\n四、壹.一.2 就近回填土方及餘土回填 541 m³ 扣西側 258.37、東側 30.61 後餘 252.02 m³ 供北側核對。請逐段列明整地、基礎開挖及土方回填對應之標單項次、數量與計價界線，分列壹.一.16 打除混凝土塊石粒料回填 382 m³ 及壹.二.3 挖土機作業 24 HR，避免重計。以上為毛量比對，差額尚待核實，未據以認列追加款。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c64b8aa4e78ce5cc4a4feb6c1833d62d4ed2c896fd886c19612a2966e851011a"
+  },
+  {
+    "seq": 54,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "changliang_cut_to_north_1987_boq_variance_m3": 742.98,
+        "changliang_north_section_discontinuity_m": 11.4,
+        "changliang_east_ck120_ep_section_cut_m3": 47.02,
+        "changliang_north_backfill_boq_headroom_m3": 252.02,
+        "changliang_survey_boq_measurement_reconciliation": "以方格網法計算土方，與各牆斷面法成果核對",
+        "citations": [
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "1 | 土方工作，挖方，基礎挖土方 | M3 | 643"
+          },
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "2 | 土方工作，就近回填土方及餘土回填 | M3 | 541"
+          },
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "16 | 構造物回填，回填工區內打除混凝土塊石 | M3 | 382"
+          },
+          {
+            "file": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+            "quote": "單距      斷面積 平均斷面 體積        斷面積 平均斷面 體積            備註"
+          },
+          {
+            "file": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+            "quote": "本頁共計                              566.82               258.37"
+          },
+          {
+            "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+            "quote": "本頁共計\n120.54\n30.61"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "本頁共計\n453.29\n120.90"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "0K+129.\n3.00\n1.96\n2.61\n7.82\n0.16\n0.55\n1.64"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "0K+134.4\n5.40\n3.37\n2.67\n14.39\n0.16\n0.16\n0.86\n0K+137.\n2.60\n2.10\n2.74\n7.11\n0.16\n0.16\n0.42\n0K+140.\n3.00\n2.54\n2.32\n6.96\n0.16\n0.16\n0.48\n0K+142.2\n2.20\n3.93\n3.24\n7.12\n0.92\n0.54\n1.19\n0K+149.7\n7.50\n2.72\n3.33\n24.94\n0.16\n0.54\n4.05"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "0K+151.2\n1.50\n3.80\n3.26\n4.89\n0.93\n0.55\n0.82\n0K+159.6\n8.40\n3.64\n3.72\n31.25\n3.38\n2.16\n18.10\n0K+160.\n0.40\n2.40\n3.02\n1.21\n0.15\n1.77\n0.71\n0K+168.\n8.00\n4.11\n3.26\n26.04\n0.96\n0.56\n4.44\n0K+176.4\n8.40\n4.38\n4.25\n35.66\n0.92\n0.94\n7.90"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "0K+180.\n3.60\n2.82\n3.60\n12.96\n0.16\n0.54\n1.94\n0K+184.8\n4.80\n4.16\n3.49\n16.75\n0.95\n0.56\n2.66\n0K+193.2\n8.40\n4.00\n4.08\n34.27\n2.53\n1.74\n14.62\n0K+197.4\n4.20\n4.20\n4.10\n17.22\n4.20\n3.37\n14.13"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "0K+198.7\n1.30\n2.81\n3.51\n4.56\n0.96\n2.58\n3.35\n0K+210.1\n5.01\n0.96\n0K+212.5\n2.40\n4.62\n4.82\n11.56\n0.16\n0.56\n1.34"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "0K+216.1\n3.60\n5.77\n5.20\n18.70\n0.16\n0.16\n0.58\n0K+220.\n3.90\n4.31\n5.04\n19.66\n0.15\n0.16\n0.60\n0K+229.3\n9.30\n6.63\n5.47\n50.87\n0.16\n0.16\n1.44\n0K+235.3\n6.00\n4.99\n5.81\n34.86\n0.96\n0.56\n3.36"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "0K+240.\n4.70\n2.65\n3.82\n17.95\n0.16\n0.56\n2.63\n0K+251.6\n11.60\n3.51\n3.08\n35.73\n0.16\n0.16\n1.86\n0K+252.6\n1.00\n4.06\n3.79\n3.79\n0.16\n0.16\n0.16\n0K+259.2\n6.60\n3.91\n3.99\n26.30\n0.16\n0.16\n1.06"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "0K+260.\n0.80\n3.77\n3.84\n3.07\n0.16\n0.16\n0.13\n0K+260.5\n0.50\n4.96\n4.37\n2.18\n0.96\n0.56\n0.28\n0K+275.\n14.50\n2.59\n3.78\n54.74\n0.16\n0.56\n8.12\n0K+280.\n5.00\n2.73\n2.66\n13.30\n0.16\n0.16\n0.80"
+          },
+          {
+            "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+            "quote": "CK+120.00\n20.00\n0.64\n0.67\n13.40\n0.12\n0.12\n2.40\nCK+128.40\n8.40\n1.86\n1.25\n10.50\n0.64\n0.38\n3.19\nCK+136.80\n8.40\n1.60\n1.73\n14.53\n0.59\n0.62\n5.17"
+          },
+          {
+            "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+            "quote": "CK+140.00\n3.20\n1.54\n1.57\n5.02\n0.59\n0.59\n1.89\nCK+145.20\n5.20\n1.50\n1.52\n7.90\n0.59\n0.59\n3.07\nCK+151.20\nEP\n6.00\n1.52\n1.51\n9.06\n0.59\n0.59\n3.54"
+          },
+          {
+            "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+            "quote": "里程\n挖方\n填方\n里程\n說明\n單距"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "斷面積平均斷面\n體積\n斷面積平均斷面\n體積"
+          },
+          {
+            "file": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
+            "quote": "土方挖除數量明顯不足。"
+          },
+          {
+            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+            "quote": "發文日期：中華民國115年1月12日"
+          },
+          {
+            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+            "quote": "（三）土方挖數量明顯不足。"
+          },
+          {
+            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+            "quote": "覆：請施工廠商以方格網法提供土方計算式，俾利設計單"
+          },
+          {
+            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+            "quote": "位核實現場土方。據現勘土方將依現場整地平衡，儘量以"
+          },
+          {
+            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+            "quote": "柱基礎及地樑包覆優先。"
+          },
+          {
+            "file": "drive/1150223-115隆0223002-備查測量成果，土方費用已編列契約(0225收)_redacted.txt",
+            "quote": "發文日期：中華民國115年2月23日"
+          },
+          {
+            "file": "drive/1150223-115隆0223002-備查測量成果，土方費用已編列契約(0225收)_redacted.txt",
+            "quote": "主旨：有關「114年度玉里分院長良園區圍牆整建工程」貴公司提出測量成"
+          },
+          {
+            "file": "drive/1150223-115隆0223002-備查測量成果，土方費用已編列契約(0225收)_redacted.txt",
+            "quote": "果報告資料，本公司備查，其中對於現場土方數量差異迄今仍有疑"
+          },
+          {
+            "file": "drive/1150223-115隆0223002-備查測量成果，土方費用已編列契約(0225收)_redacted.txt",
+            "quote": "慮，前期現場會勘皆已說明依現況整地作業後，再接續施作結構"
+          },
+          {
+            "file": "drive/1150223-115隆0223002-備查測量成果，土方費用已編列契約(0225收)_redacted.txt",
+            "quote": "物，相關費用皆已編列於契約內，然貴公司再不進場施作，將請主"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "連前共計\n1,349.27\n403.48"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "0K+373.9\n12.60\n2.72\n3.36\n42.34\n0.96\n2.15\n27.09\n0K+380.\n6.10\n1.17\n1.95\n11.86\n0.16\n5.24\n31.96"
+          },
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "3 | 挖土機作業-作業機200型(含土石方、環境 | HR | 24"
+          },
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "整理覆土作業及既有圍牆卵塊石重整堆置)"
+          },
+          {
+            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+            "quote": "覆：本工程原計畫要將破損水溝重新施作，經現場勘查決"
+          },
+          {
+            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+            "quote": "議水溝不予施作。"
+          }
+        ]
+      },
+      "workpaper_xlsx_b64_chars": 41176,
+      "workpaper_xlsx_sha256": "146071375432d33962898c446459cd98c79c679579a24afa74a45b7cf21d14bb"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "128339776ff80b7fd4653c00ae4a5b6b499c8437759844a44166508e3afbe0d0"
+  }
+]

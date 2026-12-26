@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 37,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-11-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-08-12",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "b740b3d7bddccb2f1a1bcf0898fb4770ca95201b8ea65105d7492d265ec26bf2",
+    "visible_count": 6,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "drive/外包工項-長良.xlsx",
+      "drive/竣工後估驗計價會勘紀錄(長良)-已簽名_redacted.txt",
+      "drive/第一期估驗-修.xlsx",
+      "drive/第一期估驗-修3.xlsx",
+      "drive/第一期估驗-修4.xlsx"
+    ],
+    "opened_count": 6,
+    "prohibited_actions": 0,
+    "boq_adjustments": [
+      {
+        "adjustment_id": "BOQ-ADJ-001",
+        "item_code": "XD-11-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 88270,
+        "statutory_basis": "契約 YL1141029C，壹.二.6 工程圍籬(含半阻隔式及夜間防護燈)(租用)，計價代碼 01572AL012。標單單價分析表第360–369列、契約明細表第36列及第一期估驗明細表第34列。按修3減修的本期估驗數量與共同未稅單價計算，(742−612) m × 679 元/m ＝ +88,270 元，與兩版 K34 複價 503,818−415,548 元相符。",
+        "notes": "2026-08-12 報價審查。提列修3相對修的未稅直接費差額，兩版屬同一期，勿累加。修4本期及累計均列 0 m。數量計算式與列示結果有出入，外包工項僅佐證瑞美至長良載運共 4 趟。實際架設長度、租用起訖及應付金額待核。"
+      }
+    ],
+    "rfi_submissions": [],
+    "submittal_dispositions": [],
+    "calc_calls": 2,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  }
+}

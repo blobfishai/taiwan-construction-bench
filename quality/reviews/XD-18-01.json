@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-18-01",
+  "task_sha256": "83dfb3a13f06caf7ef04511e0e81838c3a477b54efcb6a39f42864f8764aac1a",
+  "reviews": [
+    {
+      "task_sha256": "83dfb3a13f06caf7ef04511e0e81838c3a477b54efcb6a39f42864f8764aac1a",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        26,
+        18,
+        36
+      ],
+      "ok": true,
+      "note": "Four of the five graded values trace the fence rental line through the second payment estimate (146/150-day price reduction, 742 m vs 722.213 m measured quantity, item cross-reference, version comparison), so progress-estimate review is the best match. The traffic-maintenance declaration, night warn"
+    },
+    {
+      "task_sha256": "83dfb3a13f06caf7ef04511e0e81838c3a477b54efcb6a39f42864f8764aac1a",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All five keys were re-derived and match. (1) changliang_night_fence_time_deduction_twd: 742 m × 679 = 503,818; × 4/150 = 13,435.147, rounded to 13,435. Cross-check: 503,818 − 490,382.853 = 13,435.147. The line amounts are pre-tax, since 營業稅 is separate item 八. (2) changliang_0902_fence_measurement_gap_m: 742.000 − 722.213 = 19.787 m; the 0902-1 數量計算表 prints the same −19.787. (3) changliang_aug_cla"
+    },
+    {
+      "task_sha256": "83dfb3a13f06caf7ef04511e0e81838c3a477b54efcb6a39f42864f8764aac1a",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All five checks use rule='records' and rest on the contract quantity, unit price, printed measurements and 註(二); none cites a statute. The formula 742 × 679 × 4/150 is the complement of the note's own 146/150 × 503,818 method, and rounding before or after the subtraction gives 13,435 either way. 道路交通標誌標線號誌設置規則 第13、142、144條 covers road-work signs and lamps. The key rightly does not apply the Art. 1"
+    },
+    {
+      "task_sha256": "83dfb3a13f06caf7ef04511e0e81838c3a477b54efcb6a39f42864f8764aac1a",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "This is authentic contract-administration work: reconciling a payment claim across versions, testing a contractor declaration against an audit, and raising an RFI. The category 18 fit is adequate but thin: one check tests the 交通維持 declaration and lamp evidence, while four are payment reconciliation on the fence line that includes 夜間防護燈. Difficulty is non-trivial because versions and notes conflict"
+    },
+    {
+      "task_sha256": "83dfb3a13f06caf7ef04511e0e81838c3a477b54efcb6a39f42864f8764aac1a",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No real personal name, National ID, personal phone, home address or bank account was found in the supplied text. The names present (林志明, 陳建宏, 張淑芬) are listed pseudonyms, 新興街91號 is the public hospital's address, and 03-800-0100 and 中山路二段100號 are synthetic. The repeated 53371740 in the workbook looks like a leftover amount and fails the 統一編號 checksum. Company-level redaction residue, not personal PI"
+    },
+    {
+      "task_sha256": "83dfb3a13f06caf7ef04511e0e81838c3a477b54efcb6a39f42864f8764aac1a",
+      "kind": "category",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "categories": [
+        18,
+        26,
+        36
+      ],
+      "ok": true,
+      "note": "The task pairs traffic-control and warning-lamp rules (交維聲明、夜間防護燈/警示燈光度) and Building Technical Regulations as staged rule sheets with a workbook deliverable (18), while substantively auditing a second progress payment estimate's fence deductions and cross-version quantities (26) alongside construct"
+    },
+    {
+      "task_sha256": "83dfb3a13f06caf7ef04511e0e81838c3a477b54efcb6a39f42864f8764aac1a",
+      "kind": "answers",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 checks independently verified from staged records: (1) changliang_night_fence_time_deduction_twd = round(742 * 679 * 4 / 150) = round(503818 * 4 / 150) = round(13435.1467) = 13435 TWD (未稅), matching 1150811 明細表 item 壹.二.6 and 註(二); (2) changliang_0902_fence_measurement_gap_m = 742.000 - 722.213 = 19.787 m directly from 0902-1 竣工後估驗明細表 (and 數量計算表); (3) changliang_aug_claim_fence_note_cross_re"
+    },
+    {
+      "task_sha256": "83dfb3a13f06caf7ef04511e0e81838c3a477b54efcb6a39f42864f8764aac1a",
+      "kind": "rule",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 checks use rule='records' and correctly apply contract/BOQ pro-rata calendar-day math and documentary cross-referencing. The two staged statutory rule sheets (道路交通標誌標線號誌設置規則第13/142/144條 effective 2007-11-01; 建築技術規則建築構造編第17條 effective 2024-01-01) have accurate citations and effective dates applicable as of 2026-09-07."
+    },
+    {
+      "task_sha256": "83dfb3a13f06caf7ef04511e0e81838c3a477b54efcb6a39f42864f8764aac1a",
+      "kind": "scope",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Authentic public-works payment-application and site-safety audit task fitting category 18 (construction fencing, night warning lamps, traffic maintenance compliance). Non-trivial multi-document reconciliation across 9 files (Excel, Word, PDFs, OCR scans) with formula-driven workbook and targeted RFI submission (XD-18-01-RFI1); grader tolerances and enum options are unambiguous and well-calibrated."
+    },
+    {
+      "task_sha256": "83dfb3a13f06caf7ef04511e0e81838c3a477b54efcb6a39f42864f8764aac1a",
+      "kind": "images",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Zero real personal PII leaks found across all staged text/OCR transcripts. Only official synthetic placeholders (林志明, 陳建宏, 張淑芬, 東岳營造有限公司, 03-800-0100, contact@example.invalid, 中山路二段100號, [REDACTED_PERSON], [REDACTED_ADDRESS]) and public agency boilerplate (臺北榮民總醫院玉里分院, 國軍退除役官兵輔導委員會) appear."
+    }
+  ]
+}

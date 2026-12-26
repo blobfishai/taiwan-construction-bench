@@ -1,0 +1,95 @@
+{
+  "task_id": "XD-35-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "letter",
+  "parts": {
+    "answers": true,
+    "letter": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": null,
+  "memo_passed": true,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 4,
+    "checks_total": 4,
+    "counted_passed": 4,
+    "counted_total": 4,
+    "reported_only": [],
+    "check_results": {
+      "batong_rectification_elapsed_days": {
+        "passed": true,
+        "expected": 19,
+        "got": 19,
+        "type": "integer"
+      },
+      "batong_wpc_board_center_pitch_mm": {
+        "passed": true,
+        "expected": 150,
+        "got": 150,
+        "type": "integer"
+      },
+      "batong_steel_tube_clear_gap_cm": {
+        "passed": true,
+        "expected": 20,
+        "got": 20,
+        "type": "integer"
+      },
+      "batong_deck_rectification_disposition": {
+        "passed": true,
+        "expected": "HOLD_FOR_RETEST",
+        "got": "HOLD_FOR_RETEST",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 9,
+    "distinct_cited_files": [
+      "3.1121204缺失改善_redacted.txt",
+      "露營板自主檢查表1121015.pdf"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "batong_rectification_elapsed_days": true,
+      "batong_wpc_board_center_pitch_mm": true,
+      "batong_steel_tube_clear_gap_cm": true,
+      "batong_deck_rectification_disposition": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "memo": {
+    "passed": true,
+    "reason": "",
+    "lines": 101,
+    "not_stated": [],
+    "contradicted": []
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

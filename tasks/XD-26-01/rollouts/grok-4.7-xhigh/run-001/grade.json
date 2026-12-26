@@ -1,0 +1,132 @@
+{
+  "task_id": "XD-26-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "workbook",
+  "parts": {
+    "answers": true,
+    "workbook": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": false,
+  "grounding_score": 0.6,
+  "workpaper_passed": true,
+  "memo_passed": null,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": false,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "batong_p1_walami_added_direct_twd": {
+        "passed": true,
+        "expected": 49145,
+        "got": 49145,
+        "type": "integer"
+      },
+      "batong_p1_supervisor_vat_excess_twd": {
+        "passed": true,
+        "expected": 12903,
+        "got": 12903,
+        "type": "integer"
+      },
+      "batong_p1_net_payable_variance_twd": {
+        "passed": true,
+        "expected": 61280,
+        "got": 61280,
+        "type": "integer"
+      },
+      "batong_p1_supervisor_statutory_pretax_twd": {
+        "passed": true,
+        "expected": 2756129,
+        "got": 2756129,
+        "type": "integer"
+      },
+      "batong_p1_site_log_overclaim_item": {
+        "passed": true,
+        "expected": "item_4_10_walami_transport_meals",
+        "got": "item_4_10_walami_transport_meals",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 12,
+    "distinct_cited_files": [
+      "01工程採購契約1120411-f1.docx",
+      "112年八通關第1次估驗單-1120728.xlsx",
+      "檢查-112八通關越道東段1120728施工日誌 (標示黃色部分是比估驗單數量還少.pdf",
+      "法規-營業稅.txt",
+      "附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+      "附件-112132工程估驗報告-112年八通關-第1次估驗(已審查用印1_redacted.txt"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "batong_p1_walami_added_direct_twd": true,
+      "batong_p1_supervisor_vat_excess_twd": false,
+      "batong_p1_net_payable_variance_twd": false,
+      "batong_p1_supervisor_statutory_pretax_twd": true,
+      "batong_p1_site_log_overclaim_item": true
+    },
+    "missing_claim_evidence": [
+      "batong_p1_supervisor_vat_excess_twd",
+      "batong_p1_net_payable_variance_twd"
+    ],
+    "grounding_ok": false,
+    "grounding_score": 0.6
+  },
+  "workpaper": {
+    "passed": true,
+    "totals_not_calculated": [],
+    "formula_count": 45,
+    "min_formulas": 0,
+    "error_cells": [],
+    "matched_live_formulas": {
+      "batong_p1_walami_added_direct_twd": true,
+      "batong_p1_supervisor_vat_excess_twd": true,
+      "batong_p1_net_payable_variance_twd": true,
+      "batong_p1_supervisor_statutory_pretax_twd": true
+    },
+    "matched_any_cell": {
+      "batong_p1_walami_added_direct_twd": true,
+      "batong_p1_supervisor_vat_excess_twd": true,
+      "batong_p1_net_payable_variance_twd": true,
+      "batong_p1_supervisor_statutory_pretax_twd": true
+    },
+    "labeled_row_matches": {
+      "batong_p1_walami_added_direct_twd": true,
+      "batong_p1_supervisor_vat_excess_twd": true,
+      "batong_p1_net_payable_variance_twd": true,
+      "batong_p1_supervisor_statutory_pretax_twd": true
+    },
+    "require_labeled_rows": true,
+    "live_formula_hits": 4,
+    "min_live_formula_hits_required": 2,
+    "computed_checks_count": 4,
+    "live_formula_ratio": 1.0
+  },
+  "memo": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

@@ -1,0 +1,38 @@
+{
+  "task_id": "XD-50-01",
+  "view_id": "view_a",
+  "as_of_date": "2026-09-10",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "7245be93d4566baf68541b7f53d19cec6da2e38ee205ac6ef7c670a252a1e9b8",
+  "visible_count": 5,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/03.工程契約_redacted.txt",
+    "drive/1150910001-修正保固金額.docx",
+    "drive/1150910001-修正保固金額_redacted.txt",
+    "drive/19.施工規範(merger)_redacted.txt",
+    "drive/長良-保固切結書.pdf"
+  ],
+  "opened_count": 5,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [
+    {
+      "rfi_id": "XD-50-01-RFI1",
+      "subject": "114年度玉里分院長良園區圍牆整建工程(YL1141029C)保固切結書結算金額、驗收日期、保固期限衝突及保固保證金扣留疑義審查 (Warranty Discrepancies, Settled Price Reconciliation & 3% Warranty Bond Review)",
+      "recipient_role": "contractor",
+      "ruling_code": "conditional_hold_for_reissue",
+      "rationale": "As of 2026-09-10, audit of Contract YL1141029C closeout/warranty submittal identifies three material discrepancies requiring consolidated clarification and reissue under Contract Art. 5(一)4 before approving warranty-bond retention from final payment: (1) Settled Price & 3% Bond Mismatch: 2026-09-07 Warranty Undertaking (長良-保固切結書.pdf) states tax-inclusive settled price NT$8,833,969 (捌佰捌拾參萬參仟玖佰陸拾玖元整; 3% bond = NT$265,019.07 -> NT$265,019), whereas 2026-09-10 letter 鑫榮圍字第1150910001號 (1150910001-修正保固金額_redacted.txt) states corrected settled price NT$8,836,921 (3% bond = NT$265,107.63 -> NT$265,108), a settled price discrepancy of +NT$2,952 and bond increase of +NT$89. Undertaking has not been reissued. (2) Conflicting Acceptance Date & Letter Defects: Draft .docx cites acceptance on 115年9月10日 (2026-09-10) without agency letter reference, whereas _redacted.txt cites 115年9月7日 (2026-09-07, matching the undertaking) with reference to 北總玉醫秘字第1150004372號函, duplicate item numbering (一、/一、), and typo (作業作業程序). Official acceptance pass date must be confirmed against the signed Acceptance Record/Settlement Certificate to fix warranty start date. (3) Warranty Period Conflict: Contract Art. 16(一)2 & Undertaking require 2 years (non-structural) and 3 years (structural) from acceptance pass date, whereas Supplementary Construction Specification Section 伍 (and duplicated Section 壹拾肆) specifies 1 year from the day after formal acceptance (1-year gap for non-structural works; 2-year gap for structural works). Under Contract Art. 1(三)1, Contract Art. 16 governs (and contractor agreed in Letter Item 3), while Spec Section 伍(一)(二) supplies the 3% bond rate. Disposition: conditional_hold_for_reissue — hold approval and direct retention of NT$265,108 pending single consolidated reissue of stamped undertaking (NT$8,836,921), reconciled acceptance date, clean retention request letter, and written confirmation of Contract Art. 16 warranty periods."
+    }
+  ],
+  "submittal_dispositions": [],
+  "calc_calls": 5,
+  "submitted": true,
+  "has_workpaper_xlsx": false,
+  "tool_calls_used": 73,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

@@ -1,48 +1,64 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.0.0",
+  "world_version": "4.1.0",
   "task_id": "XD-03-01",
   "view_id": "view_a",
-  "as_of_date": "2025-11-15",
+  "as_of_date": "2025-12-04",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
+  "item_dates": {
+    "drive/公開招標_redacted.txt": "2025-11-17",
+    "drive/02.投標須知_redacted.txt": "2025-12-04",
+    "drive/2025-12-04_決標公告_redacted.txt": "2025-12-04"
+  },
   "deliverables": [
-    "workpaper.xlsx",
     "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
+  "min_formulas": 0,
+  "min_citations": 0,
+  "min_distinct_cited_files": 0,
   "public_contract": {
     "task_id": "XD-03-01",
     "view_id": "view_a",
-    "as_of_date": "2025-11-15",
+    "as_of_date": "2025-12-04",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "gpa_waiting_period_calendar_days",
+        "key": "changliang_wall_bank_security_term_days",
         "type": "integer",
-        "description": "Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9"
+        "tolerance": 0,
+        "description": "For the 長良園區圍牆 tender, reconcile the original 投標文件有效期 with the additional validity required for a bank's written joint guarantee furnished as 押標金. How many calendar days after 開標 must the original guarantee remain effective, excluding the opening day and any subsequent extensions? Report exact whole days."
       },
       {
-        "key": "gpa58_differential_bond_twd",
-        "type": "integer",
-        "tolerance": 5,
-        "description": "Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)"
+        "key": "changliang_wall_cash_lodgement_channel_review",
+        "type": "enum",
+        "options": [
+          "portal_and_cashier",
+          "cashier_and_remittance",
+          "portal_and_remittance",
+          "opening_room_and_cashier"
+        ],
+        "description": "For the hospital wall tender, reconcile the case-specific online payment availability in 公開招標公告 with the cash 押標金 procedures and evidence-placement requirements in 投標須知. Which pair of payment channels can be supported for timely cash lodgement with proof enclosed in the tender envelope?"
       },
       {
-        "key": "gpa58_in_no_cure_sub70_band",
-        "type": "boolean",
-        "description": "Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)"
+        "key": "changliang_wall_full_face_transfer_balance_twd",
+        "type": "integer",
+        "tolerance": 0,
+        "description": "Using the hospital's published 總決標金額 at its stated gross face value (含稅口徑，不另加減營業稅), the selected 履約保證金 provision and the full fixed 押標金 reconciled across the tender papers, calculate the additional amount required for full-face conversion before any preferential reduction. Report exact whole NT dollars without intermediate rounding or treating the calculated balance as proof of payment."
       },
       {
-        "key": "gpa_performance_bond_cap_twd",
-        "type": "integer",
-        "tolerance": 2,
-        "description": "Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15"
+        "key": "changliang_wall_dec04_security_closeout",
+        "type": "enum",
+        "options": [
+          "close_standard_conversion",
+          "close_preferential_conversion",
+          "hold_for_reconciliation",
+          "reject_and_forfeit_security"
+        ],
+        "description": "As of the 長良園區圍牆 決標公告 date, what disposition is supported for the 押標金 conversion review after reconciling the awardee's disclosed enterprise status, the specifically selected reduction criteria, the conversion acceptance provision and the available evidence of actual settlement? Distinguish an amount calculated from the tender papers from an established payment or breach."
       }
     ]
   },

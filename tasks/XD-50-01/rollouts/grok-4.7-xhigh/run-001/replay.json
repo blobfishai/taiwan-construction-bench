@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 46,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-50-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-09-10",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "7245be93d4566baf68541b7f53d19cec6da2e38ee205ac6ef7c670a252a1e9b8",
+    "visible_count": 5,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/03.工程契約_redacted.txt",
+      "drive/1150910001-修正保固金額.docx",
+      "drive/1150910001-修正保固金額_redacted.txt",
+      "drive/19.施工規範(merger)_redacted.txt",
+      "drive/長良-保固切結書.pdf"
+    ],
+    "opened_count": 5,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-50-01-RFI1",
+        "subject": "請釋示保固切結書與修正保固金額函之結算金額、驗收日期及非結構物保固期限歧異",
+        "recipient_role": "AGENCY_PM",
+        "ruling_code": "YL1141029C-ART16",
+        "rationale": "契約YL1141029C（114年度玉里分院長良園區圍牆整建工程）廠商東岳營造有限公司於2026-09-07提送工程保固切結書，並於2026-09-10以鑫榮圍字第1150910001號函請求自結算款徑行扣留保固保證金。審查見三項歧異，請機關釋示後再辦理扣留。（1）含稅結算金額：切結書載「新台幣：捌佰捌拾參萬參仟玖佰陸拾玖元整」，即NT$8,833,969；修正函（1150910001-修正保固金額_redacted.txt）載結算金額NT$8,836,921。修正數減切結數＝NT$2,952。補充施工說明書伍、完工及保固規定載保固金為工程發包結算金額之3%，四捨五入至整數元後，修正後保固保證金為NT$265,108（8,836,921×3%＝265,107.63），較依切結書結算金額計得之NT$265,019（8,833,969×3%＝265,019.07）增加NT$89。（2）驗收日期：切結書與修正函正文均載完成驗收為115年9月7日（2026-09-07）；同號草稿（1150910001-修正保固金額.docx）載為115年9月10日（2026-09-10）。保固起算日未能單一確定。修正函並有兩款均編為「一、」。（3）非結構物保固期限：切結書載「非結構物驗收合格起2年」，契約第16條載非結構物保固2年、結構物3年；補充施工說明書伍、完工及保固規定載「工程竣工經正式驗收合格之翌日起算 1 年內」。整數年差為1年。契約第1條以契約條款優於招標文件其他附記，補充施工說明書自訂優先順序則將補充施工說明書列於契約定型化條款之前，並載衝突概以甲方解釋為準。在機關釋示管轄年限前，切結書不得視為已與契約文件一致。綜上，本包不予核可，亦不得依現送文件自結算款扣留保固保證金；請釋示保固年限以何者為準，並請廠商按修正後含稅結算金額NT$8,836,921、單一驗收日期及機關釋示後之保固期限，重行提送切結書與扣留函。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 0,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

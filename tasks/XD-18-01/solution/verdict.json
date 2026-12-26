@@ -1,24 +1,33 @@
 {
-  "building_assembly_total_live_load_kgf": 90800,
-  "floor_impact_sound_compliant": true,
-  "workzone_required_diamond_sign_side_cm": 70,
-  "workzone_flashing_lamp_compliant": true,
+  "changliang_night_fence_time_deduction_twd": 13435,
+  "changliang_0902_fence_measurement_gap_m": 19.787,
+  "changliang_aug_claim_fence_note_cross_reference": "雜項六與圍籬明細相符，註文誤引主體十三",
+  "changliang_april_traffic_declaration_fence_audit": "圍籬督導缺失與完整聲明牴觸，燈具仍待查證",
+  "changliang_fence_rental_version_accounting": "八月版保留長度，九月掃描版改列折減長度",
   "citations": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-      "quote": "工程專案審核基本資料表（XD-18-01）"
+      "file": "drive/1150226 北總玉醫字第1150001097號-115年2月11日召開第四次工程督導及工程管制會議_redacted.txt",
+      "quote": "每日巡檢安全園籬請妥善設置，並裝設警示燈，"
     },
     {
-      "file": "drive/01-03-圖說_廣原國小-113年營造原住民族文化學習場域計畫案_阿布傳統家屋工程_組合修正後113.pdf",
-      "quote": "板、竹、砌石牆及地坪施工詳圖"
+      "file": "drive/3--工程施工執行資料表.docx",
+      "quote": "交通維持及工地安全設施檢查情形： ■已檢查（ ）次；檢查情形說明：交維設備完整，安衛設備完整， 有預拌車澆置情形另派員指揮"
     },
     {
-      "file": "drive/02-8-圖說_廣原國小印.pdf",
-      "quote": "板、竹、砌石牆及地坪施工詳圖"
+      "file": "drive/1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+      "quote": "未督導承攬廠商於工區內設置符合本工程需求之安全\n          圍籬且未追蹤改善。(扣 2 點)"
     },
     {
-      "file": "drive/03-06.1120124-設計圖-卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程.pdf",
-      "quote": "卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程"
+      "file": "drive/1150811 第2期估驗-一組圓柱(修)2.xlsx",
+      "quote": "註(二):項次壹.一.13 工程圍籬，契約工期150日曆天，其中4日曆天未設置圍籬，本工項依146日曆天/150日曆天*契約金額503,818元比例計價，得計490,383元"
+    },
+    {
+      "file": "drive/1150811 第2期估驗-一組圓柱(修)2.xlsx",
+      "quote": "6 | 工程圍籬(含半阻隔式及夜間防護燈)(租用 | M | 679 | 742 | 503818 | 0 | 0 | 742 | 490382.853333333 | 742 | 490382.853333333 | 註(二)"
+    },
+    {
+      "file": "drive/0902-1_redacted.txt",
+      "quote": "契約工期150日曆天，其中4日曆天未設置圍籬，本\n工項依146日曆天/150日曆天*契約金额503,818元比\n例計價，得計490,383元"
     }
   ]
 }

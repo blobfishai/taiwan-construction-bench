@@ -1,0 +1,939 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "ed959fccd6b1069658ef5327a6606c494a63cd622f76d3755a04ae7acee61392"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "adbd1b55ca2db582748a16d9c1acd44dedfe13ab7f4acc6b40a0adf0236efa3d"
+  },
+  {
+    "seq": 3,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 4,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e3bc974a8184c097b0263767f216cc665c4b77c73c2745b72315af804b24cc0f"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/山風一號吊橋-報價0718_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e1ee52e7157e61285c34007dfe07b5ccf5b75177f8086e329417f9da173bb866"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/16營造業登記證、承攬工程手冊_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f5c035372278e3cb85e28aa4e15dc8b9b8732c769d6fb9ac750760f8bead0341"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/3.預算彙整總表.pdf"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a4efc5ab25dd6ab4ca2f830324491958e39c1795c0c9d31db16c31dd90caa1b6"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/3.預算彙整總表.pdf"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8c02967b046832b911be45a36f0778ab4c401277bb4a1f2b60fd0afedaef1247"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+      "limit": 50,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fedd30f74720a48059869b4ccf7aade8148e63ce75b48aad8e4122f7ef1da35a"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/山風一號吊橋-報價0718_redacted.txt",
+      "limit": 50,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b60196cee9af8a766eb90ebca7f608b85ddd0acf13169bf1297db1cc20593a7e"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+      "limit": 200,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "dc065d9045d50b62a1be8481e8cd9bfc24b30474c103f0f1361e78337697f9e6"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 200,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0b6f93bcdce2afce9c7bd6efee6fab11ec2285dd7b602bcad812a4fef45b037d"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "71c1018800a860228a8afd2340b1eadfea23c69194d2b1e3609f29880e479568"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9122637427183f20c2d2e90b1b7ce1ddb0e07b870a3928b24fb49394803249f8"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 80,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e056ab47bd2744302fcb4c644236672a8975ec2eb6703ca594700a5dcd0289dc"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 80,
+      "offset": 320
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "140d543f74cd6d9ab56d3b4988d1cfda2e7d50f2b02d4d3e7b389791fe0d175a"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 80,
+      "offset": 400
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "08461a90ee74e27537559895e4ed79d9fc0c8c958e741117ca9088154d36eb31"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 80,
+      "offset": 480
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3b1d0fafa90504ca797281d3b96142f6d69aab3dda917ab768e251ece7b036f9"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 80,
+      "offset": 560
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "661fa036ee340017ceb8e42560ae791a94b8edeadbc395a471458d37f4adbe5a"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0dff7a5b2beb821bdc9df016f866ab435f560639a0184f9be832a5d31cc9472f"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 105
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5f65d2fe7ee9f8aca57f7cd6ec45ed01584ae72e99fb2f9f96c6fd309cd7d8e0"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 130
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b7979e8a3345ab99251b37bcf1e07a14a04022620e7d7b7678022bda4dfedbc0"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 155
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6816debc95de1f54ea72e8bac648405222e9540bad914a6439d3d2c247438f54"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 180
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "91a7349df15c9716ade3b76928cc78df49b07890342a72f9f2c56f70f0b9765b"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 205
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3ab21f5066ccf1d17670f46432838217c11bc43f629f5d2b3f8270806e996fb3"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 230
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3a993de1a5339a5a5217742e88ea2131521706fd0e9f2393e1c7c083fe81016b"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 255
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "25aae65b2d30aca307d8e1bf90eb41e26e2245c87cf3b69bf5f1300a66506bbe"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 280
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "609fd8f4a3452c4de2bb13379a9bcd7fbd5bc5787133167cc9281d97ca66178d"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 305
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8499b095b42a5e9a8f8088ebc1bda4735e58debb6aafa6c2ec3ac7ae671d18a7"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 330
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "68dc4141cceba3efc5d790f464092ea06e539f7329210e2f1f100cf7e74162c7"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 355
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "880ee49615d7563dea737f5bc6175a86fe26de62dec9cc0e4cb531b78b127099"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 380
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "875f926ad78a057e43396994eeb42dfffe203ef1b47f53b192e30b3121177a66"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 405
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a40b3372a550fb167cbb559521c689fe0ed730a1df71f18fec8b190843d41d9c"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 430
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4b4d7ae9a4c41affb95db45d727f0ce5226a8c200ed59fb4161eb14621c2c39f"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 455
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d3b9bd27832b06d356f3edc58815957adcc81dc97dc14dfdf7170604a6a97e57"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 480
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5f39e34cc72d41915b605e6e3d8e9d6c23d3d9424bb84a91a408c64f794ac171"
+  },
+  {
+    "seq": 38,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 505
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7b35e7b91a6fbedbe0e9c80f68824242dc9a1f9ae4dc37b4404a5bf8627e1146"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 530
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bf9095336afe64138e8482b3715b49a7a8124c9c376a0ce14902d77b2a947894"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 555
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "223709154cc29d00d228d99e140f78b03a43121ced6f09bb2cb718a6c83e9091"
+  },
+  {
+    "seq": 41,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 580
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aa5e2bef0e3d125a8a5c0526fe19c9407f040db83fce7435c76213042e0a1348"
+  },
+  {
+    "seq": 42,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "limit": 25,
+      "offset": 605
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9910a9801755c40e4c7ea56d2ea2c0b196b4686d318301c95cb06fe6439e4ad8"
+  },
+  {
+    "seq": 43,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+      "limit": 80,
+      "offset": 110
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "291261894d33a2e844a5530a12ead72ba95c64fcf19763ec3a79c459cd388217"
+  },
+  {
+    "seq": 44,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+      "limit": 80,
+      "offset": 190
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d5a058b2ffd41c94cc99c7cde6af7c1047b5fb6acf9c86a892df0d12c3fea2f6"
+  },
+  {
+    "seq": 45,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+      "limit": 80,
+      "offset": 270
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d27a5631f269b72afac2a178a5102d4dc39757f59b576a00deb05176e7bd2410"
+  },
+  {
+    "seq": 46,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+      "limit": 80,
+      "offset": 350
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2c9dd4b588eaa6286b3af5eecb5c00a3b80f3e4d77f6cc5d3576db0373f7bc35"
+  },
+  {
+    "seq": 47,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+      "limit": 80,
+      "offset": 430
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "59e990943df9b46a058ba15e3a937ac3698f3cf56a2f4fb22a38a213038f9956"
+  },
+  {
+    "seq": 48,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+      "limit": 80,
+      "offset": 510
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6f547122b6d36302453652675d1707ce862b5fe1802fab533246e53515631925"
+  },
+  {
+    "seq": 49,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+      "limit": 20,
+      "offset": 590
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "96ee28fde673d8e60fea2469dbaee5da97474d062623bb465c5975b188af9f8b"
+  },
+  {
+    "seq": 50,
+    "tool": "python_calc",
+    "arguments": {
+      "code": "print(19946561 - 19701000)"
+    },
+    "ok": false,
+    "error": "calc_error:empty_expression",
+    "output_sha256": "c4a242c03053d6548a21194d56750a55d8a327f113ab205f4d5270a5af0d2266"
+  },
+  {
+    "seq": 51,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "abs(19946561 - 19701000)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "618ba0cfca92e7ff727e20b7e0c2099b3adbb112c0ae2388969179637e28e604"
+  },
+  {
+    "seq": 52,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(749310 / 19946561 * 100, 4)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "19176fedbaefb64cd13fd907296b82948de3f1ce96a645734fd475c3f73624d8"
+  },
+  {
+    "seq": 53,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "19701000 + (159310 - 42525 + 590000)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2ab33ad39a0a70ce34d4814962e51924a4065d48314fd926642215e30c7879f3"
+  },
+  {
+    "seq": 54,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(940000+2008000+1428000+683100+560000+77000+69200+148800+356800+308000+892500+60400+300000)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f69cc08a2d2e95234e90a1d5170820fa98a3e8e94df00c25d8d7864d18a246ff"
+  },
+  {
+    "seq": 55,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(1920000+540000+76000+189600+147000+345600+298400+865000+58400+80000)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cc14b3d23262547b0d0ba54501ed7d8e561fb1ae4e6577d4761de7344dfc5fc8"
+  },
+  {
+    "seq": 56,
+    "tool": "rfi_submit",
+    "arguments": {
+      "body": "一、本案「107年度山風一號吊橋及周邊設施整修工程」（標案編號：107-d08）截至2019-01-28止，現有卷證僅見正盛工業股份有限公司於2018-07-12（總計NT$8,223,390元）及2018-07-18（總計NT$4,746,000元）出具予東岳營造有限公司之兩份吊橋材料報價單（均註明「不含施工」）、投標須知（107年2月13日修正版，附件1載明甲等營造業登記證）、東岳營造有限公司107年9月26日核發之丙等綜合營造業登記證書（綜丙X字第B90001-000號，資本額NT$8,000,000元）與承攬工程手冊，以及玉山國家公園管理處第一次契約變更修正預算彙整總表（「承攬廠商：」欄空白）。\n\n二、因現有卷證無法確認東岳營造有限公司未承攬本案之具體原因（原因尚待查證），謹依投標須知第二節第五、六、九款、第四節第三款及第五節第三款規定，請求惠予提供下列同期採購及審標紀錄，以資佐證：\n1. 本案正式招標公告、補充投標須知或變更公告（確認營造業等級要求及是否明文允許以分包廠商資格代替部分投標資格）。\n2. 投標廠商收件登記、開標紀錄及資格審查表（確認東岳營造有限公司是否參與投標，以及有無依第二節、第四節第三款與第五節第三款第一目於開標時判為無效標之紀錄）。\n3. 決標紀錄與決標公告（確認實際承攬廠商、決標日期及「決標金額」，作為辦理投標須知第二節第九款營造業「承攬造價限額」審查之法定交易金額依據，並核對第一次契約變更修正預算彙整總表「原契約金額」NT$19,946,561元與「(1)契約簽訂後預算(發包)金額」NT$19,701,000元間NT$245,561元差額之計算基準）。\n4. 如有投標廠商撤標、放棄或未投標等相關往來函文或承攬造價限額核對紀錄（含東岳營造有限公司當時申報淨值與承攬總額資料），亦請一併檢附。",
+      "date": "2019-01-28",
+      "question": "請求提供107年度山風一號吊橋及周邊設施整修工程（案號107-d08）之招標公告、開標與資格審查紀錄、決標紀錄及營造業承攬造價限額審查資料，以查證東岳營造有限公司未承攬本案之確實原因及核對預算彙整總表「原契約金額」（NT$19,946,561）與「契約簽訂後預算(發包)金額」（NT$19,701,000）差額NT$245,561之基準。",
+      "rfi_id": "XD-02-01-RFI1",
+      "subject": "107年度山風一號吊橋及周邊設施整修工程－請求提供資格審查、營造業承攬造價限額查核及決標紀錄（東岳營造有限公司）",
+      "to": "玉山國家公園管理處（採購暨工程承辦單位）"
+    },
+    "ok": false,
+    "error": "missing_required_rfi_fields: required=[subject, recipient_role, ruling_code, rationale], optional=[rfi_id]",
+    "output_sha256": "20f01da561216d43e7c260b9185654291e5e4191b7e153fa4c128fd660667f23"
+  },
+  {
+    "seq": 57,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rationale": "截至2019-01-28，本案「107年度山風一號吊橋及周邊設施整修工程」（標案編號：107-d08）現有卷證包括：(1)正盛工業股份有限公司於2018-07-12（總計NT$8,223,390元）及2018-07-18（總計NT$4,746,000元）致東岳營造有限公司之吊橋材料報價單（均註明「不含施工」、以買賣合約為憑）；(2)107年2月13日修正版《工程採購投標須知》（第二節第五、六款規定除非招標文件另有允許不得以分包廠商資格代替；第二節第九款規定決標金額高於營造業法承攬造價限額時不決標予該廠商；第四節第三款禁止投標後補正；第五節第三款第一目規定未依第二節檢附資格文件或審查不合格者開標視為無效；附件1列明「甲等營造業登記證」）；(3)東岳營造有限公司107年9月26日換發之丙等綜合營造業登記證書（綜丙X字第B90001-000號，資本額NT$8,000,000元）與承攬工程手冊（未登載本工程）；以及(4)2019-01-28《第一次契約變更修正預算彙整總表》（「原契約金額」NT$19,946,561元與「(1)契約簽訂後預算(發包)金額」NT$19,701,000元間存在絕對差額NT$245,561元，且「承攬廠商：」欄空白）。因現有卷證尚缺招標公告、投標廠商名冊、開標與資格審查紀錄、評分及格最低標審查資料及決標紀錄／公告，無從證實東岳營造有限公司未承攬本案之具體原因（屬cause_unsubstantiated／原因尚待查證）。謹請求惠予提供上述同期招標公告、開標與資格審查表、決標紀錄（含實際決標金額與得標廠商）及營造業承攬造價限額審核紀錄，俾利完成本案查證。",
+      "recipient_role": "招標機關採購暨工務承辦單位（玉山國家公園管理處）及監造單位",
+      "rfi_id": "XD-02-01-RFI1",
+      "ruling_code": "cause_unsubstantiated",
+      "subject": "107年度山風一號吊橋及周邊設施整修工程－請求提供資格審查、營造業承攬造價限額查核及決標紀錄（東岳營造有限公司）"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4cf053b4e943d8c580c8a7a99725f9517523e9308a19dfa5f46b368114a7ee7b"
+  },
+  {
+    "seq": 58,
+    "tool": "submit_final",
+    "arguments": {
+      "citations": [
+        {
+          "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+          "quote": "五、除招標文件另有允許投標廠商應符合之資格之一部分,得以分包廠商就其分包部分具有代替外,投標廠商之全部或部分資格不得以分包廠商就其分包部分代替。"
+        },
+        {
+          "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+          "quote": "六、招標文件中若允許投標廠商應符合之資格之一部分,得以分包廠商就其分包部分代替,則投標廠商於得標後不得變更分包廠商,但有特殊情形必須變更者,以不低於原分包廠商就其分包之資格,並經本機關同意者為限。"
+        },
+        {
+          "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+          "quote": "投標廠商資格詳招標公告及投標時各行業應繳驗之證件(如附件1)影印本須與原件相符。"
+        },
+        {
+          "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+          "quote": "1.甲等營造業登記證。"
+        },
+        {
+          "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+          "quote": "三、除機關於招標文件規定可補正者外,本採購不允許廠商於投標後補正任何文件。"
+        },
+        {
+          "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+          "quote": "三、投標廠商寄送之投標文件於開標時發現有下列情形之一者,視為無效:"
+        },
+        {
+          "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+          "quote": "(一)未依第二節規定檢附資格文件或經審查不合格者。"
+        },
+        {
+          "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+          "quote": "九、投標廠商屬營造業,可為決標對象,但決標金額高於營造業法所規定之承攬造價限額時,不決標予該廠商。"
+        },
+        {
+          "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+          "quote": "▓依採購法施行細則第64條之2採評分及格最低標(「審查項目」、「審查標準」及「評分方式」依審查須知規定)。"
+        },
+        {
+          "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+          "quote": "廠商名稱      東岳營造有限公司"
+        },
+        {
+          "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+          "quote": "不含施工"
+        },
+        {
+          "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+          "quote": "總計                  NT$8,223,390"
+        },
+        {
+          "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+          "quote": "(2)確定訂貨購買,以買賣合約為憑。"
+        },
+        {
+          "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+          "quote": "正盛工業股份有限公司"
+        },
+        {
+          "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+          "quote": "廠商名稱      東岳營造有限公司"
+        },
+        {
+          "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+          "quote": "不含施工"
+        },
+        {
+          "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+          "quote": "備註:       鋼索製作長度由買方提供"
+        },
+        {
+          "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+          "quote": "總計                 NT$4,746,000"
+        },
+        {
+          "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+          "quote": "(2)確定訂貨購買,以買賣合約為憑。"
+        },
+        {
+          "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+          "quote": "正盛工業股份有限公司"
+        },
+        {
+          "file": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+          "quote": "營造業名稱東岳營造有限公司"
+        },
+        {
+          "file": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+          "quote": "其本額:新台幣8,000,000元整"
+        },
+        {
+          "file": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+          "quote": "營造業等級:丙等"
+        },
+        {
+          "file": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+          "quote": "登記證書字號:綜丙X字第B90001-000號"
+        },
+        {
+          "file": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+          "quote": "金記日期:中華民國107年9月26日"
+        },
+        {
+          "file": "drive/3.預算彙整總表.pdf",
+          "quote": "第一次契約變更修正預算彙整總表"
+        },
+        {
+          "file": "drive/3.預算彙整總表.pdf",
+          "quote": "19,946,561.00"
+        },
+        {
+          "file": "drive/3.預算彙整總表.pdf",
+          "quote": "19,701,000.00"
+        },
+        {
+          "file": "drive/3.預算彙整總表.pdf",
+          "quote": "20,407,785.00"
+        },
+        {
+          "file": "drive/3.預算彙整總表.pdf",
+          "quote": "原契約金額"
+        },
+        {
+          "file": "drive/3.預算彙整總表.pdf",
+          "quote": "(1)契約簽訂後預算(發包)金額"
+        },
+        {
+          "file": "drive/3.預算彙整總表.pdf",
+          "quote": "占原契約總金額：3.76%"
+        },
+        {
+          "file": "drive/3.預算彙整總表.pdf",
+          "quote": "編製：監造單位\n承攬廠商："
+        }
+      ],
+      "verdict": {
+        "citations": [
+          {
+            "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+            "quote": "五、除招標文件另有允許投標廠商應符合之資格之一部分,得以分包廠商就其分包部分具有代替外,投標廠商之全部或部分資格不得以分包廠商就其分包部分代替。"
+          },
+          {
+            "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+            "quote": "六、招標文件中若允許投標廠商應符合之資格之一部分,得以分包廠商就其分包部分代替,則投標廠商於得標後不得變更分包廠商,但有特殊情形必須變更者,以不低於原分包廠商就其分包之資格,並經本機關同意者為限。"
+          },
+          {
+            "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+            "quote": "投標廠商資格詳招標公告及投標時各行業應繳驗之證件(如附件1)影印本須與原件相符。"
+          },
+          {
+            "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+            "quote": "1.甲等營造業登記證。"
+          },
+          {
+            "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+            "quote": "三、除機關於招標文件規定可補正者外,本採購不允許廠商於投標後補正任何文件。"
+          },
+          {
+            "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+            "quote": "三、投標廠商寄送之投標文件於開標時發現有下列情形之一者,視為無效:"
+          },
+          {
+            "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+            "quote": "(一)未依第二節規定檢附資格文件或經審查不合格者。"
+          },
+          {
+            "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+            "quote": "九、投標廠商屬營造業,可為決標對象,但決標金額高於營造業法所規定之承攬造價限額時,不決標予該廠商。"
+          },
+          {
+            "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+            "quote": "▓依採購法施行細則第64條之2採評分及格最低標(「審查項目」、「審查標準」及「評分方式」依審查須知規定)。"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "廠商名稱      東岳營造有限公司"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "不含施工"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "總計                  NT$8,223,390"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "(2)確定訂貨購買,以買賣合約為憑。"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "正盛工業股份有限公司"
+          },
+          {
+            "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+            "quote": "廠商名稱      東岳營造有限公司"
+          },
+          {
+            "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+            "quote": "不含施工"
+          },
+          {
+            "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+            "quote": "備註:       鋼索製作長度由買方提供"
+          },
+          {
+            "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+            "quote": "總計                 NT$4,746,000"
+          },
+          {
+            "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+            "quote": "(2)確定訂貨購買,以買賣合約為憑。"
+          },
+          {
+            "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+            "quote": "正盛工業股份有限公司"
+          },
+          {
+            "file": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+            "quote": "營造業名稱東岳營造有限公司"
+          },
+          {
+            "file": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+            "quote": "其本額:新台幣8,000,000元整"
+          },
+          {
+            "file": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+            "quote": "營造業等級:丙等"
+          },
+          {
+            "file": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+            "quote": "登記證書字號:綜丙X字第B90001-000號"
+          },
+          {
+            "file": "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+            "quote": "金記日期:中華民國107年9月26日"
+          },
+          {
+            "file": "drive/3.預算彙整總表.pdf",
+            "quote": "第一次契約變更修正預算彙整總表"
+          },
+          {
+            "file": "drive/3.預算彙整總表.pdf",
+            "quote": "19,946,561.00"
+          },
+          {
+            "file": "drive/3.預算彙整總表.pdf",
+            "quote": "19,701,000.00"
+          },
+          {
+            "file": "drive/3.預算彙整總表.pdf",
+            "quote": "20,407,785.00"
+          },
+          {
+            "file": "drive/3.預算彙整總表.pdf",
+            "quote": "原契約金額"
+          },
+          {
+            "file": "drive/3.預算彙整總表.pdf",
+            "quote": "(1)契約簽訂後預算(發包)金額"
+          },
+          {
+            "file": "drive/3.預算彙整總表.pdf",
+            "quote": "占原契約總金額：3.76%"
+          },
+          {
+            "file": "drive/3.預算彙整總表.pdf",
+            "quote": "編製：監造單位\n承攬廠商："
+          }
+        ],
+        "shanfeng_builder_credentials_opening_treatment": "opening_invalid",
+        "shanfeng_cap_review_transaction_basis": "award_record_amount",
+        "shanfeng_dongyue_nonaward_cause_disposition": "cause_unsubstantiated",
+        "shanfeng_july_supplier_qualification_substitution": "express_permission_required",
+        "shanfeng_prechange_cap_screen_basis_gap": 245561
+      },
+      "deliverable_markdown_chars": 7995,
+      "deliverable_markdown_sha256": "f800f24b7ad9cc29aa34eefc17f468c40bcf67ff01ebda04cbc28bed488e9e3b"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f69b69c2d02e841d7d60d0b5033166718cb478e65b85f74b47d1bd001fee0748"
+  }
+]

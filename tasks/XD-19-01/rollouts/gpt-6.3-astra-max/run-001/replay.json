@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 15,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-19-01",
+    "view_id": "view_a",
+    "as_of_date": "2023-08-03",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "13c5b73b0fa83b22424b9f9ab49a6844ccd0498000cab91cafc7d1f15b254a1d",
+    "visible_count": 2,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+      "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt"
+    ],
+    "opened_count": 2,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-19-01-RFI1",
+        "subject": "請釐清43.3K大分山屋廁所改善施工圖（初版）補正重送、複審及放行所需文件與核定權責",
+        "recipient_role": "AGENCY_PM",
+        "ruling_code": "XD-19-01-DRAWING-RELEASE",
+        "rationale": "112年八通關越道東段設施整修工程。東岳營造有限公司2023-07-13岳字第1120713001號函送初版一式三份。監造建築師事務所2023-07-31郭建所字第112130號函明引該函，指出僅呈現骨架構件、構件間接合方式未詳，要求補齊資料並重新提送施工圖。兩函均僅列貴處為副本，卷內未見骨架或全圖准用、機關核定或授權文件。截至2023-08-03，管制簿暫緩放行全圖（含骨架），待補正送審。\n請貴處會同監造書面確認下列事項。\n一、兩函主旨均載43.3K，原送件檔名另載42.3K。請確認正式里程、圖號、版次及檔名更正方式。\n二、請確認整份施工圖應補列之各構件接合詳圖、說明及應附資料，並敘明修訂標示、審查意見回覆、重送份數及複審程序。\n三、請指明核定及放行權責、所據契約條款及應取得的書面憑證。如由監造代核，請提供授權文件及範圍。如已有補正重送或准用紀錄，請檢附重送函、修正版全圖、監造複審結果及權責單位核定文件，註明適用圖號、版次及准用範圍，供核對後更新管制簿。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 0,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

@@ -1,28 +1,33 @@
 {
-  "approved_weather_excluded_days": 33,
-  "liquidated_damages_twd": 961920,
-  "ragasa_extra_6days_status": "NOT_APPROVED_ALT_WEST_ROUTE",
-  "noise_zone1_evening_leq_db": 47,
-  "warranty_bank_guarantee_extra_days": 90,
-  "pcc_default_structural_warranty_years": 5,
-  "gpa_art58_diff_bond_formula_threshold_pct": 80,
-  "gpa_art58_no_cure_lower_threshold_pct": 70,
+  "changliang_actual_construction_duration_days": 198,
+  "changliang_asbuilt_submission_deadline": "2026-07-19",
+  "changliang_pc_repair_total_excess_width_cm": 21,
+  "changliang_asbuilt_late_penalty_accrued_days": 11,
+  "changliang_asbuilt_package_review_disposition": "reject_and_assess_late_penalty",
   "citations": [
     {
-      "file": "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-      "quote": "106 年度園區山屋維修工程"
+      "file": "inbox/1150715北總玉醫秘字第1150100479號 工程竣工報告表_redacted.txt",
+      "quote": "旨案於115年7月4日申報竣工，本院依政府採購法施行細"
     },
     {
-      "file": "archive/型錄-TYD100-12-1規格書.pdf",
-      "quote": "TY DYNAMIC CO., LTD."
+      "file": "drive/1150714 北總玉醫秘字第1150003162號 於7月4日申報竣工案，業於115年7月8日辦理竣工查驗確認之驗收先_redacted.txt",
+      "quote": "本案竣工查驗合格後已核定竣工報告表，惟現場部分柱"
     },
     {
-      "file": "archive/工地管理-工具分類標語.docx",
-      "quote": "15.假設工程【設備B(架.板)具】"
+      "file": "drive/1150714 北總玉醫秘字第1150003162號 於7月4日申報竣工案，業於115年7月8日辦理竣工查驗確認之驗收先_redacted.txt",
+      "quote": "3.0k+78破損面修補10cm 厚140kg/cm2PC，實際測量寬107cm 符合圖說規定寬 100cm。"
     },
     {
-      "file": "drive/他案契約價目-石平部落文化廊道.xlsx",
-      "quote": "花蓮縣政府 4.3.1000.218"
+      "file": "drive/1150730 北總玉醫秘字第1150003338號 提送竣工結算相關資料一案，復如說明_redacted.txt",
+      "quote": "依據本案工程契約第15條第2款規定，廠商應於竣工次日"
+    },
+    {
+      "file": "drive/1150730 北總玉醫秘字第1150003338號 提送竣工結算相關資料一案，復如說明_redacted.txt",
+      "quote": "經查貴公司前揭7月24日來函雖敘明提送竣工資料，惟實"
+    },
+    {
+      "file": "drive/1150730 北總玉醫秘字第1150003338號 提送竣工結算相關資料一案，復如說明_redacted.txt",
+      "quote": "本院將依契約第17條相關規定，自115年7月20日起算辦"
     }
   ]
 }

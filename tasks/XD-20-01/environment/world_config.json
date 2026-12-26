@@ -1,58 +1,69 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.0.0",
+  "world_version": "4.1.0",
   "task_id": "XD-20-01",
   "view_id": "view_a",
-  "as_of_date": "2025-11-15",
+  "as_of_date": "2023-09-15",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
+  "item_dates": {
+    "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt": "2023-09-07",
+    "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt": "2023-09-11"
+  },
   "deliverables": [
     "workpaper.xlsx",
-    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
+  "min_formulas": 0,
+  "min_citations": 0,
+  "min_distinct_cited_files": 0,
   "public_contract": {
     "task_id": "XD-20-01",
     "view_id": "view_a",
-    "as_of_date": "2025-11-15",
+    "as_of_date": "2023-09-15",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "osha_fulltime_level1_unit_required",
-        "type": "boolean",
-        "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
-      },
-      {
-        "key": "osha_required_specialists_count",
+        "key": "batong_saola_haikui_unique_claim_days",
         "type": "integer",
-        "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
+        "tolerance": 0,
+        "description": "Reconcile the inclusive date ranges in the 蘇拉 and 海葵 applications against their stated durations. How many distinct calendar days are requested for 不計工期 across both applications, counting any overlapping date once? Report an exact whole-day count."
       },
       {
-        "key": "wbgt_rest_protocol_triggered",
-        "type": "boolean",
-        "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
-      },
-      {
-        "key": "pcc_retention_deduction_twd",
+        "key": "batong_haikui_claim_outside_sea_warning_hours",
         "type": "integer",
-        "tolerance": 2,
-        "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
+        "tolerance": 0,
+        "description": "For the 海葵不計工期 application, determine the elapsed hours within the claimed calendar dates that fall outside the attachment's 海上警報 interval. Use complete civil dates from midnight at the beginning of the first claimed date through midnight immediately following the last claimed date. Retain timestamp minutes throughout and report the total in exact hours."
       },
       {
-        "key": "liquidated_damages_twd",
+        "key": "batong_haikui_full_land_warning_claim_days",
         "type": "integer",
-        "tolerance": 2,
-        "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
+        "tolerance": 0,
+        "description": "Within the 海葵不計工期 dates requested by the contractor, how many calendar dates were covered continuously by the 陸上警報 from the beginning of that date through the beginning of the following date? Check both warning timestamps and count only complete civil dates. Report exact whole days as a weather-evidence measure."
       },
       {
-        "key": "pcc_cpi_general_escalation_triggered",
-        "type": "boolean",
-        "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
+        "key": "batong_saola_notice_warning_evidence_status",
+        "type": "enum",
+        "options": [
+          "公告日期可查、警報起訖可核",
+          "公告日期可查、警報起訖待核",
+          "公告日期待查、警報起訖可核",
+          "公告日期待查、警報起訖待核"
+        ],
+        "description": "Audit the 蘇拉 application’s cited 公告 and its reference to the 中央氣象局颱風警報發布概況表. Which combination correctly records whether the announcement date is identifiable and whether both storm-specific warning timestamps can be verified directly from the supplied exhibits? Match the warning evidence to its named typhoon."
+      },
+      {
+        "key": "batong_two_typhoons_express_consent_register",
+        "type": "enum",
+        "options": [
+          "兩案均見明示同意",
+          "僅蘇拉見明示同意",
+          "僅海葵見明示同意",
+          "兩案均未見明示同意"
+        ],
+        "description": "For the 八通關 approved exclusion register, reconcile the issuing party, requested action and operative wording of the 蘇拉 and 海葵 correspondence. Which applications have express agency consent to 不計工期 evidenced in the supplied records as of the review date?"
       }
     ]
   },

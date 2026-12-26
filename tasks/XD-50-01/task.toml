@@ -1,22 +1,37 @@
-version = "1.0"
+schema_version = "1.4"
 
 [metadata]
 task_id = "XD-50-01"
 wing = "Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout"
 category = "50-warranty-bond-defects-and-final-release"
-sop_stages = "Stage 8-9 (Nodes 106, 113-118)"
-deliverable = "workpaper.xlsx + action-memo.docx + verdict.json"
-schema_version = "3.0.0"
-as_of_date = "2025-11-15"
+sop_stages = "Stage 8-10 (Nodes 109-118)"
+deliverable = "action-memo.docx + verdict.json"
+as_of_date = "2026-09-10"
 canary = "BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC"
 
 [agent]
+user = "agent"
 timeout_sec = 1800.0
 
 [verifier]
-timeout_sec = 300.0
+# Harbor adds tests/ (the grader and the key) after the model has stopped, and runs tests/test.sh as root.
+user = "root"
+timeout_sec = 600.0
 
 [environment]
+network_mode = "no-network"
 cpus = 2
 memory_mb = 4096
 storage_mb = 4096
+
+[[environment.mcp_servers]]
+name = "tcb_world"
+transport = "streamable-http"
+url = "http://127.0.0.1:8972/mcp"
+
+[environment.healthcheck]
+# Starts the tool server where a sandbox skips the image's entry point, and waits until it answers.
+command = "bash /opt/world/entrypoint.sh true"
+interval_sec = 2
+timeout_sec = 200
+retries = 3

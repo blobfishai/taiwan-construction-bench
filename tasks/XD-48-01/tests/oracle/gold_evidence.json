@@ -1,27 +1,52 @@
 {
-  "building_assembly_total_live_load_kgf": [
+  "alc_panel_settlement_deduction_twd": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/長良-工程結算書.pdf",
+      "quote": "依據115.8.10會議紀錄,實際施作數量結算"
+    },
+    {
+      "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+      "quote": "1201.2m2,較原契約數量 1260m2 減少58.8 m2(減少比例約"
     }
   ],
-  "floor_impact_sound_compliant": [
+  "east_drain_omission_direct_deduction_twd": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/長良-工程結算書.pdf",
+      "quote": "依據會議記錄減做東側排水溝,扣除該工項數量"
     }
   ],
-  "pcc_retention_deduction_twd": [
+  "fence_prorated_settlement_deduction_twd": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+      "quote": "本工項實支金額核算為新臺幣 490,383 元整,差額新臺幣"
+    },
+    {
+      "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+      "quote": "13,435 元整於本期估驗款與竣工結算中予以扣減。"
     }
   ],
-  "liquidated_damages_twd": [
+  "indirect_and_tax_cascaded_deduction_twd": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/03.工程契約_redacted.txt",
+      "quote": "隨與該一式有關項目之結算金額與契約金額之比率增減之。但契約"
+    },
+    {
+      "file": "drive/長良-工程結算書.pdf",
+      "quote": "114年度玉里分院長良園區圍牆整建工程"
     }
   ],
-  "pcc_cpi_general_escalation_triggered": [
+  "changliang_settlement_contract_mechanism": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/03.工程契約_redacted.txt",
+      "quote": "■依實際施作或供應之項目及數量結算,以契約中所列履約標的項目"
+    },
+    {
+      "file": "drive/03.工程契約_redacted.txt",
+      "quote": "驗收結果與規定不符,而不妨礙安全及使用需求,亦無減少通常效用"
+    },
+    {
+      "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+      "quote": "定辦理,按實際施作數量1201.2m2及原契約單價辦理結算給付。"
     }
   ]
 }

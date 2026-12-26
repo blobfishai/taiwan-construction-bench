@@ -1,0 +1,11 @@
+[
+  {
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "field": "amount",
+      "proposed_value": 88270,
+      "statutory_basis": "圍籬",
+      "item_code": "XD-11-01-ADJ1"
+    }
+  }
+]

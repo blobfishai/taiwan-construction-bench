@@ -1,0 +1,244 @@
+{
+  "verdict": {
+    "alc_panel_settlement_deduction_twd": 114072,
+    "east_drain_omission_direct_deduction_twd": 578406,
+    "fence_prorated_settlement_deduction_twd": 13435,
+    "indirect_and_tax_cascaded_deduction_twd": 140118,
+    "changliang_settlement_contract_mechanism": "art3_actual_quantity_and_prorated_settlement",
+    "citations": [
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "預鑄式輕質水泥板(厚度8~10cm)加工及組立"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "2,444,400"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "2,330,328"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "依據115.8.10會議紀錄，實際施作數量結算"
+      },
+      {
+        "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+        "quote": "1201.2m2,較原契約數量 1260m2 減少58.8 m2(減少比例約"
+      },
+      {
+        "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+        "quote": "定辦理,按實際施作數量1201.2m2及原契約單價辦理結算給付。"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "依據會議記錄減做東側排水溝，扣除該工項數"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "7,424,091"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "6,731,613"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "(692,478)"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "25,077"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "23,088"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "14,607"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "13,781"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "94,672"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "71,392"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "110,968"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "98,164"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "1,354,896"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "1,271,088"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "409,552"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "369,384"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "776,776"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "545,916"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "714,995"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "594,703"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "197,240"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "164,056"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "148,216"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "117,021"
+      },
+      {
+        "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+        "quote": "本工程履約期限為 150 日曆天;「施工圍籬」工項契約數量"
+      },
+      {
+        "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+        "quote": "為新臺幣 503,818 元。"
+      },
+      {
+        "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+        "quote": "實際計價天數:150天-4天=146天"
+      },
+      {
+        "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+        "quote": "= 新臺幣 490,383 元(四捨五入)"
+      },
+      {
+        "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+        "quote": "13,435 元整於本期估驗款與竣工結算中予以扣減。"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "契約工期150日曆天，其中4日曆天未設置圍籬，本工項依146日"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "(13,435)"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "(一至二)小計"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "8,151,044"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "7,445,131"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "9,680,000"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "8,833,969"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "(846,031)"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "(17,683)"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "(9,915)"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "(12,687)"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "(59,546)"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "(40,287)"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "■依實際施作或供應之項目及數量結算,以契約中所列履約標的項目"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "(二)採契約價金總額結算給付之部分:"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "分,依原契約單價以契約變更增減契約價金。未逾3%者,契約價金"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "不予增減。"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "(三)採實際施作或供應之項目及數量結算給付之部分:"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "2.工程之個別項目實作數量較契約所定數量減少逾30%時,依原契約單"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "者,得於必要時減價收受。"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "1.採減價收受者,按不符項目標的之契約單價20%(由機關視需要於招"
+      },
+      {
+        "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+        "quote": "• 查本工程契約第3條第(一)款已明確勾選「依實際施作或供應"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "55626485864eb82c2203d74e43fadcdb8fcbbf76c641783dc48fe69e65edf33f",
+  "deliverable_markdown_chars": 5206,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "ed52d550b3fc515169d30d510a7a742ab1bd3bc2065ead1fbde75ab627d0126b"
+}

@@ -1,0 +1,261 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "a6d751711480e903d022b82a5ac9dce5039078d9859abd85f0493ef57c2a2990"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "7072d9111c3aa9e694cd7476375c72f740dbec1cdb7deab65e43b41fe9f7eb3c"
+  },
+  {
+    "seq": 3,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 4,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b60cb8c63b7940f1e445204fb608d8c271adcc44408542ed212fdfabbf7dfc31"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4dfbd10a1007d5493a6776aeae065d68841c290ff24652f34cfbe49d3348feb7"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0e062c160d5dae8c716092e1b008a172d721aab71e1b38c4f8fc9424b8736c2c"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+      "page": 5
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+      "page": 6
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 11,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(date(2019,6,8)-date(2018,8,13)).days+1"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "38382063232543a1248cec5cd53d899aaae53eae88f517c8a5f9ff087d7986cd"
+  },
+  {
+    "seq": 12,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(date(2018,12,14)-date(2018,12,4)).days"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "054245607bc07297e65ca0bd691a87a567e09550276b52598095e941bade0d42"
+  },
+  {
+    "seq": 13,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "4-1"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "55a2726f607af974f26e573c2374247fd916326b7c2c6e8b608bdeff677b680c"
+  },
+  {
+    "seq": 14,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(date(2018,12,14)-date(2018,12,13)).days"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b81d07486e3691d5abe3c8279e9d6b2a084ff684402fb4ba4d7adaf7ca456b1e"
+  },
+  {
+    "seq": 15,
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "submittal_id": "XD-37-01-SUB1",
+      "disposition": "HOLD_FOR_RETEST",
+      "statutory_basis": "契約第11條工程品管規定，依玉山國家公園管理處2018-12-10營玉環字第1071003522號函說明一至三辦理。兩項缺失均應於2018-12-14前完成改善，並以正式公文檢送改善完成結果及照片等資料至監造單位核轉本處憑辦。",
+      "notes": "hold_for_supplement_and_recheck｜截至2018-12-13僅見附件，未見正式覆函。請友商營造有限公司補具公文、逐項改善結果及可辨識照片，由勇霖工程顧問有限公司複查模板堆置及告示牌技師聯絡電話。圖20通報至交通部重大工程督導會報，與本案機關不符，請抽換為本案適用流程或移除誤附頁。複核符合後核轉玉山國家公園管理處。原改善期限不變，暫不結案，未認定逾期或計罰。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "534f829ed2aa6a201a0f84a1b149defe8226ab0ad1f6d0b3a1c34e25245181d2"
+  },
+  {
+    "seq": 16,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "shanfeng_board_posted_duration_days": 300,
+        "shanfeng_inspection_to_deadline_days": 10,
+        "shanfeng_accident_escalation_span_hours": 3,
+        "shanfeng_rectification_package_audit_finding": "missing_letter_and_wrong_agency_flow",
+        "shanfeng_rectification_submittal_disposition": "hold_for_supplement_and_recheck",
+        "citations": [
+          {
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "玉山國家公園管理處"
+          },
+          {
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "發文日期:中華民國107年12月10日"
+          },
+          {
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "發文字號:營玉環字第1071003522號"
+          },
+          {
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "主旨:檢送107年12月4日本處「107年度山風一號吊橋及周邊設\n施整修工程」工程施工查驗紀錄表(影印本)1份,如說\n明,請查照。"
+          },
+          {
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "一、依旨揭工程契約第11條工程品管規定辦理。"
+          },
+          {
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "二、旨揭工程係由勇霖工程顧問有限公司(下稱監造單位)辦理\n監造作業、友商營造有限公司(下稱廠商)承攬施工"
+          },
+          {
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "正本:友商營造有限公司、勇霖工程顧問有限公司(以上均含附件)"
+          },
+          {
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "(一)舊有吊橋前通道右側護欄旁堆置模板凌亂,請承商於\n107年12月14日前完成改善。"
+          },
+          {
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "(二)水土保持設施施工告示牌之技師[REDACTED_PERSON]話欄位內容有誤,\n請承商於107年12月14日前完成改善。"
+          },
+          {
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "三、上開缺失,請監造單位督促施工廠商於期限前完成改善,\n並以正式公文檢送改善完成結果及照片等資料至監造單位\n核轉本處憑辦。"
+          },
+          {
+            "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
+            "quote": "四、請廠商確實依工程契約書相關規定履行各應辦事項,辦理\n自主檢查以維工程品質及施工進度,並請監造單位善盡監\n造責任,按規範規定查驗工程品質,但監造單位/工程司\n之工程查驗並不免除廠商依契約應負之責任。"
+          },
+          {
+            "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+            "quote": "--- Page 1 ---\n(改善後)\n(改善後)"
+          },
+          {
+            "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+            "quote": "圖22卷宗封面標題編碼說明圖\n108\n秉昌營造有限公司"
+          },
+          {
+            "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+            "quote": "--- Page 3 ---\n(改善後)\n(改善後)"
+          },
+          {
+            "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+            "quote": "詳圖 19意外事故處理通報流程圖\n92\n秉昌營造有限公司"
+          },
+          {
+            "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+            "quote": "107年8月13日至108年6月8日"
+          },
+          {
+            "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+            "quote": "(改善後)\n(改善後)"
+          },
+          {
+            "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+            "quote": "圖20意外事故處理通報流程圖\n93\n秉昌營造有限公司"
+          },
+          {
+            "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+            "quote": "1 小時内工務段製\n作「勞工傷亡職業\n災寄通報單」電傳\n工程處劳安科"
+          },
+          {
+            "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+            "quote": "2 小時内工程處勞\n安科將「勞工傷亡\n職業災害通報單」\n電傳本局工務組"
+          },
+          {
+            "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+            "quote": "4 小時內屬重大職\n災事件由本局工務\n組勞安科將「勞工\n傷亡職業災害通報\n單」電傳及E-mail\n至交通部重大工程\n督導會報"
+          }
+        ]
+      },
+      "deliverable_markdown_chars": 1685,
+      "deliverable_markdown_sha256": "4ce9becd29138bd75e942f19d4ff3add50557d1e6194996865fce3947b699695"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e95c51e8782d9add48d32db184a373d54aea0e582d4ba855b03e4110c16ffb28"
+  }
+]

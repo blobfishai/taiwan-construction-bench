@@ -1,0 +1,10 @@
+[
+  {
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "disposition": "REJECT",
+      "statutory_basis": "不得兼任",
+      "submittal_id": "XD-39-01-SUB1"
+    }
+  }
+]

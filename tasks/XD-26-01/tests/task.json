@@ -1,91 +1,163 @@
 {
   "task_id": "XD-26-01",
-  "base_pilot_task": "XD-26-01",
-  "wing": "Wing 5: Progress Payment Estimates, Price Escalation & Change Orders",
-  "sop_stages": "S07 · Stage 6 (Nodes 83-85)",
-  "code_pillars": [
-    "Pillar 12: 5% Retention & 15+15 Workday Pay SLA",
-    "Pillar 8: Stamp Tax & VAT Base Reconciliation",
-    "Pillar 6: PCC Table 2 Supervision & Agency Mgmt Cap",
-    "Pillar 1: MOENV Bridge Class-2 Rate"
-  ],
-  "as_of_date": "2025-06-15",
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "Audit the 1st Change Order (第一次變更設計) for 113年0403地震武陵吊橋災後復建工程 (Contract 113-036) from ./workspace/ AND compute four statutory Taiwan public-works compliance benchmarks: (1) Reconcile the 6 newly negotiated items subtotal, total project budget overrun vs. NT$6,690,000, and revised calendar-day duration from the change-order package; (2) Compute exact incremental contractor stamp tax on the 1st Change Order addition (removing 5% VAT per MOF rulings), the maximum agency engineering management fee cap on the revised contract total (委託設計監造累退級距), the maximum non-building Supervision (監造) fee cap under 機關委託技術服務廠商評選及計費辦法 附表二 after removing 5% VAT from the revised contract price per Article 29(2), and Taiwan MOENV's statutory Class-2 air pollution fee rate (TWD/m2-month) for Bridge Engineering (橋樑工程第二級費率).",
-  "deterministic_checks": [
-    {
-      "key": "six_new_items_negotiated_subtotal_twd",
-      "type": "integer",
-      "description": "Direct cost subtotal in TWD of the 6 newly negotiated items (壹.一.1.16-1.21)"
-    },
-    {
-      "key": "total_project_budget_overrun_twd",
-      "type": "integer",
-      "description": "Amount in TWD by which revised contract + indirect engineering costs exceeds NT$6,690,000 approved funding ceiling"
-    },
-    {
-      "key": "change_order_revised_duration_days",
-      "type": "integer",
-      "description": "Revised construction duration in calendar days after the 1st Change Order"
-    },
-    {
-      "key": "wuling_co1_incremental_stamp_tax_twd",
-      "type": "integer",
-      "tolerance": 2,
-      "description": "Incremental contractor stamp tax in TWD on the Change Order #1 net addition (1‰ on tax-exclusive addition, truncated per Stamp Tax practice)"
-    },
-    {
-      "key": "wuling_revised_agency_mgmt_fee_cap_twd",
-      "type": "integer",
-      "tolerance": 5,
-      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造級距) on the CO#1 revised contract price"
-    },
-    {
-      "key": "wuling_pcc_table2_supervision_cap_twd",
-      "type": "integer",
-      "tolerance": 5,
-      "description": "Maximum non-building Supervision (監造) fee cap in TWD under 附表二 applied to the Art. 29(2) tax-exclusive revised construction cost"
-    },
-    {
-      "key": "moenv_bridge_class2_rate_twd_m2_mo",
-      "type": "decimal",
-      "tolerance": 0.01,
-      "description": "Statutory MOENV Class-2 air pollution control fee rate in TWD per m2-month for Bridge Engineering (橋樑工程第二級費率)"
-    }
-  ],
   "split": "PUBLIC",
   "wing_num": 5,
   "wing_name": "Wing 5: Progress Payment Estimates, Price Escalation & Change Orders",
   "category_id": 26,
   "category_slug": "26-progress-estimate-retention-and-net-pay",
-  "pilot_anchor_id": "XD-H06",
-  "has_paired_view_b": true,
-  "manifest_disjoint_file_count": 177,
-  "manifest_approx_mb": 276.53,
-  "views": {
-    "view_a": {
-      "as_of_date": "2025-06-15"
-    },
-    "view_b": {
-      "as_of_date": "2025-06-15",
-      "trigger": "Post-cutoff 2nd Change Order extends Wuling bridge duration to 300d and revises tax-inclusive total to NT$5,880,000, updating agency management & PCC Table 2 supervision caps."
-    }
-  },
-  "sop_stage_code": "S07",
+  "practice_area": "Construction Financial Controls",
+  "work_type": "reconcile",
+  "sop_stages": "Stage 5 (Nodes 69-84)",
+  "sop_stage_code": "S05",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits"
+  "world_version": "4.2.0",
+  "work_product": "workbook",
+  "as_of_date": "2023-08-14",
+  "item_dates": {
+    "inbox/112年八通關第1次估驗單-1120728.xlsx": "2023-07-28",
+    "inbox/1120728-1120728001檢送第1次估驗申請.docx": "2023-07-28",
+    "drive/01工程採購契約1120411-f1.docx": "2023-08-14",
+    "drive/檢查-112八通關越道東段1120728施工日誌 (標示黃色部分是比估驗單數量還少.pdf": "2023-07-28",
+    "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt": "2023-07-31",
+    "drive/附件-112132工程估驗報告-112年八通關-第1次估驗(已審查用印1_redacted.txt": "2023-08-14",
+    "drive/郭建所字第112132號-第一次估驗計價_redacted.txt": "2023-07-31",
+    "drive/法規/法規-營業稅.txt": "2023-08-14"
+  },
+  "fact_source": "own_event",
+  "event_id": "C26-01",
+  "contract_id": "batong-112",
+  "written_by": "google",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "65edef04ba564fcf5dace5ea5163cdec1cc9ed33deb22256332363f08ef1e9f1",
+      "date": "2023-08-14",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
-      "tool": "rfi_submit",
+      "tool": "boq_ledger_adjust",
       "required_args_subset": {
-        "rfi_id": "XD-26-01-RFI1"
+        "item_code": "XD-26-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 12903,
+        "statutory_basis_contains": "營業稅"
       }
+    }
+  ],
+  "prompt": "As of 2023-08-14, you are auditing the Period 1 progress payment package (第1期估驗計價) for the 112年八通關越道東段設施整修工程 (Contract 112-d10, NT$7,880,000 tax-inclusive) submitted by the contractor on 2023-07-28 and forwarded with the supervisor's stamped estimate sheet (工程估驗單) and estimate report (估驗報告) on 2023-07-31. Reconcile the contractor's submitted payment sheet, the supervisor's stamped estimate sheet and report, the 2023-07-28 site daily log (施工日誌), and the applicable Taiwan business-tax statute to produce your Period 1 audit workpaper (`workpaper.xlsx`) covering the direct-work additions, VAT calculation variance, post-retention net payable difference, statutory tax-exclusive sales base, and site-log quantity overclaim. Record one BOQ ledger adjustment entry (`item_code`: `XD-26-01-ADJ1`, `field`: `amount`) reflecting the supervisor's Period 1 VAT overstatement (`batong_p1_supervisor_vat_excess_twd`) with the corresponding business-tax statutory/contract basis.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2023-08-14"
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "batong_p1_walami_added_direct_twd",
+      "type": "integer",
+      "tolerance": 0,
+      "description": "Combined pre-tax direct-work amount (未稅, in integer TWD) added by the supervisor on items 4.2 (14K瓦拉米山屋兩側地坪補縫) and 4.3 (14K瓦拉米山屋後側石板平台改善) in the stamped Period 1 estimate sheet relative to the contractor's Period 1 estimate sheet.",
+      "counted": true,
+      "topic": "progress_pay",
+      "rule": "records",
+      "labels": [
+        "瓦拉米山屋4.2及4.3監造新增直接工程費(未稅)",
+        "batong_p1_walami_added_direct_twd"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "batong_p1_supervisor_vat_excess_twd",
+      "type": "integer",
+      "tolerance": 0,
+      "description": "Difference (in integer TWD) by which the business tax (陸 營業稅) entered on the supervisor's stamped Period 1 estimate sheet exceeds 5% of the supervisor's own pre-tax subtotal (壹至伍 合計).",
+      "counted": true,
+      "topic": "progress_pay",
+      "rule": "records",
+      "labels": [
+        "監造用印估驗單營業稅溢列差額",
+        "batong_p1_supervisor_vat_excess_twd"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "batong_p1_net_payable_variance_twd",
+      "type": "integer",
+      "tolerance": 0,
+      "description": "Difference (含稅, in integer TWD) between the Period 1 net payable after 5% retention (應核發款額) on the supervisor's stamped payment form and the Period 1 net payable after 5% retention on the contractor's submitted payment form.",
+      "counted": true,
+      "topic": "retention",
+      "rule": "records",
+      "labels": [
+        "第1期扣5%保留款後應核發款額差異(監造減廠商)",
+        "batong_p1_net_payable_variance_twd"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "batong_p1_supervisor_statutory_pretax_twd",
+      "type": "integer",
+      "tolerance": 0,
+      "description": "Statutory tax-exclusive sales base (未稅銷售額, in TWD rounded half up to the nearest integer) corresponding to the supervisor's stamped Period 1 gross estimate amount (含稅) under Taiwan's Value-Added and Non-Value-Added Business Tax Act and Enforcement Rules.",
+      "counted": true,
+      "topic": "taxbase",
+      "rule": "tax.net",
+      "labels": [
+        "監造同意估驗金額法定未稅銷售額",
+        "batong_p1_supervisor_statutory_pretax_twd"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "price": {
+          "value": 2893935,
+          "file": "drive/附件-112132工程估驗報告-112年八通關-第1次估驗(已審查用印1_redacted.txt",
+          "quote": "同意估驗金額 2,893,935"
+        }
+      }
+    },
+    {
+      "key": "batong_p1_site_log_overclaim_item",
+      "type": "enum",
+      "options": [
+        "item_4_10_walami_transport_meals",
+        "item_4_2_walami_floor_patching",
+        "item_4_3_walami_slate_platform",
+        "item_2_5_nanan_corridor_waterproof"
+      ],
+      "description": "Identify the sole work item whose Period 1 billed quantity on the estimate sheets exceeds the cumulative completed quantity (累計完成數量) recorded in the 2023-07-28 site daily log (施工日誌).",
+      "counted": true,
+      "topic": "progress_pay",
+      "rule": "records",
+      "role": "decision",
+      "stated_as": {
+        "item_4_10_walami_transport_meals": [
+          "4.10",
+          "瓦拉米山屋(14k)相關材料搬運及施工過程伙食費",
+          "item_4_10_walami_transport_meals"
+        ],
+        "item_4_2_walami_floor_patching": [
+          "4.2",
+          "14K瓦拉米山屋兩側地坪補縫",
+          "item_4_2_walami_floor_patching"
+        ],
+        "item_4_3_walami_slate_platform": [
+          "4.3",
+          "14K瓦拉米山屋後側石板平台改善",
+          "item_4_3_walami_slate_platform"
+        ],
+        "item_2_5_nanan_corridor_waterproof": [
+          "2.5",
+          "迴廊上方新做防水層",
+          "item_2_5_nanan_corridor_waterproof"
+        ]
+      },
+      "labels": [
+        "估驗數量高於施工日誌累計完成量之工項",
+        "batong_p1_site_log_overclaim_item"
+      ],
+      "is_computed": false
     }
   ]
 }

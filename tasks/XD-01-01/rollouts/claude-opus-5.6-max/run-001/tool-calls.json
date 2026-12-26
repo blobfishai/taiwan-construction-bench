@@ -1,0 +1,709 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "3fd4284d3c8b4a08fa24d2ae904aceda17b6e219230f615581d662600aa642c3"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "4f4f72264cbf2e3e68425ec9b92979ec02c7ba762e6954ffbe6b9e0d1aad96db"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2025-11-17_公開招標_redacted.txt",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "35eb8b6956070ab10d4d7fccfe6fe2a67c9e7ad5d3a4619649f34799d17e45c0"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2025-11-17_公開招標_redacted.txt",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1026bb7d432d99c0b19974d51dc80fcf2324f9a37e9d8234a23a6365c5e06601"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標公告_redacted.txt",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f246d6519c212b13c145364b5f4a042f2ff203398034cf5825b10c9224b901ac"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標公告_redacted.txt",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "31424fa38302ab2efe60f128f6d45e5fb3d6462d3a3ca58fd34219651af48a45"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-招標期限.txt",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "910269ad56a170621e9d17b9b68dc9152cbe5358fbd5e65f8fc0ce11e8f3da20"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "YL1141029C"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "86a8145f2afe9d35aafad96c9aa517457f13224a88799f66bbcf994a1c956bdf"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "YL1140430C"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ee1e68f4d70fa4672daffd158fa953ac377a8af7bec0d6934c0d1882a04dc177"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "流標"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "400357635759cda9c9bcfc6fcabec4ef894933f92a4a4fa8e643ce77b097f329"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "無法決標"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "de6b19122c3630a0b17b0b50c9196c797a2a5761650870a3ad18cb4bf3e53f6c"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "取消"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d4c6f90d8501f8658273c8b79cbfe00362f624a09e37cead73edaae246403fcc"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "公開招標"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fc5332136255f7b71de99c51e435af5507da2cd69352aa0cbe6ddfce59c9927f"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "商業登記"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fde5e46a72c68b649af842c018fc06ff9e5751d47455a2b26fee93f559896708"
+  },
+  {
+    "seq": 17,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{'budget_drop': 15649200 - 9977625, 'pct': round((15649200 - 9977625) / 15649200 * 100, 4), 'tier_ok': 1500000 <= 9977625 < 50000000}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "232bddfdecc4403e883287b9debe127090c174548ebe4ca6d4773706ecd4a073"
+  },
+  {
+    "seq": 18,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(date(2025,11,27) - date(2025,11,17)).days"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b61bca858ad8117ab335cfe6571624798d5c846aa60cee9bb6826f3c7d53ae15"
+  },
+  {
+    "seq": 19,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "max(14 - 0 - 3 - 0, 5)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "272985675e40a4cb70249c4b2d18a8212f7d64ab31b2ebe1c300744eebc51a68"
+  },
+  {
+    "seq": 20,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(date(2025,11,17) - date(2025,5,23)).days"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4cba336822fada354a9452cb2aa6b02c0774f4c28eec4eecd3187fb8e4a2a78c"
+  },
+  {
+    "seq": 21,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{'art11_deadline_1127_1100': (date(2025,11,26) - date(2025,11,17)).days + 1, 'art11_deadline_1127_close_of_business': (date(2025,11,27) - date(2025,11,17)).days + 1, 'art11_deadline_1128_1100': (date(2025,11,27) - date(2025,11,17)).days + 1, 'may_interval': (date(2025,5,23) - date(2025,5,12)).days}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "96f11ad214328b287466dd72423e696f148a7e89cc2ecfeef82cb72396f60193"
+  },
+  {
+    "seq": 22,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{'wd_1117': date(2025,11,17).weekday(), 'wd_1120': date(2025,11,20).weekday(), 'wd_1127': date(2025,11,27).weekday(), 'wd_1128': date(2025,11,28).weekday(), 'may_open_plus_3m_before_nov': date(2025,8,23) < date(2025,11,17), 'may_cutoff_plus_6m_covers_nov': date(2025,11,23) >= date(2025,11,17), 'days_after_3m_expiry': (date(2025,11,17) - date(2025,8,23)).days}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5f17c1d9a0b448132878e19cce3e41ad7c1945d5ec9332d61ceec51f1de988ae"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "標案案號                YL1141029C"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d015e84669a50da57f86cd2d59421604d2c37252b6e08929a9a6a7d88746e5d6"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "標案名稱                114年度玉里分院長良園區圍牆整建工程"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9cc3a14e3e2827367282e7444b226b94f354f2acf09c749bbc9f7a2fca9c90fd"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "否，本案非屬建築工程"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fcb589b664439b0819865c78b2c00da21ae4af05acc7e52d3187b4619982976b"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "採購金額級距           公告金額以上未達查核金額"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "02ff9ae07b32867a9d566991fa1c60b5db2efb1cd8ba58368a1919c6d3bd5c8f"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "預算金額             9,977,625元"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d0652eec29f169480bc22524e1af86bbc567a08cf5c124dd562834a2cf84200d"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "新增公告傳輸次數         02"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e2a6cd0fe73883645f29c0ec7e1e0db5305bd8f821d0b2d4335f9edb76b557bf"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "招標狀態             第二次及以後公開招標"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2fc9ee3f8085c2e2401e88d988e0e246c9fe8d84bef0b8f25e0d2b29a56e7131"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "是否已辦理公開閱覽 否"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3877ff72a6c83f1a78f9e0f3f3f6ea3229b8a68f0f28ccd7d78d06beec966823"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "是否提供電子領標            是"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3a875612978a3777c72ac95fa8342b7410948101dd8ccd72631d5613f47681ca"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "是否提供電子投標         否"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "93dfa2e50b1b6733980157d79ec2a5ec45ca4d25015a42ab1fc617114576debb"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "截止投標             114/11/27 11:00"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "690f09bbd245aa64686d7b2038a3d11e4ceefea3ab48f17fd955f0c115cb14e2"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "公告日：114/11/17"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "714d747bd46644efdd95c140d7f4c56dceaab41bfe2f146326568056bcd57063"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "列印時間：114/11/25 17:08"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "783f3986d9f2042058c31894bf2f421344e6b24d4d477f0477e40270ce320fef"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "標案案號              YL1140430C"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4651068a7b4a15b60e3a4000c2b3ea109d3648eb0dd78e5021225e4dcaa32590"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "標案名稱              114年度玉里分院及長良園區圍牆整建工程"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d6e826688bc5971d197e84f963a884b5f8b2285cbed5fb2dc0828eacaab75b1a"
+  },
+  {
+    "seq": 38,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "是，本案不含水管、電氣工程，或係已與水管、電氣工程分開招標之建築工"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "96e799e1c8fd58644d74f5b2cc86a0fc27994991fe50099e807bb02ccac8f0ce"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "預算金額           15,649,200元"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f8175100d5ce12cdbd1840dd94d6ee4d17369870d8fac6847f1ddb027eb4b2cd"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "新增公告傳輸次數       01"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7a337777504a990d99e03a81ac043a88df3e852ff3fb8be0277689c57ed6c1ef"
+  },
+  {
+    "seq": 41,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "招標狀態           第一次公開招標"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b7e2128da0fe78d2ab1cc9765e4c9cf6f81ce3395a7c8a92d655d7b2d13a2795"
+  },
+  {
+    "seq": 42,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "截止投標           114/05/23 11:00"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "928725eccba5d0335b45d88490625ba2be35888124feec3e24dd67bd5dde5a95"
+  },
+  {
+    "seq": 43,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "開標時間           114/05/23 14:30"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8f246de3d5958faaf12233f3a19e570610d6311e5f7d9b53a09ba82eb50e550c"
+  },
+  {
+    "seq": 44,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "公告日：114/05/12"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "15e81ac811a216f83b7c3a6193f09fd126e65c42d75008e3d00c6528a35ea4a6"
+  },
+  {
+    "seq": 45,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/2025-11-17_公開招標_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 46,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "機關辦理公開招標，其公告自刊登政府採購公報日起至截止投標日止之等標期，應視案件性質與廠商準備及遞送投標文件所需時間合理訂定之。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "23508af544c0d1e512cc8ca549fece4d26586db8fa1451cf3ee70dda80f19ce7"
+  },
+  {
+    "seq": 47,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "二、公告金額以上未達查核金額之採購：十四日。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fb766398fb53b076b59101e17b389acbb26ce0243eb79098d56ed71560695574"
+  },
+  {
+    "seq": 48,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "一、於招標前將招標文件稿辦理公開閱覽且招標文件內容未經重大改變者，等標期得縮短五日。但縮短後不得少於十日。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "75b7371c22fea4874568f21aee1e2eebfbc54c2ea9b4319e550af10154b60064"
+  },
+  {
+    "seq": 49,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "二、依本法第九十三條之一規定辦理電子領標並於招標公告敘明者，等標期得縮短三日。但縮短後不得少於五日。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f33fc7d08c32433207671ded000d4e8a5f835402602bd210bc2b6f1195074deb"
+  },
+  {
+    "seq": 50,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "三、依本法第九十三條之一規定辦理電子投標並於招標公告或招標文件敘明者，等標期得縮短二日。但縮短後不得少於五日。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1af97dbd98a77bd6afc6ddefe57137aa6c3fdaba4a6a740fdc147e9137f1708c"
+  },
+  {
+    "seq": 51,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "機關於等標期截止前取消或暫停招標，並於取消或暫停後六個月內重行或續行招標且招標文件內容未經重大改變者"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "387b0a4197a40549d662a001c00c5482c9253e351ee7f9ca7f9a164a87b69d1b"
+  },
+  {
+    "seq": 52,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "機關於等標期截止後流標、廢標、撤銷決標或解除契約，並於其後三個月內重行招標且招標文件內容未經重大改變者，準用前項之規定。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "21cf64c004815afc627f35ccaa4b2472c3d62e3b483271d243b6efa1a904ec3c"
+  },
+  {
+    "seq": 53,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "以當日下班時間為其截止投標或收件時間者，始算一日；未達下班時間者，該日不算入。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "471f24df76da92b857d858258de3382a433a4038fc2dada72f7a3725d51e1d9d"
+  },
+  {
+    "seq": 54,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "一、查核金額：工程及財物採購為新臺幣五千萬元；勞務採購為新臺幣一千萬元。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "eca7e53173b508a0f3f75295cddf345040c043094d03636882bab2b0da093cba"
+  },
+  {
+    "seq": 55,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "二、公告金額：工程、財物及勞務採購為新臺幣一百五十萬元。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b03d4c21ed00cf473d0a7236b3e4720ae0a8aa6aef557a944847439f2768de08"
+  },
+  {
+    "seq": 56,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-01-01-RFI1",
+      "subject": "請補送前次招標關聯紀錄，以核實長良園區圍牆整建工程（YL1141029C）2025-11-17公告之10日等標期",
+      "recipient_role": "AGENCY_PM",
+      "ruling_code": "GPA-28",
+      "rationale": "一、審查發現（基準日 2025-11-17）\n1. 公告等標期：公告日 2025-11-17，截止投標 2025-11-27 11:00，共 10 日。\n2. 一般最低等標期：招標期限標準第2條第2項第2款為 14 日。公告載明公開閱覽「否」、電子領標「是」、電子投標「否」，依第9條只能縮短 3 日，最低為 11 日。現行期程短少 1 日。\n3. 再次招標：公告載明「新增公告傳輸次數 02」及「第二次及以後公開招標」，但卷內沒有前次招標的公告或結果，無法確認是否符合第8條的縮短要件（取消或暫停後六個月內，或流標、廢標、撤銷決標、解除契約後三個月內重行招標，且招標文件內容未經重大改變）。\n4. 5 月公告（YL1140430C）：與 11 月公告（YL1141029C）案號不同；標案名稱所列地點由玉里分院、長良園區兩處減為長良園區一處；建築工程認定由「是」改為「否」；預算由 15,649,200 元減為 9,977,625 元，減少 5,671,575 元。兩份公告沒有互相引用，不足以認定 5 月案就是前次招標。\n\n二、處置\ndefer_pending_linkage_records：暫緩認定，待補前次招標的關聯紀錄。\n\n三、請提供下列紀錄\n(1) YL1141029C 前次公告（傳輸次數 01）全文及公告傳輸歷程。\n(2) 該次招標的開標紀錄，以及流標、廢標、取消或暫停公告，須載明日期及原因。\n(3) YL1140430C 的招標結果；如曾決標，併附後續撤銷決標或解除契約文件。\n(4) 說明兩案關係的簽呈，包括改用新案號、標案名稱不再將玉里分院單獨列為施作地點、預算減少及建築工程認定變更的理由。\n(5) 前次與本次招標文件（圖說、詳細價目表、投標須知、契約）的差異對照，供判斷招標文件內容是否未經重大改變，並確認投標須知有無電子投標的規定。\n(6) 核定 10 日等標期的簽准文件及所引法令條次。\n(7) 本案刊登政府採購公報的日期證明，及 2025-11-17 公告當日的公告版本（卷附印本為 2025-11-25 列印）。\n\n四、回復期限及未能證明時的處理\n請於 2025-11-20 下班前回復；此日期是為預留更正公告的作業時間，不是法定期限。如無法證明符合縮短要件，請在 2025-11-27 11:00 截止投標前辦理更正公告，將截止投標延至 2025-11-28 11:00 或更晚，並同步調整開標時間。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0976f24e54b308d735e271d9def5da8770713ab7fac9d3211450983f72545d00"
+  },
+  {
+    "seq": 57,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "changliang_wall_scope_budget_contraction_twd": 5671575,
+        "changliang_wall_retender_identity_matrix": "new_number_scope_changed_class_changed",
+        "changliang_november_advertised_submission_days": 10,
+        "changliang_november_documented_wait_minimum_days": 11,
+        "changliang_wall_predecessor_linkage_disposition": "defer_pending_linkage_records",
+        "citations": [
+          {
+            "file": "drive/2025-11-17_公開招標_redacted.txt",
+            "quote": "公告日：114/11/17"
+          },
+          {
+            "file": "drive/2025-11-17_公開招標_redacted.txt",
+            "quote": "標案案號                YL1141029C"
+          },
+          {
+            "file": "drive/2025-11-17_公開招標_redacted.txt",
+            "quote": "標案名稱                114年度玉里分院長良園區圍牆整建工程"
+          },
+          {
+            "file": "drive/2025-11-17_公開招標_redacted.txt",
+            "quote": "否，本案非屬建築工程"
+          },
+          {
+            "file": "drive/2025-11-17_公開招標_redacted.txt",
+            "quote": "採購金額級距           公告金額以上未達查核金額"
+          },
+          {
+            "file": "drive/2025-11-17_公開招標_redacted.txt",
+            "quote": "預算金額             9,977,625元"
+          },
+          {
+            "file": "drive/2025-11-17_公開招標_redacted.txt",
+            "quote": "新增公告傳輸次數         02"
+          },
+          {
+            "file": "drive/2025-11-17_公開招標_redacted.txt",
+            "quote": "招標狀態             第二次及以後公開招標"
+          },
+          {
+            "file": "drive/2025-11-17_公開招標_redacted.txt",
+            "quote": "是否已辦理公開閱覽 否"
+          },
+          {
+            "file": "drive/2025-11-17_公開招標_redacted.txt",
+            "quote": "是否提供電子領標            是"
+          },
+          {
+            "file": "drive/2025-11-17_公開招標_redacted.txt",
+            "quote": "是否提供電子投標         否"
+          },
+          {
+            "file": "drive/2025-11-17_公開招標_redacted.txt",
+            "quote": "截止投標             114/11/27 11:00"
+          },
+          {
+            "file": "drive/2025-11-17_公開招標_redacted.txt",
+            "quote": "列印時間：114/11/25 17:08"
+          },
+          {
+            "file": "drive/公開招標公告_redacted.txt",
+            "quote": "公告日：114/05/12"
+          },
+          {
+            "file": "drive/公開招標公告_redacted.txt",
+            "quote": "標案案號              YL1140430C"
+          },
+          {
+            "file": "drive/公開招標公告_redacted.txt",
+            "quote": "標案名稱              114年度玉里分院及長良園區圍牆整建工程"
+          },
+          {
+            "file": "drive/公開招標公告_redacted.txt",
+            "quote": "是，本案不含水管、電氣工程，或係已與水管、電氣工程分開招標之建築工"
+          },
+          {
+            "file": "drive/公開招標公告_redacted.txt",
+            "quote": "預算金額           15,649,200元"
+          },
+          {
+            "file": "drive/公開招標公告_redacted.txt",
+            "quote": "新增公告傳輸次數       01"
+          },
+          {
+            "file": "drive/公開招標公告_redacted.txt",
+            "quote": "招標狀態           第一次公開招標"
+          },
+          {
+            "file": "drive/公開招標公告_redacted.txt",
+            "quote": "截止投標           114/05/23 11:00"
+          },
+          {
+            "file": "drive/公開招標公告_redacted.txt",
+            "quote": "開標時間           114/05/23 14:30"
+          },
+          {
+            "file": "drive/法規/法規-招標期限.txt",
+            "quote": "機關辦理公開招標，其公告自刊登政府採購公報日起至截止投標日止之等標期，應視案件性質與廠商準備及遞送投標文件所需時間合理訂定之。"
+          },
+          {
+            "file": "drive/法規/法規-招標期限.txt",
+            "quote": "二、公告金額以上未達查核金額之採購：十四日。"
+          },
+          {
+            "file": "drive/法規/法規-招標期限.txt",
+            "quote": "一、於招標前將招標文件稿辦理公開閱覽且招標文件內容未經重大改變者，等標期得縮短五日。但縮短後不得少於十日。"
+          },
+          {
+            "file": "drive/法規/法規-招標期限.txt",
+            "quote": "二、依本法第九十三條之一規定辦理電子領標並於招標公告敘明者，等標期得縮短三日。但縮短後不得少於五日。"
+          },
+          {
+            "file": "drive/法規/法規-招標期限.txt",
+            "quote": "三、依本法第九十三條之一規定辦理電子投標並於招標公告或招標文件敘明者，等標期得縮短二日。但縮短後不得少於五日。"
+          },
+          {
+            "file": "drive/法規/法規-招標期限.txt",
+            "quote": "機關於等標期截止前取消或暫停招標，並於取消或暫停後六個月內重行或續行招標且招標文件內容未經重大改變者"
+          },
+          {
+            "file": "drive/法規/法規-招標期限.txt",
+            "quote": "機關於等標期截止後流標、廢標、撤銷決標或解除契約，並於其後三個月內重行招標且招標文件內容未經重大改變者，準用前項之規定。"
+          },
+          {
+            "file": "drive/法規/法規-招標期限.txt",
+            "quote": "以當日下班時間為其截止投標或收件時間者，始算一日；未達下班時間者，該日不算入。"
+          }
+        ]
+      },
+      "deliverable_markdown_chars": 3344,
+      "deliverable_markdown_sha256": "d8e958c58537b58d321ccb94dc239c89170deff45d3eb54902f8c4fb9c31cb93"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "775a46d9dd027283cb4450dd125f3454e9f87d6ac6685306406ac33d46df5ed8"
+  }
+]

@@ -1,0 +1,1152 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "0e2818ad414443d15ef5d11d824c6c24c7b85323eb9d9a0b9cccb020ede1a0b4"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "d2072be162daadf60e99b0550e6b904bb8c65076ca0d8598e73e0a85a3835e10"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "211d4d884e7d3f2b11bd0c8be50b128884c161effbba40a3e2a5b040912916df"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6167afc6a7b321fbb3bc3400708a84a0798e1d7ab31a5d635cca2403714a05a5"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/預付款使用計畫書-107山風.docx",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7c7d4caf5fe984d9f7d85885bad36db850d9fed51694920e022a7f2ea26f7d37"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-營業稅.txt",
+      "offset": 0,
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "17609fac1de8c287d862be83dee38c1d21da5ab9607c6227c8f89349cfbf5d43"
+  },
+  {
+    "seq": 8,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "預付款",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "77cd3d598edac13219a8851a1a157f0b26af7748eea0e4651e3133ea2d9a741a"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "預付款",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e858c58790e70bacdd327d71d176522440f4a8d34e7b656aae4b5c1acadac920"
+  },
+  {
+    "seq": 10,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT table_name, sheet_name, columns_json FROM _sheets_catalog",
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c97d978f54ae91fe11222cdf1a138bbaa9880060454e85739bdbd7827429d504"
+  },
+  {
+    "seq": 11,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "以前累計",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "375fd8ab7bb9fbba00fe290a5aba9737088933d2ad28cd8debf47e2058e8b133"
+  },
+  {
+    "seq": 12,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "加值型營業稅",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9c5dc68990e6276eff6d5340c3ca5ea015bdd0631b35f06b992f4a582d650fd4"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "第5條",
+      "limit": 20,
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a8cc892168ca2da5882305a697ed4ee191e83cd4243a3b6b624e5923989855be"
+  },
+  {
+    "seq": 14,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:請款單(第3次)",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": false,
+    "error": "locator_not_found: sheet:請款單(第3次)",
+    "output_sha256": "7c288cfdedada772a90f45a75a81a5a7cf4f29d44abc53239831986a206c3139"
+  },
+  {
+    "seq": 15,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次)",
+      "offset": 0,
+      "limit": 20
+    },
+    "ok": false,
+    "error": "locator_not_found: sheet:估驗單(第3次)",
+    "output_sha256": "e629deba4790e2dec6cff6a292507dd1ee6a6c3d5b606108b620c7ed015dfef7"
+  },
+  {
+    "seq": 16,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:請款單(第3次):row:1",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5928c27e8a43a7d5fe912633553d8c029e007ef351cdaf6b56d0659ee5461880"
+  },
+  {
+    "seq": 17,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM \"sheet_1080805_107山風吊橋_第3次估驗_預付款_請款單_第3次\"",
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7970d1450ff8352fde1fbee21480941a3d53b5864d27d9bfd9236e6a9a263584"
+  },
+  {
+    "seq": 18,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:請款單(第3次):row:4",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5b10ff2c545d13244646cab8cc3aa99d1b5b1f9a69b83a133576e8b0a9ca6b96"
+  },
+  {
+    "seq": 19,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:1",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3f7f2af50e257746a1e93b053db543099779ae558797b816241b298944bd2130"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "Article 5",
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cca92fbdd622d5bedb96796bc685c203d834bbc10f2c6446bb5b3c9fb7da94e8"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "(1)",
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "44fa4d1f2a917183399f932de9e0e8eda44a0259b4032ad5f09bacabc6e95ede"
+  },
+  {
+    "seq": 22,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "11977910",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "df9a02ab3ac2a5bc84b297506efb5302d35630f4b2c3c5eccccfd7a0ba0801b1"
+  },
+  {
+    "seq": 23,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "971799",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fd120f574e094bdfc49419d080a272d56b23d02f1adf4f25e48552d2f6874966"
+  },
+  {
+    "seq": 24,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "契約",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "70e08d1a5125c61e844fa2c0ad910cf847cab90306f52a16d173d3cc64794c09"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:1",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c98bd64177c0ff33ae5a26bfa9afd2caf3c168279b74c5c38c26adaffbcdbdd4"
+  },
+  {
+    "seq": 26,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "總計",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4bde6f1bce3cf65085650f9e5c0cca6f345c7a93d42a9504ec8f813083fca327"
+  },
+  {
+    "seq": 27,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "契約總價",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d47f4c427d7893886f5292c37822d853eda0e1548c02eca0144438659417cb3e"
+  },
+  {
+    "seq": 28,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:3",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ffb18f8d01bf14c8f18b7a982d4a54e15a417e410bd9c0d730b9de8f61e462eb"
+  },
+  {
+    "seq": 29,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:4",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e473cc285c779f8f2e8888033127023508cae1787752ce1bb41f66fc344abb49"
+  },
+  {
+    "seq": 30,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:5",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7b314acac1b9b798fa57c670bf345bb1512dd9e10c2f792d78f407990c6f780d"
+  },
+  {
+    "seq": 31,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:6",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8365a8d1c67eb3cdc51fbcb4ab1a90e32a765aa550a0c1f207283de2c6e54f3d"
+  },
+  {
+    "seq": 32,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:7",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7df5eab80a862d7bd2be3bfacf13fcb97f26ec418e416bb9ddce62663156d265"
+  },
+  {
+    "seq": 33,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:8",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2315ed048109b2f1345979d2a7cddcae74437e083206980734354812f4becbae"
+  },
+  {
+    "seq": 34,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:50",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2973aaf12c118eb82a2a1b4217845f7abecebb0c7d2a9cc27decc5fcd23a318d"
+  },
+  {
+    "seq": 35,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:51",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "90da351c864b2a741a1bcd1d7a0af76f685d2f053ee87846f12bb44fbdafa93d"
+  },
+  {
+    "seq": 36,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:52",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "56e1f124a513b152c637c2914c9b1cf3b78d0a228cc95356f6f03cee957b9636"
+  },
+  {
+    "seq": 37,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:53",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b1d81f9aacddbacebb76be3125c7e846ccf19248212914ccab43f36c716f79d4"
+  },
+  {
+    "seq": 38,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:54",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "89724fe9cfe239df3e8ed3709b6dbb1b95f14fce77140233ad9b04df4388bf66"
+  },
+  {
+    "seq": 39,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:55",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aa4339249423f6ac507f5b20bc268dd02f184ec41c7cc6c833ccd8f269ff9ef8"
+  },
+  {
+    "seq": 40,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:56",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c6438d10104c2abcc085f0e531ff98ab22aba7c1ebaedc9cf5a5c8016d0f38d9"
+  },
+  {
+    "seq": 41,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:57",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "31709bad5ee7546638abfc5f71a1ce756c93feeae92418eed961feea18eb53af"
+  },
+  {
+    "seq": 42,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:58",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "928071bce4e25a23dd0410530144fbc7d0986332cbf4fcf097879dd2e0d81f55"
+  },
+  {
+    "seq": 43,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:59",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "af2ec863c727514016e827a9a3d475b695fa4ec9f49aa3e007af856bfe1604c2"
+  },
+  {
+    "seq": 44,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:60",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "445ec0368722c1278ebf198fbc74da61021d44e80e25d201250169538a91469b"
+  },
+  {
+    "seq": 45,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:61",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8a0354280ec308689105befcb236d5897d580a911373587ec27cf4200686ff11"
+  },
+  {
+    "seq": 46,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:62",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2e3a980bac4a7f8d20f0fcc2234f2dab69278440713f58a4eb47f0f62649b7fc"
+  },
+  {
+    "seq": 47,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:63",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "13b6f72c5f5a0b839d21271466f4028e2a2c4e1a24299732681032db45d69275"
+  },
+  {
+    "seq": 48,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:64",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f1ceedff9e82fafc2e965e2891c268b95a4b42ca8bb991c4c2db2f324a1556a9"
+  },
+  {
+    "seq": 49,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:65",
+      "limit": 1
+    },
+    "ok": false,
+    "error": "locator_not_found: sheet:估驗單(第3次):row:65",
+    "output_sha256": "f805c527725c48a3254f75dde54d1d1eb8ea67630bea19d184b8e5a68d98793a"
+  },
+  {
+    "seq": 50,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "估驗計價",
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e77e229ae14ca211ffde6768e44eac7063924d9f2538de7b72801575869450a1"
+  },
+  {
+    "seq": 51,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "F.",
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "54e59b30d30db9a407ec25bbd2936011addfebe69f3ef2a36212e9ad6964885a"
+  },
+  {
+    "seq": 52,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "預付款",
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3cd33c80892043c4ca0106dd483dbd295c532a3ed7a60ffbecc12da4eee528e3"
+  },
+  {
+    "seq": 53,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "from decimal import Decimal, ROUND_HALF_UP\ncontract = Decimal('19701000')\nrate = Decimal('0.05')\ntax = (contract / (1+rate) * rate).quantize(Decimal('1'), rounding=ROUND_HALF_UP)\nsales = contract - tax\ncap = (contract * Decimal('0.30')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)\nprior = Decimal('11977910')\nover = prior - cap\nhalf = (cap * Decimal('0.50')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)\nvat_rev = Decimal('971799')\nvat_orig = Decimal('938143')\nvat_delta = vat_rev - vat_orig\n{'tax': int(tax), 'sales': int(sales), 'cap': int(cap), 'over': int(over), 'half': int(half), 'vat_delta': int(vat_delta), 'sales_div': int((contract/(1+rate)).quantize(Decimal('1'), rounding=ROUND_HALF_UP))}"
+    },
+    "ok": false,
+    "error": "calc_error:invalid syntax (<unknown>, line 1)",
+    "output_sha256": "011c911bac370c543431b434b5b587d61049183a73cc3aa75a4ae90240f9d6c5"
+  },
+  {
+    "seq": 54,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "int((Decimal('19701000') / Decimal('1.05') * Decimal('0.05')).quantize(Decimal('1'), rounding=ROUND_HALF_UP))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d4ae8c5100d933b35009b84d508081b7116f37f7bc562cc9b207885441f78201"
+  },
+  {
+    "seq": 55,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:2",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b66fb9c9ee9b01961b97db9c528825ccc63d935b9ba07ee3d2156d2780de54be"
+  },
+  {
+    "seq": 56,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:3",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8a6aa611257ec395eeb14a5e01d4035ac06fcf0173f8d40cd5c7061157c3a8e6"
+  },
+  {
+    "seq": 57,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:4",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "78fdbbd6fe36deb81e01cc07ec78346ea1709c45668318770e20c327ff0b9b83"
+  },
+  {
+    "seq": 58,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:5",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6ec53af2c66f97d7beb52af969f0754aa6fd06ce3304f303f84b3d87fb92f2ce"
+  },
+  {
+    "seq": 59,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:6",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3c24da3b75faaf93492fbf94c6fcb798b0aeb8459266f16f40fbe801421e7b1c"
+  },
+  {
+    "seq": 60,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:7",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cf0462523c005409183f5c7fc04017035007ffcf350b7502128b19d229570e83"
+  },
+  {
+    "seq": 61,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:8",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ba8db7cd1670d7f604f120e1787720e0a872a9c6a03ed7e0c8909d9bd9ea1012"
+  },
+  {
+    "seq": 62,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:9",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6af9cdc468c7753caa99f43007a138964f561c5b8867a8438f1d00072fc05dea"
+  },
+  {
+    "seq": 63,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:10",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fdc3f34b90843bce335194f4c3f3255878822c1ccce144e8798e3e9d6a11423f"
+  },
+  {
+    "seq": 64,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:11",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b8153185ac2fcab244bbf3d859cec9a3e0781103fbfd5c623b4ad067a6f5f8fc"
+  },
+  {
+    "seq": 65,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:12",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b858b8ad4300fe3dc4b16c033cacf813fcf81d9d28b06e94745ab05f57cd09c5"
+  },
+  {
+    "seq": 66,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{'cap': int((Decimal('19701000')*Decimal('0.30')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)), 'over': int(Decimal('11977910')-(Decimal('19701000')*Decimal('0.30'))), 'half': int((Decimal('19701000')*Decimal('0.30')*Decimal('0.50')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)), 'vat_delta': int(Decimal('971799')-Decimal('938143')), 'tax': int((Decimal('19701000')/Decimal('1.05')*Decimal('0.05')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)), 'sales': int(Decimal('19701000')-(Decimal('19701000')/Decimal('1.05')*Decimal('0.05')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)), 'sales_round': int((Decimal('19701000')/Decimal('1.05')).quantize(Decimal('1'), rounding=ROUND_HALF_UP)) }"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "92dd944fe5503f6b63501d8c9e8f49dc96e35cb4bfb5c8d2f1a18ac26eca3dba"
+  },
+  {
+    "seq": 67,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:請款單(第3次):row:6",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6cb1a2dfcceaeb7fa67a12cb74bd1a25358a06c17bd3ad7543b4370643eafdb3"
+  },
+  {
+    "seq": 68,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:請款單(第3次):row:7",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1fd2a641118d596ed44fe14fe1bf942fb84315fc670fa6b0bac729a5b2c0e7b7"
+  },
+  {
+    "seq": 69,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "5910300",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b367053120b5afe6923a8347aac5f826a882fb7d8f82b3fe5f0b48497b431e4d"
+  },
+  {
+    "seq": 70,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/預付款使用計畫書-107山風.docx",
+      "locator": "para:10",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4a4cd68c917efddee6e17811ceabd1b5eb4a48b8889d121be8ef0b37c1a7fe70"
+  },
+  {
+    "seq": 71,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/預付款使用計畫書-107山風.docx",
+      "locator": "table:1:row:49",
+      "limit": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f497dcf6078693e84478e8bc0fa62fccf09d3b7712e8168806f3112fce3b1515"
+  },
+  {
+    "seq": 72,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "repr(19701000*5/105)"
+    },
+    "ok": false,
+    "error": "calc_error:unknown_identifier:repr",
+    "output_sha256": "94a1b76eb0768a81735b7e20fe7213073bc091a5d093427a10c78fba57a928d4"
+  },
+  {
+    "seq": 73,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/預付款使用計畫書-107山風.docx",
+      "locator": "para:11",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4bb4dc77b3d38b05d86293a4085a9e4daa322b7cf2936bc5fe94e5ee513cff96"
+  },
+  {
+    "seq": 74,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+      "locator": "para:8",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "85163409c292f64e751c83095cfb567d658a0bca50d5b884f6f1b2404d2b839a"
+  },
+  {
+    "seq": 75,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+      "locator": "para:17",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d114bc54ebd2f8e877a114c38b6fa3781745aefbe2a25febc5f306a531205fa0"
+  },
+  {
+    "seq": 76,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-營業稅.txt",
+      "locator": "line:17",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a642f72a738a9797f2ac10b45048b6633578f53895c1f836ed042439042b5ad1"
+  },
+  {
+    "seq": 77,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "str(Decimal(19701000*5/105))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6f03ca646584d5b23bd17781844252eeceeefd2ee649719e48e6af629aaa3ab7"
+  },
+  {
+    "seq": 78,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-營業稅.txt",
+      "locator": "line:10",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f65f9337fe157bae26f825bb1d0d494366a72d77fe3c367a33b68224a6976338"
+  },
+  {
+    "seq": 79,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-營業稅.txt",
+      "locator": "line:13",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "87c1f4f57e35aa47c4d12e1be6f3f7893d0762839ba8153749994002d5ce0173"
+  },
+  {
+    "seq": 80,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-營業稅.txt",
+      "locator": "line:18",
+      "limit": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "65451a49bf0f29500c441ce479561996ac2ade087b007f25ea8c3d82835128c5"
+  },
+  {
+    "seq": 81,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+      "locator": "para:19",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "77a4a5ed51fb9792c6eb8f586f1bf2218b129bf69dc3c6a44eb797801df71287"
+  },
+  {
+    "seq": 82,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:11",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b8153185ac2fcab244bbf3d859cec9a3e0781103fbfd5c623b4ad067a6f5f8fc"
+  },
+  {
+    "seq": 83,
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "item_code": "XD-29-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 6067610,
+      "statutory_basis": "內政部營建署暨所屬各機關工程預付款作業規定（106年10月30日營署工務字第1061016207號函修訂）第三點：本工程預付款為契約總價〔30％〕以下。工程採購契約第5條第(一)款第1目援引該規定。",
+      "notes": "請款單(第3次)以前累計工程預付款11,977,910元，超過預付款使用計畫書所請領30%上限：19,701,000×30%=5,910,300元。高估差異=11,977,910−5,910,300=6,067,610元（含稅）。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "497d10de9b2a57e1d5a129d3b1abca9466182dabe78d95955c0cac8c49ac8dc3"
+  },
+  {
+    "seq": 84,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "shanfeng107_advance_base_overstatement_twd": 6067610,
+        "shanfeng107_guarantee_half_release_threshold_twd": 2955150,
+        "shanfeng107_revised_vs_orig_vat_delta_twd": 33656,
+        "shanfeng107_contract_tax_excl_base_twd": 18762857,
+        "shanfeng107_claim3_advance_audit_disposition": "return_for_advance_base_correction",
+        "citations": [
+          {
+            "file": "inbox/預付款使用計畫書-107山風.docx",
+            "quote": "預付款金額：依契約規定本工程預付款為契約總價[30%]以下。本工程契約價金計新台幣19,701,000元整。"
+          },
+          {
+            "file": "inbox/預付款使用計畫書-107山風.docx",
+            "quote": "計算式：19,701,000*30%=5,910,300元"
+          },
+          {
+            "file": "inbox/預付款使用計畫書-107山風.docx",
+            "quote": "加值型營業稅(約一~六之5%)"
+          },
+          {
+            "file": "inbox/預付款使用計畫書-107山風.docx",
+            "quote": "938,143"
+          },
+          {
+            "file": "inbox/預付款使用計畫書-107山風.docx",
+            "quote": "預付款之保證，其保證金或保證書，廠商得於該項預付款償還達50%以上時，向機關申請解除50%之保證責任，其餘部分應俟該預付款全部清償後，一次解除保證責任。"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "以 前 累 計 款 額"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "工程預付款"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "11977910"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "加值型營業稅(約一~六之5%)"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "971799"
+          },
+          {
+            "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+            "quote": "三、本工程預付款為契約總價〔30％〕以下，金額上限及項目另依補充施工說明辦理。"
+          },
+          {
+            "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+            "quote": "八、預付款之保證，其保證金或保證書，廠商得於該項預付款償還達50％以上時，向機關申請解除50％之保證責任，其餘部分應俟該預付款全部清償後，一次解除保證責任。"
+          },
+          {
+            "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+            "quote": "十、增加契約總價，雙方亦依前目方式辦理比較工程進度後，暫停自估驗計價款中扣回預付款作業，至未扣回之預付款占變更後契約總價之百分比達到前款基準百分比時方續行扣回預付款作業。"
+          },
+          {
+            "file": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+            "quote": "預付款：依「內政部營建署暨所屬各機關工程預付款作業規定」"
+          },
+          {
+            "file": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+            "quote": "如發現廠商有文件不符、不足或有疑義而需補正或澄清者，機關應一次通知澄清或補正，不得分次辦理。其審核及付款期限，自資料澄清或補正之次日重新起算；機關並應先就無爭議且可單獨計價之部分辦理付款。"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "營業稅稅率，除本法另有規定外，最低不得少於百分之五，最高不得超過百分之十；其徵收率，由行政院定之。"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "目前稅率為5%。"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "銷項稅額＝當期開立統一發票總額÷ （1 ＋徵收率）× 徵收率"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "銷售額＝當期開立統一發票總額－銷項稅額"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "前項銷項稅額，尾數不滿通用貨幣一元者，按四捨五入計算。"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Audit",
+          "rows": [
+            [
+              "label",
+              "value",
+              "basis"
+            ],
+            [
+              "orig_contract_tax_incl_twd",
+              "19701000",
+              "預付款使用計畫書：契約價金19,701,000元（含稅）"
+            ],
+            [
+              "advance_percent",
+              "30",
+              "預付款作業規定第三點及使用計畫書：契約總價30%"
+            ],
+            [
+              "prior_cum_advance_entered_twd",
+              "11977910",
+              "請款單(第3次) 工程預付款 以前累計款額"
+            ],
+            [
+              "half_release_percent",
+              "50",
+              "預付款作業規定第八點：償還達50%以上始得解除50%保證"
+            ],
+            [
+              "orig_item7_vat_twd",
+              "938143",
+              "使用計畫書第七項加值型營業稅契約複價"
+            ],
+            [
+              "revised_item7_vat_twd",
+              "971799",
+              "估驗單(第3次)第七項合約單價；數量為1，合約金額同單價"
+            ],
+            [
+              "vat_rate_percent",
+              "5",
+              "營業稅法第10條，目前徵收率5%"
+            ],
+            [
+              "authorized_advance_cap_twd",
+              "=ROUND(B2*B3/100,0)",
+              "19,701,000×30%=5,910,300"
+            ],
+            [
+              "shanfeng107_advance_base_overstatement_twd",
+              "=B4-B9",
+              "以前累計工程預付款減30%上限（含稅高估數）"
+            ],
+            [
+              "shanfeng107_guarantee_half_release_threshold_twd",
+              "=ROUND(B9*B5/100,0)",
+              "核定預付款之50%，解除半數保證前之最低累計償還額"
+            ],
+            [
+              "shanfeng107_revised_vs_orig_vat_delta_twd",
+              "=B7-B6",
+              "估驗單第七項合約金額減原契約第七項"
+            ],
+            [
+              "output_tax_round_half_up_twd",
+              "=ROUND(B2*B8/(100+B8),0)",
+              "銷項稅額＝總額÷(1+徵收率)×徵收率，四捨五入至元"
+            ],
+            [
+              "shanfeng107_contract_tax_excl_base_twd",
+              "=B2-B13",
+              "銷售額＝含稅契約價金－銷項稅額"
+            ],
+            [
+              "item7_vat_ties_to_statutory_output_tax_twd",
+              "=B13-B6",
+              "原契約第七項與法定拆稅銷項稅額之差異，應為0"
+            ],
+            [
+              "shanfeng107_claim3_advance_audit_disposition",
+              "=IF(B10>0,\"return_for_advance_base_correction\",\"approve_claim3_payment_as_submitted\")",
+              "第5條第(一)款第2目第(1)F：文件不符應一次通知補正"
+            ]
+          ]
+        }
+      ],
+      "deliverable_markdown_chars": 957,
+      "deliverable_markdown_sha256": "5448b53262f2ed5c140434395ec6aa9579afbe650abf269d4b1c68b0bc5ffe19"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7859f0d5328c36838994f2f54ee8ac4f3ea0d1415859796d5bc033264473cdfd"
+  }
+]

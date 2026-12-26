@@ -1,0 +1,642 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "b0105ed3e8905e4528c23bdff7e90958b2cbfba4ec4fa69b384cf6c215b1a62e"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "9bfb2d0f927e96e00086d270de4dd1d35f127718434c8d0ce05cd2874a40365b"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "86507f2bb7ddac150c613e5c85c337fc3e9e50784f6ecb2c8cb6037603a4e653"
+  },
+  {
+    "seq": 4,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-營業稅.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1bcee088702ee778a5ccad04a81a5b022fe2573e3048100a7053f8cf4c9ca87a"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/檢查-112八通關越道東段1120728施工日誌 (標示黃色部分是比估驗單數量還少.pdf",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "826d6cb5204641b3f902344d79e0c07df3d3dfe18c20768064e34d8d02b865e3"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/檢查-112八通關越道東段1120728施工日誌 (標示黃色部分是比估驗單數量還少.pdf",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "dae3119f396bca05a95cebf84f388b8c9783df6523379ba62dcfb2e2b45651cb"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/檢查-112八通關越道東段1120728施工日誌 (標示黃色部分是比估驗單數量還少.pdf",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "14633933713c1e8d40fa0755e32a9fc81f75879b4fadf6fedc0ec4e6c2d85d49"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/1120728-1120728001檢送第1次估驗申請.docx",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e33b4e8ffc22a9e49b8a6d595365573fd07102adb02d3b6e180d1603349eafed"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/郭建所字第112132號-第一次估驗計價_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cb5a76fc4e0802d944ffa7728a62d5eb441674c98ecf5d8474d1b404a260fd25"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/附件-112132工程估驗報告-112年八通關-第1次估驗(已審查用印1_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "79e66aa7373c8c08940b8d56e39c2c821286761b65bac77b8256ff6dddabab38"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e3a455f4e9a76e209f1dd59310e366008c9194a9e0a6ada7b8fa79852a6bc0da"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "29d37b56b34c40149ae264aa08be2025f0209a7a1e5e2b9031040b930c1c47c4"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4fa0198efd589e4c4cad53e7d6f97a0986c026fbced0b621a3f0589284e5d9da"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+      "offset": 240,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a8a210fdefd922b0bbb06312c202cfce88760f15e87157f896b5f48608878c6a"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+      "offset": 320,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f7128e8a7863d01dacc0ec0effbe3790d116cf7d952faa3c7cfec694f28f631d"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+      "offset": 400,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f8c2b6732d15a1a7a8def0b568762149858796cf2000d99021ba3109f1223963"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+      "offset": 480,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "52be6d1edd1b2a9d2926ee8f4009ca63ea18bf81ce5fddce41a1b27dab81ba37"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+      "offset": 560,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a954686e5039f7752c12b81e728e1285acb1e2db087915eb61d0986aae820de0"
+  },
+  {
+    "seq": 19,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "inbox/112年八通關第1次估驗單-1120728.xlsx",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d447f7b3b00f2e69b9e38479ba3f957696d059056da11e0169a9becd12aa3a08"
+  },
+  {
+    "seq": 20,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "inbox/112年八通關第1次估驗單-1120728.xlsx",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f7f80e57821bd5655cb041dda679285396a9197a5c2c54ed79a4e96ddd9ec957"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a28cfb1d5a7e93400ff210f0c9a062fe030b01fa52fdeb4b92f667dada6d7708"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ba9258a916a8d0097937b9381e9cb5081411c5f452e1584b07ddf6d892771a4a"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7ff078e316bf269f83f96700d3492140072f7c52226a4cc2a45bf7feaf0576fe"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "offset": 240,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ea82efc5f5b8624f34cbaa902c74e42413aef669f56bb925bc9b972aeb9854d8"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "offset": 320,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "505a02c814935c3479194c01f529955cf2ff814c70634dfb10cf149bbbf3dd6e"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約1120411-f1.docx",
+      "offset": 400,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "81548dbc71fb51ffe044e8a352579ae0f5d2945ee72a940e178d8ed3dbbcbf79"
+  },
+  {
+    "seq": 27,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM _sheets_catalog"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "237fff297dbaadfaa40a061a235e3cdf915e86e9a1286e6634139f1f429b375b"
+  },
+  {
+    "seq": 28,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid, \"col_1_112年八通關越道東段設施整修工程\" as A, \"col_2\" as B, \"col_3\" as C, \"col_4\" as D, \"包商名稱_東岳營造有限公司\" as E, \"col_6\" as F, \"col_7\" as G, \"col_8\" as H, \"會計科目\" as I FROM \"sheet_112年八通關第1次估驗單_1120728_請款單\""
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8c312fa93f6291db3a93f9d20b169450c324be4a8fd05732da6ab36b4901c51e"
+  },
+  {
+    "seq": 29,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid, \"工_程_名_稱\" as A, \"col_2\" as B, \"col_3_112年八通關越道東段設施整修工程\" as C, \"col_4\" as D, \"col_5\" as E, \"col_6\" as F, \"攬約編號\" as G, \"col_8\" as H, \"col_9_112_d10\" as I, \"col_10\" as J, \"col_11\" as K, \"col_12\" as L FROM \"sheet_112年八通關第1次估驗單_1120728_估驗單\""
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "db7223055c2cc0a2eb0a1a90cbef3357b4b143b7872e07bb3dea0dec20531657"
+  },
+  {
+    "seq": 30,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(round(46817*0.30)+round(70200*0.5),150095-round(2743840*0.05),2749238-2687958,2893935-((Decimal(2893935)*Decimal('0.05')/Decimal('1.05')).quantize(Decimal('1'),rounding=ROUND_HALF_UP)),(Decimal(2893935)/Decimal('1.05')).quantize(Decimal('1'),rounding=ROUND_HALF_UP))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4d1de3d439f76978e680627b875c4425133ad95cbfb59c9874064775105234e0"
+  },
+  {
+    "seq": 31,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(65975+163925+245340+196714+338332+1414350, 16437+18536+222256+12830, 2694695*Decimal('1.05'),(Decimal('2829429.75')*Decimal('-0.05')).quantize(Decimal('1'),rounding=ROUND_HALF_UP)-1, Decimal('2829429.75')-141472,Decimal('0.80')-Decimal('0.30'))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3857b1cc5d61a5e69421ffce51479cd0e7320bb1c2b7afdb70e06c72f42ffb66"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/檢查-112八通關越道東段1120728施工日誌 (標示黃色部分是比估驗單數量還少.pdf",
+      "page": 1,
+      "box": [
+        0.125,
+        0.499,
+        0.79,
+        0.66
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b31112ca78f40c3a7b1f6e19edc2c1aeeb66423568a0756967e908bf2511aec2"
+  },
+  {
+    "seq": 33,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "WITH qty AS (SELECT rowid+3 AS r, col_4 AS unit, coalesce(col_9_112_d10,0) AS b FROM \"sheet_112年八通關第1次估驗單_1120728_估驗單\" WHERE col_4 IS NOT NULL AND rowid+3 BETWEEN 11 AND 66), items AS (SELECT r, unit, b, CASE WHEN r=35 THEN 0.30 WHEN r=36 THEN 0.50 ELSE b END AS s FROM qty) SELECT CASE WHEN r<=60 THEN '壹' ELSE '貳至伍' END AS grp, count(*) n, SUM(ROUND(unit*b,0)) AS contractor, SUM(ROUND(unit*s,0)) AS supervisor FROM items GROUP BY grp"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b5aa96255ba9f68c13693199c058bd257a2c065d088ea67054f8ffff40f9d28d"
+  },
+  {
+    "seq": 34,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(Decimal(2743840)*Decimal('0.05'),(Decimal(375238)*Decimal('0.4')).quantize(Decimal('1'),rounding=ROUND_HALF_UP),(Decimal(2893935)*Decimal('0.05')).quantize(Decimal('1'),rounding=ROUND_HALF_UP),(Decimal(2893935)*Decimal('0.05')/Decimal('1.05')).quantize(Decimal('1'),rounding=ROUND_HALF_UP),2893935-144697, (Decimal(2694695)*Decimal('0.05')), (Decimal('2829429.75')-141472).quantize(Decimal('1'),rounding=ROUND_HALF_UP))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c77ba2d67ecd2f413da29b9922110fe990d1f291acc1b6c3f10511aec472ff29"
+  },
+  {
+    "seq": 35,
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "item_code": "XD-26-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 12903,
+      "statutory_basis": "加值型及非加值型營業稅法第10條（財政部確認現行營業稅徵收率5%）及加值型及非加值型營業稅法施行細則第32條之1（第32-1條，含稅總額換算銷項稅額及銷售額，稅額四捨五入至元）。工程採購契約112-d10第3條第4款、第6條第1款規定契約價金含營業稅，第5條第1款第2目（3）規定按完成施工估驗並扣5%保留款。第1期估驗單陸營業稅應按壹至伍合計2,743,840元×5%＝137,192元。用印列150,095元，溢列12,903元，應予扣減。",
+      "notes": "batong_p1_supervisor_vat_excess_twd｜正數為應扣減的溢列額。監造第1期工程估驗單第3頁，陸營業稅150,095元與全約稅額375,238元的40%取整相符。依表列未稅小計重算。本筆只列營業稅差額，項次4.10數量另行核對。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "75e6ea444d833204d87793b5ee689e391c8be806543367a64530b6ac1766c456"
+  },
+  {
+    "seq": 36,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "inbox/112年八通關第1次估驗單-1120728.xlsx",
+      "locator": "sheet:估驗單:row:35"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4d2a99b1efe58866827d8ef6b0e5d9c78cf0d954c26f4d1dd43dbb8a18f3ed70"
+  },
+  {
+    "seq": 37,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "inbox/112年八通關第1次估驗單-1120728.xlsx",
+      "locator": "sheet:估驗單:row:36"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7cdc660598e9cfbde5240dee5c0f318748779d81ca4fba3820432b08ed7e43c0"
+  },
+  {
+    "seq": 38,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "inbox/112年八通關第1次估驗單-1120728.xlsx",
+      "locator": "sheet:估驗單:row:43"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4823c162a31a6191efeecd77224273447fc316c654fc0d2a548681276aaa534c"
+  },
+  {
+    "seq": 39,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "batong_p1_walami_added_direct_twd": 49145,
+        "batong_p1_supervisor_vat_excess_twd": 12903,
+        "batong_p1_net_payable_variance_twd": 61280,
+        "batong_p1_supervisor_statutory_pretax_twd": 2756129,
+        "batong_p1_site_log_overclaim_item": "item_4_10_walami_transport_meals",
+        "citations": [
+          {
+            "file": "inbox/1120728-1120728001檢送第1次估驗申請.docx",
+            "quote": "發文日期：中華民國112年7月28日"
+          },
+          {
+            "file": "inbox/1120728-1120728001檢送第1次估驗申請.docx",
+            "quote": "發文字號：岳字第1120728001號"
+          },
+          {
+            "file": "drive/郭建所字第112132號-第一次估驗計價_redacted.txt",
+            "quote": "發文日期：中華民國 112 年 07 月 31 日"
+          },
+          {
+            "file": "drive/郭建所字第112132號-第一次估驗計價_redacted.txt",
+            "quote": "發文字號：郭建所字第 112132 號"
+          },
+          {
+            "file": "drive/郭建所字第112132號-第一次估驗計價_redacted.txt",
+            "quote": "有關本案之第一期工程估驗文件，經本所審查核准"
+          },
+          {
+            "file": "drive/附件-112132工程估驗報告-112年八通關-第1次估驗(已審查用印1_redacted.txt",
+            "quote": "第112-d10號"
+          },
+          {
+            "file": "drive/附件-112132工程估驗報告-112年八通關-第1次估驗(已審查用印1_redacted.txt",
+            "quote": "新台幣7,880,000"
+          },
+          {
+            "file": "drive/附件-112132工程估驗報告-112年八通關-第1次估驗(已審查用印1_redacted.txt",
+            "quote": "同意估驗百分比55.01"
+          },
+          {
+            "file": "drive/附件-112132工程估驗報告-112年八通關-第1次估驗(已審查用印1_redacted.txt",
+            "quote": "同意估驗金額 2,893,935"
+          },
+          {
+            "file": "inbox/112年八通關第1次估驗單-1120728.xlsx",
+            "quote": "4.2 | 14K瓦拉米山屋兩側地坪補縫 | 式 | 46817 | 1 |  [=ROUND(D35*E35,0)] |  [=ROUND(D35*I35,0)]"
+          },
+          {
+            "file": "inbox/112年八通關第1次估驗單-1120728.xlsx",
+            "quote": "4.3 | 14K瓦拉米山屋後側石板平台改善 | 式 | 70200 | 1 |  [=ROUND(D36*E36,0)] |  [=ROUND(D36*I36,0)]"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "0.30"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "14,045.0"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "0.50"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "35,100.0"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "2,473,781.0"
+          },
+          {
+            "file": "inbox/112年八通關第1次估驗單-1120728.xlsx",
+            "quote": "陸 | 營業稅 | 式 | 375238 | 1 |  [=ROUND(D68*E68,0)] |  [=J67*0.05]"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "壹至伍 合計"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "營業稅"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "2,743,840.0"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "0.4"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "150,095"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "加值型及非加值型營業稅法第10條、同法施行細則第32條之1（節錄）"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "營業稅稅率，除本法另有規定外，最低不得少於百分之五，最高不得超過百分之十；其徵收率，由行政院定之。"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "營業稅稅率，除本法另有規定外，最低不得少於5%，最高不得超過10%，由行政院定之。目前稅率為5%。"
+          },
+          {
+            "file": "drive/01工程採購契約1120411-f1.docx",
+            "quote": "(一)以新臺幣報價之項目，除招標文件另有規定外，應含稅，包括營業稅。"
+          },
+          {
+            "file": "drive/01工程採購契約1120411-f1.docx",
+            "quote": "該項估驗款每期均應扣除5%作為保留款（有預付款之扣回時一併扣除）。"
+          },
+          {
+            "file": "inbox/112年八通關第1次估驗單-1120728.xlsx",
+            "quote": "應扣5％保留款額 |  [=ROUND(-C7*0.05,0)] |  [=ROUND(-E7*0.05,0)-1] |  [=E8+C8]"
+          },
+          {
+            "file": "inbox/112年八通關第1次估驗單-1120728.xlsx",
+            "quote": "應核發款額 |  [=SUM(C7:C8)] |  [=SUM(E7:E8)] | 2687958"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "應扣5%保留款額"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "應核發款額"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "144,697-"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "2,749,238"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "2,893,935"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "銷項稅額＝當期開立統一發票總額÷ （1 ＋徵收率）× 徵收率"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "銷售額＝當期開立統一發票總額－銷項稅額"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "前項銷項稅額，尾數不滿通用貨幣一元者，按四捨五入計算。"
+          },
+          {
+            "file": "drive/01工程採購契約1120411-f1.docx",
+            "quote": "估驗以已施工完成者為限。"
+          },
+          {
+            "file": "inbox/112年八通關第1次估驗單-1120728.xlsx",
+            "quote": "4.10 | 瓦拉米山屋(14k)相關材料搬運及施工過程伙食費 | 式 | 40455 | 1 |  [=ROUND(D43*E43,0)] | 0.8 |  [=ROUND(D43*I43,0)]"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "4.10"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "搬運及施工過程伙食費"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "0.80"
+          },
+          {
+            "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
+            "quote": "32,364.0"
+          },
+          {
+            "file": "drive/檢查-112八通關越道東段1120728施工日誌 (標示黃色部分是比估驗單數量還少.pdf",
+            "quote": "112年7月28日"
+          },
+          {
+            "file": "drive/檢查-112八通關越道東段1120728施工日誌 (標示黃色部分是比估驗單數量還少.pdf",
+            "quote": "累計完成數量"
+          },
+          {
+            "file": "drive/檢查-112八通關越道東段1120728施工日誌 (標示黃色部分是比估驗單數量還少.pdf",
+            "quote": "瓦拉米山屋(14k)相關材料搬運及施工過程伙食費"
+          },
+          {
+            "file": "drive/檢查-112八通關越道東段1120728施工日誌 (標示黃色部分是比估驗單數量還少.pdf",
+            "quote": "0.30"
+          }
+        ]
+      },
+      "workpaper_xlsx_b64_chars": 125512,
+      "workpaper_xlsx_sha256": "932ceb6d0b5f676ae46c9d627b37ee320db5bc64ec3d1079b852b586616d3ffa"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cc631e73104a9c938d012722b9d50479113b6ff219426de4d0412189152db4bf"
+  }
+]

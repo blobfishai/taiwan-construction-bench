@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 59,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-44-01",
+    "view_id": "view_a",
+    "as_of_date": "2023-09-18",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "f7e13c5b61af869c1adaa26a1f966b8b3f19981a7af02443d238f191684c4e79",
+    "visible_count": 5,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+      "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+      "drive/2023-09-15_營玉園字第1121008856號公告-開放八通關入園_redacted.txt",
+      "inbox/112八通關-第二次變更(1120918(用印_redacted.txt"
+    ],
+    "opened_count": 5,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-44-01-RFI1",
+        "subject": "退回112-d10第二次變更設計預算書：未附數量單價明細，路徑崩塌清理應先現場複測",
+        "recipient_role": "AGENCY_PM",
+        "ruling_code": "PCC-CO2-BOQ-SURVEY",
+        "rationale": "監造審查日期2023-09-18。合約112-d10「112年八通關越道東段設施整修工程」第二次變更設計預算書僅有封面（編製日期中華民國112年9月），未附變更概要、預算明細、數量計算與單價分析，不能作為完整送審。第1次變更壹.八.8.6路徑崩塌簡易清理，2023-08-23明細表變更後數量與備註為488公尺、未稅單價430元/公尺、直接工程費209,840元；2023-08-31修正概要同項直接工程費為266,520元。隱含未稅單價266,520/488－430＝116元/公尺（四捨五入至整數）。颱風災損整修直接工程未稅由2023-08-21草案颱風災損整修小計830,095元增至2023-08-31累計新增項目金額963,354元，淨增133,259元。含稅本次變更後總預算由2023-08-23之8,396,264元增至2023-08-31之8,571,086元，增加174,822元。2023-08-31壹.八.8.6佔該期颱風直接工程27.67%。2023-09-15營玉園字第1121008856號公告自2023-09-16起恢復八通關越嶺線入園，並載明地質不穩、常有落石與崩塌危險。八月清理長度與單價尚未固定，不得沿用為第二次變更計價依據。建議處置為退回補正：return_for_boq_and_field_survey。請機關責成設計單位補送完整工程數量單與單價分析，並依公告後現況完成路徑崩塌現場測量後再行送審。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 4,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

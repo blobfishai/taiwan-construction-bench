@@ -1,0 +1,422 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "0be0bac5f056bbe1fa3cb2c7260285b04acff98315c6a719ce06d459df0aa8a9"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "174b2301240bff57ac1df14101dc39d7e7a65d2a470013915aaf598757b28f81"
+  },
+  {
+    "seq": 3,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3a1ecd4d01e5e076947521fdb2f8f3b5e684d9253f87d17d5931fee9685ce2aa"
+  },
+  {
+    "seq": 4,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+      "offset": 100,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9526f11d2669eb0960d5046e7010287e115b4a9ab0664d4b771ab8b41765c63f"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3aec3e86f05efefdaea2dcab6f484d90655fa37e0b8f7fde692ef9b6e9c005e9"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "70cf8d228c6a7eab7262b7a420d08b3d0fd0636ec655ab1db3888dd039879a67"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+      "offset": 100,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9526f11d2669eb0960d5046e7010287e115b4a9ab0664d4b771ab8b41765c63f"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "866793686f2068e55fb630f7d516688766e02bc34c7ec5947b36049a78049e19"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fde3995315a6afcd1e82b1f101754a267c229b9ffa8df837dd7926fb8e1816ef"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "074a5d7578230b2e1dd0bd94f774d0dc4a32bd695d95109eee366e0b6529f56b"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+      "offset": 240,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f7f658021027797d4145bbe64e052c7bb8fc84e752478319f23b29d7daefff33"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "23b9305b78b32cff5bc04484f54f032aa7da9afece64214d03acee597102ca09"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cfdb8623c0f3ddd1534b765f63d0303546b9ae364ddef0256c6acbb05d7805c9"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cf2b0be84574d3fa350dbe2df99d1f26f3f6f8c9bcf786e99b57c84211c1477b"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 240,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c4e5827c4428035ef07e608763be6fe96061d397393ef2d007ac426eb12aa387"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 320,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ed842d582c80ca4e764aafffe18102ea63180281346ca52bca3201178fe4d273"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 400,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "04ded8856ab145e94791f5524590d3f77cbb4318d04556582a449424103f0edc"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 480,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7029e7ba1fc02d24a0e658ab62bb4236c9189179a701e0b977b12d2daa64d574"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 560,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8e6accc8685bc2664872920f9e51fd31c29a0be1c8df4abe7391c510cebb052d"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 640,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4f1b10cd95d41e7e13e2b24fb9a6b83886bbbeb1032299d6fc603bdd11bbf35a"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 720,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "764902282263990b887c669f34a24c60d101e3bd2770b94fcf5a3b5b02d31271"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 800,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "540ca19219b4f8278e2eb6c90d40ad40a5f4e65c149a6edae5f3d17290850177"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 880,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bbd1af6179ee0500e7863b89b1c23bdcfb8b40e6b11b83eaf388cb829efa12f2"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 960,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "af2c0f7eee5535424f2f59f0ce890fd11531d0d2f07b55770f0e5aec4b7658bb"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 26,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[max(0,25-16)+max(0,25-21)+max(0,25-26),max(0,30-16,30-21,30-26)]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a50e14411eacaa218528e840f44a600577c0add2c4a1d351c80cdd26ee809b7d"
+  },
+  {
+    "seq": 27,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-15-01-RFI1",
+      "recipient_role": "SUPERVISOR",
+      "ruling_code": "5.07.03.99",
+      "subject": "山風一號吊橋東側橋台基座下格子梁擋土牆 #6植筋深度釋疑（D-03 25公分、D-06 30公分，實測16、21、26公分）請書面指示適用深度及已植鋼筋處置",
+      "rationale": "107年度山風一號吊橋及周邊設施整修工程｜2018-12-22 查核缺點10（5.07.03.99）\n原東側橋台基座下格子梁擋土牆遭破壞處，B01 東岸平面配置圖標「既有格樑補強1式(詳圖D03)」。查核缺點10引述 D-03 設計圖 #6植筋深度為25公分，D-06 設計圖 #6植筋深度為30公分，記載現場16~21~26公分，要求「應改善並請檢討圖面衝突釋疑」。按實測順序，D-03 逐點不足9、4、0公分，D-06 逐點不足14、9、4公分。\n決定：共通不足列改善，分歧點待監造釋疑\n16、21公分兩點先列缺失改善，26公分點較25公分多1公分、較30公分少4公分，暫不認列合格。\n依圖號03《一般說明(一)》二、施工說明第6、17、19點，尺寸有疑義不得自行估算，不符處應於施工前請監造複算改正，圖說不明依監造指示施工。請監造會同設計單位核對原圖、複算，於該牆續作或隱蔽前書面回覆：\n（一）本牆 #6植筋適用深度、適用範圍與依據為何？請釐清兩圖標註，必要時檢附更正圖說。\n（二）請逐點指示已植鋼筋處置，明定16、21公分處之改善方法，26公分處可否保留或須補強、重植，以及各點複驗與放行條件。2018-12-04 第4次會議決議五（二）將植筋劑列入尚未送審資料，查核建議3要求清孔及拉拔。請參照缺點2、6、9及建議3，明定分段查驗、清孔紀錄、植筋劑送審查證與拉拔試驗之取樣、判定及見證方式。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7caf82d51bfba75325ef519505cc5dee1e75b908c194b5c390076814772de82b"
+  },
+  {
+    "seq": 28,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "shanfeng_east_wall_d03_total_shortfall_cm": 13,
+        "shanfeng_east_wall_d06_max_deficit_cm": 14,
+        "shanfeng_grid_wall_inspection_gaps": "監造缺計畫及查驗，承商缺自檢及申驗",
+        "shanfeng_adhesive_pullout_evidence_status": "會議列待送審，查核建議辦理拉拔",
+        "shanfeng_d03_d06_wall_bar_disposition": "共通不足列改善，分歧點待監造釋疑",
+        "citations": [
+          {
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "標案名稱：107年度山風一號吊橋及周邊設施整修工程"
+          },
+          {
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "查核日期：107年12月22日"
+          },
+          {
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "缺點10.原東側橋台基座下格子梁擋土牆遭破壞之植筋深度，現場16~21~26公分(D-03設計圖#6植筋深度為25公分)，惟D-06設計圖#6植筋深度為30公分，應改善並請檢討圖面衝突釋疑。 (5.07.03.99)"
+          },
+          {
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "缺點2.監造單位之監造計畫之植筋(變更設計後)品質管理標準、施工品質抽查表(抽查標準定量定性及數值量化)應補列。 (4.02.01.05)"
+          },
+          {
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "缺點6.監造單位對於施工抽查發現缺失應開立缺失改正通知(只限停留點HP施工抽查8次且無缺失)，且無植筋查驗。 (4.02.08)"
+          },
+          {
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "缺點9.施工廠商(1)施工自主檢查表內簽名欄位，不宜有品管人員(應為現場工程師)之簽名欄位。(2)原東側橋台基座下格子梁擋土牆遭破壞之植筋，無自檢表及分段查驗之申驗單。 (4.03.04)"
+          },
+          {
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "建議3.原東側橋台基座下格子梁擋土牆遭破壞之植筋前，應以風機吹出泥屑、且植筋膠黏結劑應做拉拔試驗。"
+          },
+          {
+            "file": "drive/44工程設計圖說_redacted.txt",
+            "quote": "既有格樑補強1式(詳圖D03)"
+          },
+          {
+            "file": "drive/44工程設計圖說_redacted.txt",
+            "quote": "圖           名： 東岸平面配置圖                          單位: m                      圖號： B01"
+          },
+          {
+            "file": "drive/44工程設計圖說_redacted.txt",
+            "quote": "圖   名： 一般說明(一)              單位:                          圖號： 03"
+          },
+          {
+            "file": "drive/44工程設計圖說_redacted.txt",
+            "quote": "6.本設計圖單位標示，除高程以公尺(m)、型鋼及鋼板厚度以公釐(mm)及另有註明者外，所有構件尺寸標示均以公分(cm)為單位"
+          },
+          {
+            "file": "drive/44工程設計圖說_redacted.txt",
+            "quote": "有疑義應先請設計或監造單位釋疑，不得自行估算施作。"
+          },
+          {
+            "file": "drive/44工程設計圖說_redacted.txt",
+            "quote": "如設計圖所註尺寸有錯誤及不符之處，應在施工前隨時請示監造單位複算改正。"
+          },
+          {
+            "file": "drive/44工程設計圖說_redacted.txt",
+            "quote": "19.圖說不明處，依監造單位指示說明施工之。"
+          },
+          {
+            "file": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+            "quote": "「107年度山風一號吊橋及周邊設施整修工程」第4次施工協調及進度管考會議"
+          },
+          {
+            "file": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+            "quote": "一、時間：107年12月4日（星期二）上午8時0分"
+          },
+          {
+            "file": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+            "quote": "（二）材料送審資料目前僅9項（預拌混凝土配比設計、鋼索地錨、棧道鋼材、"
+          },
+          {
+            "file": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+            "quote": "吊橋棧道顏色、鋼筋及客土袋、橋面板護欄擴張網等材料、吊橋系統"
+          },
+          {
+            "file": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+            "quote": "及地錨之鋼索試驗報告與鍍鋅量試驗報告）通過本處備查，請承商儘"
+          },
+          {
+            "file": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+            "quote": "速提送尚未送審資料（如南洋櫸木、植筋劑、PVC披覆龜甲網、塑木扶"
+          },
+          {
+            "file": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+            "quote": "手土包袋等材料）至監造單位審查，再由監造單位核轉本處備查"
+          },
+          {
+            "file": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+            "quote": "植筋劑材料送審資料"
+          }
+        ]
+      },
+      "deliverable_markdown_chars": 2020,
+      "deliverable_markdown_sha256": "d4aa5b895aead604be382eb88f3d4da6ddcf0df4663f206b97858304fd6f4d66"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bf06492e94149d9ec44025370b018b264e8be8a71de75df077ef843c49f48a77"
+  }
+]

@@ -1,87 +1,209 @@
 {
   "task_id": "XD-33-01",
-  "base_pilot_task": "XD-33-01",
-  "wing": "Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control",
-  "sop_stages": "S05 · Stage 5-6 (Nodes 69, 76)",
-  "code_pillars": [
-    "Pillar 3: PCC 03310 / CNS 3090 Concrete Lot Rules",
-    "Pillar 8: Subcontract vs Prime BOQ Audit",
-    "Pillar 5: SWCB Building-Land 30% Bond"
-  ],
-  "as_of_date": "2024-12-05",
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "Audit the 3rd (final) payment request and geotechnical monitoring subcontract for 113年度山風一號吊橋傾斜管增設工程 (Contract 113-d08, total NT$3,575,000) in ./workspace/, AND apply Taiwan public-works quality-testing, slope SWCB, and tax codes: (1) Catch the arithmetic transcription error in the contractor's payment notes, compute the corrected immediate cash disbursement and untaxed gross margin on the 11 quarterly monitoring visits vs. 智博企業有限公司; and (2) Compute contractor stamp tax on the NT$3,575,000 contract (tax-exclusive 1‰), and specify Taiwan statutory standards for: (a) PCC Chapter 03310 / CNS 3090 structural concrete compressive strength sampling increment (m3 per additional test lot above 100 m3) and single-set lower-bound deduction below f'c (in kgf/cm2), and (b) 水土保持保證金繳納及保管運用辦法第2條 statutory bond percentages for slopeland road/ditch works vs. slopeland building-land development.",
-  "deterministic_checks": [
-    {
-      "key": "contractor_note_typo_delta_twd",
-      "type": "integer",
-      "description": "Dollar discrepancy (TWD) between the true BOQ Item 二.6 total and the misprinted figure in Notes 5-6 of the 3rd payment request"
-    },
-    {
-      "key": "corrected_final_disbursement_twd",
-      "type": "integer",
-      "description": "Corrected immediate final cash disbursement in TWD after 2% warranty bond and true deferred monitoring escrow"
-    },
-    {
-      "key": "monitoring_gross_margin_untaxed_twd",
-      "type": "integer",
-      "description": "Untaxed gross margin in TWD on the 11 quarterly monitoring visits vs. 智博企業 subcontract"
-    },
-    {
-      "key": "shanfeng_stamp_tax_twd",
-      "type": "integer",
-      "tolerance": 1,
-      "description": "Contractor stamp tax in TWD on Contract 113-d08 (1‰ on tax-exclusive contract sum, truncated per Stamp Tax practice)"
-    },
-    {
-      "key": "pcc03310_concrete_lot_increment_m3",
-      "type": "integer",
-      "description": "Additional concrete pour volume increment in m3 requiring one extra compressive-strength test set under PCC 公共工程施工綱要規範第03310章"
-    },
-    {
-      "key": "pcc03310_single_set_lower_bound_delta_kgf_cm2",
-      "type": "integer",
-      "description": "Maximum allowable downward deviation below design strength f'c (in kgf/cm2) for any single 28-day concrete test set average (i.e., X in f'c - X) under PCC 第03310章"
-    },
-    {
-      "key": "swcb_building_land_bond_pct",
-      "type": "integer",
-      "description": "Statutory SWCB bond percentage (integer percentage points) for slopeland/forest building-land development (開發建築用地) under 水土保持保證金繳納及保管運用辦法第2條第4款"
-    }
-  ],
   "split": "PUBLIC",
   "wing_num": 6,
   "wing_name": "Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control",
   "category_id": 33,
   "category_slug": "33-material-submittal-and-resubmittal-audit",
-  "pilot_anchor_id": "XD-H08",
-  "has_paired_view_b": true,
-  "manifest_disjoint_file_count": 55,
-  "manifest_approx_mb": 59.14,
-  "views": {
-    "view_a": {
-      "as_of_date": "2024-12-05"
-    },
-    "view_b": {
-      "as_of_date": "2024-12-05",
-      "trigger": "Post-cutoff Shanfeng monitoring settlement adjusts tax-exclusive contract sum to NT$4,250,000 (stamp tax -> NT$4,250) and final disbursement to NT$218,500."
-    }
-  },
-  "sop_stage_code": "S05",
+  "practice_area": "Quality Control & Submittal Review",
+  "work_type": "audit",
+  "sop_stages": "Stage 6 (Nodes 85-96)",
+  "sop_stage_code": "S06",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits"
+  "world_version": "4.2.0",
+  "work_product": "workbook",
+  "as_of_date": "2023-07-20",
+  "item_dates": {
+    "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx": "2023-06-14",
+    "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx": "2023-07-20",
+    "drive/A5_redacted.txt": "2023-07-20",
+    "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt": "2023-06-30",
+    "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx": "2023-07-18"
+  },
+  "fact_source": "own_event",
+  "event_id": "C33-03",
+  "contract_id": "batong-112",
+  "written_by": "google",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "649bb25dc7c8e406aa83f2bd307455384309ca2c94071348b2c12fa38ffb88f3",
+      "date": "2023-07-20",
+      "figures": []
+    },
+    {
+      "sha256": "2e9c58d3672a6bd5e0f47c703604c5198b7c727aa5f0c3b17138326f4ee3360a",
+      "date": "2023-11-08",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
-      "tool": "rfi_submit",
+      "tool": "submittal_disposition_set",
       "required_args_subset": {
-        "rfi_id": "XD-33-01-RFI1"
+        "submittal_id": "XD-33-01-SUB1",
+        "disposition": "REJECT",
+        "statutory_basis_contains": "A5"
       }
+    }
+  ],
+  "prompt": "As of 2023-07-20, you are auditing the material submittal record for the 4.9K 佳心駐在所新設露營板 framing (item 壹.三.3.3-C型鋼) under Yushan National Park Headquarters' (玉山國家公園管理處) 112年八通關越道東段設施整修工程 contract, built by 東岳營造有限公司 under the supervision of [REDACTED_PERSON]建築師事務所. Reconcile the contractor's initial C-channel submittal (岳字第1120614002號, submittal ID XD-33-01-SUB1, whose 材料設備送審規範比較表 leaves 審查結果 blank) and its July 18 resubmittal (岳字第1120718001號, 不鏽鋼方管) against Contract Drawing A5 (圖說A5). Prepare your audit workpaper (workpaper.xlsx) with formula-driven calculations of the dimensional shortfall, wall-thickness change, and submittal turnaround period, identify any remaining specification deviation in the second submittal relative to Drawing A5, and record the formal disposition for submittal XD-33-01-SUB1 using submittal_disposition_set with the contract drawing basis.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2023-07-20"
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "batong112_deck_frame_first_submittal_width_shortfall_mm",
+      "type": "integer",
+      "tolerance": 0,
+      "description": "Compute the cross-section width shortfall (in mm, exact integer) of the first submittal's C-channel (壹.三.3.3-C型鋼- 材料設備送審規範比較表) compared with the frame cross-section width required on Contract Drawing A5 for the 4.9K 佳心駐在所新設露營板 skeleton.",
+      "counted": true,
+      "topic": "submittal",
+      "rule": "records",
+      "labels": [
+        "首次送審斷面寬度不足量(mm)",
+        "batong112_deck_frame_first_submittal_width_shortfall_mm"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "drawing_a5_width_cm": {
+          "value": 10,
+          "file": "drive/A5_redacted.txt",
+          "quote": "(須封邊及防鏽處理，10*10cm，t = 2mm以上)"
+        },
+        "first_submittal_width_cm": {
+          "value": 5,
+          "file": "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx",
+          "quote": "1.形式:C型鋼2.材質:鍍鋅3.尺寸:5×10cm"
+        }
+      }
+    },
+    {
+      "key": "batong112_deck_frame_resubmittal_thickness_delta_mm",
+      "type": "decimal",
+      "tolerance": 0.01,
+      "description": "Compute the wall-thickness reduction (in mm, rounded to 1 decimal place) from the C-channel offered in the first submittal (岳字第1120614002號) to the stainless steel square tube offered in the second submittal (岳字第1120718001號).",
+      "counted": true,
+      "topic": "submittal",
+      "rule": "records",
+      "labels": [
+        "二次送審管壁厚度差值(mm)",
+        "batong112_deck_frame_resubmittal_thickness_delta_mm"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "first_submittal_thickness_mm": {
+          "value": 2.3,
+          "file": "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx",
+          "quote": "東段設施整修工程」C型鋼(C100#×2.3mm)材料設備送審資"
+        },
+        "second_submittal_thickness_mm": {
+          "value": 2.0,
+          "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+          "quote": "材料及斷面要求，提供不鏽鋼方管(10cm×10cm×2.0mm)送"
+        }
+      }
+    },
+    {
+      "key": "batong112_deck_frame_submittal_cycle_elapsed_days",
+      "type": "integer",
+      "tolerance": 0,
+      "description": "Compute the elapsed calendar days (exact integer, simple calendar-day difference: second submittal issue date minus first submittal issue date, excluding the start date) between the contractor's first deck-frame submittal (岳字第1120614002號) and its second submittal (岳字第1120718001號).",
+      "counted": true,
+      "topic": "submittal",
+      "rule": "records",
+      "labels": [
+        "首次至二次送審歷經日曆天數(日)",
+        "batong112_deck_frame_submittal_cycle_elapsed_days"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "first_submittal_date": {
+          "value": "2023-06-14",
+          "file": "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx",
+          "quote": "發文日期：中華民國112年6月14日"
+        },
+        "second_submittal_date": {
+          "value": "2023-07-18",
+          "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+          "quote": "發文日期：中華民國112年7月18日"
+        }
+      }
+    },
+    {
+      "key": "batong112_second_submittal_remaining_a5_deviation",
+      "type": "enum",
+      "tolerance": 0,
+      "options": [
+        "profile_changed_channel_to_tube",
+        "thickness_below_drawing_minimum",
+        "material_still_galvanised_steel",
+        "outer_width_still_under_spec_cm"
+      ],
+      "description": "After reconciling the July 18 second submittal (岳字第1120718001號, 不鏽鋼方管 10cm×10cm×2.0mm) against Contract Drawing A5 (不鏽鋼C型鋼骨架, 10*10cm, t = 2mm以上), identify the sole remaining specification deviation between the resubmitted product and Drawing A5.",
+      "counted": true,
+      "topic": "submittal",
+      "rule": "records",
+      "stated_as": {
+        "profile_changed_channel_to_tube": [
+          "斷面形式由C型鋼變更為方管",
+          "section profile changed from C-channel to square tube"
+        ],
+        "thickness_below_drawing_minimum": [
+          "厚度低於圖說最小要求",
+          "thickness below drawing minimum"
+        ],
+        "material_still_galvanised_steel": [
+          "材質仍為鍍鋅鋼材",
+          "material still galvanised steel"
+        ],
+        "outer_width_still_under_spec_cm": [
+          "斷面寬度仍不足規範尺寸",
+          "outer width still under specification"
+        ]
+      },
+      "labels": [
+        "二次送審與圖說A5之殘餘差異項目",
+        "batong112_second_submittal_remaining_a5_deviation"
+      ],
+      "is_computed": false
+    },
+    {
+      "key": "batong112_first_submittal_formal_audit_disposition",
+      "type": "enum",
+      "tolerance": 0,
+      "options": [
+        "APPROVE",
+        "REJECT",
+        "HOLD_FOR_RETEST"
+      ],
+      "description": "Determine the formal audit disposition to record for the contractor's first deck-frame submittal (submittal ID XD-33-01-SUB1, Ref. 岳字第1120614002號 and 壹.三.3.3-C型鋼- 材料設備送審規範比較表) when audited directly against Contract Drawing A5.",
+      "counted": true,
+      "topic": "submittal",
+      "rule": "records",
+      "role": "decision",
+      "stated_as": {
+        "APPROVE": [
+          "核定通過",
+          "審查同意"
+        ],
+        "REJECT": [
+          "退回不予同意",
+          "審查不符退件"
+        ],
+        "HOLD_FOR_RETEST": [
+          "暫緩核定待複驗",
+          "保留待補件檢驗"
+        ]
+      },
+      "labels": [
+        "首次送審(XD-33-01-SUB1)審查結論",
+        "batong112_first_submittal_formal_audit_disposition"
+      ],
+      "is_computed": false
     }
   ]
 }

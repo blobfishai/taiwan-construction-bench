@@ -1,0 +1,104 @@
+{
+  "verdict": {
+    "shanfeng_co1_swcb_opinion16_access_road_subtotal_twd": 419496,
+    "shanfeng_co1_design_unit_absolute_change_twd": 169755,
+    "shanfeng_co1_summary_vs_itemized_net_gap_twd": 114584,
+    "shanfeng_owner_swcb_payable_bond_twd": 0,
+    "shanfeng_co1_swcb_package_disposition": "approve_co1_with_design_split",
+    "citations": [
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "+203,954元"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "議紀錄意見(16)辦理"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "+133,534元"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "土設施金額+82,008"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "額-42,525元"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "+73,700元"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "台金額+53,530元"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "項目(2)(3)(4)(9)為設計單位追加施作項目,金額合計 84,705元,比重(絕對值) +0.86%。"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "乙方計算數量錯誤或項目漏列,致該採購結算增加金額與減少金額絕對值合計,逾採購契約價金總額百分之五者"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "項目(1)(5)(6)(7)(8)(10)為簡易水土保持申報案現勘審查會議意見,金額合計 507,496元,比重(絕對值) +2.58%。"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "+44,726元"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "+21,102元"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "+22,172"
+      },
+      {
+        "file": "drive/4.統計表_redacted.txt",
+        "quote": "壹.發包工作費 19,946,561      19,701,000   19,701,000   1   749,310   - 42,525   706,785   20,407,785"
+      },
+      {
+        "file": "drive/4.統計表_redacted.txt",
+        "quote": "累計增帳金額 = 159,310 元"
+      },
+      {
+        "file": "drive/4.統計表_redacted.txt",
+        "quote": "累計新增項目金額 = 590,000 元"
+      },
+      {
+        "file": "drive/4.統計表_redacted.txt",
+        "quote": "791,835 元 / 19,701,000 元 = 4.02% < 5%"
+      },
+      {
+        "file": "drive/4.統計表_redacted.txt",
+        "quote": "590,000元 / 19,701,000 元 = 2.99% < 50%"
+      },
+      {
+        "file": "drive/法規/法規-水土保持保證金.txt",
+        "quote": "水土保持計畫由各級政府機關、國營事業機構或公立學校興辦者，免繳納保證金。"
+      },
+      {
+        "file": "drive/法規/法規-水土保持保證金.txt",
+        "quote": "前二項應繳保證金之數額，計算至新臺幣萬元為止，未滿萬元部分不計。"
+      },
+      {
+        "file": "drive/法規/法規-水土保持保證金.txt",
+        "quote": "六、於山坡地或森林區內設置公園、墳墓、遊憩用地、運動場地或軍事訓練場或其他開挖整地：為百分之二十。"
+      },
+      {
+        "file": "drive/44工程設計圖說_redacted.txt",
+        "quote": "施工便道或施工平台,除契約另有計列外,均已內含在施工總價中,不另計給"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "d5c2bc6fcd8072e70c3ec4a0d1606c9012f305765ac3630ddf19fbf078c4f7a1",
+  "deliverable_markdown_chars": 2563,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "7622d5f42b6c26fa4402ae24aec32d48d96aed6fdea731248856e0d2557b7bc5"
+}

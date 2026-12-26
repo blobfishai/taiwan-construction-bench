@@ -1,0 +1,1066 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "4f364f37b4c09401f8aafe4b5c036bf6f0ba49ec8cae7e686a8c62d456b2c574"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "bd62dd5dfb2d17de953a6b784cd5f25a56eba8286d04c05fec5204fb30fd731c"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 4,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cdc4bff8a9161258bc95d4170cb91a0a2a22072a27863a76d9c946d597454634"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/7.第一次修正後預算詳細表.pdf",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "da50c03f5e8ed2793d46aa05336ec97bccb767cf6f1b0a31203a11de043dacf5"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/7.第一次修正後預算詳細表.pdf",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "813928f5435c9a615a64106107f36d3db2c26f108d57c564aa4b1f134a815d87"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "下縱桁",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5a67db3d56e78ec2ffe20c4a8ab05a9dd30d268a1985ce6fa05eab9ae7851381"
+  },
+  {
+    "seq": 8,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "from decimal import Decimal, ROUND_HALF_UP\n\ndef r(x):\n    return int(Decimal(x).quantize(Decimal('1'), rounding=ROUND_HALF_UP))\n\n# steel normalized lines\ns1 = Decimal('4') * Decimal('235000')\ns2 = Decimal('68') * Decimal('21000')\ns3 = Decimal('105.90') * Decimal('3300')\ns4 = Decimal('2') * Decimal('34600')\nsteel_sum = s1+s2+s3+s4\nsteel_round = r(str(steel_sum))\n\n# channel effect\ndlen = Decimal('207') - Decimal('105.90')\nch = dlen * Decimal('3300')\nch_round = r(str(ch))\n\n# ropes quote ext and contract amt\nq = [Decimal('2008000'), Decimal('560000'), Decimal('77000'), Decimal('148800')]\n# recompute quote ext\nq2 = [Decimal('4')*Decimal('502000'), Decimal('2')*Decimal('280000'), Decimal('2')*Decimal('38500'), Decimal('48')*Decimal('3100')]\nc = [Decimal('4')*Decimal('488411'), Decimal('2')*Decimal('271954'), Decimal('2')*Decimal('37194'), Decimal('48')*Decimal('3015')]\nc_stated = [Decimal('1953644'), Decimal('543908'), Decimal('74388'), Decimal('144720')]\nvar_lines = [qi-ci for qi,ci in zip(q2,c)]\nvar_sum = sum(var_lines)\n\n# anchors\na = [Decimal('8')*Decimal('44600'), Decimal('8')*Decimal('38500'), Decimal('25')*Decimal('35700'), Decimal('2')*Decimal('30200')]\na_sum = sum(a)\n\n# float check\nf_s3 = 105.90 * 3300\nf_ch = (207 - 105.90) * 3300\nf_steel = 4*235000 + 68*21000 + f_s3 + 2*34600\n\nresult = {\n 'steel_lines': [str(s1), str(s2), str(s3), str(s4)],\n 'steel_sum': str(steel_sum),\n 'steel_round': steel_round,\n 'dlen': str(dlen),\n 'channel': str(ch),\n 'channel_round': ch_round,\n 'quote_ext': [str(x) for x in q2],\n 'contract_calc': [str(x) for x in c],\n 'contract_match': [str(x) for x in c_stated],\n 'var_lines': [str(x) for x in var_lines],\n 'var_sum': str(var_sum),\n 'anchor_lines': [str(x) for x in a],\n 'anchor_sum': str(a_sum),\n 'float_s3': f_s3,\n 'float_ch': f_ch,\n 'float_steel': f_steel,\n 'quote_total_check': str(sum([\n  Decimal('940000'),Decimal('2008000'),Decimal('1428000'),Decimal('683100'),\n  Decimal('560000'),Decimal('77000'),Decimal('69200'),Decimal('148800'),\n  Decimal('356800'),Decimal('308000'),Decimal('892500'),Decimal('60400'),Decimal('300000')\n ])),\n}",
+      "variables": {}
+    },
+    "ok": false,
+    "error": "calc_error:expression_too_long",
+    "output_sha256": "9d135e711ecfef259faebbe96c0bec1a923ebd4128de18667cff532cccf7fea0"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/7.第一次修正後預算詳細表.pdf",
+      "page": 1,
+      "box": [
+        0,
+        0.42,
+        1,
+        0.78
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d918ffb3ba10e0e67e9909335161ef1c3c2233fa0da23bc671d0dcd0537bafb7"
+  },
+  {
+    "seq": 10,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "str(4*235000 + 68*21000 + (10590*3300)//100 + 2*34600)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "18f256d7ec70993e31c6ef6679a78799cb3dda0302f861ff093e689114a5e348"
+  },
+  {
+    "seq": 11,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "str(((20700-10590)*3300)//100)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f1dd0738b6b61cc751918014e4d40d28432c6fd4f6a99bd981a3a7c464d4a005"
+  },
+  {
+    "seq": 12,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "str((4*502000 + 2*280000 + 2*38500 + 48*3100) - (1953644 + 543908 + 74388 + 144720))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3722bf695ff0ef82542bb570c9a491a30a8e12647c5499a50a0f55a8d84c5d28"
+  },
+  {
+    "seq": 13,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "str(8*44600 + 8*38500 + 25*35700 + 2*30200)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ae3f6e0faf191ad9dfb690f1d33585f62922db4244214f678c82cd9da518c46d"
+  },
+  {
+    "seq": 14,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "str((4*488411, 2*271954, 2*37194, 48*3015, round((207-105.90)*3300), round(105.90*3300)))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "63ccd164a00418a393ff97471b6ec04211e91919455fd85d28a00f1efa84c047"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "買方負責卸貨",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bc7cac86f4f7cd97ec7ef683e6e8a785a22857f1e3c32477b1de771f809b3bd0"
+  },
+  {
+    "seq": 16,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 17,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "str((2008000-1953644, 560000-543908, 77000-74388, 148800-144720, 356800+308000+892500+60400, 940000+1428000+349470+69200))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cd12eb7d5996504a8306ad136aa43b2860158deda2fde2b9c40dc5c1d90b26b7"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/7.第一次修正後預算詳細表.pdf",
+      "page": 1,
+      "box": [
+        0,
+        0.68,
+        1,
+        0.92
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "391e5a0e4f12f4c2cb59d755594664335405227bb3da2c15f291c1c48eff91e9"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "主索錨碇構件",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ad2d6ab2d3a75c72eb54030f10ce1f7017149b791a791cefaf821aa2c6d6e49e"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "材料試驗費",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c042baeda5eaad88a1e457326018017842378e27ac1f31d6410dd6523f9487b4"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "F-30T地錨*L25m與搭架費",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "04d463ff84d6623af3e3cf9f89e32f41e8d5ae08575d99458efd19afed963e98"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "1,953,644",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3e51e41e039ecf6eab129bd180c0386bed68c85b4645463921eb2c162259a198"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "$2,008,000",
+      "limit": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "52fb27e59b03dc351de1950346224a4e63ad978b33732ccc0989864bf128d15a"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "$1,428,000",
+      "limit": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "002c61b4f16f80b35fca613af4a688ef1527f8183550e3f15cc3a61c0e7c6f7e"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "$892,500",
+      "limit": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8d20b5ff775131b2fcbd87278fbea3b9d58acd75915739f863118d47e78e753d"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "NT$7,831,800",
+      "limit": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4b50d3f9864a4cb5b47b47b58a111ed9cd8db9e0b5cf6e0e90b86c50411ae862"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "抗風索單元組件",
+      "limit": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e5961ef35ebb17de5176cfba5c896dfb36760470dafeab0fdc0fcaecceb7cdac"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "$560,000",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "63e34316f95bda4bd74c48d6958d5dad60ad094e8e4ac8d585085f4f356ff228"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "$77,000",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e57749bac7a1827a4bd890ca5582cdbe9bb7ba651527e65dc297f00a3e648660"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "$69,200",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "96fafc7d78678f19c5a9b66b211e3be625b8d72305761197061b4a853eae8d83"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "$356,800",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "adf0d9ad9424a468c81e6cb5a265676b032536802fc622221665721f1479e147"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "$308,000",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "df6adf1045b887df2426b0573f1fdf087315d3f76c330a91445394f605bd69d5"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "$60,400",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6063d7698710e6872ed3fa9e5d1ab9fb183266926874073478ccc2979299f22e"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "營業稅(5%)",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d6be2e733b9ec77f3a96e90621a7780cc165f0e11f78ef8428762c804bbe0219"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "不含施工",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "73a65951074f35cd5206e946872bbaa07b6afaa90c241d97c1e0c9bb04f52b02"
+  },
+  {
+    "seq": 36,
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "item_code": "XD-10-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 2786670,
+      "statutory_basis": "下縱桁槽鋼數量基礎為預算詳細表「契約簽訂(發包)後預算」欄壹.一.8所載105.90 M（單位M，保留兩位小數），不採用2018-07-12報價單207 M。該契約數量與同表壹.一.9橋面板與上縱桁之契約數量同為105.90 M，屬契約所定公尺計量；報價長度減契約長度之差101.10 M另按報價單未稅單價3,300元/M單獨計算，不併入正規化鋼構包。正規化金額以契約數量乘2018-07-12報價單未稅單價：主索錨碇構件4座×235,000、橫桁與護欄柱組68組×21,000、下縱桁槽鋼105.90 M×3,300、橋門柱與橋面接合設施2組×34,600，四項未稅合計後四捨五入至整數元。",
+      "notes": "正規化鋼構包未稅小計：940,000+1,428,000+349,470+69,200=2,786,670。下縱桁槽鋼僅替換數量，單價仍用報價單3,300元/M。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b2ff0ea1c6014ff2868df394f8ef17fb3c5ac19f8357dc4b4b53747df0d03532"
+  },
+  {
+    "seq": 37,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "shanfeng_0712_steelwork_normalized_amount": 2786670,
+        "shanfeng_channel_quote_quantity_cost_effect": 333630,
+        "shanfeng_rope_four_lines_contract_variance": 77140,
+        "shanfeng_anchor_supply_scope_review_amount": 1617700,
+        "shanfeng_0712_testing_unloading_disposition": "試驗費另詢，買方另列卸貨及小搬運",
+        "citations": [
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "1       主索錨碇構件                           4        座       $235,000     $940,000"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "3       橫桁與護欄柱組                         68        組        $21,000    $1,428,000"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "4       下縱桁槽鋼                           207       M         $3,300     $683,100"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "7       橋門柱與橋面接合設施                       2        組        $34,600      $69,200"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "2       主索F200T(HDPE包覆後D63mm)            4        條       $502,000    $2,008,000"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "5       護欄索F130T(HDPE包覆後D48mm)           2        條       $280,000     $560,000"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "6       鍍鋅鋼索D10mm(PVC包覆規14mm)             2        條        $38,500      $77,000"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "不含施工"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "8       抗風索單元組件                         48        組         $3,100     $148,800"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "9       F-60T地錨*40M                      8        支        $44,600     $356,800"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "10       F-60T地錨*30M                      8        支        $38,500     $308,000"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "11       F-30T地錨*35M                     25        支        $35,700     $892,500"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "12       F-30T地錨*25M                      2        支        $30,200      $60,400"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "14       材料試驗費                            1        式         未估價"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "(1)材料運送至貨車可到達處，買方負責卸貨及小搬運。"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "合計                  NT$7,831,800"
+          },
+          {
+            "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+            "quote": "營業稅(5%)                  NT$391,590"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "契約簽訂(發包)後預算"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "下縱桁槽鋼"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "105.90"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "1,953,644"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "543,908"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "74,388"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "144,720"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "488,411"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "271,954"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "37,194"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "3,015"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "F-60T地錨*L40m與搭架費"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "F-60T地錨*L30m與搭架費"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "F-30T地錨*L35m與搭架費"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "F-30T地錨*L25m與搭架費"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "橋面板與上縱桁"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "主索F200T(HDPE包覆後D63mm)"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "護欄索F130T(HDPE包覆後D48mm)"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "鍍鋅鋼索D10mm(PVC包覆規14mm)"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Review",
+          "rows": [
+            [
+              "項目",
+              "數值",
+              "單位",
+              "說明"
+            ],
+            [
+              "工程",
+              "107年度山風一號吊橋及周邊設施整修工程",
+              "",
+              "複核基準日2018-07-18；報價日2018-07-12；未稅新臺幣元"
+            ],
+            [
+              "Q_主索錨碇構件_數量",
+              "4",
+              "座",
+              "2018-07-12報價單"
+            ],
+            [
+              "Q_主索錨碇構件_單價",
+              "235000",
+              "元",
+              "未稅"
+            ],
+            [
+              "Q_主索F200T_數量",
+              "4",
+              "條",
+              "規格F200T(HDPE包覆後D63mm)"
+            ],
+            [
+              "Q_主索F200T_單價",
+              "502000",
+              "元",
+              "未稅"
+            ],
+            [
+              "Q_橫桁與護欄柱組_數量",
+              "68",
+              "組",
+              "2018-07-12報價單"
+            ],
+            [
+              "Q_橫桁與護欄柱組_單價",
+              "21000",
+              "元",
+              "未稅"
+            ],
+            [
+              "Q_下縱桁槽鋼_數量",
+              "207",
+              "M",
+              "報價長度，整數公尺"
+            ],
+            [
+              "Q_下縱桁槽鋼_單價",
+              "3300",
+              "元",
+              "未稅，元/公尺"
+            ],
+            [
+              "Q_護欄索F130T_數量",
+              "2",
+              "條",
+              "規格F130T(HDPE包覆後D48mm)"
+            ],
+            [
+              "Q_護欄索F130T_單價",
+              "280000",
+              "元",
+              "未稅"
+            ],
+            [
+              "Q_鍍鋅鋼索D10mm_數量",
+              "2",
+              "條",
+              "規格D10mm(PVC包覆規14mm)；備註不含施工"
+            ],
+            [
+              "Q_鍍鋅鋼索D10mm_單價",
+              "38500",
+              "元",
+              "未稅"
+            ],
+            [
+              "Q_橋門柱與橋面接合設施_數量",
+              "2",
+              "組",
+              "2018-07-12報價單"
+            ],
+            [
+              "Q_橋門柱與橋面接合設施_單價",
+              "34600",
+              "元",
+              "未稅"
+            ],
+            [
+              "Q_抗風索單元組件_數量",
+              "48",
+              "組",
+              "2018-07-12報價單"
+            ],
+            [
+              "Q_抗風索單元組件_單價",
+              "3100",
+              "元",
+              "未稅"
+            ],
+            [
+              "Q_F60T40M_數量",
+              "8",
+              "支",
+              "對應契約F-60T地錨*L40m與搭架費"
+            ],
+            [
+              "Q_F60T40M_單價",
+              "44600",
+              "元",
+              "未稅"
+            ],
+            [
+              "Q_F60T30M_數量",
+              "8",
+              "支",
+              "對應契約F-60T地錨*L30m與搭架費"
+            ],
+            [
+              "Q_F60T30M_單價",
+              "38500",
+              "元",
+              "未稅"
+            ],
+            [
+              "Q_F30T35M_數量",
+              "25",
+              "支",
+              "對應契約F-30T地錨*L35m與搭架費"
+            ],
+            [
+              "Q_F30T35M_單價",
+              "35700",
+              "元",
+              "未稅"
+            ],
+            [
+              "Q_F30T25M_數量",
+              "2",
+              "支",
+              "對應契約F-30T地錨*L25m與搭架費"
+            ],
+            [
+              "Q_F30T25M_單價",
+              "30200",
+              "元",
+              "未稅"
+            ],
+            [
+              "Q_材料試驗費_單價記載",
+              "未估價",
+              "式",
+              "報價單未給單價，不得代填"
+            ],
+            [
+              "Q_卸貨及小搬運_歸屬",
+              "買方負責",
+              "",
+              "交貨說明：買方負責卸貨及小搬運"
+            ],
+            [
+              "Q_鋼纜索長度計算_複價",
+              "300000",
+              "元",
+              "僅供報價合計勾稽，不納入四項檢核"
+            ],
+            [
+              "Q_下縱桁槽鋼_報價長度_百分之一公尺",
+              "=B8*100",
+              "",
+              "207M×100，保留整數公尺"
+            ],
+            [
+              "C_主索錨碇構件_數量",
+              "4",
+              "座",
+              "契約簽訂(發包)後預算"
+            ],
+            [
+              "C_橫桁與護欄柱組_數量",
+              "68",
+              "組",
+              "契約簽訂(發包)後預算"
+            ],
+            [
+              "C_下縱桁槽鋼_長度_百分之一公尺",
+              "10590",
+              "",
+              "契約數量105.90M；與橋面板與上縱桁契約數量同為105.90M"
+            ],
+            [
+              "C_橋門柱與橋面接合設施_數量",
+              "2",
+              "組",
+              "契約簽訂(發包)後預算"
+            ],
+            [
+              "C_主索F200T_數量",
+              "4",
+              "條",
+              "與報價規格、單位、數量一致"
+            ],
+            [
+              "C_主索F200T_單價",
+              "488411",
+              "元",
+              "契約簽訂(發包)後預算未稅單價"
+            ],
+            [
+              "C_主索F200T_金額",
+              "=B34*B35",
+              "元",
+              "契約金額1,953,644"
+            ],
+            [
+              "C_護欄索F130T_數量",
+              "2",
+              "條",
+              "與報價規格、單位、數量一致"
+            ],
+            [
+              "C_護欄索F130T_單價",
+              "271954",
+              "元",
+              "契約簽訂(發包)後預算未稅單價"
+            ],
+            [
+              "C_護欄索F130T_金額",
+              "=B37*B38",
+              "元",
+              "契約金額543,908"
+            ],
+            [
+              "C_鍍鋅鋼索D10mm_數量",
+              "2",
+              "條",
+              "與報價規格、單位、數量一致"
+            ],
+            [
+              "C_鍍鋅鋼索D10mm_單價",
+              "37194",
+              "元",
+              "契約簽訂(發包)後預算未稅單價"
+            ],
+            [
+              "C_鍍鋅鋼索D10mm_金額",
+              "=B40*B41",
+              "元",
+              "契約金額74,388"
+            ],
+            [
+              "C_抗風索單元組件_數量",
+              "48",
+              "組",
+              "與報價單位、數量一致"
+            ],
+            [
+              "C_抗風索單元組件_單價",
+              "3015",
+              "元",
+              "契約簽訂(發包)後預算未稅單價"
+            ],
+            [
+              "C_抗風索單元組件_金額",
+              "=B43*B44",
+              "元",
+              "契約金額144,720"
+            ],
+            [
+              "主索錨碇構件_報價複價",
+              "=B2*B3",
+              "元",
+              "報價數量×報價單價"
+            ],
+            [
+              "主索F200T_報價複價",
+              "=B4*B5",
+              "元",
+              "報價數量×報價單價"
+            ],
+            [
+              "橫桁與護欄柱組_報價複價",
+              "=B6*B7",
+              "元",
+              "報價數量×報價單價"
+            ],
+            [
+              "下縱桁槽鋼_報價複價",
+              "=B8*B9",
+              "元",
+              "報價長度207M×單價"
+            ],
+            [
+              "護欄索F130T_報價複價",
+              "=B10*B11",
+              "元",
+              "報價數量×報價單價"
+            ],
+            [
+              "鍍鋅鋼索D10mm_報價複價",
+              "=B12*B13",
+              "元",
+              "報價數量×報價單價"
+            ],
+            [
+              "橋門柱與橋面接合設施_報價複價",
+              "=B14*B15",
+              "元",
+              "報價數量×報價單價"
+            ],
+            [
+              "抗風索單元組件_報價複價",
+              "=B16*B17",
+              "元",
+              "報價數量×報價單價"
+            ],
+            [
+              "F60T40M_報價複價",
+              "=B18*B19",
+              "元",
+              "報價延伸；契約名稱含搭架費"
+            ],
+            [
+              "F60T30M_報價複價",
+              "=B20*B21",
+              "元",
+              "報價延伸；契約名稱含搭架費"
+            ],
+            [
+              "F30T35M_報價複價",
+              "=B22*B23",
+              "元",
+              "報價延伸；契約名稱含搭架費"
+            ],
+            [
+              "F30T25M_報價複價",
+              "=B24*B25",
+              "元",
+              "報價延伸；契約名稱含搭架費"
+            ],
+            [
+              "主索錨碇構件_正規化複價",
+              "=B30*B3",
+              "元",
+              "契約數量×報價未稅單價"
+            ],
+            [
+              "橫桁與護欄柱組_正規化複價",
+              "=B31*B7",
+              "元",
+              "契約數量×報價未稅單價"
+            ],
+            [
+              "下縱桁槽鋼_正規化複價",
+              "=B32*B9/100",
+              "元",
+              "契約長度105.90M×報價單價3,300"
+            ],
+            [
+              "橋門柱與橋面接合設施_正規化複價",
+              "=B33*B15",
+              "元",
+              "契約數量×報價未稅單價"
+            ],
+            [
+              "shanfeng_0712_steelwork_normalized_amount",
+              "=ROUND(B58+B59+B60+B61,0)",
+              "元",
+              "四項未稅合計，僅最終結果四捨五入"
+            ],
+            [
+              "下縱桁槽鋼_長度差_報價減契約_M",
+              "=(B29-B32)/100",
+              "M",
+              "保留公尺小數：101.10M"
+            ],
+            [
+              "shanfeng_channel_quote_quantity_cost_effect",
+              "=ROUND((B29-B32)*B9/100,0)",
+              "元",
+              "(報價長度−契約長度)×報價未稅單價"
+            ],
+            [
+              "主索F200T_數量差_報價減契約",
+              "=B4-B34",
+              "條",
+              "規格單位數量勾稽"
+            ],
+            [
+              "主索F200T_報價複價減契約金額",
+              "=B47-B36",
+              "元",
+              "報價延伸減契約金額"
+            ],
+            [
+              "護欄索F130T_數量差_報價減契約",
+              "=B10-B37",
+              "條",
+              "規格單位數量勾稽"
+            ],
+            [
+              "護欄索F130T_報價複價減契約金額",
+              "=B50-B39",
+              "元",
+              "報價延伸減契約金額"
+            ],
+            [
+              "鍍鋅鋼索D10mm_數量差_報價減契約",
+              "=B12-B40",
+              "條",
+              "規格單位數量勾稽"
+            ],
+            [
+              "鍍鋅鋼索D10mm_報價複價減契約金額",
+              "=B51-B42",
+              "元",
+              "報價延伸減契約金額"
+            ],
+            [
+              "抗風索單元組件_數量差_報價減契約",
+              "=B16-B43",
+              "組",
+              "單位數量勾稽"
+            ],
+            [
+              "抗風索單元組件_報價複價減契約金額",
+              "=B53-B45",
+              "元",
+              "報價延伸減契約金額"
+            ],
+            [
+              "shanfeng_rope_four_lines_contract_variance",
+              "=ROUND(B66+B68+B70+B72,0)",
+              "元",
+              "四條報價延伸減對應契約金額"
+            ],
+            [
+              "shanfeng_anchor_supply_scope_review_amount",
+              "=ROUND(B54+B55+B56+B57,0)",
+              "元",
+              "四項契約名稱均含搭架費，採報價複價合計另案檢討"
+            ],
+            [
+              "shanfeng_0712_testing_unloading_disposition",
+              "=IF(AND(B26=\"未估價\",B27=\"買方負責\"),\"試驗費另詢，買方另列卸貨及小搬運\",\"未符合文件記載\")",
+              "",
+              "試驗費未估價故另詢；卸貨及小搬運由買方另列"
+            ],
+            [
+              "報價未稅合計_檢查",
+              "=B46+B47+B48+B49+B50+B51+B52+B53+B54+B55+B56+B57+B28",
+              "元",
+              "應等於7,831,800"
+            ],
+            [
+              "營業稅5percent_檢查",
+              "=ROUND(B76*0.05,0)",
+              "元",
+              "應等於391,590，確認單價為未稅"
+            ],
+            [
+              "C_F60T40M_數量",
+              "8",
+              "支",
+              "契約壹.一.17"
+            ],
+            [
+              "C_F60T30M_數量",
+              "8",
+              "支",
+              "契約壹.一.18"
+            ],
+            [
+              "C_F30T35M_數量",
+              "25",
+              "支",
+              "契約壹.一.19"
+            ],
+            [
+              "C_F30T25M_數量",
+              "2",
+              "支",
+              "契約壹.一.20"
+            ],
+            [
+              "地錨數量容量長度對應檢查",
+              "=IF(AND(B18=B78,B20=B79,B22=B80,B24=B81),\"matched_8_8_25_2\",\"mismatch\")",
+              "",
+              "四項容量、長度與數量均對應，且契約名稱均含搭架費"
+            ]
+          ]
+        }
+      ],
+      "deliverable_markdown_chars": 1172,
+      "deliverable_markdown_sha256": "e5637a8df4da5ab688e7355c1e6384169cc0e938baa0ba6a32e50eebf1d3319b"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ca7ce93ca7b3e64963567fb3e794dcd61d940c259a948754bbeb31bad418a3ef"
+  }
+]

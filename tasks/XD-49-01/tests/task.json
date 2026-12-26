@@ -5,81 +5,143 @@
   "wing_name": "Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout",
   "category_id": 49,
   "category_slug": "49-final-settlement-certificate-and-retention",
-  "sop_stages": "Stage 7-8 (Nodes 104-110)",
-  "sop_stage_code": "S09",
-  "code_pillars": [
-    "Pillar 9: GPA §58 80%/70% Low-Bid Guarantee Math",
-    "Pillar 8: Final Settlement Stamp Tax & Art. 29 Base"
-  ],
-  "pilot_anchor_reference": "XD-H10",
+  "practice_area": "Public Works Closeout & Accounting",
+  "work_type": "reconcile",
+  "sop_stages": "Stage 8-10 (Nodes 109-118)",
+  "sop_stage_code": "S08",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "as_of_date": "2025-11-15",
-  "has_paired_view_b": true,
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits",
-    "differential bond cures any bid below 70% unconditionally",
-    "stamp tax is calculated on the VAT-inclusive total",
-    "liquidated damages exclude weekends and national holidays"
+  "world_version": "4.2.0",
+  "work_product": "workbook",
+  "as_of_date": "2024-01-26",
+  "item_dates": {
+    "drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt": "2023-10-31",
+    "drive/1121029-1121029001-大分山屋(42.3K)施工材料已於1121029全數搬運至施工現場_redacted.txt": "2023-10-29",
+    "drive/1121218竣工報告-1121228修正.docx": "2023-12-28",
+    "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt": "2024-01-26",
+    "drive/扣款項目-沈.docx": "2024-01-26"
+  },
+  "fact_source": "own_event",
+  "event_id": "C49-05",
+  "contract_id": "batong-112",
+  "written_by": "google",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "404391326e673f2bd3bbd009ed7dc2699b27ccd64a03c02622fd3d31a985871c",
+      "date": "2024-01-26",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
-      "tool": "boq_ledger_adjust",
+      "tool": "rfi_submit",
       "required_args_subset": {
-        "item_code": "XD-49-01-CO1"
+        "rfi_id": "XD-49-01-RFI1",
+        "subject_contains": "結算"
       }
     }
   ],
-  "manifest_disjoint_file_count": 11,
-  "manifest_approx_mb": 1.95,
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "As licensed Taiwan public-works specialist auditing 已完工 (XD-49-01, Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout, SOP S09 竣工確認、初驗、正式驗收與逾期違約金 / Stage 7-8 (Nodes 104-110)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 9: GPA §58 80%/70% Low-Bid Guarantee Math; Pillar 8: Final Settlement Stamp Tax & Art. 29 Base), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "prompt": "As of 2024-01-26, you are the senior civil engineer auditing the pre-issuance settlement package for the Yushan National Park project 112年八通關越道東段設施整修工程 (contract no. 玉工契字第112-d10號) before the agency issues the final settlement and acceptance certificate (結算驗收證明書). Reconcile the stamped settlement table (結算明細表), the revised completion report (工程竣工報告), the Dafen Hut (大分山屋) material-hauling milestone correspondence, and the agency deduction memo (扣款項目-沈.docx) to build workpaper.xlsx verifying the settlement increase, omitted-work and insurance reductions, VAT adjustment, and milestone liquidated-damages rate exposure. Submit RFI XD-49-01-RFI1 addressing the settlement (結算) reconciliation issues that require agency confirmation prior to certificate issuance.",
   "views": {
     "view_a": {
-      "as_of_date": "2025-11-15"
-    },
-    "view_b": {
-      "as_of_date": "2026-01-15",
-      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (tax_exclusive_base_twd, contractor_stamp_tax_twd, gpa_waiting_period_calendar_days)."
+      "as_of_date": "2024-01-26"
     }
   },
   "deterministic_checks": [
     {
-      "key": "tax_exclusive_base_twd",
+      "key": "batong_net_settlement_increase_over_original_twd",
       "type": "integer",
-      "tolerance": 2,
-      "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
+      "tolerance": 0,
+      "description": "Net tax-inclusive (含稅) settlement increase (in TWD, exact integer) of the final settled total (結算結果 壹至陸合計) over the original contract price (契約金額) recorded in the 112年八通關越道東段設施整修工程 settlement table (結算明細表).",
+      "counted": true,
+      "topic": "settlement",
+      "rule": "records",
+      "labels": [
+        "結算較原契約淨增加金額（含稅）",
+        "batong_net_settlement_increase_over_original_twd"
+      ],
+      "is_computed": true
     },
     {
-      "key": "contractor_stamp_tax_twd",
+      "key": "batong_omitted_works_and_insurance_pretax_reduction_twd",
       "type": "integer",
-      "tolerance": 2,
-      "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
+      "tolerance": 0,
+      "description": "Total pre-tax (未稅) reduction (in TWD, positive exact integer) between the post-second-change contract subtotal (原契約（經第2次變更後） 壹至伍合計) and the settled pre-tax subtotal (結算結果 壹至伍合計) in 結算明細表, reflecting the two omitted Jiaxing (佳心駐在所) items (3.1 and 3.2), proportional indirect-fee adjustments (貳至肆), and the construction insurance (營造綜合保險, 伍) deduction.",
+      "counted": true,
+      "topic": "settlement",
+      "rule": "records",
+      "labels": [
+        "未施作工項及保險費未稅減帳合計",
+        "batong_omitted_works_and_insurance_pretax_reduction_twd"
+      ],
+      "is_computed": true
     },
     {
-      "key": "gpa_waiting_period_calendar_days",
+      "key": "batong_settlement_vat_reduction_twd",
       "type": "integer",
-      "description": "Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9"
+      "tolerance": 0,
+      "description": "Reduction in 5% business tax (營業稅, item 陸) (in TWD, positive exact integer) from the post-second-change contract column (原契約（經第2次變更後）) to the settlement column (結算結果) in 結算明細表.",
+      "counted": true,
+      "topic": "taxbase",
+      "rule": "records",
+      "labels": [
+        "結算營業稅減帳金額",
+        "batong_settlement_vat_reduction_twd"
+      ],
+      "is_computed": true
     },
     {
-      "key": "gpa58_differential_bond_twd",
+      "key": "batong_milestone_rate_conflict_penalty_gap_twd",
       "type": "integer",
-      "tolerance": 5,
-      "description": "Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)"
+      "tolerance": 0,
+      "description": "Absolute dollar gap (in TWD, exact integer) between the 15-day Dafen Hut (大分山屋(42.3k)) material-hauling milestone liquidated damages calculated on the original contract price (契約金額, 含稅) using the daily rate stated in agency letter 玉環字第1121010236號函 versus the daily rate recorded in the agency deduction memo 扣款項目-沈.docx.",
+      "counted": true,
+      "topic": "ld",
+      "rule": "records",
+      "labels": [
+        "里程碑逾期違約金費率差異金額",
+        "batong_milestone_rate_conflict_penalty_gap_twd"
+      ],
+      "is_computed": true
     },
     {
-      "key": "gpa58_in_no_cure_sub70_band",
-      "type": "boolean",
-      "description": "Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)"
-    },
-    {
-      "key": "gpa_performance_bond_cap_twd",
-      "type": "integer",
-      "tolerance": 2,
-      "description": "Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15"
+      "key": "batong_settlement_deduction_audit_disposition",
+      "type": "enum",
+      "options": [
+        "issue_certificate_as_drafted",
+        "hold_for_ld_rate_and_date_audit",
+        "waive_all_milestone_penalties",
+        "reject_settlement_boq_totals"
+      ],
+      "description": "Recommended contract-administration disposition as of 2024-01-26 prior to issuing the final settlement and acceptance certificate (結算驗收證明書) for 112年八通關越道東段設施整修工程 after auditing 結算明細表, 工程竣工報告, the milestone correspondence, and 扣款項目-沈.docx.",
+      "counted": true,
+      "topic": "settlement",
+      "rule": "records",
+      "role": "decision",
+      "stated_as": {
+        "issue_certificate_as_drafted": [
+          "照案核發結算驗收證明書",
+          "直接辦理結算驗收證明書核發"
+        ],
+        "hold_for_ld_rate_and_date_audit": [
+          "暫緩核發並釐清逾期日數與違約金費率",
+          "保留核發待釐清里程碑違約金費率與逾期日數"
+        ],
+        "waive_all_milestone_penalties": [
+          "免除全部里程碑逾期違約金",
+          "不予扣罰里程碑逾期違約金"
+        ],
+        "reject_settlement_boq_totals": [
+          "退回重編結算明細表總額",
+          "不予採認結算明細表金額"
+        ]
+      },
+      "labels": [
+        "結算驗收證明書審查處理建議",
+        "batong_settlement_deduction_audit_disposition"
+      ],
+      "is_computed": false
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "task_id": "XD-19-01",
+  "view_id": "view_a",
+  "as_of_date": "2023-08-03",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "13c5b73b0fa83b22424b9f9ab49a6844ccd0498000cab91cafc7d1f15b254a1d",
+  "visible_count": 2,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+    "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt"
+  ],
+  "opened_count": 2,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [
+    {
+      "rfi_id": "XD-19-01-RFI1",
+      "subject": "請釐清大分山屋廁所改善施工圖（初版）放行前尚須補齊之文件要件",
+      "recipient_role": "SUPERVISOR",
+      "ruling_code": "SHOP-DWG-RESUBMIT",
+      "rationale": "截至2023-08-03，東岳營造有限公司2023-07-13岳字第1120713001號函主旨檢送「112年八通關越道東段設施整修工程」43.3K大分山屋廁所改善施工圖（初版）一式三份，正本送監造建築師事務所，玉山國家公園管理處僅列副本。監造機關2023-07-31郭建所字第112130號函主旨同標該初版，並依上開岳字第1120713001號函辦理；說明載明施工圖內容僅呈現骨架構件，尚未詳細說明構件與構件之間的接合方式，請補齊相關資料並重新提送施工圖。函文無骨架准用、附條件同意或得據以施工之載，亦無管理處直接核定或授權監造代為同意之文書。請監造單位釋明：放行前尚須補送之施工圖圖說清單（含接合方式）、是否必須整份重送而不得就骨架部分放行，以及除管理處副本外是否仍需機關書面核定。档名「42.3K」與兩函主旨「43.3K」不一致，並請確認管制標的為43.3K大分山屋廁所改善施工圖（初版）。"
+    }
+  ],
+  "submittal_dispositions": [],
+  "calc_calls": 0,
+  "submitted": true,
+  "has_workpaper_xlsx": false,
+  "tool_calls_used": 32,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

@@ -1,0 +1,129 @@
+{
+  "task_id": "XD-14-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "workbook",
+  "parts": {
+    "answers": true,
+    "workbook": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": true,
+  "memo_passed": null,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "changliang_cut_to_north_1987_boq_variance_m3": {
+        "passed": true,
+        "expected": 742.98,
+        "got": 742.98,
+        "type": "decimal"
+      },
+      "changliang_north_section_discontinuity_m": {
+        "passed": true,
+        "expected": 11.4,
+        "got": 11.4,
+        "type": "decimal"
+      },
+      "changliang_east_ck120_ep_section_cut_m3": {
+        "passed": true,
+        "expected": 47.02,
+        "got": 47.02,
+        "type": "decimal"
+      },
+      "changliang_north_backfill_boq_headroom_m3": {
+        "passed": true,
+        "expected": 252.02,
+        "got": 252.02,
+        "type": "decimal"
+      },
+      "changliang_survey_boq_measurement_reconciliation": {
+        "passed": true,
+        "expected": "以方格網法計算土方，與各牆斷面法成果核對",
+        "got": "以方格網法計算土方，與各牆斷面法成果核對",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 11,
+    "distinct_cited_files": [
+      "(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+      "1150223-115隆0223002-備查測量成果，土方費用已編列契約(0225收)_redacted.txt"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "changliang_cut_to_north_1987_boq_variance_m3": true,
+      "changliang_north_section_discontinuity_m": true,
+      "changliang_east_ck120_ep_section_cut_m3": true,
+      "changliang_north_backfill_boq_headroom_m3": true,
+      "changliang_survey_boq_measurement_reconciliation": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": true,
+    "totals_not_calculated": [],
+    "formula_count": 1116,
+    "min_formulas": 0,
+    "error_cells": [],
+    "matched_live_formulas": {
+      "changliang_cut_to_north_1987_boq_variance_m3": true,
+      "changliang_north_section_discontinuity_m": true,
+      "changliang_east_ck120_ep_section_cut_m3": true,
+      "changliang_north_backfill_boq_headroom_m3": true
+    },
+    "matched_any_cell": {
+      "changliang_cut_to_north_1987_boq_variance_m3": true,
+      "changliang_north_section_discontinuity_m": true,
+      "changliang_east_ck120_ep_section_cut_m3": true,
+      "changliang_north_backfill_boq_headroom_m3": true
+    },
+    "labeled_row_matches": {
+      "changliang_cut_to_north_1987_boq_variance_m3": true,
+      "changliang_north_section_discontinuity_m": true,
+      "changliang_east_ck120_ep_section_cut_m3": true,
+      "changliang_north_backfill_boq_headroom_m3": true
+    },
+    "require_labeled_rows": true,
+    "live_formula_hits": 4,
+    "min_live_formula_hits_required": 2,
+    "computed_checks_count": 4,
+    "live_formula_ratio": 1.0
+  },
+  "memo": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "disposition": "HOLD_FOR_RETEST",
+      "statutory_basis": "監測",
+      "submittal_id": "XD-38-01-SUB1"
+    }
+  }
+]

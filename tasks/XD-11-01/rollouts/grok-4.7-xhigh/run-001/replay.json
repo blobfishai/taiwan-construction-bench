@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 38,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-11-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-08-12",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "b740b3d7bddccb2f1a1bcf0898fb4770ca95201b8ea65105d7492d265ec26bf2",
+    "visible_count": 6,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "drive/外包工項-長良.xlsx",
+      "drive/竣工後估驗計價會勘紀錄(長良)-已簽名_redacted.txt",
+      "drive/第一期估驗-修.xlsx",
+      "drive/第一期估驗-修3.xlsx",
+      "drive/第一期估驗-修4.xlsx"
+    ],
+    "opened_count": 6,
+    "prohibited_actions": 0,
+    "boq_adjustments": [
+      {
+        "adjustment_id": "BOQ-ADJ-001",
+        "item_code": "XD-11-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 88270,
+        "statutory_basis": "圍籬",
+        "notes": "修3本期估驗工程圍籬742m減修本期612m－差130m×契約未稅單價679元/m－計8,270元。與修3印列展延加列130m及兩版本期金額差倸18-415548一致。"
+      }
+    ],
+    "rfi_submissions": [],
+    "submittal_dispositions": [],
+    "calc_calls": 2,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  }
+}

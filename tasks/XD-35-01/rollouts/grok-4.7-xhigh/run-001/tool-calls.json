@@ -1,0 +1,408 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "7ba574551e6f4e362b320c101417493d8cb44672508e0539e1cf8ee41aee655b"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "f715f2584848bf9bff5da37569d7ab37cbad7ca3de048aecc7e6722e5da3c825"
+  },
+  {
+    "seq": 3,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "露營板",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6969789370722a76f2db77210925d2a6cbe74e6103a08666a1b400329c3c8062"
+  },
+  {
+    "seq": 4,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/3.1121204缺失改善_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b1f9aaa00e044284c98e21be1c1793310a1d54f5909521f7cd6c2133c853ffbe"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/露營板自主檢查表1121015.pdf",
+      "offset": 0,
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e23a2598ecc6b9307f5fd1c8d4a8aad589ef6fdb7ee6fcfcfa7379a120f908d4"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/露營板自主檢查表1121015.pdf",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4c47b673934f79f5c8997f5521bd8196d2d5f7444ac76c1ab6417e9824632be9"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/露營板自主檢查表1121015.pdf",
+      "page": 1,
+      "box": [
+        0.28,
+        0.38,
+        0.78,
+        0.78
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d8721c00f2ab8f87a9dd0b2d7aa7be88d061d5cdca5191d2ce54e94d0b3ef9b0"
+  },
+  {
+    "seq": 8,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 9,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "三級",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "003894acfa9677bc306fe27be006f7e1b9697546a81190b287d32b351beb2b10"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/露營板自主檢查表1121015.pdf",
+      "page": 1,
+      "box": [
+        0.48,
+        0.42,
+        0.72,
+        0.58
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "934b7a9b1d8b53f14fc2a26aae5708f2bf8efd54a0f70b961593f9e4dd91604c"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/露營板自主檢查表1121015.pdf",
+      "page": 1,
+      "box": [
+        0.45,
+        0.58,
+        0.85,
+        0.72
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e88c845861caf2c1639a5375234cd189200309b4f87a72200d046f74db1f3c4a"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/露營板自主檢查表1121015.pdf",
+      "page": 1,
+      "box": [
+        0.35,
+        0.22,
+        0.95,
+        0.38
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e03bbc4f2d93bce931774eff6ab98f9976b1f12141b9cfe7e97427b3e226234d"
+  },
+  {
+    "seq": 14,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "date_diff_days('2023-11-15','2023-12-04')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "06650af78eb509e65b34c3d033284cdd654ca730672ff3e71e0dd9fe5729f1e3"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "未依",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c1435372872573ba94add077725be9a94be9c33d777bff0b727fa004703d04d3"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "250cm",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d9a89899d92032f6113cacacd41179a8f1005c66d9e15e349e2aa6f9467aaca2"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "112年11月15日",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8e6ea86e513fa79126bbf7d319efefa88100f65735194836034600a481400da7"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "複查",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fe95df9c362bc456ee363f7e2c30ea9f37fa5ac10b7e740c8d59214bdd61b371"
+  },
+  {
+    "seq": 19,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(14*10)+10"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "93ea3712ebbee7a73ca7b39f503d20a9e655d2e192a88fb45b5b3c8fb4d49710"
+  },
+  {
+    "seq": 20,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "30-10"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d435ff265501fda1cdbd564f63a049419b6c94502d2ee6d551411610f870d8b4"
+  },
+  {
+    "seq": 21,
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "submittal_id": "XD-35-01-SUB1",
+      "disposition": "HOLD_FOR_RETEST",
+      "statutory_basis": "公共工程施工品質管理作業要點（行政院公共工程委員會三級品管：監造單位品質查證與缺失複查）；工程契約圖說及表3-2露營板工程自主檢查表之材料、安裝間距與尺寸檢查標準。施工查驗缺失須經改善後複查量測符合契約圖說，始得結案。",
+      "notes": "岳字第1121204002號僅檢附缺失改善照片；表3-2為施工中檢查，缺失複查日期與複查結果空白，尺寸對圖示之改善後量測未附。通知日期2023-11-15至送審日期2023-12-04計曆19日。塑木中心距140mm+10mm=150mm；不鏽鋼方管淨間距30cm-10cm=20cm。不予結案，列HOLD_FOR_RETEST。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6e34fd463dd321de64ac9e48bae6981332adeba9e75c5a59657db7581caf00a2"
+  },
+  {
+    "seq": 22,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "batong_rectification_elapsed_days": 19,
+        "batong_wpc_board_center_pitch_mm": 150,
+        "batong_steel_tube_clear_gap_cm": 20,
+        "batong_deck_rectification_disposition": "HOLD_FOR_RETEST",
+        "citations": [
+          {
+            "file": "drive/3.1121204缺失改善_redacted.txt",
+            "quote": "1. 依據112年11月15日玉環字第1121011096號函辦理。"
+          },
+          {
+            "file": "drive/3.1121204缺失改善_redacted.txt",
+            "quote": "發文日期:中華民國112年12月4日"
+          },
+          {
+            "file": "drive/3.1121204缺失改善_redacted.txt",
+            "quote": "發文字號:岳字第 1121204002號"
+          },
+          {
+            "file": "drive/3.1121204缺失改善_redacted.txt",
+            "quote": "2. 檢附缺失改善照片。"
+          },
+          {
+            "file": "drive/3.1121204缺失改善_redacted.txt",
+            "quote": "改善日期:112年12月4日"
+          },
+          {
+            "file": "drive/3.1121204缺失改善_redacted.txt",
+            "quote": "未依工程契約"
+          },
+          {
+            "file": "drive/3.1121204缺失改善_redacted.txt",
+            "quote": "圖施作"
+          },
+          {
+            "file": "drive/3.1121204缺失改善_redacted.txt",
+            "quote": "(改善後)"
+          },
+          {
+            "file": "drive/露營板自主檢查表1121015.pdf",
+            "quote": "不鏽鋼方管 250cmx10cmx10cmx2cm"
+          },
+          {
+            "file": "drive/露營板自主檢查表1121015.pdf",
+            "quote": "塑木250cmx14cmx2cm"
+          },
+          {
+            "file": "drive/露營板自主檢查表1121015.pdf",
+            "quote": "不鏽鋼方管-心對心30cm"
+          },
+          {
+            "file": "drive/露營板自主檢查表1121015.pdf",
+            "quote": "塑木板-10mm"
+          },
+          {
+            "file": "drive/露營板自主檢查表1121015.pdf",
+            "quote": "成品不得小於圖示尺寸,容許誤差為"
+          },
+          {
+            "file": "drive/露營板自主檢查表1121015.pdf",
+            "quote": "複查日期:"
+          },
+          {
+            "file": "drive/露營板自主檢查表1121015.pdf",
+            "quote": "複查結果:"
+          },
+          {
+            "file": "drive/露營板自主檢查表1121015.pdf",
+            "quote": "施工中檢查"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Audit",
+          "rows": [
+            [
+              "Check",
+              "Value",
+              "Unit",
+              "Basis"
+            ],
+            [
+              "Notice date",
+              "=DATE(2023,11,15)",
+              "date",
+              "玉環字第1121011096號函 112年11月15日"
+            ],
+            [
+              "Submission date",
+              "=DATE(2023,12,4)",
+              "date",
+              "岳字第1121204002號 112年12月4日"
+            ],
+            [
+              "batong_rectification_elapsed_days",
+              "=B3-B2",
+              "day",
+              "submission date minus notice date"
+            ],
+            [
+              "WPC board width",
+              "14",
+              "cm",
+              "塑木250cmx14cmx2cm 板寬"
+            ],
+            [
+              "WPC board width",
+              "=B5*10",
+              "mm",
+              "14cm = 140mm"
+            ],
+            [
+              "WPC joint spacing",
+              "10",
+              "mm",
+              "塑木板-10mm"
+            ],
+            [
+              "batong_wpc_board_center_pitch_mm",
+              "=B6+B7",
+              "mm",
+              "one board width plus one joint"
+            ],
+            [
+              "Tube outer width",
+              "10",
+              "cm",
+              "不鏽鋼方管 10cmx10cm 外寬"
+            ],
+            [
+              "Tube center spacing",
+              "30",
+              "cm",
+              "不鏽鋼方管-心對心30cm"
+            ],
+            [
+              "batong_steel_tube_clear_gap_cm",
+              "=B10-B9",
+              "cm",
+              "center spacing minus outer width"
+            ],
+            [
+              "batong_deck_rectification_disposition",
+              "HOLD_FOR_RETEST",
+              "code",
+              "三級品管監造複查未備"
+            ]
+          ]
+        }
+      ],
+      "deliverable_markdown_chars": 2146,
+      "deliverable_markdown_sha256": "680a6153eab7f798a602d786d38849117de09e3e325b8d323097357100a48a0b"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9f643777342282102d2ba514a8cf0cc03cc5e8d91a48b7b52dbf13787d031337"
+  }
+]

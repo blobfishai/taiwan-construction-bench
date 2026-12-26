@@ -1,0 +1,693 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "4f8e80fa21de708e67a72eac3570f0583cbf8318a0f9aff99bed207253f4a37d"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "1b29ce29a9f5bf7cf5618f648072977f065ca9842c8236e784fbf0f952689940"
+  },
+  {
+    "seq": 3,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 4,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/長良-保固切結書.pdf",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b7a94a6d1f425ff3a3f4fb868793f0cc47159cfbbaae3c13c735c88d4a8f10f2"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150910001-修正保固金額_redacted.txt",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8e16ebe4cb6f297fa8196749ca27d0412b96064dd496ce7442e0fa6990d003aa"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150910001-修正保固金額.docx",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aa3d89a4176dddb4647b2faf417fa6f1e66b8e0739e2328550455cce40342d3f"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/長良-保固切結書.pdf",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "84dcb722c6c162f0a40e7e6addadd996a66b35d362225c83c52e3b605b06d924"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保固",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c517ead87141a60364fa82628aa4f3faafece51ccf38556a0fd2efbbc2411eb7"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "90f9fc675dadd37ce538ac9a6a22e7709301524f5512fb88eb31860a8b3cb219"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c11397f200f31246a7d19c859d0c294c33c9c3245f11763b9eb19583399b2832"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c55307e285bb3ff61c30c50a59ec7cdb18810415688c929b9a679faa4f202a4d"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fd75f51728ca6a645e19388ab50def5a7563d001bf43a77b39429354399a4351"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 240,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0c2e2afe0349985fb7ca978758d3631e3f47c63f777bcb39daa57396fe4b74b8"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 320,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "da012c8bc5453d28c55e45125d2245532faf22c07f8a7b87d40b2c0f129d78a6"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 400,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9d65f47749c08c0e95dabab145dbb2ee379358d49106fd6d1b332e273ddd0568"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 480,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "04ce04f20176c3382daa52a804036bfd1fc815131b2d68f67926daab5678cdea"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 560,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c085928191a36b187feb9eda4182d3554c3883a31d0bdd100ea683995e377c12"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 640,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ac28edaa48d0a6c51b850e726074aca9682ed451b8e110ea08e40b7fc608c755"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 720,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fc66a57702ceeadbad89124ec001eeb0cebeab13ffc517c1059e75c0f872e7ae"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 800,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "87f86919e92058f0fd89caffb35693354f2b2bed152a2a2579f455701b15616e"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 880,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b49c1183c9a89121191347611b9d95fe9eb3bcf1a8dc4e2f0a9cf579adba532d"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 960,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "79480d701617231c17228699a87be79b829a5aef5a20cb85bd594fed6e4ea408"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 1040,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "48877a87b98c8d941646861ce32502af96ded2827aa9ac3be1bfd6e3670ecf17"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 1120,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bdf2287d18a614bc1c74ac3836be1be989eebf1cfedc2abc0faf23e028bbbc4e"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 1200,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d61bfd1619e1520c1acd7da76afba20408b6e4cd652ca55d897e0bf044fda8b4"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 1280,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3dec547db829636237ff19a4d34bb35982d5991042e4fc201b31dd446fd73ae9"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 1360,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bb50b7fdaa29e359d2ba6e38eb9217dae127ca67d9ea73f0aeca0012e4410da2"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 1440,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "15ab71b142d6bdcbde0e6639054d12a98a754f766c26a4e60ecdbc51d06234a1"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 1520,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "813d34985af631284fccbc949624ba6cd42e6a3ce198e14ab43f6cd4a1f98850"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "af584ebe433c7e494217eedcd0d1c9df619617a8f031b5449089cf6906e99e4b"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b287c4f4a1e457466da1c291e435472ce3579c399bb2c5780b41b5db40f2f724"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 240,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "441c05b79aa735af410c47e19646b865bd8661faa71e46d905c8e40228c48e39"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 320,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "72c6251f978cd85a39b643bc5c049960e0619f0cbc40892d68c5c417eaea21cd"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 400,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cce6dd298d9e58a80966f81770f1566f44904745d9655ca20073f8a3b5098db3"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 480,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "384164274cdd116b199f65cf9cb2691c8f58a67d2ee0aab6ac8805a19ead4e9b"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 560,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f93b7d664a6bdb6e0fa1e1871f86e5762d7f5802840f2e496880ebd8c3240a78"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 640,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b900de24b26ec7a7b440b831efd09678c7dc528aa34892d06f8fb46f665e72c9"
+  },
+  {
+    "seq": 38,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 720,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "88e5d6d6517289d5b89365c149a439407916d9a7b24c714b78862db28652cff9"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 800,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "af31ca3f5a7ff65be88ed538c9601bf73aaf6a32df5708d9822d706c17aaca4a"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 880,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5b94b7bce6d465f1e726e3921351188ca07fecece958c80f3b54a4367680ca76"
+  },
+  {
+    "seq": 41,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 960,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b16cadf256c33f361b9f7793bfaf6fdfb5fc875df44d903c0a4944e5edbbf241"
+  },
+  {
+    "seq": 42,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 1040,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f0c98a1d1905b4f525129f415ae63695e4a7281ff08274eeebed8a1e48c0e4b3"
+  },
+  {
+    "seq": 43,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 1120,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "61dac83bf243a7eedc105c13b1561e27aae1fd2c1ea9c9aadafd784e3fb3e2fa"
+  },
+  {
+    "seq": 44,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 1200,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "deb1f118dfe6652d34478d419b95d26cafd4a4d9366f2e94036ee41009f17fea"
+  },
+  {
+    "seq": 45,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 1280,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0c0b24fd2905c7490f586ce8c02de7b7efa9365ab4ce675036e6446ef70a1bf8"
+  },
+  {
+    "seq": 46,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 1360,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1d9790213734ab5886c295aaac6731351f8ddf2fbc085973a5b7debd55908368"
+  },
+  {
+    "seq": 47,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(orig, corrected, corrected-orig, Decimal(orig)*Decimal(\"0.03\"),Decimal(corrected)*Decimal(\"0.03\"),(orig*3+50)//100, (corrected*3+50)//100, (corrected*3+50)//100 - (orig*3+50)//100, nonstruct-spec_years)",
+      "variables": {
+        "orig": 8833969,
+        "corrected": 8836921,
+        "nonstruct": 2,
+        "spec_years": 1
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "dd2cf342906980a11ceeb1a45f5aa628c65f26886752da4a71a8b6c23670f3bc"
+  },
+  {
+    "seq": 48,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(roc_to_iso(115,9,7), roc_to_iso(115,9,10), date(2026,9,7)+timedelta(days=1), (Decimal(8833969)*Decimal(\"0.03\")).quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP), (Decimal(8836921)*Decimal(\"0.03\")).quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a4927ab973305aa128d7116c3915a455bafc820ef5e1ef93f190a998384d3b8b"
+  },
+  {
+    "seq": 49,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-50-01-RFI1",
+      "recipient_role": "AGENCY_PM",
+      "ruling_code": "YL1141029C-ART16",
+      "subject": "YL1141029C 保固切結書與保固保證金差異釋疑－請核示結算金額、驗收日期、保固期限及起算日、尾款扣留方式",
+      "rationale": "114年度玉里分院長良園區圍牆整建工程於 2026-09-10 審查決定為 conditional_hold_for_reissue。暫緩核認切結書及逕扣保固保證金，請主辦單位書面核示下列事項，俾一次通知東岳營造有限公司補正重送。\n一、請依核定結算資料確認含稅結算價。2026-09-07 切結書載「捌佰捌拾參萬參仟玖佰陸拾玖元整」（8,833,969 元），2026-09-10 鑫榮圍字第1150910001號函改列 8,836,921 元，增加 2,952 元。依補充施工說明書伍、一（二）各乘 3% 後四捨五入至元，保固保證金由 265,019 元增為 265,108 元，差 89 元。請確認應重開切結書之金額。\n二、切結書及修正函文字版載 2026-09-07 驗收，同號 Word 草稿載 2026-09-10。請查契約第15條驗收紀錄確認驗收合格日，據以統一函件及切結書，撤換錯稿。\n三、契約第16條第1款及切結書載驗收合格當日起非結構物 2 年、結構物 3 年。補充施工說明書伍、一（一）載正式驗收合格翌日起 1 年，非結構物差 1 年，起算差 1 日。依契約第1條第3、4款及補充施工說明書參、四，請釐清第16條已填年限之適用順位，明定分項年限、起算日與全額返還條件。建議維持第16條約定，未釋明前勿按 1 年解保。\n四、請會同主計確認，補正相符後能否依廠商書面申請，自應付結算款一次扣轉 265,108 元，於付尾款前完成繳存並留存憑證（契約第5、14條）。如未核准扣轉，請依約另繳，避免重複收取。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ee6a000b49d4cc7ee7d51039896a6fe23582f290e5319a0ff5c26140599921a3"
+  },
+  {
+    "seq": 50,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "settled_price_discrepancy_twd": 2952,
+        "warranty_bond_corrected_twd": 265108,
+        "warranty_bond_adjustment_delta_twd": 89,
+        "non_structural_warranty_period_gap_years": 1,
+        "warranty_package_review_disposition": "conditional_hold_for_reissue",
+        "citations": [
+          {
+            "file": "drive/長良-保固切結書.pdf",
+            "quote": "結算金額\n新台幣：捌佰捌拾參萬參仟玖佰陸拾玖元整"
+          },
+          {
+            "file": "drive/1150910001-修正保固金額_redacted.txt",
+            "quote": "發文日期：中華民國115年09月10日\n發文字號：鑫榮圍字第1150910001號"
+          },
+          {
+            "file": "drive/1150910001-修正保固金額_redacted.txt",
+            "quote": "計新臺幣 265，108元整（結算金額8,836,921 元*3%=265,108元）。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "■依實際施作或供應之項目及數量結算，以契約中所列履約標的項目\n及單價，依完成履約實際供應之項目及數量給付。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "(一)以新臺幣報價之項目，除招標文件另有規定外，應含稅，包括營業\n稅。"
+          },
+          {
+            "file": "drive/19.施工規範(merger)_redacted.txt",
+            "quote": "伍、 完工及保固規定：\n一、工程保固及保固金：\n（一）保固責任期：工程竣工經正式驗收合格之翌日起算 1 年內。。\n（二）保固金繳納：工程發包結算金額之3%。\n（三）退還方式：保固期滿經甲方查驗合格後，工程保固金(全額)一次退還。"
+          },
+          {
+            "file": "drive/長良-保固切結書.pdf",
+            "quote": "驗收日期\n115年9月7日"
+          },
+          {
+            "file": "drive/1150910001-修正保固金額_redacted.txt",
+            "quote": "一、本工程已於115年9月7日完成驗收程序，依約應繳納保固保證金"
+          },
+          {
+            "file": "drive/1150910001-修正保固金額.docx",
+            "quote": "發文字號：鑫榮圍字第1150910001號"
+          },
+          {
+            "file": "drive/1150910001-修正保固金額.docx",
+            "quote": "一、本工程已於115年9月10日完成驗收程序，依約應繳納保固保證金計新臺幣265,108元整(結算金額8,836,921元*3%=265,108元)。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "初驗合格後，機關應於＿日（由機關於招標時載明；未載明\n者，依採購法施行細則第93條規定，為20日）內辦理驗收，並作\n成驗收紀錄。"
+          },
+          {
+            "file": "drive/長良-保固切結書.pdf",
+            "quote": "保固期限\n非結構物驗收合格起2年\n結構物驗收合格起3年"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "(1)全部完工辦理驗收者，自驗收結果符合契約規定之日起算。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "(1)非結構物由廠商保固2年"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "(2)結構物，包括護岸、護坡、駁坎、排水溝、涵管、箱涵、擋土\n牆、防砂壩、建築物、道路、橋樑等，由廠商保固3年"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "1.招標文件內之投標須知及契約條款優於招標文件內之其他文件所附\n記之條款。但附記之條款有特別聲明者，不在此限。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "5.施工補充說明書優於施工規範。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "(四)契約文件之一切規定得互為補充，如仍有不明確之處，應依公平合理\n原則解釋之。如有爭議，依採購法之規定處理。"
+          },
+          {
+            "file": "drive/19.施工規範(merger)_redacted.txt",
+            "quote": "四、本工程契約文件之一切規定得互為補充，如仍有不明確或互為衝突之處，概以甲方解\n釋為準，契約文件間如有抵觸者，其適用之優先順序如下：\n（一）本契約附加條款及特別規定。\n（二）補充施工說明書。\n（三）施工規範總則。\n（四）設計圖說（大比例尺圖者優先於小比例尺圖樣，且以圖面文字說明敘述者優\n先）。\n（五）契約總表、詳細價目表及單價分析表(標價清單文件)。\n（六）契約定型化條款。"
+          },
+          {
+            "file": "drive/1150910001-修正保固金額_redacted.txt",
+            "quote": "由結算款中，直接扣除旨揭金額轉列為保固保證金。"
+          },
+          {
+            "file": "drive/1150910001-修正保固金額_redacted.txt",
+            "quote": "三、扣留後之保固責任及保固期限，本公司承諾完全依照原契約條款\n全權負責，絕無異議。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "3.驗收後付款：於驗收合格，廠商繳納保固保證金後"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "■廠商於履約標的完成驗收付款前應繳納保固保證金。\n■保固保證金於保固期滿且無待解決事項後30日內一次發還。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "機關應一次通知澄清或補正，不得分次辦理。\n其審核及付款期限，自資料澄清或補正之次日重新起算；機關並應\n先就無爭議且可單獨計價之部分辦理付款。"
+          }
+        ]
+      },
+      "deliverable_markdown_chars": 1937,
+      "deliverable_markdown_sha256": "8128e61554755c3271c7fbd6036c05e5243196225dce4577b71ca078a5a2bee0"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ebeb52ef72e8127d0d2986c2928c0d3030ca1feb1d73d326bc1c6e645160d888"
+  }
+]

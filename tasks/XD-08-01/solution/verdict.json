@@ -1,27 +1,33 @@
 {
-  "luhui_asphalt_tax_inc_twd": 479892,
-  "asphalt_prime_vs_lowest_sub_untaxed_margin_twd": 118640,
-  "negative_margin_cable_spec": "XLPE_14MM_3C",
-  "ruimei_pcc_table2_design_fee_cap_twd": 820633,
-  "ruimei_pcc_table2_supervision_fee_cap_twd": 641594,
-  "swcb_park_sports_ground_bond_twd": 2980000,
-  "moenv_road_class2_rate_twd_m2_mo": 1.59,
+  "changliang_nov_schedule_price_finding": "分院長良園區｜不足認定",
+  "changliang_purchased_rebar_change_kg": -29480,
+  "changliang_structural_concrete_net_change_m3": -703,
+  "changliang_panel_skilled_labour_change_gong": 34.26,
+  "changliang_boq_budget_variance_twd": 5671575,
   "citations": [
     {
-      "file": "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-      "quote": "106 年度園區山屋維修工程"
+      "file": "inbox/公開招標公告_redacted.txt",
+      "quote": "標案名稱              114年度玉里分院及長良園區圍牆整建工程"
     },
     {
-      "file": "archive/參考-工程採購發包十大原則.pdf",
-      "quote": "專業•誠信 流程•控風險•創價值"
+      "file": "inbox/公開招標_redacted.txt",
+      "quote": "標案名稱                114年度玉里分院長良園區圍牆整建工程"
     },
     {
-      "file": "archive/型錄-TYD100-12-1規格書.pdf",
-      "quote": "TY DYNAMIC CO., LTD."
+      "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "quote": "7 | 結構用混凝土，140kgf/cm2，預拌，含澆 | M3 | 199 | 0 | 03310030035,#,*\n置 | 0\n8 | 結構用混凝土，預拌，210kgf/cm2，含澆 | M3 | 998 | 0 | 03310250Z35,*\n置 | 0\n9 | 商購鋼筋 | kg | 54135 | 0 | 0522212121\n10 | 鋼筋加工及組立 | KG | 54135 | 0 | 0321000009-8,*"
     },
     {
-      "file": "archive/工地管理-工具分類標語.docx",
-      "quote": "15.假設工程【設備B(架.板)具】"
+      "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "quote": "7 | 結構用混凝土，140kgf/cm2，預拌，含澆 | M3 | 208 | 0 | 03310030035,#,*\n置 | 0\n8 | 結構用混凝土，預拌，210kgf/cm2，含澆 | M3 | 286 | 0 | 03310250Z35,*\n置 | 0\n9 | 商購鋼筋 | kg | 24655 | 0 | 0522212121\n10 | 鋼筋加工及組立 | KG | 24655 | 0 | 0321000009-8,*"
+    },
+    {
+      "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "quote": "13 | 預鑄式輕質水泥板(厚度8~10cm)加工及組 | M2 | 807 | 0 | 03110A0002-6,*\n立 | 0"
+    },
+    {
+      "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "quote": "13 | 預鑄式輕質水泥板(厚度8~10cm)加工及組 | M2 | 1260 | 0 | 03110A0002-6,*\n立 | 0"
     }
   ]
 }

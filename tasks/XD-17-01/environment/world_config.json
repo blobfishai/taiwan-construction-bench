@@ -1,42 +1,65 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.0.0",
+  "world_version": "4.1.0",
   "task_id": "XD-17-01",
   "view_id": "view_a",
-  "as_of_date": "2025-11-15",
+  "as_of_date": "2019-02-13",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
+  "item_dates": {
+    "drive/9.單價分析表.pdf": "2019-02-13",
+    "drive/1080212展收1080462-(附件)玉山 107山風一號吊橋 水土保持申報案_redacted.txt": "2019-01-30",
+    "inbox/1080212展收1080462-玉山 107山風一號吊橋 水土保持申報案_redacted.txt": "2019-01-31",
+    "drive/1080213展發1080116-107山風一號_redacted.txt": "2019-02-13"
+  },
   "deliverables": [
-    "workpaper.xlsx",
     "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
+  "min_formulas": 0,
+  "min_citations": 0,
+  "min_distinct_cited_files": 0,
   "public_contract": {
     "task_id": "XD-17-01",
     "view_id": "view_a",
-    "as_of_date": "2025-11-15",
+    "as_of_date": "2019-02-13",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "moenv_pipeline_class_level",
+        "key": "shanfeng_unfinished_drainage_component_metres",
         "type": "integer",
-        "description": "Statutory MOENV Class level (1 or 2) for pipeline under 營建工程空氣污染防制設施管理辦法§4"
+        "tolerance": 0,
+        "description": "依山風一號吊橋檢查紀錄的其他注意事項，彙整明列尚未施作完成的臨時排水溝及土包袋兩種構件之累計工項延米。各構件分別計量，不推算排水路線的實際淨長，不納入契約分析表的設計數量。以整數公尺表示。"
       },
       {
-        "key": "moenv_pipeline_air_fee_twd",
+        "key": "shanfeng_sandbag_wall_scope_variance_m",
         "type": "integer",
-        "tolerance": 5,
-        "description": "Statutory MOENV pipeline air pollution fee in TWD (area × duration_days/30 × class rate)"
+        "tolerance": 0,
+        "description": "核對東岸臨時排水設施契約分析中的臨時土包袋擋土牆延米與現勘列為尚未完成的土包袋延米，求契約列量相對於現勘未完成列量的有號差額，契約較多記正值。僅作構件數量比對，不據以認定已施工長度，並排除按包計量的裝土材料。以整數公尺表示。"
       },
       {
-        "key": "swcb_statutory_bond_twd",
-        "type": "integer",
-        "description": "Statutory SWCB bond in TWD under 水土保持保證金辦法§2 on the tax-exclusive SWC engineering cost, truncated down to whole NT$10,000"
+        "key": "shanfeng_buried_pipe_basin_verification",
+        "type": "enum",
+        "options": [
+          "pipe_and_basin_verified",
+          "basin_only_verified",
+          "pipe_only_verified",
+          "neither_verified"
+        ],
+        "description": "將東岸臨時排水工項的埋設PVC管與臨時沉砂池逐項對照施工監督檢查紀錄。先在函內列明契約管徑、管厚及兩構件各自的計量單位與數量，再判別現勘紀錄對哪些構件明確記載已設置。沉砂設施欄可對應沉砂池，埋管須有可辨識該管件的現勘記載。選項依序為兩者均有設置佐證、僅沉砂池有設置佐證、僅埋管有設置佐證、兩者均無設置佐證。"
+      },
+      {
+        "key": "shanfeng_interception_drainage_acceptance_path",
+        "type": "enum",
+        "options": [
+          "accept_entire_drainage",
+          "accept_ditch_defer_sandbags",
+          "defer_pending_field_verification",
+          "require_immediate_redesign"
+        ],
+        "description": "綜合山風橋工區臨時排水設施欄、不符事項欄、截排水改善指示、監造完成紀錄與現地的核對情形，以及截止日承商函所能證明的內容，判定臨時截排水系統的工程處置。區分現場改善查證與腹地不足時的設計處理條件。選項依序為全系統認可完成、認可排水溝並暫緩土包袋、全系統暫緩認可待現勘、全系統立即辦理變更設計。將所選處置明列於函件決定行。"
       }
     ]
   },

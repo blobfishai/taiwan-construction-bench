@@ -1,0 +1,103 @@
+{
+  "task_id": "XD-01-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "letter",
+  "parts": {
+    "answers": true,
+    "letter": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": null,
+  "memo_passed": true,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "changliang_wall_scope_budget_contraction_twd": {
+        "passed": true,
+        "expected": 5671575,
+        "got": 5671575,
+        "type": "integer"
+      },
+      "changliang_wall_retender_identity_matrix": {
+        "passed": true,
+        "expected": "new_number_scope_changed_class_changed",
+        "got": "new_number_scope_changed_class_changed",
+        "type": "enum"
+      },
+      "changliang_november_advertised_submission_days": {
+        "passed": true,
+        "expected": 10,
+        "got": 10,
+        "type": "integer"
+      },
+      "changliang_november_documented_wait_minimum_days": {
+        "passed": true,
+        "expected": 11,
+        "got": 11,
+        "type": "integer"
+      },
+      "changliang_wall_predecessor_linkage_disposition": {
+        "passed": true,
+        "expected": "defer_pending_linkage_records",
+        "got": "defer_pending_linkage_records",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 42,
+    "distinct_cited_files": [
+      "2025-11-17_公開招標_redacted.txt",
+      "公開招標公告_redacted.txt",
+      "法規-招標期限.txt"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "changliang_wall_scope_budget_contraction_twd": true,
+      "changliang_wall_retender_identity_matrix": true,
+      "changliang_november_advertised_submission_days": true,
+      "changliang_november_documented_wait_minimum_days": true,
+      "changliang_wall_predecessor_linkage_disposition": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "memo": {
+    "passed": true,
+    "reason": "",
+    "lines": 41,
+    "not_stated": [],
+    "contradicted": []
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

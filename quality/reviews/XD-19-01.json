@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-19-01",
+  "task_sha256": "5ffcd70c19b442f67adc0f3384b14400c3adb305545daa4494e44c73189e4732",
+  "reviews": [
+    {
+      "task_sha256": "5ffcd70c19b442f67adc0f3384b14400c3adb305545daa4494e44c73189e4732",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        19,
+        33,
+        24
+      ],
+      "ok": true,
+      "note": "The core issue is authority separation: the contractor's submission and the supervising architect's return-for-resubmission letter show the park office only as a cc recipient, so no owner approval can be inferred and release must be held (19). The missing joint details and required resubmission fit "
+    },
+    {
+      "task_sha256": "5ffcd70c19b442f67adc0f3384b14400c3adb305545daa4494e44c73189e4732",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All 5 keys were re-derived from the two letters and match Oracle View A. (1) chain_identity = same_initial_drawing: both subjects name the 43.3K 大分山屋廁所改善施工圖（初版）, and 郭建所字第112130號 說明一 cites 東岳's 112年7月13日 岳字第1120713001號. The only 42.3K is in the contractor letter's file name. (2) recipient_flow = contractor_architect_contractor: the 2023-07-13 正本 goes to the architect and the 2023-07-31 正本 goes to "
+    },
+    {
+      "task_sha256": "5ffcd70c19b442f67adc0f3384b14400c3adb305545daa4494e44c73189e4732",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All checks use rule='records'. No statute, effective date, formula or amount is involved, so there is none to verify. ROC dates convert correctly (112-07-13 = 2023-07-13, 112-07-31 = 2023-07-31) and both precede the as-of date. The RFI check (rfi_id plus 施工圖 in the subject) matches the instruction. Non-blocking grader risk, since the matcher code was not supplied: stated_as holds only Chinese phra"
+    },
+    {
+      "task_sha256": "5ffcd70c19b442f67adc0f3384b14400c3adb305545daa4494e44c73189e4732",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "This is an authentic shop-drawing submittal and return chain that fits category 19: contractor request, architect review, owner copied only. Difficulty is at the low end, with two one-page letters and check 3 largely determining check 5. The distractors are still plausible: the 42.3K/43.3K label, a frame-only release, delegated owner assent, and 「退件」 read as final rejection. No solve-rate data was"
+    },
+    {
+      "task_sha256": "5ffcd70c19b442f67adc0f3384b14400c3adb305545daa4494e44c73189e4732",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "The supplied text contains no real full personal name, National ID, personal phone number, home address or bank account. Raw pixels were not reviewed. 林志明, 東岳營造有限公司, 03-800-0100, contact@example.invalid and the [REDACTED_*] tags are all listed placeholders. Two non-blocking items: (a) the contractor letter's address and phone/fax lines are OCR garble (「中山山路工段0號蓮脉理靈鎮事貼路路段役」, 「089B0099199」) with no "
+    },
+    {
+      "task_sha256": "5ffcd70c19b442f67adc0f3384b14400c3adb305545daa4494e44c73189e4732",
+      "kind": "category",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "categories": [
+        19,
+        33,
+        24
+      ],
+      "ok": true,
+      "note": "The task centers on document authority separation in an engineering review letter—tracing the contractor-to-architect-to-contractor correspondence chain, verifying that the owner (Yushan National Park Headquarters) only appears as a cc recipient without approval, and holding the rejected initial sho"
+    },
+    {
+      "task_sha256": "5ffcd70c19b442f67adc0f3384b14400c3adb305545daa4494e44c73189e4732",
+      "kind": "answers",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 enum answers verified directly from the two staged letters: (1) batong_dafen_initial_drawing_chain_identity='same_initial_drawing' (despite '42.3K' in the contractor's filename, both letters' subjects cite '43.3K 大分山屋廁所改善施工圖（初版）' and the architect's 2023-07-31 letter explicitly references contractor letter 岳字第1120713001號 dated 2023-07-13); (2) batong_dafen_original_recipient_flow='contractor"
+    },
+    {
+      "task_sha256": "5ffcd70c19b442f67adc0f3384b14400c3adb305545daa4494e44c73189e4732",
+      "kind": "rule",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 checks use rule='records', auditing the primary correspondence directly without external statutory citations or formulas; record logic and date timeline (2023-07-13 submission, 2023-07-31 return, 2023-08-03 as_of_date) are completely consistent."
+    },
+    {
+      "task_sha256": "5ffcd70c19b442f67adc0f3384b14400c3adb305545daa4494e44c73189e4732",
+      "kind": "scope",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Authentic category 19 (authority-chain-request-vs-owner-approval) construction administration task testing correspondence reconciliation (42.3K filename vs 43.3K letter text), recipient flow, review-scope interpretation (no partial frame release), owner copy-only status, and release disposition. Non-trivial, unambiguous, and well-matched to the letter deliverable and RFI action."
+    },
+    {
+      "task_sha256": "5ffcd70c19b442f67adc0f3384b14400c3adb305545daa4494e44c73189e4732",
+      "kind": "images",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Zero real personal PII leaks found. All person/company/contact fields use official synthetic placeholders (東岳營造有限公司, 林志明, [REDACTED_PERSON], [REDACTED_ADDRESS], 03-800-0100, contact@example.invalid, plus OCR-garbled synthetic address/phone on the 2023-07-13 scan) or public agency names (玉山國家公園管理處). Minor non-PII hygiene note: the dispatch prefix '郭建所字第112130號' retains a single surname character fr"
+    }
+  ]
+}

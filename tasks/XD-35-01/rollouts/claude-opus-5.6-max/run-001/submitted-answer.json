@@ -1,0 +1,63 @@
+{
+  "verdict": {
+    "batong_rectification_elapsed_days": 19,
+    "batong_wpc_board_center_pitch_mm": 150,
+    "batong_steel_tube_clear_gap_cm": 20,
+    "batong_deck_rectification_disposition": "HOLD_FOR_RETEST",
+    "citations": [
+      {
+        "file": "drive/3.1121204缺失改善_redacted.txt",
+        "quote": "依據112年11月15日玉環字第1121011096號函辦理"
+      },
+      {
+        "file": "drive/3.1121204缺失改善_redacted.txt",
+        "quote": "發文日期:中華民國112年12月4日"
+      },
+      {
+        "file": "drive/3.1121204缺失改善_redacted.txt",
+        "quote": "岳字第 1121204002號"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "塑木250cmx14cmx2cm"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "塑木板-10mm"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "不鏽鋼方管 250cmx10cmx10cmx2cm"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "不鏽鋼方管-心對心30cm"
+      },
+      {
+        "file": "drive/3.1121204缺失改善_redacted.txt",
+        "quote": "檢附缺失改善照片"
+      },
+      {
+        "file": "drive/3.1121204缺失改善_redacted.txt",
+        "quote": "改善日期:112年12月4日"
+      },
+      {
+        "file": "drive/3.1121204缺失改善_redacted.txt",
+        "quote": "未依工程契約"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "施工中檢查"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "缺失複查處理"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "5ac68372ac0921a5dbb16d05d4b2759438363a8fc32027575e8a8f4383eadd68",
+  "deliverable_markdown_chars": 2311,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

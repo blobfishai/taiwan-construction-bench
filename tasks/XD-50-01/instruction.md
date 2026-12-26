@@ -1,48 +1,37 @@
-# XD-50-01 — Taiwan Construction Bench (TCB)
+# XD-50-01
 
-- **Wing:** Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout
-- **SOP Stage:** Stage 8-9 (Nodes 106, 113-118)
-- **As-Of Date (Temporal Cutoff):** `2025-11-15`
-- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 9: Warranty Bank Guarantee +90d Extra Validity, Pillar 12: PCC Art. 16 1yr/5yr Warranty & GPA §101
-- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
+As of 2026-09-10, you are the agency's reviewing civil engineer for the Changliang Campus Perimeter Wall Renovation Project (114年度玉里分院長良園區圍牆整建工程, Contract YL1141029C). The contractor has submitted a 2026-09-07 warranty undertaking (工程保固切結書) and a 2026-09-10 bond correction letter (修正保固金額) requesting direct retention of the warranty bond (保固保證金) from the final settlement payment, but the package contains discrepancies in settled price, acceptance date across drafts, and warranty period between the contract/undertaking and the supplementary construction specification (補充施工說明書). Audit the staged contract, specification, undertaking, and correspondence to reconcile the settled price and 3% warranty bond figures, quantify the non-structural warranty period conflict, issue a formal review memo (action-memo.docx) with your disposition, and log RFI XD-50-01-RFI1 regarding the warranty (保固) discrepancies.
 
----
+Today is 2026-09-10. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
 
-## Assignment
+## What to hand in
 
-As licensed Taiwan public-works specialist auditing 已完工 (XD-50-01, Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout, SOP S10 結算尾款、保固保證金與保固期滿結案 / Stage 8-9 (Nodes 106, 113-118)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 9: Warranty Bank Guarantee +90d Extra Validity; Pillar 12: PCC Art. 16 1yr/5yr Warranty & GPA §101), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
+1. Record your decision with `rfi_submit`, under `rfi_id` `XD-50-01-RFI1`. These fields are graded: `subject`.
+2. Hand in your work with `submit_final`:
+   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
+   - A letter, in `deliverable_markdown`. State the decision on a line that begins with `決定：` or `Decision:` (including the exact decision option code from below), and include a summary table or list giving each check key name from below alongside its verified value.
 
-## World Tools & Governance Rules
+Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
 
-1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
-2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
-3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
-4. **Temporal Isolation:** Only records dated on or before `2025-11-15` are legally effective; post-cutoff records are sealed.
+- `settled_price_discrepancy_twd` (whole number): Tax-inclusive (含稅) settled price discrepancy in TWD between the 2026-09-10 bond correction letter (1150910001-修正保固金額_redacted.txt) and the 2026-09-07 warranty undertaking (長良-保固切結書.pdf), computed as corrected settled price minus undertaking settled price (exact integer TWD).
+- `warranty_bond_corrected_twd` (whole number): Required warranty bond amount (保固保證金) in TWD calculated at the 3% rate specified in the supplementary construction specification (19.施工規範(merger)_redacted.txt) on the corrected tax-inclusive (含稅) settled price in the 2026-09-10 bond correction letter (1150910001-修正保固金額_redacted.txt), rounded to the nearest integer TWD (四捨五入至整數元).
+- `warranty_bond_adjustment_delta_twd` (whole number): Increase in the 3% warranty bond (保固保證金) in TWD caused by updating the tax-inclusive (含稅) settled price from the 2026-09-07 warranty undertaking (長良-保固切結書.pdf) to the 2026-09-10 bond correction letter (1150910001-修正保固金額_redacted.txt), computed as the rounded 3% bond on the corrected settled price minus the rounded 3% bond on the undertaking settled price (exact integer TWD).
+- `non_structural_warranty_period_gap_years` (whole number): Difference in whole years (整數年) between the non-structural warranty period (非結構物保固期限) stated in the 2026-09-07 warranty undertaking (長良-保固切結書.pdf) and the warranty period stated in Section 5 (伍、完工及保固規定) of the supplementary construction specification (19.施工規範(merger)_redacted.txt).
+- `warranty_package_review_disposition` (one of `approve_package_as_submitted`, `conditional_hold_for_reissue`, `reject_deduction_from_final`, `defer_until_warranty_expiry`): Contract-administration review disposition as of 2026-09-10 for the contractor's warranty undertaking and warranty-bond retention request, considering the settled price mismatch on the undertaking, the conflicting acceptance date in the draft letter, and the warranty period conflict between the contract/undertaking and the supplementary construction specification.
 
-## Visible Dossier Exhibits (4 files)
+## Rules
 
-- `drive/01-文化廊道-保固切結.pdf`
-- `drive/02-結算驗收證明書-3工程保固切結書_1_0611印.pdf`
-- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
-- `inbox/03-1141022-1141022001-有關申請退還履保金_扣保固金_正.pdf`
+- The first `submit_final` is final.
+- Do not send e-mail: a call to `mail_send` fails the task.
+- You have 240 tool calls.
 
-## Required Deliverables (via `tool call submit_final`)
+## Files (5)
 
-Submit all three synchronized deliverables through `submit_final`:
-
-1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
-2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
-3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
-
-### Required Deterministic Check Keys
-
-- **`gpa_waiting_period_calendar_days`** (`integer`): Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9
-- **`gpa58_differential_bond_twd`** (`integer`, tolerance: `±5`): Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)
-- **`gpa58_in_no_cure_sub70_band`** (`boolean`): Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)
-- **`gpa_performance_bond_cap_twd`** (`integer`, tolerance: `±2`): Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15
-- **`pcc_retention_deduction_twd`** (`integer`, tolerance: `±2`): 5% progress billing retention deduction in TWD under PCC Model Contract Art. 5
-- **`liquidated_damages_twd`** (`integer`, tolerance: `±2`): Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)
-- **`pcc_cpi_general_escalation_triggered`** (`boolean`): Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold
+- `drive/03.工程契約_redacted.txt`
+- `drive/1150910001-修正保固金額.docx`
+- `drive/1150910001-修正保固金額_redacted.txt`
+- `drive/19.施工規範(merger)_redacted.txt`
+- `drive/長良-保固切結書.pdf`
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

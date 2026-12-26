@@ -1,0 +1,72 @@
+{
+  "verdict": {
+    "changliang_actual_construction_duration_days": 198,
+    "changliang_asbuilt_submission_deadline": "2026-07-19",
+    "changliang_pc_repair_total_excess_width_cm": 21,
+    "changliang_asbuilt_late_penalty_accrued_days": 11,
+    "changliang_asbuilt_package_review_disposition": "reject_and_assess_late_penalty",
+    "citations": [
+      {
+        "file": "inbox/1150715北總玉醫秘字第1150100479號 工程竣工報告表_redacted.txt",
+        "quote": "114年12月19日"
+      },
+      {
+        "file": "inbox/1150715北總玉醫秘字第1150100479號 工程竣工報告表_redacted.txt",
+        "quote": "115年7月4日"
+      },
+      {
+        "file": "inbox/1150715北總玉醫秘字第1150100479號 工程竣工報告表_redacted.txt",
+        "quote": "150 日曆天"
+      },
+      {
+        "file": "drive/1150730 北總玉醫秘字第1150003338號 提送竣工結算相關資料一案，復如說明_redacted.txt",
+        "quote": "二、依據本案工程契約第15條第2款規定，廠商應於竣工次日"
+      },
+      {
+        "file": "drive/1150730 北總玉醫秘字第1150003338號 提送竣工結算相關資料一案，復如說明_redacted.txt",
+        "quote": "起15日內提送工程竣工圖表等相關資料報請監造單位審"
+      },
+      {
+        "file": "drive/1150730 北總玉醫秘字第1150003338號 提送竣工結算相關資料一案，復如說明_redacted.txt",
+        "quote": "115年7月19日前完成提送。"
+      },
+      {
+        "file": "drive/1150714 北總玉醫秘字第1150003162號 於7月4日申報竣工案，業於115年7月8日辦理竣工查驗確認之驗收先_redacted.txt",
+        "quote": "4.玻損面修補 10cm 厚 140kg/cm2PC，實際測量寬110cml 符合圖說規定寬 100cm。"
+      },
+      {
+        "file": "drive/1150714 北總玉醫秘字第1150003162號 於7月4日申報竣工案，業於115年7月8日辦理竣工查驗確認之驗收先_redacted.txt",
+        "quote": "3.0k+78破損面修補10cm 厚140kg/cm2PC，實際測量寬107cm 符合圖說規定寬 100cm。"
+      },
+      {
+        "file": "drive/1150714 北總玉醫秘字第1150003162號 於7月4日申報竣工案，業於115年7月8日辦理竣工查驗確認之驗收先_redacted.txt",
+        "quote": "12.0k+37 破損面修補 10cm 厚140kg/cm2PC，實際測量寬104cm 符合圖說規定寬 100cm。"
+      },
+      {
+        "file": "drive/1150730 北總玉醫秘字第1150003338號 提送竣工結算相關資料一案，復如說明_redacted.txt",
+        "quote": "四、本院將依契約第17條相關規定，自115年7月20日起算辦"
+      },
+      {
+        "file": "drive/1150730 北總玉醫秘字第1150003338號 提送竣工結算相關資料一案，復如說明_redacted.txt",
+        "quote": "理遲延違約計罰，至貴公司齊備竣工相關資料送達監造"
+      },
+      {
+        "file": "drive/1150730 北總玉醫秘字第1150003338號 提送竣工結算相關資料一案，復如說明_redacted.txt",
+        "quote": "三、經查貴公司前揭7月24日來函雖敘明提送竣工資料，惟實"
+      },
+      {
+        "file": "drive/1150730 北總玉醫秘字第1150003338號 提送竣工結算相關資料一案，復如說明_redacted.txt",
+        "quote": "際並未檢附，迄今已嚴重逾越契約規定期限，違約事實"
+      },
+      {
+        "file": "drive/1150714 北總玉醫秘字第1150003162號 於7月4日申報竣工案，業於115年7月8日辦理竣工查驗確認之驗收先_redacted.txt",
+        "quote": "圖確認竣工，同意廠商提報竣工。"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "53714a1e1cb94da54bfe4a0db58e5894d318e65da28e174179db0c31dee6adfc",
+  "deliverable_markdown_chars": 2261,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

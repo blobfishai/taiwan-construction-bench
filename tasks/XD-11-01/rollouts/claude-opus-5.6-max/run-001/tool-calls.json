@@ -1,0 +1,1715 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "f7e631411da8c2727b987ebacf4720da2f69b537f59adc99d342e751ae346f25"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "a8710e37d63b862a48406ca59b2c764a6e0ae4b61c5f2b42d5cc65eafbd6b1c8"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "522ecbd8fd6a13a01aed53c593b2e3181cd083a35276fe66abc22ed11acb5074"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/竣工後估驗計價會勘紀錄(長良)-已簽名_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "89d73d2e535855723a23de5c71c9adbbced89030adfc21faeb9a6d3d296fddff"
+  },
+  {
+    "seq": 6,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/外包工項-長良.xlsx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bb0eeb9161748fd488a1edf275a2103f072c8f52a9365d050696d87b23262378"
+  },
+  {
+    "seq": 7,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM _sheets_catalog",
+      "limit": 500
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "138be935cc608dc28655d1cc33092a4b9c760d19ed744fcd8364321117d5335a"
+  },
+  {
+    "seq": 8,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2d7919ecb05a135071d4d197d1c3949bb42335a3a6ecd2464d122d821b57494b"
+  },
+  {
+    "seq": 9,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "74d63a7239e6866b99b702b46d88edaf0f11999fad643969b9312344123e3db6"
+  },
+  {
+    "seq": 10,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f5792de133dc0c4b854c965303291f317c3b90118dbf43b38f869c540c92bfdf"
+  },
+  {
+    "seq": 11,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 80,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b837c1c0def6158f4415b2e993eb3d7484f57dac73103a1ba3d9d8c9173060ff"
+  },
+  {
+    "seq": 12,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 80,
+      "offset": 320
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cdd432b8a9ea710095f63dcb8c648cdde4b82e243a04eac902d40b9825160622"
+  },
+  {
+    "seq": 13,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 80,
+      "offset": 400
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "66ed106a20f0e3e14bcd215b3cfec0b803ad1e860beb5b56dc795ca746aac5d6"
+  },
+  {
+    "seq": 14,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 80,
+      "offset": 480
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "336ccaa7724d9df63bff342800572feb1356e442fc2db4d9797d91270469db43"
+  },
+  {
+    "seq": 15,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2fb80f83b63100755639d3eb422c0a5c8a57490403742377e36060222677d8db"
+  },
+  {
+    "seq": 16,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7e96b209a3d596c4c7ad7418290d24a000405b3ab7214d3efcfd707b01bba33a"
+  },
+  {
+    "seq": 17,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9ea59a4d248f8d0a64e7393e32a84bdedc5064a45d0022af566a69d584ac4efd"
+  },
+  {
+    "seq": 18,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "limit": 80,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "54d2b98dd111a8c14ffc26295e6840e02fcd9dd6d6b980b1b80a0caf6865609e"
+  },
+  {
+    "seq": 19,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修3.xlsx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b9874e3c8438a10484b40660624812be78a1ee9aaccfbce24cc438dd6897eb12"
+  },
+  {
+    "seq": 20,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修3.xlsx",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "dd9df1a1447f2502d20682d0d918299a4fcd496b4bc9116299c6672cebf05d9d"
+  },
+  {
+    "seq": 21,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修3.xlsx",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "57bc7b95d0328115f042c374257f6055af028a3b03903032508370b8475be02d"
+  },
+  {
+    "seq": 22,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修3.xlsx",
+      "limit": 80,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ef5a0a15414aa29aecfe3a4c1c1db0e4c706f98792ae9a58b343803a0334b897"
+  },
+  {
+    "seq": 23,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修4.xlsx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b7b364460d4a44747b9dae2c3740397fc4b46392b2ef0010bec766572c2d150a"
+  },
+  {
+    "seq": 24,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修4.xlsx",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8eabc203a2973da685a97d2baf91d31b1e03ab3b528ba764b46695801c8d2f45"
+  },
+  {
+    "seq": 25,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修4.xlsx",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0c8c0de55b77a810b85e8a6f20e4c3e6a6c5d73adbafd439ce56775466b300b7"
+  },
+  {
+    "seq": 26,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修4.xlsx",
+      "limit": 80,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f49fab2daac2419891321cc2236cfcfd03428b4bcdb1d2ecbfb5eef8c2e35e8a"
+  },
+  {
+    "seq": 27,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT '修' AS ver, * FROM \"第一期估驗_修_估驗數量計算表\" WHERE col_3_114年度玉里分院長良園區圍牆整建工程 LIKE '%圍籬%' OR col_3_114年度玉里分院長良園區圍牆整建工程 LIKE '%模板%' OR col_2 LIKE '%圍籬%' OR col_2 LIKE '%模板%'",
+      "item_id": "drive/第一期估驗-修.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "96f3cd9158c37a548025efa7e846f846b74b21ec40613e4a8e0f903dd561fbb9"
+  },
+  {
+    "seq": 28,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT '修3' AS ver, * FROM \"第一期估驗_修3_估驗數量計算表\" WHERE col_3_114年度玉里分院長良園區圍牆整建工程 LIKE '%圍籬%' OR col_3_114年度玉里分院長良園區圍牆整建工程 LIKE '%模板%' OR col_2 LIKE '%圍籬%' OR col_2 LIKE '%模板%'",
+      "item_id": "drive/第一期估驗-修3.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c1297eadf4d96fe0248c900b9ef87bb25df4c4b02e768630e69598a7d95cb5ea"
+  },
+  {
+    "seq": 29,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT '修4' AS ver, * FROM \"第一期估驗_修4_估驗數量計算表\" WHERE col_3_114年度玉里分院長良園區圍牆整建工程 LIKE '%圍籬%' OR col_3_114年度玉里分院長良園區圍牆整建工程 LIKE '%模板%' OR col_2 LIKE '%圍籬%' OR col_2 LIKE '%模板%'",
+      "item_id": "drive/第一期估驗-修4.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ae9352f623f1ef708a5d1b348c570f0d3f995055058f5f3e69ce09c5eed69416"
+  },
+  {
+    "seq": 30,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM \"第一期估驗_修_估驗明細表\" WHERE col_3_114年度玉里分院長良園區圍牆整建工程 LIKE '%圍籬%' OR col_3_114年度玉里分院長良園區圍牆整建工程 LIKE '%模板%' OR col_2 LIKE '%圍籬%' OR col_2 LIKE '%模板%'",
+      "item_id": "drive/第一期估驗-修.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2c3783ad221aba03271e9ce641c0b222b77fff598113fb4da80a03f5d95d0719"
+  },
+  {
+    "seq": 31,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM \"第一期估驗_修3_估驗明細表\" WHERE col_3_114年度玉里分院長良園區圍牆整建工程 LIKE '%圍籬%' OR col_3_114年度玉里分院長良園區圍牆整建工程 LIKE '%模板%' OR col_2 LIKE '%圍籬%' OR col_2 LIKE '%模板%'",
+      "item_id": "drive/第一期估驗-修3.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "129a0a7b5bf9ff27148668369b6f35f1221a3bd77147bdf4be89b24e59f0e73d"
+  },
+  {
+    "seq": 32,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM \"第一期估驗_修4_估驗明細表\" WHERE col_3_114年度玉里分院長良園區圍牆整建工程 LIKE '%圍籬%' OR col_3_114年度玉里分院長良園區圍牆整建工程 LIKE '%模板%' OR col_2 LIKE '%圍籬%' OR col_2 LIKE '%模板%'",
+      "item_id": "drive/第一期估驗-修4.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a7b4ee815032963d901e0b17b5c2a118cdf84e857b527476fd16f004d1e5943c"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "page": 1
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修3.xlsx",
+      "page": 1
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修4.xlsx",
+      "page": 1
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/外包工項-長良.xlsx",
+      "page": 1
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "page": 1
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 38,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[round(38*(0.3*0.8*3.2+0.4*4*2.9)+(36*3.8+1*2)*2*0.5,6), round(37*(0.3*0.8*3.2+0.4*4*2.9)+(35*3.8+1*2)*2*0.5,6), round(105*(0.3*0.8*3.2+0.4*4*2.9)+(102*3.8+1*2.2+1*1.2)*2*0.5,6), Decimal('344.3')+Decimal('335.1')+Decimal('958.84'), 1746-1638, (1746-1638)*(Decimal('0.1')+Decimal('0.05')), 612*679, 742*679, (742-612)*679, 742*679-612*679, 180+412+150, 180+412+150+130, 1746*776, 1638*776]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1d044f27104d22efdb053636ef42ee2e354d9bce92cb31bdbccafd1cf457c84e"
+  },
+  {
+    "seq": 39,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "圍籬",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4141dadbea31af3274e79354903c29879b806903308d144ec6ed3ac9540c39a9"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "圍籬",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "25bd001afc1654949f0aff7227cb9cf6d69e3689515b186033747ec3bed0f2bb"
+  },
+  {
+    "seq": 41,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "瑞美",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9a553f731d3e657f38ff64048c20e5dd8a12761943047e19f933f30ea6f1c0a8"
+  },
+  {
+    "seq": 42,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "瑞美",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9add9237e86b6a7c99475585b84384523902331b6441885993a5de5bc64a8539"
+  },
+  {
+    "seq": 43,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "鋼管",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "baf9bc25697871a98e4d981d53852aa2cdff5184acf09c442934f832a528a56a"
+  },
+  {
+    "seq": 44,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "支撐",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1c836007bfa53aac12d6a7eaa1905ef5b3a32b283ee3ed22f6bc778f28056b36"
+  },
+  {
+    "seq": 45,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "拔釘",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ddac487c825ae77d7ec52c3eb6f1d092982e216bee85519f06dad8a8d8a2bcae"
+  },
+  {
+    "seq": 46,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "模板",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "14957b3067d65972830b0f3a2e90ef0543663bb3abe4c2300c43dc255ba295f1"
+  },
+  {
+    "seq": 47,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "租",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "009208ba6b897617ce1d7c3c1684441b25ebe4ba35f67f62817470910dbf2bb9"
+  },
+  {
+    "seq": 48,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "租",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d998190acaad683889740427b879abbe4748a4b1e8eb44e30517639341a04def"
+  },
+  {
+    "seq": 49,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid, * FROM \"外包工項_長良_工作表1\"",
+      "item_id": "drive/外包工項-長良.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "01ee2ac7dbf48c7c754394e30a190e7a53e5c6796a5926466b736f1dcc7c188a"
+  },
+  {
+    "seq": 50,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid, * FROM \"空白標單_114年度玉里分院長良園區圍牆整建工程_標單單價分析表\" WHERE rowid BETWEEN 62 AND 75 OR \"工程編號_11407\" LIKE '%圍籬%' OR \"項次\" LIKE '%圍籬%'",
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "be8fef32578736b92fccca46de725c184bb32993d4e02b4ca75597b35f53957c"
+  },
+  {
+    "seq": 51,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT \"工程名稱\" AS code, \"col_2_114年度玉里分院長良園區圍牆整建工程\" AS name, col_3 AS unit, col_12 AS L_labour, col_13 AS M_machine, col_14 AS N_material, col_15 AS O_misc FROM \"空白標單_114年度玉里分院長良園區圍牆整建工程_標單資源統計表\" WHERE \"工程名稱\" IN ('06200012022','W01271500048','W0127150004-2','0155600004-9','W027190011A','0155680004-5','M0155600001-2','M0155630001-2') OR \"col_2_114年度玉里分院長良園區圍牆整建工程\" IN ('工項名稱')",
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c12cc9ef4a2a2d75b7a6e3061e7c560fc35abe3443fb812e73ca8ac3cfd2a822"
+  },
+  {
+    "seq": 52,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "locator": "sheet:標單單價分析表:row:90"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ca20cc5bedeefb7d6c4cb11268671f90d5cab27c22a01befcc6b0bcafbacd263"
+  },
+  {
+    "seq": 53,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid, \"項次\" AS A, \"工程編號_11407\" AS B, col_3 AS C, col_4 AS D, col_5 AS E, col_6 AS F, col_7 AS G FROM \"空白標單_114年度玉里分院長良園區圍牆整建工程_標單單價分析表\" WHERE (rowid BETWEEN 46 AND 60) OR (rowid BETWEEN 224 AND 236)",
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "686469dd25e34cc0dc4476ec77bce458ff6b1a0202721ce650b5f7b43e17376d"
+  },
+  {
+    "seq": 54,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[date_diff_days('2025-12-19','2026-02-26'), 612/4, 742/4, 1746*776+742*679, 1638*776+612*679, 1638*776+742*679, 1638*776, Decimal('1746')*Decimal('0.1'), Decimal('1638')*Decimal('0.1'), Decimal('108')*Decimal('0.1'), Decimal('1746')*Decimal('0.05'), Decimal('1638')*Decimal('0.05'), Decimal('108')*Decimal('0.05'), 742*0.5, 612*0.5, 130*0.5, 108*776, Decimal('0.24')*776, 50+412+150, 50+412+150+130]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "27ad2a7c101ef6ab2b182977be8172053a0642bc760b79f39596061e4bdc9d6a"
+  },
+  {
+    "seq": 55,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "612 [=估驗數量計算表!J36] | 415548 [=ROUND(J34*E34,0)]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c822326876c5421d167f168c8cdc9fe175d3d4fd74b45d67d4499c5564399188"
+  },
+  {
+    "seq": 56,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "742 | 503818 [=ROUND(J34*E34,0)]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7c8565ad31b427992b4de5e458c87d5b737f505625e7d1b8301437a0000fe89f"
+  },
+  {
+    "seq": 57,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "0 [=估驗數量計算表!J36] | 0 [=ROUND(J34*E34,0)]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7cc641c857e6d169db27bcb2baec6acd00e025e2f86fe988872920de83f1ca60"
+  },
+  {
+    "seq": 58,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "1638 [=J14] | 1271088 [=K14]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6dc41cd4c12cf48de8b8d7936abb3e3132270189ac3cd84abf13b6f7dbb7cdf0"
+  },
+  {
+    "seq": 59,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "其他技術工，大工 | 工 | 0.1"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3510f401f2b1372053bd36c959514bd58ec316019d0037f407b3cd1519681eda"
+  },
+  {
+    "seq": 60,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "普通工，小工 | 工 | 0.05"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9361d661de62aa899a9d87d3ff5921a0e3ee63bff67753805881d9b8115d3618"
+  },
+  {
+    "seq": 61,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "完成履約日期115年7月4日"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ba6e62aad4fe55fb53331cb9e65bb7ea8ad30eacc89de6fad5e0c1ae136bc499"
+  },
+  {
+    "seq": 62,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "估驗計價項目詳如估驗計價表（如附件）"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f7fb405b4804ea99246a29ee7b819ac95d4cfb68acd3bcb09d93b9c64efbcf22"
+  },
+  {
+    "seq": 63,
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "item_code": "XD-11-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 88270,
+      "statutory_basis": "契約詳細價目表 壹.二.6 工程圍籬(含半阻隔式及夜間防護燈)(租用)，契約單價 679 元/M，未稅直接費。修3 本期估驗 742 M 減 修 本期估驗 612 M ＝ 130 M。",
+      "notes": "Gap between two valuation versions, not an amount due. 130 M x 679 = 88,270, which equals the printed extensions 503,818 (修3) less 415,548 (修). 修4 bills 0 M of fence. No record confirms the installed length or the rental start and end dates, so verify both before billing."
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "59055a22cb7874e9eb52fc745cab4f9fc5cb45c287ea9c566a9c8f05f3026f16"
+  },
+  {
+    "seq": 64,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "changliang_formwork_three_sides_raw_m2": 1638.24,
+        "changliang_formwork_balance_labour_gong": 16.2,
+        "changliang_formwork_support_quote_scope": "鋼管支撐架併入模板木料，拔釘清理刷油另列工料",
+        "changliang_fence_r3_over_r_rental_twd": 88270,
+        "changliang_ruimei_fence_rental_evidence": "可確認載運趟次，架設全長及租用起訖仍待查證",
+        "citations": [
+          {
+            "file": "drive/第一期估驗-修.xlsx",
+            "quote": "東側:38*(0.3*0.8*3.2+0.4*4*2.9)+(36*3.8+1*2)*2*0.5=344.3m3"
+          },
+          {
+            "file": "drive/第一期估驗-修.xlsx",
+            "quote": "西側:37*(0.3*0.8*3.2+0.4*4*2.9)+(35*3.8+1*2)*2*0.5=335.1m3"
+          },
+          {
+            "file": "drive/第一期估驗-修.xlsx",
+            "quote": "北側:105*(0.3*0.8*3.2+0.4*4*2.9)+(102*3.8+1*2.2+1*1.2)*2*0.5=958.84m3"
+          },
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "普通模板，製作及裝拆 | M2 | 1746"
+          },
+          {
+            "file": "drive/第一期估驗-修4.xlsx",
+            "quote": "1638 [=J14] | 1271088 [=K14]"
+          },
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "其他技術工，大工 | 工 | 0.1"
+          },
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "普通工，小工 | 工 | 0.05"
+          },
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "木料(新料)(含鋼管支撐架)"
+          },
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "雜費，拔釘清理刷油工料"
+          },
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "工程圍籬(含半阻隔式及夜間防護燈)(租用"
+          },
+          {
+            "file": "drive/第一期估驗-修.xlsx",
+            "quote": "工程圍籬(含半阻隔式及夜間防護燈)(租用 | M | 742 | 679 | 503818"
+          },
+          {
+            "file": "drive/第一期估驗-修.xlsx",
+            "quote": "612 [=估驗數量計算表!J36] | 415548 [=ROUND(J34*E34,0)]"
+          },
+          {
+            "file": "drive/第一期估驗-修3.xlsx",
+            "quote": "742 | 503818 [=ROUND(J34*E34,0)]"
+          },
+          {
+            "file": "drive/第一期估驗-修4.xlsx",
+            "quote": "0 [=估驗數量計算表!J36] | 0 [=ROUND(J34*E34,0)]"
+          },
+          {
+            "file": "drive/第一期估驗-修.xlsx",
+            "quote": "=180m+412m+150m=512m"
+          },
+          {
+            "file": "drive/第一期估驗-修3.xlsx",
+            "quote": "=180m+412m+150m+130m=742m"
+          },
+          {
+            "file": "drive/外包工項-長良.xlsx",
+            "quote": "2026-02-26 00:00:00 | 圍籬載運(瑞美-長良) | 2趟"
+          },
+          {
+            "file": "drive/外包工項-長良.xlsx",
+            "quote": "2026-03-02 00:00:00 | 圍籬載運(瑞美-長良) | 2趟"
+          },
+          {
+            "file": "drive/竣工後估驗計價會勘紀錄(長良)-已簽名_redacted.txt",
+            "quote": "二、估驗計價項目詳如估驗計價表（如附件）。"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Review",
+          "rows": [
+            [
+              "長良園區圍牆整建工程: temporary works quotation review"
+            ],
+            [
+              "As of 2026-08-12. Contract YL1141029C. Amounts are 未稅 direct item prices in whole TWD, before 包商利潤管理費, insurance and 5% 營業稅."
+            ],
+            [
+              "Inputs are the printed figures from the cited cells. Everything else is a live formula."
+            ],
+            [
+              "Result (check key)",
+              "Value",
+              "Unit",
+              "Working",
+              "Basis"
+            ],
+            [
+              "Formwork takeoff for 東側, 西側 and 北側 before rounding: changliang_formwork_three_sides_raw_m2",
+              "=Formwork!B8",
+              "m²",
+              "Formwork row 8",
+              "344.30 + 335.10 + 958.84 = 1,638.24. The priced schedule carries 1,638."
+            ],
+            [
+              "Labour for the contract formwork area outside 修4: changliang_formwork_balance_labour_gong",
+              "=Formwork!B31",
+              "工",
+              "Formwork row 31",
+              "(1,746 − 1,638) m² × (0.10 大工 + 0.05 小工) = 16.20"
+            ],
+            [
+              "Where steel-pipe supports and stripping work are priced: changliang_formwork_support_quote_scope",
+              "=Scope!B15",
+              "",
+              "Scope row 15",
+              "The timber line reads 木料(新料)(含鋼管支撐架). 雜費，拔釘清理刷油工料 is a line of its own."
+            ],
+            [
+              "Extra fence rental in 修3 over 修: changliang_fence_r3_over_r_rental_twd",
+              "=Fence!B15",
+              "TWD",
+              "Fence row 15",
+              "(742 − 612) M × 679 = 88,270. The printed extensions agree: 503,818 − 415,548."
+            ],
+            [
+              "What the 瑞美-長良 haulage entries support: changliang_ruimei_fence_rental_evidence",
+              "=Evidence!B17",
+              "",
+              "Evidence row 17",
+              "Four trips on two dates are logged. No length and no rental dates are."
+            ],
+            [
+              "Ledger proposal XD-11-01-ADJ1, field amount",
+              "=B8",
+              "TWD",
+              "BOQ-ADJ-001",
+              "Recorded on the 圍籬 item at the contract rate of 679/M."
+            ],
+            [
+              ""
+            ],
+            [
+              "Temporary works billed by version, TWD 未稅 direct",
+              "Contract",
+              "修",
+              "修3",
+              "修4"
+            ],
+            [
+              "普通模板，製作及裝拆",
+              "=Formwork!B18",
+              "=ROUND(Formwork!B19*Formwork!B17,0)",
+              "=ROUND(Formwork!B20*Formwork!B17,0)",
+              "=ROUND(Formwork!B21*Formwork!B17,0)"
+            ],
+            [
+              "工程圍籬(含半阻隔式及夜間防護燈)(租用)",
+              "=ROUND(Fence!B5*Fence!B6,0)",
+              "=Fence!B9",
+              "=Fence!C9",
+              "=Fence!D9"
+            ],
+            [
+              "Both items",
+              "=B13+B14",
+              "=C13+C14",
+              "=D13+D14",
+              "=E13+E14"
+            ],
+            [
+              ""
+            ],
+            [
+              "Using these results",
+              "",
+              "",
+              "",
+              "What to do"
+            ],
+            [
+              "The 88,270",
+              "",
+              "",
+              "",
+              "Treat it as the gap between two valuation versions, not as money due. 修4 bills no fence, and the files do not show which version was approved."
+            ],
+            [
+              "Fence length",
+              "",
+              "",
+              "",
+              "Do not rely on 612 M or 742 M as the installed length. The three runs written in both takeoffs already total 742 M, so the extra 130 M in 修3 has no identified location."
+            ],
+            [
+              "Steel-pipe supports",
+              "",
+              "",
+              "",
+              "Keep them inside the timber line. A separate hire line would charge for them twice."
+            ],
+            [
+              "Fence haulage and night lights",
+              "",
+              "",
+              "",
+              "Do not add them to the 679/M. The fence 單價分析 already includes 吊裝及搬運 and 夜間防護閃光燈."
+            ],
+            [
+              "Fence rental period",
+              "",
+              "",
+              "",
+              "The rate is per metre with no time unit, so a supplier's monthly rent cannot be compared with it until the rental dates are known."
+            ],
+            [
+              "Remaining 108 m² of formwork",
+              "",
+              "",
+              "",
+              "Check that it is still needed. The 會勘紀錄 gives 2026-07-04 as the completion date, so the 16.20 工 may never be called on."
+            ],
+            [
+              ""
+            ],
+            [
+              "Records still to obtain",
+              "",
+              "",
+              "",
+              "What each would settle"
+            ],
+            [
+              "Measured fence length by side, with dated photos",
+              "",
+              "",
+              "",
+              "The installed length"
+            ],
+            [
+              "Fence rental agreement or supplier invoices",
+              "",
+              "",
+              "",
+              "Rental start, rental end and charging unit"
+            ],
+            [
+              "Delivery and return notes for the four trips",
+              "",
+              "",
+              "",
+              "Metres carried, and when the fence left the site"
+            ],
+            [
+              "估驗計價表 attached to the 2026-08-12 會勘紀錄",
+              "",
+              "",
+              "",
+              "Whether fence rental or the 108 m² was billed in the second valuation"
+            ]
+          ]
+        },
+        {
+          "name": "Formwork",
+          "rows": [
+            [
+              "壹.一.6 普通模板，製作及裝拆 (0311000002-9)"
+            ],
+            [
+              "The takeoff prints m3 after each result. The item heading and contract unit are M2, so the figures are read as m²."
+            ],
+            [
+              ""
+            ],
+            [
+              "Line",
+              "Value",
+              "Unit",
+              "Type",
+              "Source",
+              "Printed text or note"
+            ],
+            [
+              "東側, printed result",
+              "=344.3",
+              "m²",
+              "Input",
+              "第一期估驗-修.xlsx, 估驗數量計算表 E16",
+              "東側:38*(0.3*0.8*3.2+0.4*4*2.9)+(36*3.8+1*2)*2*0.5=344.3m3"
+            ],
+            [
+              "西側, printed result",
+              "=335.1",
+              "m²",
+              "Input",
+              "第一期估驗-修.xlsx, 估驗數量計算表 E16",
+              "西側:37*(0.3*0.8*3.2+0.4*4*2.9)+(35*3.8+1*2)*2*0.5=335.1m3"
+            ],
+            [
+              "北側, printed result",
+              "=958.84",
+              "m²",
+              "Input",
+              "第一期估驗-修.xlsx, 估驗數量計算表 E16",
+              "北側:105*(0.3*0.8*3.2+0.4*4*2.9)+(102*3.8+1*2.2+1*1.2)*2*0.5=958.84m3"
+            ],
+            [
+              "Three sides before rounding: changliang_formwork_three_sides_raw_m2",
+              "=ROUND(B5+B6+B7,2)",
+              "m²",
+              "Formula",
+              "Rows 5 to 7",
+              ""
+            ],
+            [
+              "東側, recomputed",
+              "=38*(0.3*0.8*3.2+0.4*4*2.9)+(36*3.8+1*2)*2*0.5",
+              "m²",
+              "Formula",
+              "Printed expression",
+              ""
+            ],
+            [
+              "西側, recomputed",
+              "=37*(0.3*0.8*3.2+0.4*4*2.9)+(35*3.8+1*2)*2*0.5",
+              "m²",
+              "Formula",
+              "Printed expression",
+              ""
+            ],
+            [
+              "北側, recomputed",
+              "=105*(0.3*0.8*3.2+0.4*4*2.9)+(102*3.8+1*2.2+1*1.2)*2*0.5",
+              "m²",
+              "Formula",
+              "Printed expression",
+              ""
+            ],
+            [
+              "Printed total less recomputed total",
+              "=ROUND(B8-(B9+B10+B11),2)",
+              "m²",
+              "Check",
+              "Row 8 less rows 9 to 11",
+              "Should be 0"
+            ],
+            [
+              "Quantity carried into the priced schedule",
+              "=1638",
+              "m²",
+              "Input",
+              "估驗數量計算表 J16 to 估驗明細表 J14",
+              "Same in 修, 修3 and 修4"
+            ],
+            [
+              "Area dropped by rounding to whole m²",
+              "=ROUND(B8-B13,2)",
+              "m²",
+              "Formula",
+              "Row 8 less row 13",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "Contract quantity",
+              "=1746",
+              "m²",
+              "Input",
+              "Blank tender, 標單詳細表 D21; 修4, 契約明細表 D16",
+              ""
+            ],
+            [
+              "Contract unit price, 未稅",
+              "=776",
+              "TWD/m²",
+              "Input",
+              "修4, 契約明細表 E16",
+              ""
+            ],
+            [
+              "Contract amount",
+              "=ROUND(B16*B17,0)",
+              "TWD",
+              "Formula",
+              "Row 16 × row 17",
+              "契約明細表 F16 prints 1354896"
+            ],
+            [
+              "修 cumulative quantity",
+              "=1638",
+              "m²",
+              "Input",
+              "修, 估驗明細表 L14",
+              ""
+            ],
+            [
+              "修3 cumulative quantity",
+              "=1638",
+              "m²",
+              "Input",
+              "修3, 估驗明細表 L14",
+              ""
+            ],
+            [
+              "修4 cumulative quantity",
+              "=1638",
+              "m²",
+              "Input",
+              "修4, 估驗明細表 L14",
+              ""
+            ],
+            [
+              "修4 cumulative amount, printed",
+              "=1271088",
+              "TWD",
+              "Input",
+              "修4, 估驗明細表 M14",
+              ""
+            ],
+            [
+              "Printed amount less quantity × rate",
+              "=B22-ROUND(B21*B17,0)",
+              "TWD",
+              "Check",
+              "Row 22 less row 21 × row 17",
+              "Should be 0"
+            ],
+            [
+              "Contract area outside 修4",
+              "=B16-B21",
+              "m²",
+              "Formula",
+              "Row 16 less row 21",
+              ""
+            ],
+            [
+              "Value of that area at the contract rate",
+              "=ROUND(B24*B17,0)",
+              "TWD",
+              "Formula",
+              "Row 24 × row 17",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "大工 per m²",
+              "=0.1",
+              "工/m²",
+              "Input",
+              "Blank tender, 標單單價分析表 D91",
+              "其他技術工，大工"
+            ],
+            [
+              "小工 per m²",
+              "=0.05",
+              "工/m²",
+              "Input",
+              "Blank tender, 標單單價分析表 D93",
+              "普通工，小工"
+            ],
+            [
+              "大工 for the area outside 修4",
+              "=ROUND(B24*B27,2)",
+              "工",
+              "Formula",
+              "Row 24 × row 27",
+              ""
+            ],
+            [
+              "小工 for the area outside 修4",
+              "=ROUND(B24*B28,2)",
+              "工",
+              "Formula",
+              "Row 24 × row 28",
+              ""
+            ],
+            [
+              "Labour for the area outside 修4: changliang_formwork_balance_labour_gong",
+              "=ROUND(B24*(B27+B28),2)",
+              "工",
+              "Formula",
+              "Row 24 × (row 27 + row 28)",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "Fence",
+          "rows": [
+            [
+              "壹.二.6 工程圍籬(含半阻隔式及夜間防護燈)(租用) (01572AL012)"
+            ],
+            [
+              "All three versions value 第一期 up to 2026-05-31. The contract rate is per metre and has no time unit."
+            ],
+            [
+              ""
+            ],
+            [
+              "Line",
+              "修",
+              "修3",
+              "修4",
+              "Unit",
+              "Source",
+              "Note"
+            ],
+            [
+              "Contract quantity",
+              "=742",
+              "=742",
+              "=742",
+              "M",
+              "契約明細表 D36",
+              ""
+            ],
+            [
+              "Contract unit price, 未稅",
+              "=679",
+              "=679",
+              "=679",
+              "TWD/M",
+              "契約明細表 E36",
+              "Same rate in all three"
+            ],
+            [
+              "本期估驗 quantity",
+              "=612",
+              "=742",
+              "=0",
+              "M",
+              "估驗明細表 J34",
+              ""
+            ],
+            [
+              "Extension, printed",
+              "=415548",
+              "=503818",
+              "=0",
+              "TWD",
+              "估驗明細表 K34",
+              ""
+            ],
+            [
+              "Extension, recomputed",
+              "=ROUND(B7*B6,0)",
+              "=ROUND(C7*C6,0)",
+              "=ROUND(D7*D6,0)",
+              "TWD",
+              "Row 7 × row 6",
+              ""
+            ],
+            [
+              "Printed less recomputed",
+              "=B8-B9",
+              "=C8-C9",
+              "=D8-D9",
+              "TWD",
+              "Row 8 less row 9",
+              "Should be 0"
+            ],
+            [
+              "Contract length not billed",
+              "=B5-B7",
+              "=C5-C7",
+              "=D5-D7",
+              "M",
+              "Row 5 less row 7",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "修3 compared with 修",
+              "Value",
+              "Unit",
+              "Working",
+              "Note"
+            ],
+            [
+              "Length added in 修3",
+              "=C7-B7",
+              "M",
+              "Row 7",
+              ""
+            ],
+            [
+              "Extra fence rental in 修3 over 修: changliang_fence_r3_over_r_rental_twd",
+              "=ROUND(B14*B6,0)",
+              "TWD",
+              "Row 14 × row 6",
+              "Ledger XD-11-01-ADJ1, field amount"
+            ],
+            [
+              "Same figure from the printed extensions",
+              "=C8-B8",
+              "TWD",
+              "Row 8",
+              "503,818 − 415,548"
+            ],
+            [
+              "Difference between the two methods",
+              "=B15-B16",
+              "TWD",
+              "Row 15 less row 16",
+              "Should be 0"
+            ],
+            [
+              "修4 compared with 修3",
+              "=ROUND((D7-C7)*C6,0)",
+              "TWD",
+              "Rows 6 and 7",
+              "修4 removes the whole fence billing"
+            ],
+            [
+              ""
+            ],
+            [
+              "Does the takeoff text support the length?",
+              "修",
+              "修3",
+              "修4",
+              "Unit",
+              "Source",
+              "Note"
+            ],
+            [
+              "Runs written out, added up",
+              "=180+412+150",
+              "=180+412+150+130",
+              "none",
+              "M",
+              "估驗數量計算表 E36",
+              "修 prints \"=180m+412m+150m=512m\". 修3 prints \"=180m+412m+150m+130m=742m\"."
+            ],
+            [
+              "Total printed after the runs",
+              "=512",
+              "=742",
+              "none",
+              "M",
+              "估驗數量計算表 E36",
+              ""
+            ],
+            [
+              "Quantity billed",
+              "=B7",
+              "=C7",
+              "=D7",
+              "M",
+              "Row 7",
+              ""
+            ],
+            [
+              "Runs less quantity billed",
+              "=B21-B23",
+              "=C21-C23",
+              "n/a",
+              "M",
+              "Row 21 less row 23",
+              "The runs exceed the billed length by the same amount in both"
+            ],
+            [
+              "Old figure left in the next column",
+              "=612",
+              "=612",
+              "=612",
+              "M",
+              "估驗數量計算表 K36",
+              "Not the billed quantity in 修3 or 修4"
+            ],
+            [
+              "The three runs already equal the contract 742 M, so the 130 M added in 修3 has no identified location."
+            ],
+            [
+              "If the first run were 50 M instead of 180 M, both versions would add up. That is an inference to test on site, not a finding."
+            ]
+          ]
+        },
+        {
+          "name": "Evidence",
+          "rows": [
+            [
+              "What 外包工項-長良.xlsx shows about the fence"
+            ],
+            [
+              "The log has entries for 2026-02-25, 2026-02-26 and 2026-03-02 only. It names no fence supplier and no rental terms."
+            ],
+            [
+              ""
+            ],
+            [
+              "Line",
+              "Value",
+              "Unit",
+              "Source",
+              "Printed text or note"
+            ],
+            [
+              "圍籬載運(瑞美-長良), 2026-02-26",
+              "=2",
+              "趟",
+              "工作表1 row 7",
+              "2趟"
+            ],
+            [
+              "圍籬載運(瑞美-長良), 2026-03-02",
+              "=2",
+              "趟",
+              "工作表1 row 11",
+              "2趟"
+            ],
+            [
+              "Trips logged",
+              "=B5+B6",
+              "趟",
+              "Rows 5 and 6",
+              "All run 瑞美-長良. No return trip is logged."
+            ],
+            [
+              "Days from 開工 (2025-12-19) to the first trip",
+              "=DATE(2026,2,26)-DATE(2025,12,19)",
+              "days",
+              "第一期估驗-修.xlsx, 第1期首頁 J6; 工作表1 row 7",
+              "Rent cannot be assumed to run from 開工."
+            ],
+            [
+              "Load per trip if the four trips carried 612 M",
+              "=ROUND(Fence!B7/B7,1)",
+              "M",
+              "修 quantity ÷ row 7",
+              "Test against the delivery notes"
+            ],
+            [
+              "Load per trip if the four trips carried 742 M",
+              "=ROUND(Fence!C7/B7,1)",
+              "M",
+              "修3 quantity ÷ row 7",
+              "Test against the delivery notes"
+            ],
+            [
+              ""
+            ],
+            [
+              "Question",
+              "Settled? 1 yes, 0 no",
+              "",
+              "Source",
+              "What the files show"
+            ],
+            [
+              "Number of trips",
+              "=IF(B7>0,1,0)",
+              "",
+              "Row 7",
+              "Two dated entries of 2趟"
+            ],
+            [
+              "Installed length",
+              "=IF(AND(Fence!B7=Fence!C7,Fence!C7=Fence!D7),1,0)",
+              "",
+              "Fence row 7",
+              "The log gives no metres, and the three versions bill 612, 742 and 0 M."
+            ],
+            [
+              "Rental start date",
+              "=0",
+              "",
+              "All six files searched",
+              "None recorded. A delivery date does not prove when rent began."
+            ],
+            [
+              "Rental end date",
+              "=0",
+              "",
+              "All six files searched",
+              "None recorded"
+            ],
+            [
+              "What the haulage entries support: changliang_ruimei_fence_rental_evidence",
+              "=IF(B13=1,IF(B14=1,\"可確認載運趟次及架設全長，租用起訖仍待查證\",IF(B15=1,\"可確認載運趟次及租用起日，架設全長仍待查證\",\"可確認載運趟次，架設全長及租用起訖仍待查證\")),\"可確認架設全長及租用起訖，載運趟次仍待查證\")",
+              "",
+              "Rows 13 to 15",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "Scope",
+          "rows": [
+            [
+              "Where each cost belongs in the quotation"
+            ],
+            [
+              "Components and coefficients are from 標單單價分析表 in the blank tender. Their prices are blank there, so only the all-in rates can be priced."
+            ],
+            [
+              ""
+            ],
+            [
+              "普通模板 component",
+              "Per m²",
+              "Unit",
+              "Contract area",
+              "修4 billed area",
+              "Area outside 修4",
+              "Source",
+              "Treatment"
+            ],
+            [
+              "木料(新料)(含鋼管支撐架)",
+              "=1",
+              "M2",
+              "=ROUND(B5*Formwork!B16,2)",
+              "=ROUND(B5*Formwork!B21,2)",
+              "=ROUND(B5*Formwork!B24,2)",
+              "Row 90",
+              "Steel-pipe supports are in this line. Do not add a hire line. 標單資源統計表 row 70 classes it 100% 材料, 0% 機具."
+            ],
+            [
+              "其他技術工，大工",
+              "=Formwork!B27",
+              "工",
+              "=ROUND(B6*Formwork!B16,2)",
+              "=ROUND(B6*Formwork!B21,2)",
+              "=ROUND(B6*Formwork!B24,2)",
+              "Row 91",
+              ""
+            ],
+            [
+              "普通工，小工",
+              "=Formwork!B28",
+              "工",
+              "=ROUND(B7*Formwork!B16,2)",
+              "=ROUND(B7*Formwork!B21,2)",
+              "=ROUND(B7*Formwork!B24,2)",
+              "Row 93",
+              ""
+            ],
+            [
+              "雜費，拔釘清理刷油工料",
+              "=1",
+              "式",
+              "in rate",
+              "in rate",
+              "in rate",
+              "Row 95",
+              "Its own labour-and-materials line"
+            ],
+            [
+              "雜費，洋釘鐵絲及鐵件等",
+              "=0.2",
+              "式",
+              "in rate",
+              "in rate",
+              "in rate",
+              "Row 96",
+              ""
+            ],
+            [
+              "零星工料",
+              "=1",
+              "式",
+              "in rate",
+              "in rate",
+              "in rate",
+              "Row 97",
+              ""
+            ],
+            [
+              "All-in rate and amount, 未稅",
+              "=Formwork!B17",
+              "TWD",
+              "=ROUND(B11*Formwork!B16,0)",
+              "=ROUND(B11*Formwork!B21,0)",
+              "=ROUND(B11*Formwork!B24,0)",
+              "修4, 契約明細表 E16",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "Timber line includes the steel-pipe supports (1 yes, 0 no)",
+              "=IF(ISNUMBER(FIND(\"含鋼管支撐架\",A5)),1,0)",
+              "",
+              "",
+              "",
+              "",
+              "Row 5 label",
+              ""
+            ],
+            [
+              "Stripping and cleaning has its own 工料 line (1 yes, 0 no)",
+              "=IF(ISNUMBER(FIND(\"拔釘清理刷油工料\",A8)),1,0)",
+              "",
+              "",
+              "",
+              "",
+              "Row 8 label",
+              ""
+            ],
+            [
+              "Where supports and stripping work are priced: changliang_formwork_support_quote_scope",
+              "=IF(AND(B13=1,B14=1),\"鋼管支撐架併入模板木料，拔釘清理刷油另列工料\",\"Recheck 標單單價分析表\")",
+              "",
+              "",
+              "",
+              "",
+              "Rows 13 and 14",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "工程圍籬 component",
+              "Per M",
+              "Unit",
+              "Contract and 修3, 742 M",
+              "修, 612 M",
+              "Added 130 M",
+              "Source",
+              "Treatment"
+            ],
+            [
+              "產品，交通維持，活動式乙種圍籬，H≧1.2M，租用",
+              "=0.5",
+              "M",
+              "=ROUND(B18*Fence!B5,2)",
+              "=ROUND(B18*Fence!B7,2)",
+              "=ROUND(B18*Fence!B14,2)",
+              "Rows 362 and 363",
+              ""
+            ],
+            [
+              "產品，交通維持，活動型拒馬，型鋼式",
+              "=0.5",
+              "M",
+              "=ROUND(B19*Fence!B5,2)",
+              "=ROUND(B19*Fence!B7,2)",
+              "=ROUND(B19*Fence!B14,2)",
+              "Row 364",
+              ""
+            ],
+            [
+              "交通維持，夜間防護閃光燈",
+              "=1",
+              "式",
+              "in rate",
+              "in rate",
+              "in rate",
+              "Row 365",
+              "Night lights are in the rate. 施工警告燈號，租金，夜間燈光設施 under 壹.五 (row 472) is a different item."
+            ],
+            [
+              "組裝工資",
+              "=1",
+              "式",
+              "in rate",
+              "in rate",
+              "in rate",
+              "Row 366",
+              ""
+            ],
+            [
+              "吊裝及搬運",
+              "=1",
+              "式",
+              "in rate",
+              "in rate",
+              "in rate",
+              "Row 367",
+              "Haulage is in the rate, so the 瑞美-長良 trips are not an extra."
+            ],
+            [
+              "零星工料，工具損耗",
+              "=1",
+              "式",
+              "in rate",
+              "in rate",
+              "in rate",
+              "Row 368",
+              ""
+            ],
+            [
+              "All-in rate and amount, 未稅",
+              "=Fence!B6",
+              "TWD",
+              "=ROUND(B24*Fence!B5,0)",
+              "=ROUND(B24*Fence!B7,0)",
+              "=ROUND(B24*Fence!B14,0)",
+              "修4, 契約明細表 E36",
+              "This item lists no steel-pipe support."
+            ]
+          ]
+        }
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4207903d2f6e16596d8c5a72d7670f4bc9eb4c5f8df063b1d950a2b302363a88"
+  }
+]

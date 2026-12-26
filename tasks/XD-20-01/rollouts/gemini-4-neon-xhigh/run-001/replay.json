@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 15,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-20-01",
+    "view_id": "view_a",
+    "as_of_date": "2023-09-15",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "617a77ca2ecf50ee470b0813a484fee303c31786b6f974a40c86b0206f813960",
+    "visible_count": 2,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+      "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt"
+    ],
+    "opened_count": 2,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-20-01-RFI1",
+        "subject": "蘇拉及海葵颱風不計工期申請案（112年八通關越道東段設施整修工程）：請補送蘇拉颱風警報發布概況表並書面確認核准不計工期登記日期",
+        "recipient_role": "contractor_and_owner",
+        "ruling_code": "REQUEST_EVIDENCE_AND_WRITTEN_CONFIRMATION",
+        "rationale": "截至2023-09-15審查「112年八通關越道東段設施整修工程」兩件不計工期申請函—(1)東岳營造有限公司112年9月7日岳字第1120907001號函（蘇拉颱風，申請2023-08-28至2023-08-31共4天）及(2)112年9月11日岳字第1120911001號函（海葵颱風，申請2023-09-01至2023-09-05共5天；兩案合計9個不重複日曆天）：1. 蘇拉申請函雖於說明2引據「112年8月28日營玉園字第1121008083公告」（公告日期可查）並於說明3載稱「檢附中央氣象局颱風警報發布概況表」，惟附件欄空白且未附蘇拉颱風警報概況表（卷內唯一概況表屬海葵HAIKUI編號202311），致蘇拉颱風警報起訖時間待核，須請補送蘇拉颱風中央氣象局警報發布概況表及上開公告影本。2. 海葵申請期間（2023-09-01 00:00至2023-09-06 00:00，計120小時）經核對所附海葵颱風概況表（海上警報2023-09-01 20:30至2023-09-05 08:30；陸上警報2023-09-02 11:30至2023-09-05 05:30），共有36小時位於海上警報之外，且僅2個完整日曆天（2023-09-03、2023-09-04）全程受陸上警報涵蓋；氣象警報涵蓋範圍與工程採購契約第7條第3款契約工期不計權利應予區隔。3. 兩案卷內文件均為承攬廠商東岳營造有限公司單方申請函，均未見主辦機關玉山國家公園管理處明示同意不計工期函文，故請補送佐證資料並請主辦機關書面確認得登載於核准不計工期登記簿之確切日曆日期。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 3,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

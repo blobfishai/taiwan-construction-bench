@@ -1,0 +1,533 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "93deb4f34b5b3f0db6cd455f6d3b016864b5d4d848d1f01a78c401f142d913fc"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "a5c10918968daf2422dbae1b900f03a4cfa044209728c8c52ee8bbd0e6c9fba7"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fa12eb4292bf56d99cc21b0b5c9d32a6b0628e9fb529046ec529a555631e3b3f"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "營業稅"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "02f0f25e01afbb01290f4d72ec6bed475de7513f9599cb7b135afdbf9b267be2"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fe6e4ded05039d19937b93acdc21916f5027d8a097a6f73b6f9473af33bcc12c"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "offset": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "71eb686b7297f23809f30577c87fc3e0e9aa7594e65c13e99d9e0f71185d3094"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "offset": 90
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "752b3c35753718c72cbb0e5a376595ac76c7549545bd3303e87464cde4e21869"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "offset": 120
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2d4b1e89acbb87012f10e908a7d7fa0959b0c3199695021eead5aaf0de7946c5"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "offset": 150
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5fb6bb8060e59b684139634139f4b20c5fee34ab4c8b8e2a433d3c32fac30202"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "offset": 180
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2e66adc79054b66a44c8c434e9c2a5f008dbd5377325c69e59ec87acce0fdeef"
+  },
+  {
+    "seq": 13,
+    "tool": "python_calc",
+    "arguments": {
+      "code": "from datetime import date\nfrom decimal import Decimal, ROUND_HALF_UP\n\nd_open = date(2024, 4, 30)\nd_exp = date(2024, 12, 31)\ndays = (d_exp - d_open).days\n\nbudget = Decimal(\"4440841\")\nbid_bond = Decimal(\"222000\")\n\ndaily_rate = budget / Decimal(days)\ndaily_rate_int = int(daily_rate.quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP))\n\nbond_pct = (bid_bond / budget) * Decimal(\"100\")\nbond_pct_3dp = bond_pct.quantize(Decimal(\"0.001\"), rounding=ROUND_HALF_UP)\n\nex_tax_base = budget / Decimal(\"1.05\")\nescalation = ex_tax_base * Decimal(\"0.025\")\nescalation_int = int(escalation.quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP))\n\n# Also check if ex_tax_base rounded first makes any difference!\nex_tax_base_int = ex_tax_base.quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP)\nescalation_from_int = ex_tax_base_int * Decimal(\"0.025\")\nescalation_from_int_rounded = int(escalation_from_int.quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP))\n\nprint(\"days:\", days)\nprint(\"daily_rate exact:\", daily_rate, \"rounded:\", daily_rate_int)\nprint(\"bond_pct exact:\", bond_pct, \"rounded:\", bond_pct_3dp)\nprint(\"ex_tax_base exact:\", ex_tax_base, \"ex_tax_base_int:\", ex_tax_base_int)\nprint(\"escalation exact:\", escalation, \"rounded:\", escalation_int)\nprint(\"escalation_from_int:\", escalation_from_int, \"rounded:\", escalation_from_int_rounded)\n"
+    },
+    "ok": false,
+    "error": "calc_error:empty_expression",
+    "output_sha256": "c4a242c03053d6548a21194d56750a55d8a327f113ab205f4d5270a5af0d2266"
+  },
+  {
+    "seq": 14,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(4440841 / 245, 222000 / 4440841 * 100, 4440841 / 1.05, (4440841 / 1.05) * 0.025, round(4440841 / 1.05) * 0.025)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ae6f4f9a816d8efc479f1ca75bd8b57b1cfb8768c03c3e3bf976b3cdc5de5071"
+  },
+  {
+    "seq": 15,
+    "tool": "boq_ledger_adjust",
+    "arguments": {},
+    "ok": false,
+    "error": "missing_required_boq_fields: required=[item_code, field, proposed_value, statutory_basis]",
+    "output_sha256": "0b786818d496dbcde295146f176429b2badcafd9f46b2ce6ee6fb2021ce0c1fa"
+  },
+  {
+    "seq": 16,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(4229372 * 0.05, 4229372 + round(4229372 * 0.05), 4440841 / 245, 222000 / 4440841 * 100, 4440841 / 1.05 * 0.025)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b5b0232b663ae77778f6de801bc79898368a8ec7f3103cda6e27ca174886d4db"
+  },
+  {
+    "seq": 17,
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "field": "amount",
+      "item_code": "XD-31-01-ADJ1",
+      "proposed_value": 105734,
+      "statutory_basis": "加值型及非加值型營業稅法（營業稅法）第10條（第十條，營業稅率5%）、第14條、第16條（銷售額不含營業稅額）、第32條第2項（定價應內含營業稅）及施行細則第32條之1（未稅銷售額＝含稅金額÷1.05）(Value-added and Non-value-added Business Tax Act Articles 10, 14, 16, 32(2), 5% statutory VAT rate)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "03c8baaabb693a08e946e99f652cb4df2024c192c9159d4627921e9d1b9bc4ae"
+  },
+  {
+    "seq": 18,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "batong113_bid_bond_to_budget_pct": 4.999,
+        "batong113_ex_tax_escalation_threshold_twd": 105734,
+        "batong113_open_end_daily_budget_ceiling_twd": 18126,
+        "batong113_open_end_extension_ceiling_status": "reject_expansion_enforce_hard_ceiling",
+        "citations": [
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "採 標案案號          113-d02"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "購 標案名稱          113年八通關越道東段設施整修工程(開口契約)"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "採購金額          4,440,841元"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "預算金額          4,440,841元"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "後續擴充          否"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "開標時間        113/04/30 14:30"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "押標金額度：222000"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "履約期限        自機關簽約日起至113年12月31日止。"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "指數調整價金規定    依總指數漲跌幅調整幅度: 2.5%"
+          }
+        ]
+      },
+      "workpaper_sheets": {
+        "BOQ_Adjustment_and_Audit": [
+          [
+            "Item",
+            "Field / Metric",
+            "Value",
+            "Basis / Notes"
+          ],
+          [
+            "XD-31-01-ADJ1",
+            "field",
+            "amount",
+            "BOQ ledger adjustment target field"
+          ],
+          [
+            "XD-31-01-ADJ1",
+            "proposed_value",
+            "=Summary!C23",
+            "Linked to batong113_ex_tax_escalation_threshold_twd (105,734 TWD); 加值型及非加值型營業稅法第10條、第14條、第16條、第32條第2項及施行細則第32條之1"
+          ],
+          [
+            "VAT_Check_Base",
+            "Tax-Exclusive Base (Integer TWD)",
+            "=Summary!C20",
+            "ROUND(4,440,841 / 1.05, 0) = 4,229,372 TWD"
+          ],
+          [
+            "VAT_Check_Tax",
+            "Statutory 5% Output VAT (Art. 14 Rounded)",
+            "=ROUND(C4*Summary!C12,0)",
+            "ROUND(4,229,372 * 0.05, 0) = 211,469 TWD"
+          ],
+          [
+            "VAT_Check_Total",
+            "Reconstructed Tax-Inclusive Budget",
+            "=C4+C5",
+            "4,229,372 + 211,469 = 4,440,841 TWD"
+          ],
+          [
+            "VAT_Check_Diff",
+            "Reconciliation Variance vs Stated Budget",
+            "=C6-Summary!C7",
+            "Reconciles exactly to 0 TWD"
+          ],
+          [
+            "Escalation_CrossCheck",
+            "2.5% on Integer Ex-Tax Base (Rounded)",
+            "=ROUND(C4*Summary!C13,0)",
+            "ROUND(4,229,372 * 0.025, 0) = 105,734 TWD (matches exact-base method)"
+          ],
+          [
+            "Escalation_Method_Diff",
+            "Difference Between Exact-Base and Rounded-Base Methods",
+            "=C3-C8",
+            "0 TWD difference"
+          ],
+          [
+            "Bid_Bond_Cap_Check",
+            "Statutory 5% Bid Bond Cap (TWD)",
+            "=Summary!C7*0.05",
+            "5% of 4,440,841 = 222,042.05 TWD (押標金保證金暨其他擔保作業辦法第9條)"
+          ],
+          [
+            "Bid_Bond_Compliance",
+            "Stated Bid Bond Within 5% Legal Cap",
+            "=IF(Summary!C11<=C10,\"COMPLIANT\",\"EXCEEDS_CAP\")",
+            "222,000 <= 222,042.05 TWD (4.999%)"
+          ]
+        ],
+        "Citations": [
+          [
+            "File",
+            "Line",
+            "Verbatim Quote",
+            "Relevance"
+          ],
+          [
+            "drive/公開招標資訊_redacted.txt",
+            "line:17",
+            "採 標案案號          113-d02",
+            "Case No. identification"
+          ],
+          [
+            "drive/公開招標資訊_redacted.txt",
+            "line:18",
+            "購 標案名稱          113年八通關越道東段設施整修工程(開口契約)",
+            "Open-end contract title"
+          ],
+          [
+            "drive/公開招標資訊_redacted.txt",
+            "line:36",
+            "採購金額          4,440,841元",
+            "Procurement ceiling equals budget ceiling"
+          ],
+          [
+            "drive/公開招標資訊_redacted.txt",
+            "line:51",
+            "預算金額          4,440,841元",
+            "Tax-inclusive open-end budget ceiling"
+          ],
+          [
+            "drive/公開招標資訊_redacted.txt",
+            "line:53",
+            "後續擴充          否",
+            "No subsequent expansion clause"
+          ],
+          [
+            "drive/公開招標資訊_redacted.txt",
+            "line:121",
+            "開標時間        113/04/30 14:30",
+            "Bid opening date (2024-04-30)"
+          ],
+          [
+            "drive/公開招標資訊_redacted.txt",
+            "line:125",
+            "押標金額度：222000",
+            "Stated bid bond amount (222,000 TWD)"
+          ],
+          [
+            "drive/公開招標資訊_redacted.txt",
+            "line:132",
+            "履約期限        自機關簽約日起至113年12月31日止。",
+            "Contract expiration date (2024-12-31)"
+          ],
+          [
+            "drive/公開招標資訊_redacted.txt",
+            "line:147",
+            "指數調整價金規定    依總指數漲跌幅調整幅度: 2.5%",
+            "Total-index price-adjustment threshold (2.5%)"
+          ]
+        ],
+        "Summary": [
+          [
+            "Key / Field",
+            "Description",
+            "Value",
+            "Unit",
+            "Source / Statutory Basis"
+          ],
+          [
+            "case_no",
+            "標案案號 (Case No.)",
+            "113-d02",
+            "Text",
+            "drive/公開招標資訊_redacted.txt (line:17)"
+          ],
+          [
+            "case_name",
+            "標案名稱 (Project Name)",
+            "113年八通關越道東段設施整修工程(開口契約)",
+            "Text",
+            "drive/公開招標資訊_redacted.txt (line:18)"
+          ],
+          [
+            "procuring_entity",
+            "機關名稱 (Procuring Entity)",
+            "內政部國家公園署玉山國家公園管理處",
+            "Text",
+            "drive/公開招標資訊_redacted.txt (line:7)"
+          ],
+          [
+            "as_of_date",
+            "檢核基準日 (Review As-Of Date)",
+            "=DATE(2024,12,31)",
+            "Date",
+            "2024-12-31 (ROC 113/12/31)"
+          ],
+          [
+            "procurement_amount_twd",
+            "採購金額 (Procurement Amount, Tax-Inclusive)",
+            4440841,
+            "TWD",
+            "drive/公開招標資訊_redacted.txt (line:36)"
+          ],
+          [
+            "budget_ceiling_incl_tax_twd",
+            "預算金額 (Open-End Budget Ceiling, Tax-Inclusive 含稅)",
+            4440841,
+            "TWD",
+            "drive/公開招標資訊_redacted.txt (line:51)"
+          ],
+          [
+            "subsequent_expansion_flag",
+            "後續擴充 (Subsequent Expansion Allowed)",
+            "否",
+            "Text",
+            "drive/公開招標資訊_redacted.txt (line:53)"
+          ],
+          [
+            "bid_opening_date",
+            "開標日期 (Bid Opening Date, ROC 113/04/30)",
+            "=DATE(2024,4,30)",
+            "Date",
+            "drive/公開招標資訊_redacted.txt (line:121)"
+          ],
+          [
+            "contract_expiration_date",
+            "履約期限屆滿日 (Contract Expiration Date, ROC 113/12/31)",
+            "=DATE(2024,12,31)",
+            "Date",
+            "drive/公開招標資訊_redacted.txt (line:132)"
+          ],
+          [
+            "bid_bond_twd",
+            "押標金額度 (Stated Bid Bond)",
+            222000,
+            "TWD",
+            "drive/公開招標資訊_redacted.txt (line:125)"
+          ],
+          [
+            "vat_rate",
+            "法定營業稅率 (Statutory Taiwan VAT Rate)",
+            0.05,
+            "Rate",
+            "加值型及非加值型營業稅法第10條 (5%)"
+          ],
+          [
+            "price_adjustment_threshold_rate",
+            "依總指數漲跌幅調整幅度 (Total-Index Price Adjustment Threshold Rate)",
+            0.025,
+            "Rate",
+            "drive/公開招標資訊_redacted.txt (line:147)"
+          ],
+          [
+            "calendar_day_span",
+            "契約履約參考日數 (Expiration Date minus Bid Opening Date)",
+            "=C10-C9",
+            "Days",
+            "2024-12-31 minus 2024-04-30 = 245 days"
+          ],
+          [
+            "daily_budget_ceiling_exact_twd",
+            "每日含稅預算上限未進位值 (Unrounded Daily Tax-Inclusive Budget Rate)",
+            "=C7/C14",
+            "TWD/day",
+            "4,440,841 / 245 = 18,125.8816..."
+          ],
+          [
+            "batong113_open_end_daily_budget_ceiling_twd",
+            "batong113_open_end_daily_budget_ceiling_twd: Maximum Average Daily Tax-Inclusive Dispatch Budget Rate (Rounded Half-Up)",
+            "=ROUND(C7/C14,0)",
+            "TWD/day",
+            "ROUND(4,440,841 / 245, 0) = 18,126 TWD/day"
+          ],
+          [
+            "bid_bond_to_budget_pct_exact",
+            "押標金占預算金額比率未進位值 (Unrounded Bid Bond Share %)",
+            "=(C11/C7)*100",
+            "%",
+            "(222,000 / 4,440,841) * 100 = 4.999053...%"
+          ],
+          [
+            "batong113_bid_bond_to_budget_pct",
+            "batong113_bid_bond_to_budget_pct: Stated Bid Bond as % of Tax-Inclusive Budget Ceiling (Rounded Half-Up to 3dp)",
+            "=ROUND((C11/C7)*100,3)",
+            "%",
+            "ROUND((222,000 / 4,440,841) * 100, 3) = 4.999"
+          ],
+          [
+            "ex_tax_budget_base_exact_twd",
+            "未稅預算金額基準 (Tax-Exclusive Contract Budget Base, Exact)",
+            "=C7/(1+C12)",
+            "TWD",
+            "加值型及非加值型營業稅法第10條、第14條、第16條、第32條第2項及施行細則第32條之1: 4,440,841 / 1.05 = 4,229,372.38..."
+          ],
+          [
+            "ex_tax_budget_base_rounded_twd",
+            "未稅預算金額基準整數 (Tax-Exclusive Base Rounded Integer)",
+            "=ROUND(C19,0)",
+            "TWD",
+            "4,229,372 TWD (5% VAT = 211,469; Sum = 4,440,841)"
+          ],
+          [
+            "implied_vat_amount_twd",
+            "內含5%營業稅額 (Implied 5% Output VAT)",
+            "=C7-C20",
+            "TWD",
+            "營業稅法第14條: ROUND(4,229,372 * 0.05, 0) = 211,469 TWD"
+          ],
+          [
+            "ex_tax_escalation_threshold_exact_twd",
+            "未稅基準2.5%物價調整門檻未進位值 (Unrounded 2.5% Escalation Threshold on Ex-Tax Base)",
+            "=C19*C13",
+            "TWD",
+            "(4,440,841 / 1.05) * 0.025 = 105,734.3095..."
+          ],
+          [
+            "batong113_ex_tax_escalation_threshold_twd",
+            "batong113_ex_tax_escalation_threshold_twd: 2.5% Total-Index Price-Adjustment Threshold on Tax-Exclusive Base (Rounded Half-Up)",
+            "=ROUND(C19*C13,0)",
+            "TWD",
+            "BOQ Ledger XD-31-01-ADJ1 (field: amount) = 105,734 TWD"
+          ],
+          [
+            "expansion_headroom_twd",
+            "採購金額與預算金額差額 (Procurement Ceiling minus Budget Ceiling)",
+            "=C6-C7",
+            "TWD",
+            "4,440,841 - 4,440,841 = 0 TWD (no expansion headroom)"
+          ],
+          [
+            "batong113_open_end_extension_ceiling_status",
+            "batong113_open_end_extension_ceiling_status: Disposition on Subsequent Expansion & Dispatch Billing Beyond Ceiling",
+            "=IF(AND(C8=\"否\",C24=0),\"reject_expansion_enforce_hard_ceiling\",\"approve_expansion_under_open_end_clause\")",
+            "Enum",
+            "後續擴充: 否; 採購金額=預算金額=4,440,841元; 履約期限至113年12月31日止; 依政府採購法第22條第1項第7款應拒絕擴充並嚴守上限"
+          ]
+        ]
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0090c761f0a33f19316a1feb056214b856b50f647e2ac3d4b288e645b6b02d0a"
+  }
+]

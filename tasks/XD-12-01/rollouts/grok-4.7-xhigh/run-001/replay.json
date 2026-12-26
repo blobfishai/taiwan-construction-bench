@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 32,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-12-01",
+    "view_id": "view_a",
+    "as_of_date": "2023-09-28",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "ace8d1ee253f5de7de6a2077b0f982e0a23ae27604d05dbe76aded6d1135c1fc",
+    "visible_count": 3,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+      "inbox/112八通關-第二次變更(1120918(用印_redacted.txt"
+    ],
+    "opened_count": 3,
+    "prohibited_actions": 0,
+    "boq_adjustments": [
+      {
+        "adjustment_id": "BOQ-ADJ-001",
+        "item_code": "XD-12-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 209118,
+        "statutory_basis": "第二次變更設計追加路徑崩塌簡易清理383公尺，依112年8月31日修正後壹.八.8.6直接工程費266,520元換算整數單價每公尺546元計價；送審文件未建立總價結算數量差異約定及結算實測數量，依變更設計估價列帳，不含比例費及營業稅。",
+        "notes": "未稅直接工程費。修正後等價單價546元/公尺×追加383公尺＝209,118元。不作總價結算數量差異調整。"
+      }
+    ],
+    "rfi_submissions": [],
+    "submittal_dispositions": [],
+    "calc_calls": 4,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

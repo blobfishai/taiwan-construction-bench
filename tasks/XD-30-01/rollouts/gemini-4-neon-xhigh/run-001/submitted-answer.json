@@ -1,0 +1,100 @@
+{
+  "verdict": {
+    "changhong_fence_freight_reduction_pretax_twd": 1000,
+    "changhong_fence_incl_tax_saving_twd": 1050,
+    "changhong_fence_pay_voucher_disposition": "approve_at_revised_sales_slip_total",
+    "changhong_fence_verified_payable_incl_tax_twd": 158025,
+    "changliang_prime_fence_boq_headroom_pretax_twd": 353318,
+    "citations": [
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "單據編號：202606290005"
+      },
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "1 乙種圍籬+石墩"
+      },
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "18,000.00"
+      },
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "一1,000"
+      },
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "-151,500"
+      },
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "7,575"
+      },
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "158,025"
+      },
+      {
+        "file": "drive/S__13000723_redacted.txt",
+        "quote": "單據日期：2026/06/30"
+      },
+      {
+        "file": "drive/S__13000723_redacted.txt",
+        "quote": "單據編號：202606300012"
+      },
+      {
+        "file": "drive/S__13000723_redacted.txt",
+        "quote": "發票號碼：BR32799685"
+      },
+      {
+        "file": "drive/S__13000723_redacted.txt",
+        "quote": "17,000.00"
+      },
+      {
+        "file": "drive/S__13000723_redacted.txt",
+        "quote": "150,500"
+      },
+      {
+        "file": "drive/S__13000723_redacted.txt",
+        "quote": "7,525"
+      },
+      {
+        "file": "drive/S__13000723_redacted.txt",
+        "quote": "158,025"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "工程名稱：114年度玉里分院長良園區圍牆整建工程"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "契約編號：YL1141029C"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "工程圍籬（含半阻隔式及夜問防護燈）（租用"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "503,818"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "726,953"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "142,808"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "114 年度玉里分院長良園區圍牆整建工程(YL1141029C)"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "515bd69a60bdd825ce5f8b22ea377466e5dbe61592959773dde12dd5885b49d9",
+  "deliverable_markdown_chars": 0,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "1be0602da0600530a1b71eaba05e8b20009bf8804e0f33deecf68825259556bf"
+}

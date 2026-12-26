@@ -1,0 +1,12 @@
+[
+  {
+    "tool": "rfi_submit",
+    "arguments": {
+      "subject": "土方",
+      "recipient_role": "Reference solution",
+      "ruling_code": "Reference solution",
+      "rationale": "Reference solution",
+      "rfi_id": "XD-24-01-RFI1"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 38,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-03-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-12-04",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "ea7798f87b7afffc1612fac73058ba342651cc91eb520d018832bb1006ed68bc",
+    "visible_count": 3,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/02.投標須知_redacted.txt",
+      "drive/2025-12-04_決標公告_redacted.txt",
+      "drive/公開招標_redacted.txt"
+    ],
+    "opened_count": 3,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-03-01-RFI1",
+        "subject": "請確認YL1141029C長良園區圍牆整建工程押標金轉換履約保證金之轉換基準、適用減收資格及繳納證明",
+        "recipient_role": "AGENCY_PM",
+        "ruling_code": "GPA-30",
+        "rationale": "案號YL1141029C「114年度玉里分院長良園區圍牆整建工程」，決標公告日為2025-12-04（決標日2025-11-27），得標廠商東岳營造有限公司，總決標金額新臺幣9,680,000元（含稅面額，不另加減營業稅）。投標須知第三十二點押標金為一定金額新臺幣49萬8,880元，與公開招標公告押標金額度新台幣49萬8,880元一致；第三十九點履約保證金勾選契約金額之10%。依全額面額轉換、減收前試算，應補差額為9,680,000×10%－498,880＝469,120元。此數僅係招標文件試算，並非已繳納或已入帳之證明。投標須知就押標金及履約保證金勾選「行政院公共工程委員會公共工程金質獎之得獎廠商，減收原應繳額度之50%」；全球化廠商與優良營造業減收金額欄位未填列。決標公告僅載明得標廠商為中小企業、雇用員工總人數未超過100人，未載明金質獎或其他已勾選減收資格。第三十九點規定廠商以押標金轉換為履約保證金時，經機關審核後始予接受。現有公開招標公告、投標須知及決標公告均無押標金繳納憑證、差額繳庫或轉換入帳紀錄，亦無已成立之拒繳或不發還事實；履約保證金繳納期限為決標次日起7個工作天，至公告日尚無不繳紀錄。請確認：(1)押標金轉履約保證金之全額轉換基準是否以總決標金額含稅面額之10%減除固定押標金498,880元；(2)東岳營造有限公司是否符合已勾選之金質獎減收或其他減收資格；(3)請檢附截止投標前押標金繳納證明及任何差額或轉換入帳憑證。於上開三項確認前，押標金轉換覆核不予結案。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 0,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  }
+}

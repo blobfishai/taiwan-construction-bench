@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 62,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-18-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-09-07",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "1e5126e01d33fe642593511bd6fd07ebdd482433af8150e996f9b482ea238d92",
+    "visible_count": 9,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/0812結算.pdf",
+      "drive/0902-1_redacted.txt",
+      "drive/1150226 北總玉醫字第1150001097號-115年2月11日召開第四次工程督導及工程管制會議_redacted.txt",
+      "drive/1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+      "drive/1150811 第2期估驗-一組圓柱(修)2.xlsx",
+      "drive/20.(設計圖)114年度玉里分院長良園區圍牆整建工程_redacted.txt",
+      "drive/3--工程施工執行資料表.docx"
+    ],
+    "opened_count": 7,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-18-01-RFI1",
+        "subject": "請釋明工程圍籬（含夜間防護燈）計量基準及支持性查驗紀錄",
+        "recipient_role": "SUPERVISOR",
+        "ruling_code": "PCC-4.02.17.11",
+        "rationale": "契約YL1141029C第二期／竣工後估驗，雜項工程項次6「工程圍籬（含半阻隔式及夜間防護燈）（租用」契約數量742公尺、單價679元、契約金額503,818元（未稅）。註（二）載明契約工期150日曆天，其中4日曆天未設置圍籬，依146/150比例計價得計490,383元。請監造單位釋明計量基準：1150811工作簿保留本期估驗長度742公尺、僅調整計價金額；0902-1掃描版則將累計估驗數量改列722.213公尺（較契約數量短少19.787公尺），金額仍列490,383元。兩版不得並存。另，1150811首頁與總表註（二）引用項次壹.一.13，該項為主體設施工程預鑄式輕質水泥板，與圍籬明細不符；估驗明細表註（二）則引項次壹.二.6。請確認正確工項引用。查驗紀錄方面，115年2月11日第四次工程督導及工程管制會議主持人指示每日巡檢安全圍籬並裝設警示燈；承攬商於施工執行資料表聲明交維設備完整、安衛設備完整，但檢查次數空白。國軍退除役官兵輔導委員會施工查核小組115年4月29日查核缺點6載明未督導設置符合本工程需求之安全圍籬且未追蹤改善（扣點編號4.02.17.11），與完整聲明抵觸；查核並未記載夜間防護燈或警示燈光度。請檢附圍籬設置期間、位置與夜間燈具之日常巡檢及改善紀錄，以憑核計量與計價。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 6,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  }
+}

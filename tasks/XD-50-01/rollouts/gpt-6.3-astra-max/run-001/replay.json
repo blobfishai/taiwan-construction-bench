@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 50,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-50-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-09-10",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "7245be93d4566baf68541b7f53d19cec6da2e38ee205ac6ef7c670a252a1e9b8",
+    "visible_count": 5,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/03.工程契約_redacted.txt",
+      "drive/1150910001-修正保固金額.docx",
+      "drive/1150910001-修正保固金額_redacted.txt",
+      "drive/19.施工規範(merger)_redacted.txt",
+      "drive/長良-保固切結書.pdf"
+    ],
+    "opened_count": 5,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-50-01-RFI1",
+        "subject": "YL1141029C 保固切結書與保固保證金差異釋疑－請核示結算金額、驗收日期、保固期限及起算日、尾款扣留方式",
+        "recipient_role": "AGENCY_PM",
+        "ruling_code": "YL1141029C-ART16",
+        "rationale": "114年度玉里分院長良園區圍牆整建工程於 2026-09-10 審查決定為 conditional_hold_for_reissue。暫緩核認切結書及逕扣保固保證金，請主辦單位書面核示下列事項，俾一次通知東岳營造有限公司補正重送。\n一、請依核定結算資料確認含稅結算價。2026-09-07 切結書載「捌佰捌拾參萬參仟玖佰陸拾玖元整」（8,833,969 元），2026-09-10 鑫榮圍字第1150910001號函改列 8,836,921 元，增加 2,952 元。依補充施工說明書伍、一（二）各乘 3% 後四捨五入至元，保固保證金由 265,019 元增為 265,108 元，差 89 元。請確認應重開切結書之金額。\n二、切結書及修正函文字版載 2026-09-07 驗收，同號 Word 草稿載 2026-09-10。請查契約第15條驗收紀錄確認驗收合格日，據以統一函件及切結書，撤換錯稿。\n三、契約第16條第1款及切結書載驗收合格當日起非結構物 2 年、結構物 3 年。補充施工說明書伍、一（一）載正式驗收合格翌日起 1 年，非結構物差 1 年，起算差 1 日。依契約第1條第3、4款及補充施工說明書參、四，請釐清第16條已填年限之適用順位，明定分項年限、起算日與全額返還條件。建議維持第16條約定，未釋明前勿按 1 年解保。\n四、請會同主計確認，補正相符後能否依廠商書面申請，自應付結算款一次扣轉 265,108 元，於付尾款前完成繳存並留存憑證（契約第5、14條）。如未核准扣轉，請依約另繳，避免重複收取。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 2,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

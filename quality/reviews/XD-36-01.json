@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-36-01",
+  "task_sha256": "48d137f8734e24b194db563690f177e19f9c7a68ba72d7483b14bba26314029c",
+  "reviews": [
+    {
+      "task_sha256": "48d137f8734e24b194db563690f177e19f9c7a68ba72d7483b14bba26314029c",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        36,
+        35,
+        45
+      ],
+      "ok": true,
+      "note": "The task centres on a 工程施工查核小組 audit record (76 乙等), its coded defects and 扣點, and whether the contractor's draft rectification reply due 5/25 is adequate, which matches audit deficiency rectification and penalties. Three-tier QC is second because many defects concern self-inspection forms and super"
+    },
+    {
+      "task_sha256": "48d137f8734e24b194db563690f177e19f9c7a68ba72d7483b14bba26314029c",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All five values re-derived and match the key. (1) Shortfall: 6,543.680 - 2,371.600 = 4,172.080 thousand = 4,172,080 TWD; the inputs also equal 67.60% and 24.50% of the 9,680.000 thousand contract amount. (2) Remaining days: 2026-04-29 to 2026-05-17, excluding the start date and including the end date, = 18. (3) Supervision points: only items 6 and 7 carry 扣 2 點, and items 1-5 are graded L with no "
+    },
+    {
+      "task_sha256": "48d137f8734e24b194db563690f177e19f9c7a68ba72d7483b14bba26314029c",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All checks use rule='records' and cite no statute, so there is no effective date to verify. The formulas and unit conversion are correct, and a score of 76 falls in the 乙等 band (70-79). There are two non-blocking grader risks, which I could not test because the grader code was not supplied. (a) statutory_basis must contain 查核, but the prompt does not say so. A valid basis written only in English, "
+    },
+    {
+      "task_sha256": "48d137f8734e24b194db563690f177e19f9c7a68ba72d7483b14bba26314029c",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "This is authentic work: reviewing a contractor's rectification draft against an audit record fits category 36, although the penalties side is limited to counting points. It is solvable from the three files. Difficulty is low, but I do not rate it blocking. The prompt supplies every formula, item range and exclusion, and reject_incomplete_draft is the only option that repeats the prompt's word 'dra"
+    },
+    {
+      "task_sha256": "48d137f8734e24b194db563690f177e19f9c7a68ba72d7483b14bba26314029c",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "I found no real personal name, National ID, personal phone number, home address or bank account in the three texts. Personal names are replaced by [REDACTED_PERSON]; the phone, e-mail and recipient address are synthetic; and 新興街91號 is the hospital's public address. Three items are worth a look, none of them confirmed PII. (a) The stray characters 善然 after 說明： in the 2026-03-13 letter are probably "
+    },
+    {
+      "task_sha256": "48d137f8734e24b194db563690f177e19f9c7a68ba72d7483b14bba26314029c",
+      "kind": "category",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "categories": [
+        36,
+        35,
+        45
+      ],
+      "ok": true,
+      "note": "The primary task concerns construction audit deficiencies, supervision deduction points, and the completeness of a deadline-bound rectification package. Secondary matches cover quality management and self-inspection deficiencies, along with required before/during/after photographic evidence of corre"
+    },
+    {
+      "task_sha256": "48d137f8734e24b194db563690f177e19f9c7a68ba72d7483b14bba26314029c",
+      "kind": "answers",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "All five oracle answers verified. Expenditure shortfall = (6543.680 − 2371.600) × 1000 = 4172080 TWD. April 29 to May 17 exclusive of the audit date gives 18 calendar days. Supervision items 6 and 7 explicitly deduct 2 points each, totaling 4. Contractor allocations comprise 6 paperwork items, 6 field items and 1 schedule item, totaling 13 excluding 其他建議. The draft requests outstanding evidence an"
+    },
+    {
+      "task_sha256": "48d137f8734e24b194db563690f177e19f9c7a68ba72d7483b14bba26314029c",
+      "kind": "rule",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "All checks use project records. No external statutory provision or effective date is invoked. The expenditure conversion, calendar-day convention, explicit deduction summation and workstream counting are correct. The April 29 audit record and contractor draft support rejection as of May 14. The May 25 submission deadline does not establish completion of rectification."
+    },
+    {
+      "task_sha256": "48d137f8734e24b194db563690f177e19f9c7a68ba72d7483b14bba26314029c",
+      "kind": "scope",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "Authentic construction audit rectification review within category 36. The task requires cross-document reconciliation, distinguishing supervisory deductions from contractor assignments, and evaluating incomplete corrective evidence. The separate B區 project is distinguishable. Units, tax treatment and date boundaries are explicit. The official audit excerpt ends at item 12, but the requested contra"
+    },
+    {
+      "task_sha256": "48d137f8734e24b194db563690f177e19f9c7a68ba72d7483b14bba26314029c",
+      "kind": "images",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "No actual personal names, National IDs, private telephone numbers, home addresses or private bank accounts were identified in the supplied transcripts. Synthetic placeholders and public agency information are exempt. The reported image-layer and seal screening found zero leaks."
+    }
+  ]
+}

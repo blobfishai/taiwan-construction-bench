@@ -1,65 +1,70 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.0.0",
+  "world_version": "4.1.0",
   "task_id": "XD-26-01",
   "view_id": "view_a",
-  "as_of_date": "2025-06-15",
+  "as_of_date": "2023-08-14",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
+  "item_dates": {
+    "inbox/112年八通關第1次估驗單-1120728.xlsx": "2023-07-28",
+    "inbox/1120728-1120728001檢送第1次估驗申請.docx": "2023-07-28",
+    "drive/01工程採購契約1120411-f1.docx": "2023-08-14",
+    "drive/檢查-112八通關越道東段1120728施工日誌 (標示黃色部分是比估驗單數量還少.pdf": "2023-07-28",
+    "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt": "2023-07-31",
+    "drive/附件-112132工程估驗報告-112年八通關-第1次估驗(已審查用印1_redacted.txt": "2023-08-14",
+    "drive/郭建所字第112132號-第一次估驗計價_redacted.txt": "2023-07-31",
+    "drive/法規/法規-營業稅.txt": "2023-08-14"
+  },
   "deliverables": [
     "workpaper.xlsx",
-    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
+  "min_formulas": 0,
+  "min_citations": 0,
+  "min_distinct_cited_files": 0,
   "public_contract": {
     "task_id": "XD-26-01",
     "view_id": "view_a",
-    "as_of_date": "2025-06-15",
+    "as_of_date": "2023-08-14",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "six_new_items_negotiated_subtotal_twd",
+        "key": "batong_p1_walami_added_direct_twd",
         "type": "integer",
-        "description": "Direct cost subtotal in TWD of the 6 newly negotiated items (壹.一.1.16-1.21)"
+        "tolerance": 0,
+        "description": "Combined pre-tax direct-work amount (未稅, in integer TWD) added by the supervisor on items 4.2 (14K瓦拉米山屋兩側地坪補縫) and 4.3 (14K瓦拉米山屋後側石板平台改善) in the stamped Period 1 estimate sheet relative to the contractor's Period 1 estimate sheet."
       },
       {
-        "key": "total_project_budget_overrun_twd",
+        "key": "batong_p1_supervisor_vat_excess_twd",
         "type": "integer",
-        "description": "Amount in TWD by which revised contract + indirect engineering costs exceeds NT$6,690,000 approved funding ceiling"
+        "tolerance": 0,
+        "description": "Difference (in integer TWD) by which the business tax (陸 營業稅) entered on the supervisor's stamped Period 1 estimate sheet exceeds 5% of the supervisor's own pre-tax subtotal (壹至伍 合計)."
       },
       {
-        "key": "change_order_revised_duration_days",
+        "key": "batong_p1_net_payable_variance_twd",
         "type": "integer",
-        "description": "Revised construction duration in calendar days after the 1st Change Order"
+        "tolerance": 0,
+        "description": "Difference (含稅, in integer TWD) between the Period 1 net payable after 5% retention (應核發款額) on the supervisor's stamped payment form and the Period 1 net payable after 5% retention on the contractor's submitted payment form."
       },
       {
-        "key": "wuling_co1_incremental_stamp_tax_twd",
+        "key": "batong_p1_supervisor_statutory_pretax_twd",
         "type": "integer",
-        "tolerance": 2,
-        "description": "Incremental contractor stamp tax in TWD on the Change Order #1 net addition (1‰ on tax-exclusive addition, truncated per Stamp Tax practice)"
+        "tolerance": 0,
+        "description": "Statutory tax-exclusive sales base (未稅銷售額, in TWD rounded half up to the nearest integer) corresponding to the supervisor's stamped Period 1 gross estimate amount (含稅) under Taiwan's Value-Added and Non-Value-Added Business Tax Act and Enforcement Rules."
       },
       {
-        "key": "wuling_revised_agency_mgmt_fee_cap_twd",
-        "type": "integer",
-        "tolerance": 5,
-        "description": "Maximum agency engineering management fee cap in TWD (委託設計監造級距) on the CO#1 revised contract price"
-      },
-      {
-        "key": "wuling_pcc_table2_supervision_cap_twd",
-        "type": "integer",
-        "tolerance": 5,
-        "description": "Maximum non-building Supervision (監造) fee cap in TWD under 附表二 applied to the Art. 29(2) tax-exclusive revised construction cost"
-      },
-      {
-        "key": "moenv_bridge_class2_rate_twd_m2_mo",
-        "type": "decimal",
-        "tolerance": 0.01,
-        "description": "Statutory MOENV Class-2 air pollution control fee rate in TWD per m2-month for Bridge Engineering (橋樑工程第二級費率)"
+        "key": "batong_p1_site_log_overclaim_item",
+        "type": "enum",
+        "options": [
+          "item_4_10_walami_transport_meals",
+          "item_4_2_walami_floor_patching",
+          "item_4_3_walami_slate_platform",
+          "item_2_5_nanan_corridor_waterproof"
+        ],
+        "description": "Identify the sole work item whose Period 1 billed quantity on the estimate sheets exceeds the cumulative completed quantity (累計完成數量) recorded in the 2023-07-28 site daily log (施工日誌)."
       }
     ]
   },

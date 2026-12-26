@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-15-01",
+  "task_sha256": "a95574d6d134fab89638672c3dfffafbf0dd702ad3dd437b89ec098fd3e899f0",
+  "reviews": [
+    {
+      "task_sha256": "a95574d6d134fab89638672c3dfffafbf0dd702ad3dd437b89ec098fd3e899f0",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        15,
+        36,
+        35
+      ],
+      "ok": true,
+      "note": "The core work is a structural engineering review letter on #6 dowel-bar embedment at a suspension-bridge abutment grid-beam retaining wall, checking field depths against conflicting drawings D-03 (25 cm) and D-06 (30 cm) and raising an RFI. The evidence comes from construction-audit deficiency findi"
+    },
+    {
+      "task_sha256": "a95574d6d134fab89638672c3dfffafbf0dd702ad3dd437b89ec098fd3e899f0",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All five oracle values were re-derived and confirmed. (1) D-03 total shortfall: 缺點10 records 16, 21 and 26 cm against 25 cm, giving 9 + 4 + 0 = 13 cm (netting the 1 cm excess would wrongly give 12). (2) D-06 maximum deficit: against 30 cm the deficits are 14, 9 and 4 cm, so the maximum is 14 cm. (3) Inspection gaps: 缺點2 says the 監造計畫 must add 植筋 quality standards and 抽查表, 缺點6 says 無植筋查驗, and 缺點9(2"
+    },
+    {
+      "task_sha256": "a95574d6d134fab89638672c3dfffafbf0dd702ad3dd437b89ec098fd3e899f0",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No statutory rule is tested; all five checks are record-based. The contract basis is 44工程設計圖說, 施工說明 6 (如有疑義應先請設計或監造單位釋疑，不得自行估算施作), 17 (尺寸有錯誤及不符之處，應在施工前隨時請示監造單位複算改正) and 19 (圖說不明處，依監造單位指示說明施工之). 一般說明 4 sets cm as the default unit. The formulas are the sum of max(0, 25 - d) and the maximum of (30 - d), both applied correctly. Limit of this check: the supplied drawing text is truncated before sheets "
+    },
+    {
+      "task_sha256": "a95574d6d134fab89638672c3dfffafbf0dd702ad3dd437b89ec098fd3e899f0",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "This is authentic engineering review work: reconciling as-built 植筋 depths with two conflicting contract drawings, separating planning gaps from execution gaps, and raising an RFI. It fits category 15 (suspension bridge abutment and grid-beam retaining wall). The arithmetic is simple, but difficulty comes from not netting the excess, the split result at 26 cm, evidence spread over three files, and "
+    },
+    {
+      "task_sha256": "a95574d6d134fab89638672c3dfffafbf0dd702ad3dd437b89ec098fd3e899f0",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No full personal name, National ID, phone number, home address or bank account appears in the supplied text. The 11-digit strings 09200044060 and 09900101270 are 工程會 letter numbers, not phone numbers. Two residuals do not meet the stated fail test but are worth cleaning. First, the minutes keep the chair's surname and title (蔡課長) with the given name redacted, and this is not on the pseudonym list."
+    },
+    {
+      "task_sha256": "a95574d6d134fab89638672c3dfffafbf0dd702ad3dd437b89ec098fd3e899f0",
+      "kind": "category",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "categories": [
+        36,
+        35,
+        15
+      ],
+      "ok": true,
+      "note": "The task centers on evaluating 2018-12-22 construction audit findings (工程施工查核改善對策及結果表) to issue an engineering review letter and RFI on audit-day deficiencies (36), while directly auditing three-tier QC gaps across supervision plans, supervisory inspections, and contractor self-inspection records (3"
+    },
+    {
+      "task_sha256": "a95574d6d134fab89638672c3dfffafbf0dd702ad3dd437b89ec098fd3e899f0",
+      "kind": "answers",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 oracle answers verified from staged documents as of 2018-12-22: (1) shanfeng_east_wall_d03_total_shortfall_cm = 13 (D-03=25cm vs field 16, 21, 26cm -> max(0,25-16)+max(0,25-21)+max(0,25-26) = 9+4+0 = 13cm, no offsetting); (2) shanfeng_east_wall_d06_max_deficit_cm = 14 (D-06=30cm vs min field 16cm -> 30-16 = 14cm); (3) shanfeng_grid_wall_inspection_gaps = '監造缺計畫及查驗，承商缺自檢及申驗' (缺點2: 監造計畫缺植筋品管標準"
+    },
+    {
+      "task_sha256": "a95574d6d134fab89638672c3dfffafbf0dd702ad3dd437b89ec098fd3e899f0",
+      "kind": "rule",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All rules are grounded in the contract drawings (44工程設計圖說_redacted.txt, 107年03月/簽證107.5.30, 一般說明(一)二、施工說明第6、17、19條 on drawing-dimension conflicts requiring supervision clarification), the 2018-12-22 audit table (PCC codes 4.02.01.05, 4.02.08, 4.03.04, 5.07.03.99), and the 2018-12-04 4th site meeting minutes (received 2018-12-10; original filename typo '11月4日' vs body '107年12月4日' does not affect cu"
+    },
+    {
+      "task_sha256": "a95574d6d134fab89638672c3dfffafbf0dd702ad3dd437b89ec098fd3e899f0",
+      "kind": "scope",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Authentic bridge/retaining-wall structural QA/QC and drawing-conflict engineering review letter fitting category 15 (15-structural-bridge-slope-and-seismic-code). Non-trivial multi-document reconciliation requiring strict 2018-12-22 temporal discipline (ignoring the 108.1.8 post-audit D-03 revision reply), point-by-point non-offsetting deficit calculations, planning-vs-execution QA gap separation,"
+    },
+    {
+      "task_sha256": "a95574d6d134fab89638672c3dfffafbf0dd702ad3dd437b89ec098fd3e899f0",
+      "kind": "images",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Zero real personal PII leaks found across all supplied text/OCR transcripts (personal names replaced with [REDACTED_PERSON], contractor in meeting sign-in replaced with official synthetic pseudonym 友商營造有限公司; no National IDs, phone numbers, home addresses, or bank accounts). Minor non-P0 note: partial surname+title '蔡課長[REDACTED_PERSON]' and OCR'd firm abbreviations ('展信'/'勇霖') appear in the meetin"
+    }
+  ]
+}

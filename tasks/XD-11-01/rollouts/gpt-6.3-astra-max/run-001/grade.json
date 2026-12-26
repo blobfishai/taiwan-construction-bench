@@ -1,0 +1,127 @@
+{
+  "task_id": "XD-11-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "workbook",
+  "parts": {
+    "answers": true,
+    "workbook": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": false,
+  "grounding_score": 0.6,
+  "workpaper_passed": true,
+  "memo_passed": null,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": false,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "changliang_formwork_three_sides_raw_m2": {
+        "passed": true,
+        "expected": 1638.24,
+        "got": 1638.24,
+        "type": "decimal"
+      },
+      "changliang_formwork_balance_labour_gong": {
+        "passed": true,
+        "expected": 16.2,
+        "got": 16.2,
+        "type": "decimal"
+      },
+      "changliang_formwork_support_quote_scope": {
+        "passed": true,
+        "expected": "鋼管支撐架併入模板木料，拔釘清理刷油另列工料",
+        "got": "鋼管支撐架併入模板木料，拔釘清理刷油另列工料",
+        "type": "enum"
+      },
+      "changliang_fence_r3_over_r_rental_twd": {
+        "passed": true,
+        "expected": 88270,
+        "got": 88270,
+        "type": "integer"
+      },
+      "changliang_ruimei_fence_rental_evidence": {
+        "passed": true,
+        "expected": "可確認載運趟次，架設全長及租用起訖仍待查證",
+        "got": "可確認載運趟次，架設全長及租用起訖仍待查證",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 8,
+    "distinct_cited_files": [
+      "(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "外包工項-長良.xlsx",
+      "竣工後估驗計價會勘紀錄(長良)-已簽名_redacted.txt",
+      "第一期估驗-修.xlsx"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "changliang_formwork_three_sides_raw_m2": true,
+      "changliang_formwork_balance_labour_gong": true,
+      "changliang_formwork_support_quote_scope": false,
+      "changliang_fence_r3_over_r_rental_twd": false,
+      "changliang_ruimei_fence_rental_evidence": true
+    },
+    "missing_claim_evidence": [
+      "changliang_formwork_support_quote_scope",
+      "changliang_fence_r3_over_r_rental_twd"
+    ],
+    "grounding_ok": false,
+    "grounding_score": 0.6
+  },
+  "workpaper": {
+    "passed": true,
+    "totals_not_calculated": [],
+    "formula_count": 62,
+    "min_formulas": 0,
+    "error_cells": [],
+    "matched_live_formulas": {
+      "changliang_formwork_three_sides_raw_m2": true,
+      "changliang_formwork_balance_labour_gong": true,
+      "changliang_fence_r3_over_r_rental_twd": true
+    },
+    "matched_any_cell": {
+      "changliang_formwork_three_sides_raw_m2": true,
+      "changliang_formwork_balance_labour_gong": true,
+      "changliang_fence_r3_over_r_rental_twd": true
+    },
+    "labeled_row_matches": {
+      "changliang_formwork_three_sides_raw_m2": true,
+      "changliang_formwork_balance_labour_gong": true,
+      "changliang_fence_r3_over_r_rental_twd": true
+    },
+    "require_labeled_rows": true,
+    "live_formula_hits": 3,
+    "min_live_formula_hits_required": 2,
+    "computed_checks_count": 3,
+    "live_formula_ratio": 1.0
+  },
+  "memo": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

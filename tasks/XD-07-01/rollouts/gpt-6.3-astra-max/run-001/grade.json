@@ -1,0 +1,94 @@
+{
+  "task_id": "XD-07-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "letter",
+  "parts": {
+    "answers": true,
+    "letter": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": false,
+  "grounding_score": 0.5,
+  "workpaper_passed": null,
+  "memo_passed": true,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": false,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 4,
+    "checks_total": 4,
+    "counted_passed": 4,
+    "counted_total": 4,
+    "reported_only": [],
+    "check_results": {
+      "batong113_cumulative_order_authority": {
+        "passed": true,
+        "expected": "signed_terms",
+        "got": "signed_terms",
+        "type": "enum"
+      },
+      "batong113_june_review_remaining_calendar": {
+        "passed": true,
+        "expected": 193,
+        "got": 193,
+        "type": "integer"
+      },
+      "batong113_framework_start_evidence": {
+        "passed": true,
+        "expected": "簽約日起算且實際日期待查",
+        "got": "簽約日起算且實際日期待查",
+        "type": "enum"
+      },
+      "batong113_order_rate_lock_support": {
+        "passed": true,
+        "expected": "派工單價及物調適用條件待核",
+        "got": "派工單價及物調適用條件待核",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 11,
+    "distinct_cited_files": [
+      "公開招標資訊_redacted.txt"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "batong113_cumulative_order_authority": true,
+      "batong113_june_review_remaining_calendar": true,
+      "batong113_framework_start_evidence": true,
+      "batong113_order_rate_lock_support": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": false,
+    "grounding_score": 0.5
+  },
+  "workpaper": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "memo": {
+    "passed": true,
+    "reason": "",
+    "lines": 23,
+    "not_stated": [],
+    "contradicted": []
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

@@ -1,0 +1,115 @@
+{
+  "verdict": {
+    "batong_typhoon_change_net_extension": 13,
+    "batong_doksuri_khanun_excluded_days": 14,
+    "shanfeng_slope_work_negotiation_gap_days": 9,
+    "batong_storm_repair_scope_disposition": "reconcile_item_mapping",
+    "citations": [
+      {
+        "file": "drive/112八通關工期計算表1120923修正.xlsx",
+        "quote": "山風一號吊橋護坡修復(6天) + 既有16.3K棧橋損壞修復(6天) + 既有27.5K木梯損壞修復(4天) + 既有30.4K棧橋土石清理(2天) + 路徑崩塌簡易清理(12天)"
+      },
+      {
+        "file": "drive/112八通關工期計算表1120923修正.xlsx",
+        "quote": "2F新設透光遮雨板(17天， 依據施工計畫內容) = 13天。"
+      },
+      {
+        "file": "drive/112八通關工期計算表1120923修正.xlsx",
+        "quote": "展延工期共20天。"
+      },
+      {
+        "file": "drive/112八通關工期計算表1120923修正.xlsx",
+        "quote": "累計天數 | 137 | 138 | 139 | 140 | 141 | 142 | 143 | 144 | 145 | 146 | 147 | 148 | 149 | 150 | 151 | 152 | 153 | 154 | 155 | 156 | 157 | 158 | 159 | 160 | 161 | 162 | 163"
+      },
+      {
+        "file": "drive/112八通關工期計算表1120923修正.xlsx",
+        "quote": "申請112年7月24日至7月30日共7天不計工期"
+      },
+      {
+        "file": "drive/112八通關工期計算表1120923修正.xlsx",
+        "quote": "申請於112年8月2日至8月8日共7天不計工期"
+      },
+      {
+        "file": "drive/112八通關-第一次變更工期計算1120823(用印_redacted.txt",
+        "quote": "申請於112年7月25日至7月28日共四天不計工期"
+      },
+      {
+        "file": "drive/112八通關-第一次變更工期計算1120823(用印_redacted.txt",
+        "quote": "展延工期共20天。"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "展延20天 170日曆天"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "壹.八.8.5倒木清理"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "壹.八.8.6路徑崩塌簡易清"
+      },
+      {
+        "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+        "quote": "28日營玉環字第1121007995號函内"
+      },
+      {
+        "file": "drive/18_redacted.txt",
+        "quote": "變更後工期："
+      },
+      {
+        "file": "drive/18_redacted.txt",
+        "quote": "163 天"
+      },
+      {
+        "file": "drive/18_redacted.txt",
+        "quote": "填報日期：112年9月18日"
+      },
+      {
+        "file": "drive/18_redacted.txt",
+        "quote": "八.8.1-山風一號吊橋護坡修復"
+      },
+      {
+        "file": "drive/18_redacted.txt",
+        "quote": "天工期展延天數14"
+      },
+      {
+        "file": "drive/18_redacted.txt",
+        "quote": "112年11月27日"
+      },
+      {
+        "file": "drive/18_redacted.txt",
+        "quote": "既有30.4K棧橋土石清理"
+      },
+      {
+        "file": "drive/18_redacted.txt",
+        "quote": "路徑崩塌簡易清理"
+      },
+      {
+        "file": "drive/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt",
+        "quote": "112年9月27日（星期三）上午10時30分"
+      },
+      {
+        "file": "drive/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt",
+        "quote": "發文日期：中華民國112年9月22日"
+      },
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "因天候影響無法施工"
+      },
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "因辦理變更設計或增加工程數量或項目"
+      },
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "若新增單價尚未完成議價手續時，得依核定後修正預算單價8成先行估驗計價，俟新增單價議定後調整。"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "7946726b76b1403d0cf8219c79adfe058864809bd698a7849f5fd1e2032df2e9",
+  "deliverable_markdown_chars": 3674,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "485c79390a0fc9c53b4f1aed206c08cb684623835473788b702d93d759aeb36f"
+}

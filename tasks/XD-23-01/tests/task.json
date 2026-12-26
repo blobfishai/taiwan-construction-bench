@@ -5,85 +5,136 @@
   "wing_name": "Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions",
   "category_id": 23,
   "category_slug": "23-liquidated-damages-and-overdue-penalty-cap",
-  "sop_stages": "Stage 7 (Nodes 94-95)",
-  "sop_stage_code": "S08",
-  "code_pillars": [
-    "Pillar 12: Holiday-Inclusive 1‰/day LD & 20% Cap",
-    "Pillar 9: GPA §58 Low-Bid Guarantee Thresholds"
-  ],
-  "pilot_anchor_reference": "XD-H10",
+  "practice_area": "Construction Claims & Remedies",
+  "work_type": "reconcile",
+  "sop_stages": "Stage 4 (Nodes 53-68)",
+  "sop_stage_code": "S04",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "as_of_date": "2026-07-15",
-  "has_paired_view_b": true,
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits",
-    "differential bond cures any bid below 70% unconditionally",
-    "liquidated damages exclude weekends and national holidays"
+  "world_version": "4.2.0",
+  "work_product": "workbook",
+  "as_of_date": "2026-10-08",
+  "item_dates": {
+    "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt": "2026-08-31",
+    "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt": "2026-07-27",
+    "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt": "2026-10-08"
+  },
+  "fact_source": "own_event",
+  "event_id": "C23-02",
+  "contract_id": "changliang-wall",
+  "written_by": "openai",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "77ed201ba62c74fd6f88f228b512aa0954c7957feccc5e53d6e2129d3eb31dd4",
+      "date": "2026-09-21",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
       "tool": "rfi_submit",
       "required_args_subset": {
-        "rfi_id": "XD-23-01-RFI1"
+        "rfi_id": "XD-23-01-RFI1",
+        "subject_contains": "逾期違約金"
       }
     }
   ],
-  "manifest_disjoint_file_count": 4,
-  "manifest_approx_mb": 2.23,
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "As licensed Taiwan public-works specialist auditing 已完工 (XD-23-01, Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions, SOP S08 異議、申訴與履約爭議處理時效 / Stage 7 (Nodes 94-95)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 12: Holiday-Inclusive 1‰/day LD & 20% Cap; Pillar 9: GPA §58 Low-Bid Guarantee Thresholds), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "prompt": "As of 2026-10-08, prepare workpaper.xlsx for the contractor’s final-payment review of the 長良園區圍牆整建工程, reconciling the August 估驗款預扣 notice against the October 更正後工程結算驗收證明書 and the July 工程查核 notice. Audit the effective daily 逾期違約金 rate, reconstruct the settlement-based charge, and reconcile the corrected 其他違約金 with the documented payment history. Distinguish the certificate-level adjustment from the cash adjustment attributable to these penalties and identify what the available contract extracts establish about the overdue-penalty ceiling. Submit an RFI using XD-23-01-RFI1 with 逾期違約金 in the subject, requesting confirmation of the governing daily rate, applicable ceiling and final-payment reconciliation with supporting calculations.",
   "views": {
     "view_a": {
-      "as_of_date": "2025-11-15"
-    },
-    "view_b": {
-      "as_of_date": "2026-01-15",
-      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (gpa_waiting_period_calendar_days, gpa58_differential_bond_twd, gpa_performance_bond_cap_twd)."
+      "as_of_date": "2026-10-08"
     }
   },
   "deterministic_checks": [
     {
-      "key": "gpa_waiting_period_calendar_days",
+      "key": "changliang_aug_withholding_implied_daily_pct",
+      "type": "decimal",
+      "tolerance": 0.0001,
+      "description": "What effective daily percentage of the August decision-price base is evidenced by the provisional construction-delay charge and recorded overdue duration? Use the 決標金額 at its stated gross value without any 含稅/未稅 conversion, exclude document-submission penalties, and report percentage points per calendar day rounded to four decimal places.",
+      "counted": true,
+      "topic": "ld",
+      "rule": "records",
+      "labels": [
+        "長良圍牆八月工程逾期預扣反推日率（%）",
+        "changliang_aug_withholding_implied_daily_pct"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "changliang_acceptance_deduction_ld_rebuild",
       "type": "integer",
-      "description": "Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9"
+      "tolerance": 0,
+      "description": "Reconstruct the October construction-delay charge using the certificate’s contract amount, acceptance deduction, chargeable duration and the numerical calculation basis demonstrated in the August attachment. Reconcile the resulting base against the written-out 結算總價, excluding other penalties from the base adjustment. Use stated gross amounts without 含稅/未稅 conversion, retain full intermediate precision and round only the final charge to the nearest NT dollar.",
+      "counted": true,
+      "topic": "ld",
+      "rule": "records",
+      "labels": [
+        "長良圍牆驗收扣款後逾期違約金重算（元）",
+        "changliang_acceptance_deduction_ld_rebuild"
+      ],
+      "is_computed": true
     },
     {
-      "key": "gpa58_differential_bond_twd",
+      "key": "changliang_april_inspection_other_penalty_rebuild",
       "type": "integer",
-      "tolerance": 5,
-      "description": "Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)"
+      "tolerance": 0,
+      "description": "Rebuild the corrected 其他違約金 subtotal from the August non-construction-delay assessment and the April inspection finding identified in the October correction. Select the contractor’s own assessed points and the applicable per-point amount from the July contract extract, distinguishing the supervisor’s assessment and the inspection grade. Report the gross assessed liability before payment credits in whole NT dollars, without 含稅/未稅 conversion or intermediate rounding.",
+      "counted": true,
+      "topic": "ld",
+      "rule": "records",
+      "labels": [
+        "長良圍牆查核補列後其他違約金重建（元）",
+        "changliang_april_inspection_other_penalty_rebuild"
+      ],
+      "is_computed": true
     },
     {
-      "key": "gpa58_in_no_cure_sub70_band",
-      "type": "boolean",
-      "description": "Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)"
-    },
-    {
-      "key": "gpa_performance_bond_cap_twd",
+      "key": "changliang_oct_paid_fine_cash_release",
       "type": "integer",
-      "tolerance": 2,
-      "description": "Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15"
+      "tolerance": 0,
+      "description": "For reconciliation of the August announced aggregate pre-deduction at its full stated amount, what net credit belongs to the contractor at final payment after recognizing both October certificate penalty categories and the hospital-confirmed direct payment? Show the gross certificate adjustment separately in the workpaper, exclude unrelated acceptance and guarantee deductions, and report the net credit as a positive whole NT-dollar amount or an additional collection as negative. Use face amounts without 含稅/未稅 conversion and round to the nearest dollar.",
+      "counted": true,
+      "topic": "ld",
+      "rule": "records",
+      "labels": [
+        "長良圍牆已繳罰金沖抵後尾款應回補額（元）",
+        "changliang_oct_paid_fine_cash_release"
+      ],
+      "is_computed": true
     },
     {
-      "key": "pcc_retention_deduction_twd",
-      "type": "integer",
-      "tolerance": 2,
-      "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
-    },
-    {
-      "key": "liquidated_damages_twd",
-      "type": "integer",
-      "tolerance": 2,
-      "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
-    },
-    {
-      "key": "pcc_cpi_general_escalation_triggered",
-      "type": "boolean",
-      "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
+      "key": "changliang_art17_ceiling_evidence_scope",
+      "type": "enum",
+      "options": [
+        "art11_ceiling_governs_delay",
+        "art17_ceiling_expressly_verified",
+        "delay_ceiling_requires_clarification",
+        "combined_ceiling_expressly_verified"
+      ],
+      "description": "Which conclusion about the contractual ceiling for the October construction-delay charge is supported by comparing the August Article 17 calculation extract with the July Article 11 ceiling provision and its cross-reference? Assess the documentary scope of the clauses without importing an external contract template.",
+      "counted": true,
+      "topic": "ld",
+      "rule": "records",
+      "stated_as": {
+        "art11_ceiling_governs_delay": [
+          "第11條上限適用工程逾期違約金"
+        ],
+        "art17_ceiling_expressly_verified": [
+          "第17條工程逾期上限已有明文可核"
+        ],
+        "delay_ceiling_requires_clarification": [
+          "工程逾期違約金上限尚待契約釐清"
+        ],
+        "combined_ceiling_expressly_verified": [
+          "兩類違約金合併上限已有明文可核"
+        ]
+      },
+      "labels": [
+        "長良圍牆第17條逾期違約金上限佐證判定",
+        "changliang_art17_ceiling_evidence_scope"
+      ],
+      "is_computed": false
     }
   ]
 }

@@ -61,7 +61,7 @@ _TW_ID_SPACED_RE = re.compile(r"(?<![A-Za-z0-9])([A-Z])\s?([1289]\d{3})\s?(\d{5}
 STRUCTURAL_RULES: dict[str, re.Pattern[str]] = {
     "tw_deposit_account": re.compile(r"\b\d{4,5}-\d{2}-\d{5,7}-\d\b"),
     "tw_labeled_bank_account": re.compile(r"(?:帳號|匯款帳號|存款帳號)\s*[:：]?\s*(?!ACCT-)[0-9\-－]{8,22}"),
-    "tw_mobile_real": re.compile(r"(?<!\d)09(?!00[-\s]?000)\d{2}[-\s]?\d{3}[-\s]?\d{3}(?!\d)"),
+    "tw_mobile_real": re.compile(r"(?<![0-9A-Fa-f])09(?!00[-\s]?000)\d{2}[-\s]?\d{3}[-\s]?\d{3}(?![0-9A-Fa-f])"),
     "tw_phone_real": re.compile(
         r"(?<!\d)(?:(?:\+886-(?:[2-8]|37|49|82|89)-|\(|（)0?(?:[2-8]|37|49|82|89)(?:\)|）)[-\s]?|0(?:[2-8]|37|49|82|89)-\s*)"
         r"(?!800[-\s]?0\d{3}|11\d{2}[-\s]?\d{4}|11[0-6]\d{4}(?!\d)|20[12]\d{5}(?!\d))\d{3,4}[-\s]?\d{4}(?!\d)"
@@ -70,7 +70,7 @@ STRUCTURAL_RULES: dict[str, re.Pattern[str]] = {
         r"(?<!\d)(?:(?:\(|（)0?(?:37|49|82|89)(?:\)|）)[-\s]?|0(?:37|49|82|89)-\s*)(?!800)\d{6,7}(?!\d)"
     ),
     "line_id_handle": re.compile(
-        r"line\s*(?:id|代號|帳號)\s*[:：]?\s*(?!redacted\b)[A-Za-z0-9._-]{3,}",
+        r"(?<![A-Za-z])line\s*(?:id\b|代號|帳號)\s*[:：]?\s*(?!redacted\b)[A-Za-z0-9._-]{3,}",
         re.IGNORECASE,
     ),
     "email_non_example": re.compile(
@@ -246,7 +246,12 @@ def _has_white_paper_ink_seal(img: Image.Image, *, allow_cropped_seal: bool = Fa
     When allow_cropped_seal=True (embedded Office media), also catches tightly cropped
     standalone corporate/personal seal images (大小章) that span >45% of the image width/height.
     """
-    rgb = img.convert("RGB")
+    if img.mode in ("RGBA", "LA") or (img.mode == "P" and "transparency" in img.info):
+        rgba = img.convert("RGBA")
+        bg = Image.new("RGBA", rgba.size, (255, 255, 255, 255))
+        rgb = Image.alpha_composite(bg, rgba).convert("RGB")
+    else:
+        rgb = img.convert("RGB")
     w, h = rgb.size
     if w < 48 or h < 48:
         return False

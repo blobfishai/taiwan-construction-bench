@@ -1,0 +1,1057 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33a2150af205f083eb19d879defdd5e00a76ebaee60d07d44f5d662055960c3a"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "54d77e2c1d06f6edef9ea6e4d802cc4effda2ebbd317336b15ae7828a1527f05"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/5.概要表_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5d3355ecd2a3a74734daa159d8bb3ab440aceb9817290b3cfecafb213c219a09"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/4.統計表_redacted.txt",
+      "offset": 0,
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7e513274ce90dad03277a9f21ef0516391b9497ba2255ea1185daa127450e594"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-水土保持保證金.txt",
+      "offset": 0,
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b541d6cf7980c740470e722b445e6c5f0177f86553fb9caa5a087788b75c6a39"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "意見(16)",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "24f5268b1a1ec0936d51662dd9492352dff78a305607d4a503c65b69afd416d5"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/5.概要表_redacted.txt",
+      "offset": 80,
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "184e4c98c8c55298803e881bb772d4a81ccefe6e19ae538818a8578505efcb50"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "意見",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d1dabd85e54746d0383264194f60d3209f977bf448c247d9400dce6eea5098e5"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "設計單位",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6b59cead198d12caedf0782fa2352a0ecde97eb8235d2f6118883f702a6a62e0"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_search",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "query": "意見(16)",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "24f5268b1a1ec0936d51662dd9492352dff78a305607d4a503c65b69afd416d5"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "現勘審查",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "43cc21c28019e649bfe013fd29b2fa3aa5eddb3937e974131dc9e3dfd9744288"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "施工便道",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d305f4fc81a6e6762e2d75180b1d6363bc680a23ae17a3443c064bc13855cb18"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 0,
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "dc87804bec2e03fe565f1c5a81fe2b729da63592365e2ea5d225b964e6aa94ab"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "水土保持",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7ea23e2e9c9bdd33c9f84d5e385e7636022296f436b3fd61c39789bf9cb3238a"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "2018-08-27",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a4dadcd120deca85bd39c18b1c901d4a0996c7415f41dc5ec604b6fa9b474018"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "107年8月27日",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "04591629833d0ddbada74b3125d8042b8efbd90ad3f755345a657058067f1dd0"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "會議紀錄",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b8e98be59a6a32a177fdea8d6e0bcb8d5688d75c104d328707cb5ae75839c07f"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "東岸",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "894dbe11dd5f2d27b25a8b20858a89bd46c747eaadd9f6dc9d78b9e5a48c5a5c"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保證金",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a365943e19f8d2f856f15b937c469937a08bac415689d65a54c9c5c4b15924d3"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "圖號",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5dfe7fe3c2bdf999a32a362defb01425b5e9111b6274016feeb91f6d5a7efb33"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "簡易水土保持申報",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6792169856bbb1915d0dda0f0584684b42ad41cddc7c6e0dd23ba79567f80baf"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "鋼軌",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ac65e8e8d68f2450dbe80f1bca57e152a818151585718a0dd275e6a96c6c1c87"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "土包袋",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cad2c649a2b2cce2c1b196047c1ac818f606711be8770e7263eba56ff7b3e87e"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "GIP",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d50bc862df6f884c83e3afcd6997c520731ea5d73cd79d8050608e3c6a884e41"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 50,
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fc0438a2c60b4b835fd283d6cc17835a2861ac66e63078640be4beb12baa451b"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "便道",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "564c839e3fc2f2f3eca902e8578d0be8910288604e2c2f4af1927d5130469700"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "沉砂",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1811d5af2c6b5ce43ccd4049619318711803191d2ab14726487b56657d467f51"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "(16)",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e38817e7f63462e7980affb783f8801023e1cfa49a7fc5a6e91edfd18d60e56e"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 90,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "887b8061b0cdcadd9fdbd2e2e06b82853ce23110d7d3d79614b727f1cc39e77b"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "203,954",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3d0bf275dfe050cf78319f64f8fd3d27680134a94188904cceb95fb62fb0d521"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "D07",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "753cba6bb52f80b86066e77f84f5788187fd9bf963bd47ce738d9eefd3528d09"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "意見",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d1dabd85e54746d0383264194f60d3209f977bf448c247d9400dce6eea5098e5"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "造價",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a8d675a2c46130953a91815770d24cad49334e843c637635dd72af143ba338ea"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 37,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "44726 + (-42525) + 0 + 73700 + 21102 + 22172 + 203954 + 133534 + 53530 + 82008"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "be464c9c37eb20803909586b766071fbe300a11453bc8837a8351f7b4caea467"
+  },
+  {
+    "seq": 38,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "203954 + 133534 + 82008"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9c91e3b0f5a5b2ffa33f3560de033a9e44fc9dbdefeffdcc86ebfccd12f997fc"
+  },
+  {
+    "seq": 39,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "abs(-42525) + abs(73700) + abs(53530)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "605f2f1c1272c3d2fe6164b27fbcdaf42f4e74c34ee421799c7e37836492542d"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "總工程",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6fdf39c3f6c3e60a24cf73483edf8e922322b09eb02ec537bd9d6fb5e7674ee1"
+  },
+  {
+    "seq": 41,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "申報案",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a011e529212a75be3a8b88041a2e63589bfd0c324633948d0f1a1119e5682fec"
+  },
+  {
+    "seq": 42,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "706785 - 592201"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d03cfb666322f54ea25dc21b2f6fecf1b9e3dca56eeb2844fe2f1daa2bc506c8"
+  },
+  {
+    "seq": 43,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "單價",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "14db63713808ba1de1c6e19a06f33f2f9e56eb76ab3993888892254cf3c36b05"
+  },
+  {
+    "seq": 44,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "變更",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "782703106f4b6ab0e3e922ba3caf090706b7fff1a453c9718b2b60bb4f2f85e4"
+  },
+  {
+    "seq": 45,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "44,726",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "730b29614425b51c8b981673a16d5bc89eff785f9d11e198ebb05a071dcb099c"
+  },
+  {
+    "seq": 46,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "營業稅",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a43ed64554eaf73b7ba39ac7c8bd989375949b708ee4fd83277044d3d45a34d7"
+  },
+  {
+    "seq": 47,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "圖號: D",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2fd42ef1bb75aead6146d7f39170dcb0cb61baa67cac4c5b4cf3ff30bd662a28"
+  },
+  {
+    "seq": 48,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "圖號:",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "81750fe95d1614993652e3d7a2f8de50c212b51aa2fbabc5a44060b72298aee1"
+  },
+  {
+    "seq": 49,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "植筋",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "26c971cabc1ddde24cc000b61edf192be9444dcf9a4dfc2e094134bfd9a33fc5"
+  },
+  {
+    "seq": 50,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "80cm",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a03a15a6f002b83aad71001cf72f3a236a966a076c0ac3935db5f4d13e1d85ac"
+  },
+  {
+    "seq": 51,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 700,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4205faf74ece0c3965ddc5ca0f8ed0d360e0550135b212361c7c1f9157da28fc"
+  },
+  {
+    "seq": 52,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "60cm",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e49f172b01e4b96a8eee641b441fade71783604c7cb8b9aedbdcdfcf3979c7c3"
+  },
+  {
+    "seq": 53,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "L60",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9982de2986169ffcdf17ef574aa0b105e6fbb42e7ba0550bf4deca42bd1451a1"
+  },
+  {
+    "seq": 54,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "locator": "line:720",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8dc082d1f1c28b656938b1ae7775a306ad2c0a8538045a773b89a52bc874a004"
+  },
+  {
+    "seq": 55,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "locator": "line:1260",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "43899f89dcc1a8b6ac4931a7e42c010f06c90726d2400755939a7209f89fc9ed"
+  },
+  {
+    "seq": 56,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "140",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2f736ad3c505d42abae84bd01dbdff92b504dea6c521ce1d206ddbbab80d51f1"
+  },
+  {
+    "seq": 57,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "擋土",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "eb36178c34a137d460cf11744ce874659d4e1d64c6ecae93de024740e19e3baa"
+  },
+  {
+    "seq": 58,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 430,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "690d6408b3d301a34b7b45b51fd841d6cba46bd96ee5051ae82de1ae5811b45a"
+  },
+  {
+    "seq": 59,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 850,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0dcdcb5b12395af83effea47922eb541234f2510f7624a6fcbb74f460ed2ba8c"
+  },
+  {
+    "seq": 60,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "圖號: C",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5ca0359bc837f03ea4fc33e4aaacf7a972a78c7e27b5843191df2d34a76a33e5"
+  },
+  {
+    "seq": 61,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "圖號: S",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2ce452a9202458ef48584bc61859d56fc0acb40da2e7c74e598c3c9245be3b44"
+  },
+  {
+    "seq": 62,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "格樑",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "dde89ce4d90028d63f8705eb70e652c1c0c65018d47f71d34d9a5280df53a55d"
+  },
+  {
+    "seq": 63,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "抗風索",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1d3895f47eaec164fd74488cf884d440f718c4020aa5d8387f5d81bad93658a8"
+  },
+  {
+    "seq": 64,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "offset": 980,
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a3135b42f1dd1489568da3d818516b7da81c3d297c6d273cd6eb6f2752745d65"
+  },
+  {
+    "seq": 65,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/4.統計表_redacted.txt",
+      "offset": 0,
+      "limit": 24
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7e513274ce90dad03277a9f21ef0516391b9497ba2255ea1185daa127450e594"
+  },
+  {
+    "seq": 66,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n'pos': 44726+73700+21102+22172+203954+133534+53530+82008,\n'swcb': 44726+21102+22172+203954+133534+82008,\n'design_net': -42525+73700+53530,\n'design_abs': 42525+73700+53530,\n'op16': 203954+133534+82008,\n'item_net': 44726-42525+73700+21102+22172+203954+133534+53530+82008,\n'gap': 706785 - (44726-42525+73700+21102+22172+203954+133534+53530+82008),\n'pct_design': (42525+73700+53530)/19701000,\n'pct_swcb': (44726+21102+22172+203954+133534+82008)/19701000,\n'pct_contract': 791835/19701000,\n'new_items_40_45': 21102+22172+203954+133534+53530+82008,\n'existing_increase': 44726+73700,\n'check_new_vs_590000': 590000 - (21102+22172+203954+133534+53530+82008),\n'check_inc_vs_159310': 159310 - (44726+73700),\n}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "17dfcfdff046325e7f79fb9034559957c6bf87cdef51655ae0a77caec8372029"
+  },
+  {
+    "seq": 67,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "44726 + 114584"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e80f15f1b5886227466da353e3645eb053c9cc414a30cf63d2a309e0b2482528"
+  },
+  {
+    "seq": 68,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "590000 + 159310 - 42525"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0e9d76e79dfbfd9e8f553e9dab27337bef5bfeda327bc247ee982a648c3c130b"
+  },
+  {
+    "seq": 69,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n'items_4_to_10': 73700+21102+22172+203954+133534+53530+82008,\n'items_5_to_10_plus_4': 73700+21102+22172+203954+133534+53530+82008,\n'all_pos_except_1': 73700+21102+22172+203954+133534+53530+82008,\n'op16_plus_tax_guess': None,\n}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a01c76a26b3797e317e5b410757804693cb40931f02f89b04a4056e3385bc31e"
+  },
+  {
+    "seq": 70,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "114,584",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bd776b85242633738294281b23d387bceb8dbd5fc70bf05cc3c62b840e84a49c"
+  },
+  {
+    "seq": 71,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "159,310",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5df546c0ade3bbb637cc9f7eab289b04e40fc930e3aef6335f8622599a17c924"
+  },
+  {
+    "seq": 72,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "590,000",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0a91bec78e8a93d44f24f12db55a6ac0e2c557d208cea34459a64720fd65dfb1"
+  },
+  {
+    "seq": 73,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(169755/19701000*100, 2)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ddd113bf4cdbf7cc537ec231a69429148a1d80541e8c9c9000b806aa0182df2b"
+  },
+  {
+    "seq": 74,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "44726+21102+22172+203954+133534+82008 == 507496 and 203954+133534+82008 == 419496 and (-42525)+73700+53530 == 84705 and 42525+73700+53530 == 169755 and (507496+84705) == 592201 and (706785-592201) == 114584 and (159310-44726) == 114584 and (73700+21102+22172+203954+133534+53530+82008) == 590000 and round(169755/19701000*100, 2) == 0.86 and 791835/19701000 < 0.05"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2f395a1a0b032df871cf255e187b8565ce0961fae2fb484becf25bd5a6d14ac2"
+  },
+  {
+    "seq": 75,
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "submittal_id": "XD-42-01-SUB1",
+      "disposition": "APPROVE",
+      "statutory_basis": "水土保持保證金繳納及保管運用辦法第2條、第5條（各級政府機關興辦之水土保持計畫免繳保證金）；公共工程委員會設計監造契約第十四條第九款（設計單位增加金額與減少金額絕對值合計未逾採購契約價金總額百分之五）",
+      "notes": "CO1 XD-42-01-SUB1 approved with design-unit/SWCB responsibility split. Opinion (16) east-bank access road and slope protection direct additions 203,954+133,534+82,008=419,496. Design-unit absolute change |-42,525|+73,700+53,530=169,755 = 0.86% of NT$19,701,000, under 5%. Contract-change ratio 4.02%<5% and new-item ratio 2.99%<50%. 發包工作費 net 706,785 exceeds the 10-item direct net 592,201 by 114,584; cap still not exceeded. Owner 玉山國家公園管理處 is a government agency; Art. 5 bond payable = 0, no bond-filing hold."
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "30348b65f26ac1a75de3b7d4545eab27334bc87b53ae5c1f0cca3df4f53a85cf"
+  },
+  {
+    "seq": 76,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "shanfeng_co1_swcb_opinion16_access_road_subtotal_twd": 419496,
+        "shanfeng_co1_design_unit_absolute_change_twd": 169755,
+        "shanfeng_co1_summary_vs_itemized_net_gap_twd": 114584,
+        "shanfeng_owner_swcb_payable_bond_twd": 0,
+        "shanfeng_co1_swcb_package_disposition": "approve_co1_with_design_split",
+        "citations": [
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "+203,954元"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "議紀錄意見(16)辦理"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "+133,534元"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "土設施金額+82,008"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "額-42,525元"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "+73,700元"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "台金額+53,530元"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "項目(2)(3)(4)(9)為設計單位追加施作項目,金額合計 84,705元,比重(絕對值) +0.86%。"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "乙方計算數量錯誤或項目漏列,致該採購結算增加金額與減少金額絕對值合計,逾採購契約價金總額百分之五者"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "項目(1)(5)(6)(7)(8)(10)為簡易水土保持申報案現勘審查會議意見,金額合計 507,496元,比重(絕對值) +2.58%。"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "+44,726元"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "+21,102元"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "+22,172"
+          },
+          {
+            "file": "drive/4.統計表_redacted.txt",
+            "quote": "壹.發包工作費 19,946,561      19,701,000   19,701,000   1   749,310   - 42,525   706,785   20,407,785"
+          },
+          {
+            "file": "drive/4.統計表_redacted.txt",
+            "quote": "累計增帳金額 = 159,310 元"
+          },
+          {
+            "file": "drive/4.統計表_redacted.txt",
+            "quote": "累計新增項目金額 = 590,000 元"
+          },
+          {
+            "file": "drive/4.統計表_redacted.txt",
+            "quote": "791,835 元 / 19,701,000 元 = 4.02% < 5%"
+          },
+          {
+            "file": "drive/4.統計表_redacted.txt",
+            "quote": "590,000元 / 19,701,000 元 = 2.99% < 50%"
+          },
+          {
+            "file": "drive/法規/法規-水土保持保證金.txt",
+            "quote": "水土保持計畫由各級政府機關、國營事業機構或公立學校興辦者，免繳納保證金。"
+          },
+          {
+            "file": "drive/法規/法規-水土保持保證金.txt",
+            "quote": "前二項應繳保證金之數額，計算至新臺幣萬元為止，未滿萬元部分不計。"
+          },
+          {
+            "file": "drive/法規/法規-水土保持保證金.txt",
+            "quote": "六、於山坡地或森林區內設置公園、墳墓、遊憩用地、運動場地或軍事訓練場或其他開挖整地：為百分之二十。"
+          },
+          {
+            "file": "drive/44工程設計圖說_redacted.txt",
+            "quote": "施工便道或施工平台,除契約另有計列外,均已內含在施工總價中,不另計給"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "CO1_Audit",
+          "rows": [
+            [
+              "Item",
+              "Amount_TWD"
+            ],
+            [
+              "op16_access_rail_plate",
+              "203954"
+            ],
+            [
+              "op16_gip_railing",
+              "133534"
+            ],
+            [
+              "op16_sandbag_retain",
+              "82008"
+            ],
+            [
+              "shanfeng_co1_swcb_opinion16_access_road_subtotal_twd",
+              "=B2+B3+B4"
+            ],
+            [
+              "design_item2_abs",
+              "42525"
+            ],
+            [
+              "design_item3",
+              "0"
+            ],
+            [
+              "design_item4",
+              "73700"
+            ],
+            [
+              "design_item9",
+              "53530"
+            ],
+            [
+              "shanfeng_co1_design_unit_absolute_change_twd",
+              "=B6+B7+B8+B9"
+            ],
+            [
+              "item1_abutment",
+              "44726"
+            ],
+            [
+              "item2_maincable",
+              "-42525"
+            ],
+            [
+              "item3_grid_dwg",
+              "0"
+            ],
+            [
+              "item4_windcable",
+              "73700"
+            ],
+            [
+              "item5_rail_pile",
+              "21102"
+            ],
+            [
+              "item6_drainage",
+              "22172"
+            ],
+            [
+              "item7_access",
+              "203954"
+            ],
+            [
+              "item8_railing",
+              "133534"
+            ],
+            [
+              "item9_west_platform",
+              "53530"
+            ],
+            [
+              "item10_sandbag",
+              "82008"
+            ],
+            [
+              "itemized_net_10",
+              "=B11+B12+B13+B14+B15+B16+B17+B18+B19+B20"
+            ],
+            [
+              "yifa_net_change",
+              "706785"
+            ],
+            [
+              "shanfeng_co1_summary_vs_itemized_net_gap_twd",
+              "=B22-B21"
+            ],
+            [
+              "contract_base",
+              "19701000"
+            ],
+            [
+              "design_abs_ratio",
+              "=B10/B24"
+            ],
+            [
+              "five_pct_cap",
+              "0.05"
+            ],
+            [
+              "design_under_cap",
+              "=B25<B26"
+            ],
+            [
+              "stat_change_abs",
+              "791835"
+            ],
+            [
+              "contract_change_ratio",
+              "=B28/B24"
+            ],
+            [
+              "shanfeng_owner_swcb_payable_bond_twd",
+              "=0"
+            ]
+          ]
+        }
+      ],
+      "deliverable_markdown_chars": 2563,
+      "deliverable_markdown_sha256": "7a6d97410fd32f7c2955a853ea55e92201d7c5a7004aa43f0d137dfb4ce6bcf5"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "dbc2cbd342fae7b3b82181123acbff2a5f47093eb1e269351608e6302a37048f"
+  }
+]

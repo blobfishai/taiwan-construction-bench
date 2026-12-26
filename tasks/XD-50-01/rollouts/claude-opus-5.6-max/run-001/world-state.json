@@ -1,0 +1,38 @@
+{
+  "task_id": "XD-50-01",
+  "view_id": "view_a",
+  "as_of_date": "2026-09-10",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "7245be93d4566baf68541b7f53d19cec6da2e38ee205ac6ef7c670a252a1e9b8",
+  "visible_count": 5,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/03.工程契約_redacted.txt",
+    "drive/1150910001-修正保固金額.docx",
+    "drive/1150910001-修正保固金額_redacted.txt",
+    "drive/19.施工規範(merger)_redacted.txt",
+    "drive/長良-保固切結書.pdf"
+  ],
+  "opened_count": 5,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [
+    {
+      "rfi_id": "XD-50-01-RFI1",
+      "subject": "保固切結書及保固保證金扣留案（契約 YL1141029C）：結算金額、驗收日期及保固期限不一致，請釋示並補正 / Warranty (保固) discrepancies: settled price, acceptance date and warranty period",
+      "recipient_role": "AGENCY_PM",
+      "ruling_code": "CONTRACT-ART16-WARRANTY",
+      "rationale": "審查結論：conditional_hold_for_reissue（附條件暫緩，退請補正重送）。\n\n一、不一致事項\n1. 結算金額：2026-09-07 工程保固切結書為 NT$8,833,969（捌佰捌拾參萬參仟玖佰陸拾玖元整）；2026-09-10 鑫榮圍字第1150910001號函為 NT$8,836,921，相差 NT$2,952。3% 保固保證金分別為 NT$265,019 與 NT$265,108，增加 NT$89。\n2. 驗收日期：切結書及該函 .txt 版為 2026-09-07；同文號之 .docx 草稿為 2026-09-10。\n3. 保固期限：契約第16條第1款及切結書為非結構物2年、結構物3年，自驗收合格之日起算；補充施工說明書伍、一（壹拾肆、一同文）為1年，自驗收合格之翌日起算。非結構物相差1年，結構物相差2年。\n\n二、請機關釋示及確認\n1. 請書面確認保固期限採契約第16條（非結構物2年、結構物3年），不適用補充施工說明書之1年。審查意見依據為契約第1條第3款第1目（契約條款優於其他招標文件所附記之條款）。但補充施工說明書參、四將該說明書列於契約定型化條款之前，並規定衝突時以甲方解釋為準，故需機關書面解釋，以免日後爭議。\n2. 請以結算驗收證明書及驗收紀錄核定結算金額與驗收日期。本次卷內均無此二文件。\n3. 請確認是否同意自結算款扣留保固保證金。契約第14條第1款及第5條第1款第3目要求付款前繳納；現有契約頁面（第1至40頁，全文64頁）未明定可否以扣留方式繳納。\n\n三、補正要求\n廠商應重開切結書，並以新文號重發扣留申請函，經監造單位核轉（契約第10條第4款）。依契約第5條第1款第4目，補正事項應一次通知。\n\nEN: Hold pending reissue. The settled price differs by NT$2,952, the acceptance date conflicts (2026-09-07 v. 2026-09-10), and the non-structural warranty is 2 years in the contract and undertaking but 1 year in the supplementary specification. The agency is asked to confirm in writing that contract Article 16 governs."
+    }
+  ],
+  "submittal_dispositions": [],
+  "calc_calls": 8,
+  "submitted": true,
+  "has_workpaper_xlsx": false,
+  "tool_calls_used": 92,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-06-01",
+  "task_sha256": "d3474a5a430c998b12c9ad4ea22e38533146186fc8f1016af38efbacfe8ffb79",
+  "reviews": [
+    {
+      "task_sha256": "d3474a5a430c998b12c9ad4ea22e38533146186fc8f1016af38efbacfe8ffb79",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        6,
+        27,
+        9
+      ],
+      "ok": true,
+      "note": "The core deliverable is the 印花稅 treatment of the combined change agreement: deriving the 未稅 consideration from the 含稅 change amount, applying the 承攬契據 1‰ rate per original, and testing whether the original contract's Article 1 stamp-tax clause continues. The supporting work reconciles the negotiated"
+    },
+    {
+      "task_sha256": "d3474a5a430c998b12c9ad4ea22e38533146186fc8f1016af38efbacfe8ffb79",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All 5 keys were re-derived and match the oracle. (1) batong_two_change_gross_award_reconciliation = 101913: 1,172,613 - 362,700 = 809,913, which equals the agreement's 加價 and 8,689,913 - 7,880,000; less the 708,000 award. (2) batong_typhoon_items_before_tax_adjustments = 703931: 396,713 + 120,874 + 48,143 + 31,320 + 263,144 + 206,437 = 1,066,631, less 362,700. Adding back the excluded 105,982 row "
+    },
+    {
+      "task_sha256": "d3474a5a430c998b12c9ad4ea22e38533146186fc8f1016af38efbacfe8ffb79",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "營業稅: the 5% rate and the 施行細則 Article 32-1 formula support dividing by 1.05 (VAT 38,567, net 771,346). 印花稅: Article 7(3) sets 0.1% per 承攬契據 and Article 9 drops fractions of a dollar. VAT may be deducted because contract Article 6(1) says prices include 營業稅 and the 詳細表 lists a 營業稅 line. The sheet dates (1986-04-01 and 2011-06-22) precede 2023-10-12. The three rule='records' checks are valid documen"
+    },
+    {
+      "task_sha256": "d3474a5a430c998b12c9ad4ea22e38533146186fc8f1016af38efbacfe8ffb79",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "This is authentic contractor work that fits category 6: reconcile a change agreement, negotiated budget and award notice, set the stamp-tax base, and raise an RFI. It is solvable from the 8 listed files, and units, tax base, sign order and rounding are all stated. Common mistakes give different values, e.g. 464,613 (deduction missed), 1,066,631 (offset missed), 809 (VAT left in) and 8,276 (whole c"
+    },
+    {
+      "task_sha256": "d3474a5a430c998b12c9ad4ea22e38533146186fc8f1016af38efbacfe8ffb79",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No real personal name, National ID, personal phone, home address or bank account appears in the supplied text. People are shown as [REDACTED_PERSON] or the listed pseudonym 林志明; phone numbers, email, vendor code, licence number and the contractor's street address are listed placeholders; other addresses are the agency's public office. The award notice keeps 中城里 and 1樓 around the placeholder street"
+    },
+    {
+      "task_sha256": "d3474a5a430c998b12c9ad4ea22e38533146186fc8f1016af38efbacfe8ffb79",
+      "kind": "category",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "categories": [
+        6,
+        27,
+        9
+      ],
+      "ok": true,
+      "note": "The task centers on computing 1‰ stamp tax under Stamp Tax Act Art. 7 on the tax-excluded (未稅) incremental consideration of a combined change-order agreement and verifying contractual stamp-tax continuity (category 6). It also reconciles combined Art. 22(1)(6) change-order additions, deductions, and"
+    },
+    {
+      "task_sha256": "d3474a5a430c998b12c9ad4ea22e38533146186fc8f1016af38efbacfe8ffb79",
+      "kind": "answers",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 oracle answers independently verified with exact matches: (1) batong_two_change_gross_award_reconciliation = (1,172,613 - 362,700) - 708,000 = 809,913 - 708,000 = 101913 (reconciled with agreement change 809,913 and 8,689,913 - 7,880,000); (2) batong_typhoon_items_before_tax_adjustments = (396,713 + 120,874 + 48,143 + 31,320 + 263,144 + 206,437) - 362,700 = 1,066,631 - 362,700 = 703931 (excl"
+    },
+    {
+      "task_sha256": "d3474a5a430c998b12c9ad4ea22e38533146186fc8f1016af38efbacfe8ffb79",
+      "kind": "rule",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Statutory citations, effective dates, and formulas are accurate as of 2023-10-12: Stamp Tax Act Art. 7 (1‰ on construction contracts) and Art. 9 (truncate fractional TWD), effective 1986-04-01, plus Taichung Local Tax Bureau guidance allowing VAT exclusion on tax-inclusive contracts; VAT Act Art. 10 (5% rate) and Enforcement Rules Art. 32-1 (effective 2011-06-22, half-up rounding). Record-audit ch"
+    },
+    {
+      "task_sha256": "d3474a5a430c998b12c9ad4ea22e38533146186fc8f1016af38efbacfe8ffb79",
+      "kind": "scope",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Authentic Category 6 contract-execution and stamp-tax compliance workbook task requiring cross-document reconciliation across an award notice, multi-sheet negotiated change budget, combined change agreement, original procurement contract, and Taiwan VAT/Stamp Tax rules. Non-trivial difficulty, exact rounding/sign/scope instructions, and no future leakage beyond 2023-10-12."
+    },
+    {
+      "task_sha256": "d3474a5a430c998b12c9ad4ea22e38533146186fc8f1016af38efbacfe8ffb79",
+      "kind": "images",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Zero real personal PII found across all 8 staged documents and rule sheets; only official synthetic pseudonyms (林志明, 東岳營造有限公司, 80123456, B90001, 03-800-*, contact@example.invalid, 中山路二段100號), [REDACTED_PERSON]/[REDACTED_ADDRESS] placeholders, and public agency boilerplate (玉山國家公園管理處) appear."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "task_id": "XD-09-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "workbook",
+  "parts": {
+    "answers": true,
+    "workbook": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": false,
+  "grounding_score": 0.8,
+  "workpaper_passed": true,
+  "memo_passed": null,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": false,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "batong_huangma_bridge_embedded_site_cost": {
+        "passed": true,
+        "expected": 113100,
+        "got": 113100,
+        "type": "integer"
+      },
+      "batong_safety_quality_build_up_spread": {
+        "passed": true,
+        "expected": 5247,
+        "got": 5247,
+        "type": "integer"
+      },
+      "batong_insurance_annotated_rate_variance": {
+        "passed": true,
+        "expected": -7717,
+        "got": -7717,
+        "type": "integer"
+      },
+      "batong_profit_balancing_adjustment": {
+        "passed": true,
+        "expected": 7732,
+        "got": 7732,
+        "type": "integer"
+      },
+      "batong_safety_insurance_pricing_evidence": {
+        "passed": true,
+        "expected": "職安待補證，保險待補證",
+        "got": "職安待補證，保險待補證",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 11,
+    "distinct_cited_files": [
+      "02工程採購投標須知1110513-f1_redacted.txt",
+      "112八通關-工程預算書1120602(決標後調價-R.xlsx"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "batong_huangma_bridge_embedded_site_cost": true,
+      "batong_safety_quality_build_up_spread": false,
+      "batong_insurance_annotated_rate_variance": true,
+      "batong_profit_balancing_adjustment": true,
+      "batong_safety_insurance_pricing_evidence": true
+    },
+    "missing_claim_evidence": [
+      "batong_safety_quality_build_up_spread"
+    ],
+    "grounding_ok": false,
+    "grounding_score": 0.8
+  },
+  "workpaper": {
+    "passed": true,
+    "totals_not_calculated": [],
+    "formula_count": 96,
+    "min_formulas": 0,
+    "error_cells": [],
+    "matched_live_formulas": {
+      "batong_huangma_bridge_embedded_site_cost": true,
+      "batong_safety_quality_build_up_spread": true,
+      "batong_insurance_annotated_rate_variance": true,
+      "batong_profit_balancing_adjustment": true
+    },
+    "matched_any_cell": {
+      "batong_huangma_bridge_embedded_site_cost": true,
+      "batong_safety_quality_build_up_spread": true,
+      "batong_insurance_annotated_rate_variance": true,
+      "batong_profit_balancing_adjustment": true
+    },
+    "labeled_row_matches": {
+      "batong_huangma_bridge_embedded_site_cost": true,
+      "batong_safety_quality_build_up_spread": true,
+      "batong_insurance_annotated_rate_variance": true,
+      "batong_profit_balancing_adjustment": true
+    },
+    "require_labeled_rows": true,
+    "live_formula_hits": 4,
+    "min_live_formula_hits_required": 2,
+    "computed_checks_count": 4,
+    "live_formula_ratio": 1.0
+  },
+  "memo": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

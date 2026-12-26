@@ -1,56 +1,70 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.0.0",
+  "world_version": "4.1.0",
   "task_id": "XD-06-01",
   "view_id": "view_a",
-  "as_of_date": "2025-11-15",
+  "as_of_date": "2023-10-12",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
+  "item_dates": {
+    "inbox/1121011-玉環字第1121009334號函-第1次變更設計新增工作項目限制性招標(112-d10-cc01)決標結_redacted.txt": "2023-10-11",
+    "drive/2決標公告_redacted.txt": "2023-10-12",
+    "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx": "2023-10-12",
+    "drive/1.112八通關-變更設計議定書(1121012_redacted.txt": "2023-10-12",
+    "drive/1121012-1121012001檢送第1次第2次變更契約議定書、第1次第2次變更設計預算書.docx": "2023-10-12",
+    "drive/01工程採購契約1120411-f1.docx": "2023-10-12",
+    "drive/法規/法規-印花稅.txt": "2023-10-12",
+    "drive/法規/法規-營業稅.txt": "2023-10-12"
+  },
   "deliverables": [
     "workpaper.xlsx",
-    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
+  "min_formulas": 0,
+  "min_citations": 0,
+  "min_distinct_cited_files": 0,
   "public_contract": {
     "task_id": "XD-06-01",
     "view_id": "view_a",
-    "as_of_date": "2025-11-15",
+    "as_of_date": "2023-10-12",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "pcc_table2_design_cap_twd",
+        "key": "batong_two_change_gross_award_reconciliation",
         "type": "integer",
-        "tolerance": 5,
-        "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+        "tolerance": 0,
+        "description": "Reconstruct the combined 含稅 contract adjustment from the negotiated 變更概要表 aggregate additions and deductions, and reconcile it with the agreement. Report the signed difference between that adjustment and the first-change new-item 總決標金額, in whole TWD, with the combined adjustment first. Use the recorded amounts without rounding."
       },
       {
-        "key": "pcc_table2_supervision_cap_twd",
+        "key": "batong_typhoon_items_before_tax_adjustments",
         "type": "integer",
-        "tolerance": 5,
-        "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+        "tolerance": 0,
+        "description": "Audit the taxable-price breakdown in the negotiated 變更概要表. Aggregate the direct additions for items 壹.八.8.1 through 壹.八.8.6 and offset the cancelled 南安遊客中心透光遮雨板. Report the signed direct-work subtotal before the separately listed proportional adjustments including 營業稅, in whole TWD without rounding. Exclude the proportional adjustment row from this subtotal."
       },
       {
-        "key": "agency_eng_mgmt_fee_cap_twd",
+        "key": "batong_joint_agreement_increment_ex_vat",
         "type": "integer",
-        "tolerance": 5,
-        "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+        "tolerance": 0,
+        "description": "Determine the 未稅 consideration attributable to the combined agreement’s 本次契約變更加價. Verify the 含稅 amount against the original and revised agreement totals and apply the supplied 營業稅 rule to the change amount as a single transaction. Report TWD rounded half up to the nearest whole dollar."
       },
       {
-        "key": "tax_exclusive_base_twd",
+        "key": "batong_oct12_combined_deed_stamp_due",
         "type": "integer",
-        "tolerance": 2,
-        "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
+        "tolerance": 0,
+        "description": "Calculate the contractor’s 印花稅 for its own original of the October 12 combined 變更契約議定書 on the incremental 未稅 consideration alone. Use the agreement’s 含稅 change amount and the supplied 營業稅 and 印花稅 sheets. Round the 未稅 consideration half up to whole TWD and discard fractional TWD from the resulting per-instrument stamp duty. Report whole TWD."
       },
       {
-        "key": "contractor_stamp_tax_twd",
-        "type": "integer",
-        "tolerance": 2,
-        "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
+        "key": "batong_joint_deed_stamp_clause_continuity",
+        "type": "enum",
+        "options": [
+          "both_parties_continue",
+          "contractor_only_continues",
+          "agency_only_continues",
+          "both_parties_suspended"
+        ],
+        "description": "Determine the contractual 印花稅 responsibility for the combined October 12 agreement by reconciling its continuation provision and original-document allocation with the original procurement contract’s Article 1. Select the contractual position supported by these papers, without making a finding about actual payment or statutory exemptions."
       }
     ]
   },

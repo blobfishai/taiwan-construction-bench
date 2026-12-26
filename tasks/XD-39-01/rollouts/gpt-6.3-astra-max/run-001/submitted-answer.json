@@ -1,0 +1,180 @@
+{
+  "verdict": {
+    "changliang_dual_hat_plan_disposition": "reject_for_revision",
+    "changliang_dedicated_staff_headcount": 2,
+    "changliang_major_osha_violation_retention_pct": 10,
+    "changliang_heat_monitoring_plan_status": "weather_index_only_no_monitoring",
+    "changliang_plan_inapplicable_items_count": 3,
+    "citations": [
+      {
+        "file": "inbox/1141218-1141218001號-檢送計劃書.docx",
+        "quote": "發文日期：中華民國114年12月18日"
+      },
+      {
+        "file": "inbox/1141218-1141218001號-檢送計劃書.docx",
+        "quote": "發文字號：鑫榮圍字第1141218001號"
+      },
+      {
+        "file": "inbox/1141218-1141218001號-檢送計劃書.docx",
+        "quote": "主旨：檢送本公司承攬 貴院辦理之「114年度玉里分院長良園區圍牆整建工程」施工及品質計畫、職業安全衛生管理計畫一式三份，請 查照。"
+      },
+      {
+        "file": "drive/施工及品質計畫1218_redacted.txt",
+        "quote": "提報次數：第 1 次    提報日期：114 年 12 月 18 日"
+      },
+      {
+        "file": "drive/職安計畫1218_redacted.txt",
+        "quote": "東岳營造有限公司承攬廠商 提報次數：第 1 次提報日期：114 年12 月18日"
+      },
+      {
+        "file": "drive/19.施工規範(merger)_redacted.txt",
+        "quote": "三、本案承商「品管人員」及「勞安衛生」工程人員，需長駐工地現場並確實執行相關\n『一級品質管制』及『一級勞安防災衛生環保管制』等自主檢查作業。"
+      },
+      {
+        "file": "drive/19.施工規範(merger)_redacted.txt",
+        "quote": "（一）工地負責人：1 名，得兼任，高中職畢業以上之相當學歷，擁有土木/建築工程等相\n關 3 年以上工地經歷。\n（二）現場土建監工人員：1 名，得兼任，高中職畢業以上之相當學歷，擁有土木/建築工\n程等相關 2 年以上工地經歷。\n（三）現場水電監工人員：1 名，得兼任，高中職畢業以上之相當學歷，擁有機電/給排水\n工程等相關 2 年以上工地經歷。"
+      },
+      {
+        "file": "drive/19.施工規範(merger)_redacted.txt",
+        "quote": "（四）品管人員：1 名，不得兼任，取得行政院公共工程委員會「公共工程品質管理訓練\n課程」結業證書及最近四年內之回訓證明者。"
+      },
+      {
+        "file": "drive/19.施工規範(merger)_redacted.txt",
+        "quote": "（五）勞安衛生人員：1 名，不得兼任"
+      },
+      {
+        "file": "drive/19.施工規範(merger)_redacted.txt",
+        "quote": "另代表廠商(即營造廠商)之「專任工程人員」(即技師)，不得擔任上述任何一項職\n務，工地負責人亦不得擔任其他「品管工程」或「勞安衛生」等人員，請承商特\n別注意。"
+      },
+      {
+        "file": "drive/19.施工規範(merger)_redacted.txt",
+        "quote": "三、上述規定工程人員，承商除須於開工時檢附相關「資格證明」及「聘僱關係」文件申\n報，經甲方審核同意後方得設置。"
+      },
+      {
+        "file": "drive/施工及品質計畫1218_redacted.txt",
+        "quote": "工地負責人 林志明 執行本項工程總指揮"
+      },
+      {
+        "file": "drive/施工及品質計畫1218_redacted.txt",
+        "quote": "品管人員 張淑芬"
+      },
+      {
+        "file": "drive/施工及品質計畫1218_redacted.txt",
+        "quote": "安衛人員 林志明"
+      },
+      {
+        "file": "drive/施工及品質計畫1218_redacted.txt",
+        "quote": "安衛人員   林志明   5. 職災統計、分析及辦理應報備事項。"
+      },
+      {
+        "file": "drive/職安計畫1218_redacted.txt",
+        "quote": "緊急應變小組召集人(工地負責人)"
+      },
+      {
+        "file": "drive/職安計畫1218_redacted.txt",
+        "quote": "召 集 人 | 林志明"
+      },
+      {
+        "file": "drive/職安計畫1218_redacted.txt",
+        "quote": "安 衛 人 員 | 林志明"
+      },
+      {
+        "file": "drive/19.施工規範(merger)_redacted.txt",
+        "quote": "十二、本案「施工計畫書」之章節內容，承商應參照行政院公共工程委員會『建築工程施工\n計畫書製作綱要手冊』及下列規定內容編訂之，如經甲方審查有不符者，將予核退並\n要求承商重新修正提報："
+      },
+      {
+        "file": "drive/19.施工規範(merger)_redacted.txt",
+        "quote": "十三、本案「品質計畫書」之章節內容，承商應參照行政院公共工程委員會『品質計畫製作\n綱要』及下列規定內容編訂之，如經甲方審查有不符者，將予核退並要求承商重新修\n正提報："
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "該項估驗款每期均應扣除5%作為保留款"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "(7)於履約過程中，如因可歸責於廠商之事由，而有施工查核結果列\n為丙等、發生重大勞安或環保事故之情形，或發現廠商違反勞\n安或環保規定且情節重大者，機關得將估驗計價保留款提高為\n原規定之＿倍（由機關於招標時載明；未載明者，為2倍），至\n上開情形改善處理完成為止，但不溯及已完成估驗計價者。"
+      },
+      {
+        "file": "drive/職安計畫1218_redacted.txt",
+        "quote": "三、危害性化學品之標示及通識\n本案無此情形\n四、有害作業環境之採樣策略規劃及監測\n本案無此情形\n五、危險性工作場所之製程或施工安全評估事項\n本案無此情形"
+      },
+      {
+        "file": "drive/職安計畫1218_redacted.txt",
+        "quote": "六、採購管理、承攬管理與變更管理事項\n本案為本公司承攬施作，無另外轉包情形"
+      },
+      {
+        "file": "drive/職安計畫1218_redacted.txt",
+        "quote": "預防高溫環境引起之熱疾病（防中暑）\n措施： 提供陰涼休息處、充足飲用水及食鹽。監測氣象局之「熱指數」，當指數過高時應增加休息頻率。"
+      },
+      {
+        "file": "drive/職安計畫1218_redacted.txt",
+        "quote": "氣象與環境資訊： 即時監測氣象局之強風、大雨特報及熱指數 (Heat Index)，作為停工或防護加強的依據。"
+      },
+      {
+        "file": "drive/職安計畫1218_redacted.txt",
+        "quote": "長良園區夏日高溫，現場應設置移動式遮陽棚，並免費供應加鹽飲用水。配合熱指數表，當氣溫超過 35°C 時，應增加休息頻率。"
+      },
+      {
+        "file": "drive/職安計畫1218_redacted.txt",
+        "quote": "參考交通部中央氣象局發布之溫度及相對濕度資訊作業或現場設置量測裝置進行熱危害風險等級評估，並依評估結果採取對應措施。"
+      },
+      {
+        "file": "drive/施工及品質計畫1218_redacted.txt",
+        "quote": "(4). 規劃、督導有關人員實施巡視、定期及重點檢查、危害通識\n及作業環境監測。"
+      },
+      {
+        "file": "drive/19.施工規範(merger)_redacted.txt",
+        "quote": "5.危害因素及安全衛生規定應採取之措施。"
+      },
+      {
+        "file": "drive/19.施工規範(merger)_redacted.txt",
+        "quote": "12.重點實施事項（機械設備、作業環境測定與管理、安全衛生自動檢查、勞工健康管\n理、勞工安全衛生教育、安全衛生管理、災害調查分析與紀錄、安全衛生經費之編列\n及其他有關之安全衛生事項等)。\n13.重點實施事項細部執行計畫（含宣導、講習或教育，演練、工地防救災資源清冊及採\n購配置）。"
+      },
+      {
+        "file": "drive/職安計畫1218_redacted.txt",
+        "quote": "混凝土澆置： 辨識壓送管爆管、強鹼噴濺。控制措施：加強管線接頭巡檢，人員穿著長袖、長褲、護目鏡。"
+      },
+      {
+        "file": "drive/施工及品質計畫1218_redacted.txt",
+        "quote": "機械拆除，機械打除混凝土"
+      },
+      {
+        "file": "drive/施工及品質計畫1218_redacted.txt",
+        "quote": "牆面 PVC 油漆"
+      },
+      {
+        "file": "drive/施工及品質計畫1218_redacted.txt",
+        "quote": "本工區為室外作業"
+      },
+      {
+        "file": "drive/職安計畫1218_redacted.txt",
+        "quote": "基礎開挖： 辨識地下電信/水管破損、坑穴墜落。控制措施：開挖前人工試挖確認管線，坑穴邊緣設置 1.1 公尺以上護欄。"
+      },
+      {
+        "file": "drive/施工及品質計畫1218_redacted.txt",
+        "quote": "契約編號：YL1141029C"
+      },
+      {
+        "file": "drive/職安計畫1218_redacted.txt",
+        "quote": "工程名稱：114 年度玉里分院長良園區圍牆整建工程契約編號：1140904C"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "(四)廠商依契約提送機關一切之申請、報告、請款及請示事項，除另有規\n定外，均須送經監造單位/工程司核轉。"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "(六)本案設計監造單位：隆成工程顧問有限公司。"
+      },
+      {
+        "file": "drive/19.施工規範(merger)_redacted.txt",
+        "quote": "提出完善施工計畫核准後，方得進場施作。"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "63c35f3f0053d85d048562bb7aec6e158c6da78a2defead954fa31e2b556814c",
+  "deliverable_markdown_chars": 1908,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

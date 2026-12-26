@@ -1,0 +1,35 @@
+{
+  "task_id": "XD-40-01",
+  "view_id": "view_a",
+  "as_of_date": "2026-01-16",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "fe9062833288feecd325487c4f1c0b2674c85a7e635b6e539ddb6b7021708b9a",
+  "visible_count": 2,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/03.工程契約_redacted.txt",
+    "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt"
+  ],
+  "opened_count": 2,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [],
+  "submittal_dispositions": [
+    {
+      "disposition_id": "SUB-001",
+      "submittal_id": "XD-40-01-SUB1",
+      "disposition": "REJECT",
+      "statutory_basis": "工程採購契約第13條(保險)第1款(應投保雇主意外責任保險)、第2款第7目及第3款第4目(保險期間:自申報開工日起至履約期限屆滿之日加計3個月止)、第9款(保險單正本及繳費收據副本應交機關收執);第7條(履約期限)第1款第1目(150日曆天)及第4款(始日算入);並依醫院對XD-40-01-SUB1之文件審查規則(b)批單號碼於批單、保險費收據、繳款證明須完全一致,及(c)繳款證明須有收款人章/資料與收費時間。Rejection grounds: hospital documentary acceptance rules (b) and (c), read with Contract Article 13(9). The coverage period under Articles 7 and 13 is met on a calendar-date basis.",
+      "notes": "Rule (a) met: extended to 2026-08-17; required 2026-08-17 (2025-12-19 counted as day 1, 150 calendar days to 2026-05-17, plus 3 months). Rule (b) not met: 批單 reads 0508 字第 25EEC0000658-1 號; 保險費收據 and 繳款證明 read 0508-25BEC0000658-1. Rule (c) not met: 收款人 and 收費時間 on the 繳款證明 are blank. Resubmit with one matching 批單號碼 on all three documents and a completed 繳款證明. The exhibits are text transcriptions, so check the E/B character and any stamp against the originals; the blank 收費時間 alone still requires REJECT."
+    }
+  ],
+  "calc_calls": 12,
+  "submitted": true,
+  "has_workpaper_xlsx": true,
+  "tool_calls_used": 65,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

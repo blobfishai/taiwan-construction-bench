@@ -1,0 +1,1734 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "cc429990fd73bb87badbac7806334013b73513419c406591a7eed345a5ba258d"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "4ed86a89895ea71294c209e0dec6ab1332fd05b9fb3da639da892e36973173c2"
+  },
+  {
+    "seq": 3,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 4,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/18不適用物價指數調整條款聲明書0980618.docx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4166558ce958bc9e1755e1752ecdb0c9dcd25ff4dc803a7455c4e11d1b4bfe85"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/7.第一次修正後預算詳細表.pdf"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "da50c03f5e8ed2793d46aa05336ec97bccb767cf6f1b0a31203a11de043dacf5"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/7.第一次修正後預算詳細表.pdf",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "813928f5435c9a615a64106107f36d3db2c26f108d57c564aa4b1f134a815d87"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_search",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "query": "物價指數"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "174d10fd9f402cdd5d42ec6b5eee1170f1bae34c9290764bf9831b366953e56a"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/7.第一次修正後預算詳細表.pdf",
+      "limit": 1,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1b8bdcfd8173388501a00f77ed7372f1e40cd69e6af7e3a531e6eb0571ab8dad"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/7.第一次修正後預算詳細表.pdf",
+      "limit": 1,
+      "offset": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a98df86d90ff5f4d77e8edd8c85f1d07ee5f186d34fc4711601d2b73a0257d0f"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/7.第一次修正後預算詳細表.pdf",
+      "limit": 1,
+      "offset": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7d5063a19af0f0e9802e944aa2f1ad1a5e529d8ee60eaed43275378e02bc85be"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 40,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2b30b8b49d2b2ae4165723c194588f1062045f875bab57f846d77212b7f0d81e"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_search",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "query": "第3條"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "20686e426285319dc9687d2592e32907a5410fb482e5d798fec90f0dbb44a533"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_search",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "query": "第5條"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f0d9bacaf72c04549f8a2982178694dd44fc51a8cf70f52174ee2a0f5ba997ea"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 10,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d01b0c0881a374c1c44d0d7069fdc1e2a929c02b41dca31b0b112aee841bae1d"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 10,
+      "offset": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2e656cec5034667269585760de8699f4216851ec5eda02257255e6e42c2be1b9"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 10,
+      "offset": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e446e53ef48c63b90e9e58a9f8ffb982125e72225d38a6375244cd24a42d0761"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 10,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ed87ea9a76ca34f80377563f31f45d6a333e5391968555f4e9461c7201db3420"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 10,
+      "offset": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "31f2495c32821207840934ee93117d164d7004b414ec0a5bbe692e8bf01c3ef4"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 10,
+      "offset": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a8e8e33edb7bbc0fc2a2d6b5afe5e7c1fb7f886c24b28fcbb338cda62ff1cdf8"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 10,
+      "offset": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3be685b214ac2065e16f134bf2ad5c31180b34a9c98c2c20e5046eaa945af866"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 10,
+      "offset": 70
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "069f0033a58210983c30b91eaa6ff081502f8b3766571e42f0cb25c312deb52a"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_search",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "query": "契約變更"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f779b918856a4263e0763f2662e40a6f599fcad566a2ac1286ca4c58c0b43ced"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 5,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "809a8a5ff466636a61bbe14b90f5edca1835561f9ffd96753013b944e1ca99f1"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 5,
+      "offset": 85
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b2ecb35b30812969ad570239643ee9329f0f51cf96e1a3b762a324e2caab7725"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 5,
+      "offset": 90
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "477fe3e1087088a8c8003b775bb6f9b20d7204bb00b15da62f343d45438e1234"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 5,
+      "offset": 95
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "35f0be9267a0eb7ec04a22a9bd1c43197f33b9f25ba4b629ff620b3c008ae61f"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 5,
+      "offset": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2bd0b05d53152e5b4b41c307e7db104c2c147da2a81b291927f4dc292eee0094"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 5,
+      "offset": 55
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "911d060c3c871fb7190b1d5e1c02133135adcc298fa64973fe36bb05aaf4857d"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 5,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c116598d293521c69dda920b6b304297a38067be239320b59a4d6c5ef77b2df8"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 5,
+      "offset": 35
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "36f876d75490f0649ee7686f7b76a30048d0721121fdbe11fa9d29e82778ce21"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 1,
+      "offset": 85
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7ca66a9a3ebe5574324312f04a0586aafdd65ee38cd56f54f91f5783234347a6"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 1,
+      "offset": 86
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1a298cfc7d78b39425bcef76422f00dc8d0a7b2d04b548be3ebd868fd021bbdb"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 1,
+      "offset": 87
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8b76abb9827a5c4046ba9acaf772127a30f2e3fdc5cb06850fa3f7d4451c667b"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 1,
+      "offset": 88
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3f3df19beeaf2d408f05e9f5502e096137dc12c3116d60ef19f0dea0cb5ba033"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 1,
+      "offset": 89
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d9543ec8af6687e637c426a74b43c498af24e8a9566f2963949b1817c32a8d23"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_search",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "query": "第20條"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ed7905e99c52285c7dfa0fefd98833dd5ec9968ec9825e799f84bd0d8ed79bc0"
+  },
+  {
+    "seq": 38,
+    "tool": "documents_search",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "query": "物價"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "be7c6090567124fc58c9760341af925faa3a01e926c97cbc31c56bf42ad03a53"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_search",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "query": "聲明書"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "592c2b8e71821a271c0ac4cbdc1579dcb24f8df4ba5872f3c8920e0ad0203994"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_search",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "query": "新增項目"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "de1c3415bc50508b52cd581d35a8e8a43b6d428fbd4e1fd62df6d2635aa820d3"
+  },
+  {
+    "seq": 41,
+    "tool": "documents_search",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "query": "指數"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ce46b9037ceb1f12d2f20ff6f241d326cbbd02beb987d74267841522a1a1283a"
+  },
+  {
+    "seq": 42,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 10,
+      "offset": 370
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6bc256fb2ce9ee735a3114b4f8384384892eaefa36fe82af70e4aad51fd4b4e8"
+  },
+  {
+    "seq": 43,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 10,
+      "offset": 380
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "82c5f113b1a092cb36424767a053af14e749c748a36fdf0f4b8183a1639012c8"
+  },
+  {
+    "seq": 44,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 10,
+      "offset": 390
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "81cb0e94184f65f54283541793ecd85a5a5d8efdeaa115219b27d629d363de9a"
+  },
+  {
+    "seq": 45,
+    "tool": "python_calc",
+    "arguments": {
+      "code": "print(20407785 - 19701000)"
+    },
+    "ok": false,
+    "error": "calc_error:empty_expression",
+    "output_sha256": "c4a242c03053d6548a21194d56750a55d8a327f113ab205f4d5270a5af0d2266"
+  },
+  {
+    "seq": 46,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 3,
+      "offset": 350
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fab2e2d90b1244430589605f130d7ce0a46d365e3de34abc0d52aee6e1482d0f"
+  },
+  {
+    "seq": 47,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 3,
+      "offset": 360
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "af5ce57ddfed86cbe7429704af98f93930bd344a458ec7096f3c1760dbad5d85"
+  },
+  {
+    "seq": 48,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 2,
+      "offset": 363
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fa05fd06a7258f5cadef7d42e5a278052ff894ad22b84925f6692912da8271ce"
+  },
+  {
+    "seq": 49,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 2,
+      "offset": 365
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bb696993d66ea9713b96c1caded2597976d7565915ed6f830facb3b0aa02e574"
+  },
+  {
+    "seq": 50,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 2,
+      "offset": 367
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1dfa451bb9f35a8ae44f301df71be5d80912fa179b1d25f8bcf541c68027371a"
+  },
+  {
+    "seq": 51,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 2,
+      "offset": 369
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d8e0721c98a03b993139deb277c9f1e0185a0d497868067852c597d025aaf978"
+  },
+  {
+    "seq": 52,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "20407785 - 19701000"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "94ef9068d4ea5b73e64cf53e709ab1ceb6949ae962647245d3d1710a6edf92d1"
+  },
+  {
+    "seq": 53,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([209280,153190,922000,1975520,88100,43000,1402160,286989,893796,388600,18740,550000,75220,67840,1688000,146400,888000,740000,2212500,143000,96750,374740,645700,211650,302120,294060,294650,458380,30660,156740,150000,8500,45000,52000,67500,201000,130000,252000])"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "47aecd67f9de73aaebf24cfed5cb48a41bf09f46c0c668ca3731b6b77787980c"
+  },
+  {
+    "seq": 54,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([207382,151786,911772,1953644,87168,42525,1386656,283706,883947,384446,18540,543908,74388,67094,1669327,144720,878168,731808,2188000,141420,95460,370546,638535,209340,298844,290754,291390,453881,30366,155077,148344,8500,44502,51424,66753,198773,128561,249208])"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "857b426be3fb1bc31000c1654ad6e8640ed87831da0d7a83284f93062d55fd1e"
+  },
+  {
+    "seq": 55,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([73700, 21102, 22172, 203954, 133534, 53530, 82008])"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7802ce75a8c223784e9b0713261638bedcadd31b5f98c0ec03261b7b3407ff7e"
+  },
+  {
+    "seq": 56,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([511502, 42683, 341457, 1437480, 30000, 971799])"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8a4ce11a4ba0fc58c6b78bc8294b150ddaa04f030201da515e85ccdc173cca7c"
+  },
+  {
+    "seq": 57,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([17742, 1481, 11844, 49861, 0, 33656])"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e95a790b93d59ca31be62f8b159a8ccc88dbe163f8b6416d55ec64a9066317d9"
+  },
+  {
+    "seq": 58,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(20407785 - 17072864, 706785 - 592201, 44726 - 42525, 592201 - 590000)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fcfc547a015a0d6e5eeaf39ad61c06b94f14e025f01769f35fd71f3f4496b2bb"
+  },
+  {
+    "seq": 59,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n  'orig_2_7': 499914+41659+333276+1403091+55000+949836,\n  'award_2_7': 493760+41202+329613+1387619+30000+938143,\n  'rev1_2_7': 511502+42683+341457+1437480+30000+971799,\n  'delta_2_7': 3334921 - 3220337,\n  'check_orig_1': 16663785 + 3282776,\n  'check_award_1': 16480663 + 3220337,\n  'check_rev1_1': 17072864 + 3334921,\n  'check_rev1_tax': round((17072864 + 511502 + 42683 + 341457 + 1437480 + 30000) * 0.05),\n  'check_award_tax': round((16480663 + 493760 + 41202 + 329613 + 1387619 + 30000) * 0.05),\n  'check_2_sum_rev1': 61227+40818+336855+1823321,\n  'check_2_delta': 2124+1416+9083+58562\n}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "96a21b5e38fb997867e40fa31999c340931cb0e1ba7702cdb61f719685be8529"
+  },
+  {
+    "seq": 60,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 2,
+      "offset": 35
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0b596b63aa6a0335687d90dd67daa5b2c4072342cba0f2dfe29740cec7698e08"
+  },
+  {
+    "seq": 61,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 2,
+      "offset": 37
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ada22c1b0e9621e4a7cb955639d1c89a961def6749c0729d197fd5d008864bb1"
+  },
+  {
+    "seq": 62,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 1,
+      "offset": 39
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1728ea5b6d9cf59456ac583a60a4dafe22b338bf872b1c3489ebded6a2be07a5"
+  },
+  {
+    "seq": 63,
+    "tool": "documents_search",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "query": "107-d08"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "08cbd9a803d0b24161c33e1cc548e748950f7ed1104b7c963c0843c8fcbd8b13"
+  },
+  {
+    "seq": 64,
+    "tool": "documents_search",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "query": "營建署"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b58b3bbaf73db086c5585df898a3847b3a62bc2bb1063b0da01f33a30052154c"
+  },
+  {
+    "seq": 65,
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "field": "amount",
+      "item_code": "XD-28-01-ADJ1",
+      "proposed_value": 706785,
+      "statutory_basis": "工程採購契約第5條第1款第3目（第5條(一)3.物價指數調整）：█本採購案工程款不依「內政部營建署暨所屬各機關工程按物價指數調整計價要點」辦理物價指數調整。另依第1條第3款第1目（第1條(三)1.文件優先順序）（1）契約條款優先適用，且第一次修正後預算詳細表註3載明承商投標時已提出「投標標價不適用招標文件所定物價指數調整條款聲明書」，故物價指數調整款為0元；併依契約第3條第1款第1目（第3條(一)1.依契約價金總額結算）及第20條（契約變更及轉讓）核定第一次修正後預算項目壹「發包工程費」含稅淨調整金額為新台幣706,785元（20,407,785元－19,701,000元）。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7bf87ebb608c196388727d3cf1a56a61669d2aff156adb36941c775455d22c4a"
+  },
+  {
+    "seq": 66,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(lambda orig_38, award_38, rev1_38, new_7: {\n  'sum_orig_38': sum(orig_38),\n  'diff_orig_38': sum(orig_38) - 16663785,\n  'sum_award_38': sum(award_38),\n  'diff_award_38': sum(award_38) - 16480663,\n  'sum_rev1_38': sum(rev1_38),\n  'delta_orig_38': sum(rev1_38) - sum(award_38),\n  'changed_items': [(i+1, r - a) for i, (a, r) in enumerate(zip(award_38, rev1_38)) if r != a],\n  'sum_new_7': sum(new_7),\n  'diff_new_7': sum(new_7) - 590000,\n  'sum_rev1_all_direct': sum(rev1_38) + sum(new_7),\n  'diff_rev1_direct': (sum(rev1_38) + sum(new_7)) - 17072864,\n  'delta_all_direct': (sum(rev1_38) + sum(new_7)) - sum(award_38),\n  'diff_delta_direct': ((sum(rev1_38) + sum(new_7)) - sum(award_38)) - 592201\n})(\n  [209280,153190,922000,1975520,88100,43000,1402160,286989,893796,388600,18740,550000,75220,67840,1688000,146400,888000,740000,2212500,143000,96750,374740,645700,211650,302120,294060,294650,458380,30660,156740,150000,8500,45000,52000,67500,201000,130000,252000],\n  [207382,151786,911772,1953644,87168,42525,1386656,283706,883947,384446,18540,543908,74388,67094,1669327,144720,878168,731808,2188000,141420,95460,370546,638535,209340,298844,290754,291390,453881,30366,155077,148344,8500,44502,51424,66753,198773,128561,249208],\n  [252108,151786,911772,1953644,87168,0,1386656,283706,883947,384446,18540,543908,74388,67094,1669327,144720,878168,731808,2188000,141420,95460,370546,638535,209340,298844,290754,291390,453881,30366,155077,148344,8500,44502,51424,66753,198773,128561,249208],\n  [73700,21102,22172,203954,133534,53530,82008]\n)"
+    },
+    "ok": false,
+    "error": "calc_error:expression_ast_too_complex",
+    "output_sha256": "97b072ae7be97c8a2941c0330aa401db4e7b70d3d00f14f0e45fab72af34a33f"
+  },
+  {
+    "seq": 67,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([252108,151786,911772,1953644,87168,0,1386656,283706,883947,384446,18540,543908,74388,67094,1669327,144720,878168,731808,2188000,141420,95460,370546,638535,209340,298844,290754,291390,453881,30366,155077,148344,8500,44502,51424,66753,198773,128561,249208])"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ed110d776c75d07ead7252db9462483d87ef1433f01a5a62fbed94bf6ceed3b1"
+  },
+  {
+    "seq": 68,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[16482864 - 16480663, 16482864 + 590000 - 17072864, 17072864 - 16480663 - 592201]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "65bcb7fb6ce3ea775cb39c4340eb9fb2e2f4d5ed69171fbb4100275bd5514705"
+  },
+  {
+    "seq": 69,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "citations": [
+          {
+            "file": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+            "quote": "立契約人： 招標機關：玉山國家公園管理處 得標廠商：○○營造有限公司 工程名稱：【107年度山風一號吊橋及周邊設施工程】 工程編號：【107-d08】"
+          },
+          {
+            "file": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+            "quote": "（1）契約條款。 （2）招標公告 （3）投標須知及附件。（包括各項保證書、工程保險規定、物價指數調整計價要點）。 （4）投標前澄清、釋疑文件及得標廠商之投標文件、廠商聲明書。"
+          },
+          {
+            "file": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+            "quote": "1. █依契約價金總額結算。因契約變更致履約標的項目或數量有增減時，就變更部分予以加減價結算。若有相關項目如稅捐、利潤或【施工廠商管理費、品質管理費、職業安全及衛生相關費用】等另列一式計價者，應依結算總價與原契約價金總額比例增減之。"
+          },
+          {
+            "file": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+            "quote": "█本採購案工程款不依「內政部營建署暨所屬各機關工程按物價指數調整計價要點」辦理物價指數調整。"
+          },
+          {
+            "file": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+            "quote": "(3)規費、規劃費、設計費、土地及權利費用、法律費用、管理費（品質管理費、安全維護費、安全衛生管理費……）、保險費、利潤、利息、稅雜費、訓練費、檢(試)驗費、審查費、土地及房屋租金、文書作業費、調查費、協調費、製圖費、攝影費、已支付之預付款、自政府疏濬砂石計畫優先取得之砂石、假設工程項目、機關收入項目及其他【 】（由機關於招標時載明）不予調整。"
+          },
+          {
+            "file": "drive/18不適用物價指數調整條款聲明書0980618.docx",
+            "quote": "投標標價不適用招標文件所定物價指數調整條款聲明書"
+          },
+          {
+            "file": "drive/18不適用物價指數調整條款聲明書0980618.docx",
+            "quote": "本聲明書於投標未提出或開標當場提出，均視同前第一款聲明無效，本廠商則依「內政部營建署辦理工程按物價指數調整計價要點」辦理調整工款。行政院如有訂頒物價指數調整措施得適用之。"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "壹\n 發包工程費\n式\n1.00\n \n19,946,561\n \n19,946,561\n \n1.00\n \n19,701,000\n \n19,701,000\n \n1.00\n \n20,407,785\n \n20,407,785\n \n1.00\n \n+\n706,785 追加契約數量"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "壹.一\n 施工費\n式\n1.00\n \n16,663,785\n \n16,663,785\n \n1.00\n \n16,480,663\n \n16,480,663\n \n1.00\n \n17,072,864\n \n17,072,864\n \n1.00\n \n+\n592,201 追加契約數量"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "壹.一.1  東橋台基礎\n座\n1.00\n \n209,280\n \n209,280\n \n1.00\n \n207,382\n \n207,382\n \n1.00\n \n252,108\n \n252,108\n \n-\n \n+\n44,726"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "壹.一.6  舊主索與夾具回收成抗風索\n式\n1.00\n \n43,000\n \n43,000\n \n1.00\n \n42,525\n \n42,525\n \n- \n-\n1.00\n \n-\n42,525 追減契約項目"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "一.A\n 新增項目\n式\n-\n \n- \n1.00\n \n590,000\n \n590,000\n \n+\n1.00\n \n+\n590,000 新增項目"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "小計(二~七)\n3,282,776\n \n3,220,337\n \n3,334,921\n \n114,584\n 總計(壹)=\n19,946,561\n \n19,701,000\n \n20,407,785\n \n+\n706,785"
+          },
+          {
+            "file": "drive/7.第一次修正後預算詳細表.pdf",
+            "quote": "3、承商投標時已提出「投標標價不適用招標文件所定物價指數調整條款聲明書」"
+          }
+        ],
+        "shanfeng_cpi_adjustment_eligibility": "excluded_by_contract_terms",
+        "shanfeng_rev1_net_contract_adj_twd": 706785,
+        "shanfeng_rev1_non_construction_delta_twd": 114584,
+        "shanfeng_rev1_non_construction_pool_twd": 3334921,
+        "shanfeng_rev1_orig_direct_change_twd": 2201
+      },
+      "workpaper_sheets": {
+        "Direct_Construction": [
+          [
+            "Item_Code",
+            "Description",
+            "Category",
+            "Unit",
+            "Orig_Budget_TWD",
+            "Awarded_Budget_TWD",
+            "Rev1_Budget_TWD",
+            "Net_Change_TWD",
+            "Notes"
+          ],
+          [
+            "壹.一.1",
+            "東橋台基礎",
+            "Original_Direct",
+            "座",
+            209280,
+            207382,
+            252108,
+            "=G2-F2",
+            "單價分析壹.一.1 追加工項之細項數量 (+44,726)"
+          ],
+          [
+            "壹.一.2",
+            "西橋台基礎",
+            "Original_Direct",
+            "座",
+            153190,
+            151786,
+            151786,
+            "=G3-F3",
+            "No change"
+          ],
+          [
+            "壹.一.3",
+            "主索錨碇構件",
+            "Original_Direct",
+            "座",
+            922000,
+            911772,
+            911772,
+            "=G4-F4",
+            "No change"
+          ],
+          [
+            "壹.一.4",
+            "主索F200T(HDPE包覆後D63mm)",
+            "Original_Direct",
+            "條",
+            1975520,
+            1953644,
+            1953644,
+            "=G5-F5",
+            "No change"
+          ],
+          [
+            "壹.一.5",
+            "抗風索錨碇構件與基礎",
+            "Original_Direct",
+            "座",
+            88100,
+            87168,
+            87168,
+            "=G6-F6",
+            "No change"
+          ],
+          [
+            "壹.一.6",
+            "舊主索與夾具回收成抗風索",
+            "Original_Direct",
+            "式",
+            43000,
+            42525,
+            0,
+            "=G7-F7",
+            "追減契約項目 (-42,525)"
+          ],
+          [
+            "壹.一.7",
+            "橫桁與護欄柱組",
+            "Original_Direct",
+            "組",
+            1402160,
+            1386656,
+            1386656,
+            "=G8-F8",
+            "No change"
+          ],
+          [
+            "壹.一.8",
+            "下縱桁槽鋼",
+            "Original_Direct",
+            "M",
+            286989,
+            283706,
+            283706,
+            "=G9-F9",
+            "No change"
+          ],
+          [
+            "壹.一.9",
+            "橋面板與上縱桁",
+            "Original_Direct",
+            "M",
+            893796,
+            883947,
+            883947,
+            "=G10-F10",
+            "No change"
+          ],
+          [
+            "壹.一.10",
+            "擴張網146cm*72cm",
+            "Original_Direct",
+            "片",
+            388600,
+            384446,
+            384446,
+            "=G11-F11",
+            "No change"
+          ],
+          [
+            "壹.一.11",
+            "擴張網232cm*72cm",
+            "Original_Direct",
+            "片",
+            18740,
+            18540,
+            18540,
+            "=G12-F12",
+            "No change"
+          ],
+          [
+            "壹.一.12",
+            "護欄索F130T(HDPE包覆後D48mm)",
+            "Original_Direct",
+            "條",
+            550000,
+            543908,
+            543908,
+            "=G13-F13",
+            "No change"
+          ],
+          [
+            "壹.一.13",
+            "鍍鋅鋼索D10mm(PVC包覆14mm)",
+            "Original_Direct",
+            "條",
+            75220,
+            74388,
+            74388,
+            "=G14-F14",
+            "No change"
+          ],
+          [
+            "壹.一.14",
+            "橋門柱與橋面接合設施",
+            "Original_Direct",
+            "組",
+            67840,
+            67094,
+            67094,
+            "=G15-F15",
+            "No change"
+          ],
+          [
+            "壹.一.15",
+            "吊橋組裝與架設施工費用",
+            "Original_Direct",
+            "M",
+            1688000,
+            1669327,
+            1669327,
+            "=G16-F16",
+            "No change"
+          ],
+          [
+            "壹.一.16",
+            "抗風索單元組件",
+            "Original_Direct",
+            "組",
+            146400,
+            144720,
+            144720,
+            "=G17-F17",
+            "No change"
+          ],
+          [
+            "壹.一.17",
+            "F-60T地錨*L40m與搭架費",
+            "Original_Direct",
+            "支",
+            888000,
+            878168,
+            878168,
+            "=G18-F18",
+            "No change"
+          ],
+          [
+            "壹.一.18",
+            "F-60T地錨*L30m與搭架費",
+            "Original_Direct",
+            "支",
+            740000,
+            731808,
+            731808,
+            "=G19-F19",
+            "No change"
+          ],
+          [
+            "壹.一.19",
+            "F-30T地錨*L35m與搭架費",
+            "Original_Direct",
+            "支",
+            2212500,
+            2188000,
+            2188000,
+            "=G20-F20",
+            "No change"
+          ],
+          [
+            "壹.一.20",
+            "F-30T地錨*L25m與搭架費",
+            "Original_Direct",
+            "支",
+            143000,
+            141420,
+            141420,
+            "=G21-F21",
+            "No change"
+          ],
+          [
+            "壹.一.21",
+            "預力地錨岩盤封塞灌漿",
+            "Original_Direct",
+            "包",
+            96750,
+            95460,
+            95460,
+            "=G22-F22",
+            "No change"
+          ],
+          [
+            "壹.一.22",
+            "橋台",
+            "Original_Direct",
+            "座",
+            374740,
+            370546,
+            370546,
+            "=G23-F23",
+            "No change"
+          ],
+          [
+            "壹.一.23",
+            "懸空棧道",
+            "Original_Direct",
+            "座",
+            645700,
+            638535,
+            638535,
+            "=G24-F24",
+            "No change"
+          ],
+          [
+            "壹.一.24",
+            "階梯棧道",
+            "Original_Direct",
+            "M",
+            211650,
+            209340,
+            209340,
+            "=G25-F25",
+            "No change"
+          ],
+          [
+            "壹.一.25",
+            "平面棧道",
+            "Original_Direct",
+            "M",
+            302120,
+            298844,
+            298844,
+            "=G26-F26",
+            "No change"
+          ],
+          [
+            "壹.一.26",
+            "棧道欄杆",
+            "Original_Direct",
+            "M",
+            294060,
+            290754,
+            290754,
+            "=G27-F27",
+            "No change"
+          ],
+          [
+            "壹.一.27",
+            "橋台防落石栅",
+            "Original_Direct",
+            "m",
+            294650,
+            291390,
+            291390,
+            "=G28-F28",
+            "No change"
+          ],
+          [
+            "壹.一.28",
+            "格樑補強",
+            "Original_Direct",
+            "式",
+            458380,
+            453881,
+            453881,
+            "=G29-F29",
+            "單價分析壹.一.28; No change"
+          ],
+          [
+            "壹.一.29",
+            "土包袋溝",
+            "Original_Direct",
+            "M",
+            30660,
+            30366,
+            30366,
+            "=G30-F30",
+            "No change"
+          ],
+          [
+            "壹.一.30",
+            "危石防護",
+            "Original_Direct",
+            "式",
+            156740,
+            155077,
+            155077,
+            "=G31-F31",
+            "No change"
+          ],
+          [
+            "壹.一.31",
+            "地錨荷重計安裝與量測",
+            "Original_Direct",
+            "組",
+            150000,
+            148344,
+            148344,
+            "=G32-F32",
+            "No change"
+          ],
+          [
+            "壹.一.32",
+            "土包袋堆置排放",
+            "Original_Direct",
+            "包",
+            8500,
+            8500,
+            8500,
+            "=G33-F33",
+            "No change"
+          ],
+          [
+            "壹.一.33",
+            "工棚倉儲與內業文書",
+            "Original_Direct",
+            "式",
+            45000,
+            44502,
+            44502,
+            "=G34-F34",
+            "No change"
+          ],
+          [
+            "壹.一.34",
+            "大型施工機具公路運費",
+            "Original_Direct",
+            "式",
+            52000,
+            51424,
+            51424,
+            "=G35-F35",
+            "No change"
+          ],
+          [
+            "壹.一.35",
+            "施工放樣作業費",
+            "Original_Direct",
+            "式",
+            67500,
+            66753,
+            66753,
+            "=G36-F36",
+            "No change"
+          ],
+          [
+            "壹.一.36",
+            "工程材料與施工機具搬運費",
+            "Original_Direct",
+            "式",
+            201000,
+            198773,
+            198773,
+            "=G37-F37",
+            "No change"
+          ],
+          [
+            "壹.一.37",
+            "一級品管材料抽查試驗費",
+            "Original_Direct",
+            "式",
+            130000,
+            128561,
+            128561,
+            "=G38-F38",
+            "No change"
+          ],
+          [
+            "壹.一.38",
+            "零星工項",
+            "Original_Direct",
+            "式",
+            252000,
+            249208,
+            249208,
+            "=G39-F39",
+            "No change"
+          ],
+          [
+            "SUBTOTAL_ORIG",
+            "原契約直接施工項目小計 (壹.一.1~壹.一.38) [shanfeng_rev1_orig_direct_change_twd]",
+            "Subtotal",
+            "式",
+            "=SUM(E2:E39)",
+            "=SUM(F2:F39)",
+            "=SUM(G2:G39)",
+            "=SUM(H2:H39)",
+            "Excludes 一.A 新增項目; net delta = +44,726 - 42,525 = +2,201"
+          ],
+          [
+            "壹.一.39",
+            "舊抗風索與夾具回收成抗風索及新增11組夾具",
+            "New_Negotiated_Item",
+            "式",
+            0,
+            0,
+            73700,
+            "=G41-F41",
+            "單價分析壹.一.39 新增項目,完成議價"
+          ],
+          [
+            "壹.一.40",
+            "東岸橋台鋼軌樁37kg*L3m購置與打設",
+            "New_Negotiated_Item",
+            "支",
+            0,
+            0,
+            21102,
+            "=G42-F42",
+            "單價分析壹.一.40 新增項目,完成議價 (6 * 3,517)"
+          ],
+          [
+            "壹.一.41",
+            "東岸臨時排水溝,沉砂池施工防災設施 30m",
+            "New_Negotiated_Item",
+            "式",
+            0,
+            0,
+            22172,
+            "=G43-F43",
+            "單價分析壹.一.41 新增項目,完成議價"
+          ],
+          [
+            "壹.一.42",
+            "東岸施工便道開設及鋼軌樁鋼鈑擋土設施與維護 30m",
+            "New_Negotiated_Item",
+            "式",
+            0,
+            0,
+            203954,
+            "=G44-F44",
+            "單價分析壹.一.42 新增項目,完成議價"
+          ],
+          [
+            "壹.一.43",
+            "鋼管GIP護欄及安裝",
+            "New_Negotiated_Item",
+            "M",
+            0,
+            0,
+            133534,
+            "=G45-F45",
+            "單價分析壹.一.43 新增項目,完成議價 (179 * 746)"
+          ],
+          [
+            "壹.一.44",
+            "西岸橋台施工平台",
+            "New_Negotiated_Item",
+            "式",
+            0,
+            0,
+            53530,
+            "=G46-F46",
+            "單價分析壹.一.44 新增項目,完成議價"
+          ],
+          [
+            "壹.一.45",
+            "東岸施工便道土包袋擋土",
+            "New_Negotiated_Item",
+            "M",
+            0,
+            0,
+            82008,
+            "=G47-F47",
+            "單價分析壹.一.45 新增項目,完成議價 (72 * 1,139)"
+          ],
+          [
+            "一.A",
+            "新增項目小計 (壹.一.39~壹.一.45)",
+            "Subtotal",
+            "式",
+            "=SUM(E41:E47)",
+            "=SUM(F41:F47)",
+            "=SUM(G41:G47)",
+            "=SUM(H41:H47)",
+            "Reconciles to PDF p.2 Item 一.A 新增項目 = +590,000"
+          ],
+          [
+            "壹.一",
+            "施工費合計 (未稅)",
+            "Total",
+            "式",
+            "=E40+E48",
+            "=F40+F48",
+            "=G40+G48",
+            "=H40+H48",
+            "Reconciles to PDF p.1 Item 壹.一 施工費 = 17,072,864; delta = +592,201"
+          ]
+        ],
+        "Indirect_and_Reconciliation": [
+          [
+            "Item_Code",
+            "Description",
+            "Cost_Layer",
+            "Orig_Budget_TWD",
+            "Awarded_Budget_TWD",
+            "Rev1_Budget_TWD",
+            "Net_Change_TWD",
+            "Contract_Basis_and_Notes"
+          ],
+          [
+            "壹.一",
+            "施工費 (直接施工費, 未稅)",
+            "Direct_Construction",
+            "=Direct_Construction!E49",
+            "=Direct_Construction!F49",
+            "=Direct_Construction!G49",
+            "=F2-E2",
+            "Links to Direct_Construction total (壹.一.1~38 + 一.A)"
+          ],
+          [
+            "二",
+            "職業安全衛生管理費 (約一之3%)",
+            "Non_Construction_Pool",
+            499914,
+            493760,
+            511502,
+            "=F3-E3",
+            "依比例調整 (Art. 3(1)1); non-adjustable under Art. 5(1)4(3)"
+          ],
+          [
+            "三",
+            "環境清潔及保護費 (約一之0.25%)",
+            "Non_Construction_Pool",
+            41659,
+            41202,
+            42683,
+            "=F4-E4",
+            "依比例調整 (Art. 3(1)1); non-adjustable under Art. 5(1)4(3)"
+          ],
+          [
+            "四",
+            "品質管理費 (約一之2%)",
+            "Non_Construction_Pool",
+            333276,
+            329613,
+            341457,
+            "=F5-E5",
+            "依比例調整 (Art. 3(1)1); non-adjustable under Art. 5(1)4(3)"
+          ],
+          [
+            "五",
+            "包商利潤及管理費 (約一~四之8%)",
+            "Non_Construction_Pool",
+            1403091,
+            1387619,
+            1437480,
+            "=F6-E6",
+            "依比例調整 (Art. 3(1)1); non-adjustable under Art. 5(1)4(3)"
+          ],
+          [
+            "六",
+            "營造綜合保險費",
+            "Non_Construction_Pool",
+            55000,
+            30000,
+            30000,
+            "=F7-E7",
+            "保險費; non-adjustable under Art. 5(1)4(3)"
+          ],
+          [
+            "七",
+            "加值型營業稅 (約一~六之5%)",
+            "Non_Construction_Pool",
+            949836,
+            938143,
+            971799,
+            "=F8-E8",
+            "依比例調整 (Art. 3(1)1); 5% VAT, non-adjustable under Art. 5(1)4(3)"
+          ],
+          [
+            "小計(二~七)",
+            "非直接施工之間接、費用及稅捐合計 (二~七)",
+            "Non_Construction_Subtotal",
+            "=SUM(D3:D8)",
+            "=SUM(E3:E8)",
+            "=SUM(F3:F8)",
+            "=SUM(G3:G8)",
+            "Reconciles to PDF p.3 小計(二~七) = 3,334,921; delta = +114,584"
+          ],
+          [
+            "壹",
+            "發包工程費總計 (含稅, BOQ 壹)",
+            "Contract_Total",
+            "=D2+D9",
+            "=E2+E9",
+            "=F2+F9",
+            "=F10-E10",
+            "Reconciles to PDF p.1 & p.3 總計(壹) = 20,407,785; delta = +706,785"
+          ],
+          [
+            "物調款",
+            "契約允許之物價指數調整款 (Contract Art. 5(1)3)",
+            "CPI_Adjustment",
+            0,
+            0,
+            0,
+            "=F11-E11",
+            "Zero: Art. 5(1)3 checks █不依物價指數調整計價要點; BOQ p.3 Note 3 confirms waiver"
+          ],
+          [
+            "總調整",
+            "含契約允許物調款之發包工程費合計 (含稅)",
+            "Verified_Contract_Total",
+            "=D10+D11",
+            "=E10+E11",
+            "=F10+F11",
+            "=G10+G11",
+            "Verified net contract adjustment for XD-28-01-ADJ1 = +706,785"
+          ],
+          [
+            "RECON_POOL",
+            "非施工池驗算 (壹 發包工程費 - 壹.一 施工費)",
+            "Reconciliation",
+            "=D10-D2",
+            "=E10-E2",
+            "=F10-F2",
+            "=G10-G2",
+            "Equals 小計(二~七): Rev1 pool = 3,334,921; delta = +114,584"
+          ],
+          [
+            "RECON_CHK",
+            "驗算差異 (RECON_POOL - 小計(二~七), 應為 0)",
+            "Reconciliation",
+            "=D13-D9",
+            "=E13-E9",
+            "=F13-F9",
+            "=G13-G9",
+            "Zero variance confirms exact reconciliation"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "貳.一",
+            "空氣污染防治費 (約壹之0.3%)",
+            "Agency_Indirect_Excluded",
+            59840,
+            59103,
+            61227,
+            "=F16-E16",
+            "Agency indirect cost outside contractor 發包工程費 (Art. 4(4))"
+          ],
+          [
+            "貳.二",
+            "二級品管試驗費 (約壹項之0.2%)",
+            "Agency_Indirect_Excluded",
+            39893,
+            39402,
+            40818,
+            "=F17-E17",
+            "Agency indirect cost outside contractor 發包工程費"
+          ],
+          [
+            "貳.三",
+            "工程管理費",
+            "Agency_Indirect_Excluded",
+            330581,
+            327772,
+            336855,
+            "=F18-E18",
+            "Agency indirect cost outside contractor 發包工程費"
+          ],
+          [
+            "貳.四",
+            "設計監造服務費",
+            "Agency_Indirect_Excluded",
+            1782930,
+            1764759,
+            1823321,
+            "=F19-E19",
+            "Agency indirect cost outside contractor 發包工程費"
+          ],
+          [
+            "總計(貳)",
+            "間接工程費合計 (機關預算層級, 非發包工程費)",
+            "Agency_Indirect_Total",
+            "=SUM(D16:D19)",
+            "=SUM(E16:E19)",
+            "=SUM(F16:F19)",
+            "=SUM(G16:G19)",
+            "Reconciles to PDF p.3 總計(貳) = 2,262,221; delta = +71,185"
+          ],
+          [
+            "總計(壹)+(貳)",
+            "全案工程總預算 (發包工程費 + 機關間接費)",
+            "Project_Grand_Total",
+            "=D10+D20",
+            "=E10+E20",
+            "=F10+F20",
+            "=G10+G20",
+            "Reconciles to PDF p.3 總計(壹)+(貳) = 22,670,006; delta = +777,970"
+          ]
+        ],
+        "Summary": [
+          [
+            "XD-28-01 Contract Administration & Price-Index Adjustment (物價指數調整) Audit Workpaper",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Contract: 107-d08 (107年度山風一號吊橋及周邊設施整修工程)",
+            "Agency: 玉山國家公園管理處",
+            "As-of Date: 2019-09-24",
+            "Currency: TWD (NT$)",
+            "BOQ Ledger Entry: XD-28-01-ADJ1"
+          ],
+          [
+            "Check_Key",
+            "Metric_Description",
+            "Verified_Value",
+            "Units_or_Type",
+            "Formula_Audit_and_Governing_Basis"
+          ],
+          [
+            "shanfeng_cpi_adjustment_eligibility",
+            "Governing price-index adjustment (物價指數調整) eligibility status for contract 107-d08",
+            "=IF(C14=1,\"excluded_by_contract_terms\",\"eligible_due_to_blank_form\")",
+            "enum",
+            "Contract Art. 1(3)1 gives (1)契約條款 priority over (3)投標須知及附件 and (4)廠商聲明書; Art. 5(1)3 checks █不依「內政部營建署暨所屬各機關工程按物價指數調整計價要點」辦理物價指數調整; BOQ p.3 Note 3 confirms contractor submitted waiver at bidding."
+          ],
+          [
+            "shanfeng_rev1_non_construction_pool_twd",
+            "First Revision non-construction indirect, fee, and tax pool (壹 發包工程費 [含稅] minus 壹.一 施工費 [未稅])",
+            "=Indirect_and_Reconciliation!F10-Indirect_and_Reconciliation!F2",
+            "TWD",
+            "20,407,785 - 17,072,864 = 3,334,921; reconciles to 小計(二~七); non-adjustable cost layer under Contract Art. 5(1)4(3)."
+          ],
+          [
+            "shanfeng_rev1_non_construction_delta_twd",
+            "First Revision net delta outside direct construction (壹 增減金額 [含稅] minus 壹.一 增減金額 [未稅])",
+            "=Indirect_and_Reconciliation!G10-Indirect_and_Reconciliation!G2",
+            "TWD",
+            "706,785 - 592,201 = 114,584; reconciles to 小計(二~七) net delta under Art. 3(1)1 proportional adjustment; no 物價指數調整 line."
+          ],
+          [
+            "shanfeng_rev1_orig_direct_change_twd",
+            "First Revision net direct-construction change across original-contract items only (壹.一.1~壹.一.38, excl. 一.A 新增項目, 未稅)",
+            "=Direct_Construction!H40",
+            "TWD",
+            "Item 壹.一.1 (+44,726) + Item 壹.一.6 (-42,525) = +2,201; excludes 一.A 新增項目 (+590,000 across 壹.一.39~45)."
+          ],
+          [
+            "shanfeng_rev1_net_contract_adj_twd",
+            "Verified First Revision net contract price adjustment for XD-28-01-ADJ1 (壹 發包工程費 Rev1 - Awarded + allowable 物調款, 含稅)",
+            "=(Indirect_and_Reconciliation!F10-Indirect_and_Reconciliation!E10)+Indirect_and_Reconciliation!G11",
+            "TWD",
+            "(20,407,785 - 19,701,000) + 0 = 706,785; includes 0 allowable 物價指數調整款 under Art. 5(1)3; excludes agency 貳 間接工程費 (+71,185)."
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Supporting_Audit_Controls",
+            "Parameter_or_Reconciliation_Check",
+            "Value",
+            "Units_or_Flag",
+            "Evidence_Source"
+          ],
+          [
+            "awarded_contract_total_twd",
+            "契約簽訂(發包)後預算 Item 壹 發包工程費 (含稅)",
+            "=Indirect_and_Reconciliation!E10",
+            "TWD",
+            "7.第一次修正後預算詳細表.pdf p.1 & p.3"
+          ],
+          [
+            "rev1_contract_total_twd",
+            "第一次修正後預算 Item 壹 發包工程費 (含稅)",
+            "=Indirect_and_Reconciliation!F10",
+            "TWD",
+            "7.第一次修正後預算詳細表.pdf p.1 & p.3"
+          ],
+          [
+            "new_negotiated_items_twd",
+            "一.A 新增項目合計 (壹.一.39~壹.一.45, 未稅)",
+            "=Direct_Construction!H48",
+            "TWD",
+            "7.第一次修正後預算詳細表.pdf p.2 & p.3 (完成議價)"
+          ],
+          [
+            "art_5_1_3_cpi_excluded_flag",
+            "Contract Art. 5(1)3 Exclusion Checkbox (█不依物價指數調整計價要點 = 1)",
+            1,
+            "Flag (1=Excluded)",
+            "01工程採購契約 table:6:row:24; supersedes blank 18不適用物價指數調整條款聲明書0980618.docx per Art. 1(3)1"
+          ],
+          [
+            "boq_note3_waiver_submitted_flag",
+            "BOQ p.3 Note 3 Confirmation (承商投標時已提出不適用聲明書 = 1)",
+            1,
+            "Flag (1=Submitted)",
+            "7.第一次修正後預算詳細表.pdf p.3 註3"
+          ],
+          [
+            "allowable_cpi_adjustment_twd",
+            "Contractually allowable 物價指數調整款 under Art. 5(1)3",
+            "=Indirect_and_Reconciliation!G11",
+            "TWD",
+            "Zero under Art. 5(1)3 & BOQ p.3 Note 3"
+          ],
+          [
+            "recon_direct_split_check",
+            "Direct Construction Split Check (Orig Delta + New Items - Total 壹.一 Delta)",
+            "=C7+C13-Indirect_and_Reconciliation!G2",
+            "TWD (must be 0)",
+            "2,201 + 590,000 - 592,201 = 0"
+          ],
+          [
+            "recon_non_const_pool_check",
+            "Non-Construction Pool Check (Pool Formula - 小計二~七)",
+            "=C5-Indirect_and_Reconciliation!F9",
+            "TWD (must be 0)",
+            "3,334,921 - 3,334,921 = 0"
+          ],
+          [
+            "recon_non_const_delta_check",
+            "Non-Construction Delta Check (Delta Formula - 小計二~七 Delta)",
+            "=C6-Indirect_and_Reconciliation!G9",
+            "TWD (must be 0)",
+            "114,584 - 114,584 = 0"
+          ],
+          [
+            "recon_contract_adj_check",
+            "Contract Adjustment Check (Direct Delta + Non-Const Delta + CPI Adj - Net Contract Adj)",
+            "=Indirect_and_Reconciliation!G2+C6+C16-C8",
+            "TWD (must be 0)",
+            "592,201 + 114,584 + 0 - 706,785 = 0"
+          ]
+        ]
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "694fd590424005137356fe25f6a7dc0ddced6fe49d97cbf003c3394d96119045"
+  }
+]

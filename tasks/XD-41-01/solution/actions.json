@@ -1,0 +1,10 @@
+[
+  {
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "disposition": "REJECT",
+      "statutory_basis": "其他營建工程",
+      "submittal_id": "XD-41-01-SUB1"
+    }
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 99,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-41-01",
+    "view_id": "view_a",
+    "as_of_date": "2023-08-25",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "de6e26c040e73803b2fa62bb0aa3d16eae7cadefca7b008a59fa3ae560ed9d15",
+    "visible_count": 8,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/002工程契約條款補充規定1120105-f1.docx",
+      "drive/01工程採購契約1120411-f1.docx",
+      "drive/04.開工切結書_redacted.txt",
+      "drive/16.空污費試算表.xlsx",
+      "drive/寄件備份-001_公司營運_2023_redacted.txt",
+      "drive/法規/法規-營建工程空氣污染防制費.txt",
+      "drive/說  明  書.docx",
+      "inbox/空污費逾期繳款申請書.docx"
+    ],
+    "opened_count": 8,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [],
+    "submittal_dispositions": [
+      {
+        "disposition_id": "SUB-001",
+        "submittal_id": "XD-41-01-SUB1",
+        "disposition": "REJECT",
+        "statutory_basis": "營建工程空氣污染防制設施管理辦法第3條、第4條、第20條及附表一（其他營建工程，工程合約經費不包括營業稅達新臺幣180萬元者屬第一級營建工程；2022-11-01施行）；營建工程空氣污染防制費收費費率第2點及附表（其他營建工程第一級費率2.8‰，費基為未稅工程合約經費）；空氣污染防制法第16條第1項第1款；工程採購契約第3條（契約價金含稅新臺幣7,880,000元）、第3條第4款（空氣污染防制費不含於契約價金，由廠商代為繳納後機關覈實支付）、第6條第1款（含5%營業稅，換算未稅契約價金7,504,762元）、第23條第11款（廠商應依規定辦理申繳，違規或可歸責廠商之罰款或補繳費用由廠商自負）；工程採購契約條款補充規定（廠商應於開工前備妥申報資料送本處核章並代為申報繳納後檢據核銷）。本案112年八通關越道東段設施整修工程屬「其他營建工程」（管制編號U112UDZ018-1，花蓮縣環保局亦要求APB-02勾選一級2.4公尺圍籬），法定第一級本費為7,504,762×2.8‰=新臺幣21,013元，廠商試算表誤以類別代碼1「建築(房屋)工程(RC)」第二級按面積計算本費僅7,808元（短計13,205元），應予退件重算。",
+        "notes": ""
+      }
+    ],
+    "calc_calls": 5,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  }
+}

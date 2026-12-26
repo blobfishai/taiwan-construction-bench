@@ -1,0 +1,87 @@
+{
+  "verdict": {
+    "batong_deck_rectification_disposition": "HOLD_FOR_RETEST",
+    "batong_rectification_elapsed_days": 19,
+    "batong_steel_tube_clear_gap_cm": 20,
+    "batong_wpc_board_center_pitch_mm": 150,
+    "citations": [
+      {
+        "file": "drive/3.1121204缺失改善_redacted.txt",
+        "quote": "發文日期:中華民國112年12月4日"
+      },
+      {
+        "file": "drive/3.1121204缺失改善_redacted.txt",
+        "quote": "發文字號:岳字第 1121204002號"
+      },
+      {
+        "file": "drive/3.1121204缺失改善_redacted.txt",
+        "quote": "1. 依據112年11月15日玉環字第1121011096號函辦理。"
+      },
+      {
+        "file": "drive/3.1121204缺失改善_redacted.txt",
+        "quote": "2. 檢附缺失改善照片。"
+      },
+      {
+        "file": "drive/3.1121204缺失改善_redacted.txt",
+        "quote": "改善日期:112年12月4日"
+      },
+      {
+        "file": "drive/3.1121204缺失改善_redacted.txt",
+        "quote": "未依工程契約"
+      },
+      {
+        "file": "drive/3.1121204缺失改善_redacted.txt",
+        "quote": "(改善後)"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "表3-2 露營板工程自主檢查表"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "不鏽鋼方管 250cmx10cmx10cmx2cm"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "塑木250cmx14cmx2cm"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "不鏽鋼方管-心對心30cm"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "塑木板-10mm"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "依現地地勢調整小於 15cm"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "山施工中檢查"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "口施工完成檢查"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "缺失複查處理:"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "複查日期:"
+      },
+      {
+        "file": "drive/露營板自主檢查表1121015.pdf",
+        "quote": "複查結果:"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "303f86305234b845c5b1d35751b3a93a0539ee8e002c7ad33ceabcb631b481fc",
+  "deliverable_markdown_chars": 5739,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

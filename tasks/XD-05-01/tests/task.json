@@ -1,91 +1,161 @@
 {
   "task_id": "XD-05-01",
-  "base_pilot_task": "XD-05-01",
-  "wing": "Wing 1: Bid Qualification, Tender Review & Bonding Compliance",
-  "sop_stages": "Stage 5 & 8 (Nodes 61, 91, 108)",
-  "code_pillars": [
-    "Pillar 7: Grade Licensing & Per-Case PE Cert",
-    "Pillar 9: Performance Bond <=10% & Art. 14 Release"
-  ],
-  "as_of_date": "2026-10-05",
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "As contracts & licensing compliance director for 東岳營造有限公司 (a Class-C General Contractor / 丙等綜合營造業), audit BOTH (1) the real multi-project records in ./workspace/ covering the four Article 14 bond-return clauses (崙山, 瑞美, 長良, 馬太鞍), Hualien County per-case PE certification letter 府建管字第1150020173號, and the 111年度瓦拉米步道整修工程 warranty bond refund filing, AND (2) Taiwan Construction Industry Act statutory qualification & licensing thresholds (營造業法第7、23、30條, 營造業法施行細則第4、18條, 營造業承攬工程造價限額工程規模範圍申報淨值及一定期間承攬總額認定辦法) governing East-Peak's current Class-C operation, planned upgrade to Class-B (乙等綜合營造業), and mandatory licensed Site Superintendent (工地主任) bridge-span thresholds.",
-  "deterministic_checks": [
-    {
-      "key": "pe_cert_total_fee_twd",
-      "type": "integer",
-      "description": "Total statutory registration fee in TWD payable under Hualien County letter 府建管字第1150020173號"
-    },
-    {
-      "key": "walami_warranty_refund_twd",
-      "type": "integer",
-      "description": "Warranty bond refund amount in TWD requested for 111年度瓦拉米步道整修工程"
-    },
-    {
-      "key": "diff_bond_unchecked_project",
-      "type": "enum",
-      "options": [
-        "RUIMEI",
-        "LUNSHAN",
-        "CHANGLIANG",
-        "MATAAN"
-      ],
-      "description": "Which of the 4 contracts leaves the bid-difference bond clause (差額保證金之發還，同履約保證金) unchecked (□)?"
-    },
-    {
-      "key": "class_c_min_capital_twd",
-      "type": "integer",
-      "description": "Statutory minimum paid-in capital in TWD required for a Class-C General Contractor (丙等綜合營造業) under 營造業法施行細則"
-    },
-    {
-      "key": "class_b_single_contract_cap_twd",
-      "type": "integer",
-      "description": "Statutory single-project contract value cap in TWD for a Class-B General Contractor (乙等綜合營造業)"
-    },
-    {
-      "key": "class_b_upgrade_5yr_cumulative_twd",
-      "type": "integer",
-      "description": "Minimum 5-year cumulative completed engineering value in TWD legally required under 營造業法第7條 to upgrade from Class-C to Class-B"
-    },
-    {
-      "key": "site_superintendent_bridge_span_trigger_m",
-      "type": "integer",
-      "description": "Minimum bridge pier-to-pier span length in meters under 營造業法施行細則第18條第4款 mandating assignment of a licensed Site Superintendent (工地主任)"
-    }
-  ],
   "split": "PUBLIC",
   "wing_num": 1,
   "wing_name": "Wing 1: Bid Qualification, Tender Review & Bonding Compliance",
   "category_id": 5,
   "category_slug": "05-performance-bond-release-and-art14-audit",
-  "pilot_anchor_id": "XD-H01",
-  "has_paired_view_b": true,
-  "manifest_disjoint_file_count": 9,
-  "manifest_approx_mb": 1.05,
-  "views": {
-    "view_a": {
-      "as_of_date": "2026-10-05"
-    },
-    "view_b": {
-      "as_of_date": "2026-10-05",
-      "trigger": "Post-cutoff 2026-11-02 county supplemental notice adds 1 PE certification (+NT$1,800 -> NT$5,400) and deducts NT$4,392 punch-list holdback from Walami warranty refund (-> NT$91,200)."
-    }
-  },
-  "sop_stage_code": "S03",
+  "practice_area": "Contract Administration & Bonding",
+  "work_type": "audit",
+  "sop_stages": "Stage 1 (Nodes 1-20)",
+  "sop_stage_code": "S01",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits"
+  "world_version": "4.2.0",
+  "work_product": "letter",
+  "as_of_date": "2024-01-26",
+  "item_dates": {
+    "drive/01工程採購契約1120411-f1.docx": "2024-01-26",
+    "inbox/1121027-1121027001-退還履約保證金50_(含附件)_redacted.txt": "2023-10-27",
+    "drive/退還50_1121101_redacted.txt": "2023-11-01",
+    "drive/1120814-營玉環字第1121007290-所送第一次估驗計價核定完成_redacted.txt": "2023-08-14",
+    "drive/1121026-玉環字第1121010310-第2次估驗計價，本處核定完成_redacted.txt": "2023-10-26",
+    "drive/結算驗收證明書-112八通關(final).docx": "2024-01-26",
+    "drive/法規/法規-履約保證金.txt": "2024-01-26"
+  },
+  "fact_source": "own_event",
+  "event_id": "C05-04",
+  "contract_id": "batong-112",
+  "written_by": "openai",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "40d6dc6d2aacb37508a9779e0f691d560b65abe80ff059ffb6a3acf9aa5bf897",
+      "date": "2023-11-01",
+      "figures": []
+    },
+    {
+      "sha256": "35e87594b8fc791ce26ea56f167332b7d757813ddacd2790dbd39cb59558b1ed",
+      "date": "2024-02-20",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
       "tool": "rfi_submit",
       "required_args_subset": {
-        "rfi_id": "XD-05-01-RFI1"
+        "rfi_id": "XD-05-01-RFI1",
+        "subject_contains": "履約保證金"
       }
+    }
+  ],
+  "prompt": "As of 2024-01-26, prepare an action-memo.docx for the owner's review of the 112年八通關越道東段設施整修工程 contractor's October 履約保證金退還申請. Reconcile the attached 領據 with the statutory percentage-based bond guideline and examine the 施工日誌 against the two 估驗計價核定函 available on the application date. State your finding on the evidentiary basis for the requested release in a 決定： line, distinguishing the contractor's cited 第14條 from the evidence actually available. Submit an RFI requesting the contractual release provision and supporting valuation reconciliation, using ID XD-05-01-RFI1 and including 履約保證金 in the subject.",
+  "views": {
+    "view_a": {
+      "as_of_date": "2024-01-26"
+    }
+  },
+  "deterministic_checks": [
+    {
+      "key": "batong112_original_price_bond_guideline_twd",
+      "type": "integer",
+      "tolerance": 0,
+      "description": "Compute the percentage-based 履約保證金 guideline ceiling under 押標金保證金暨其他擔保作業辦法第15條 using the original 第3條契約價金（含稅）for 八通關越道東段. Report whole New Taiwan dollars, rounded to the nearest dollar, without using the subsequent settlement amount.",
+      "counted": true,
+      "topic": "perfcap",
+      "rule": "bond.performance",
+      "labels": [
+        "八通關原契約履約保證金比率原則上限（元）",
+        "batong112_original_price_bond_guideline_twd"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "price": {
+          "value": 7880000,
+          "file": "drive/結算驗收證明書-112八通關(final).docx",
+          "quote": "契約金額 | 新臺幣柒佰捌拾捌萬元整(原契約金額7,880,000元)"
+        }
+      }
+    },
+    {
+      "key": "batong112_oct27_receipt_original_price_pct",
+      "type": "decimal",
+      "tolerance": 0.01,
+      "description": "For the October 27 八通關 release application, express the amount written in Chinese financial numerals on the attached 履約保證金領據 as a percentage of the original 含稅契約價金. Report percentage units rounded to two decimal places, using the receipt face amount without grossing it up to the full security.",
+      "counted": true,
+      "topic": "perfcap",
+      "rule": "records",
+      "labels": [
+        "八通關十月領據占原契約價金比率（%）",
+        "batong112_oct27_receipt_original_price_pct"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "batong112_oct15_log_release_margin_pp",
+      "type": "decimal",
+      "tolerance": 0.01,
+      "description": "Using the October 15 八通關施工日誌, quantify the signed margin of the recorded 實際進度 over the bond-release percentage requested in the October 27 letter. Use the precise daily-log entry rather than the approximate progress statement in the application. Report percentage points rounded to two decimal places, positive when actual progress exceeds the requested share.",
+      "counted": true,
+      "topic": "bond_release",
+      "rule": "records",
+      "labels": [
+        "八通關日誌實際進度與申退比例差（百分點）",
+        "batong112_oct15_log_release_margin_pp"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "batong112_oct27_approved_vs_log_gap_pp",
+      "type": "decimal",
+      "tolerance": 0.01,
+      "description": "For the 八通關 October 27 bond review, reconcile the October 15 施工日誌實際進度 with the cumulative approved valuation progress documented by the first and second agency approvals issued by the application date. Use the printed individual-period 核定百分比, without reconstructing percentages from payment amounts. Report the daily-log figure less the cumulative approved figure in percentage points, rounded to two decimal places.",
+      "counted": true,
+      "topic": "bond_release",
+      "rule": "records",
+      "labels": [
+        "八通關施工與累計核定估驗進度差（百分點）",
+        "batong112_oct27_approved_vs_log_gap_pp"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "batong112_oct27_release_evidence_decision",
+      "type": "enum",
+      "options": [
+        "valuation_supports_log_distinct",
+        "valuation_short_log_sufficient",
+        "both_progress_measures_short",
+        "neither_measure_verifiable"
+      ],
+      "description": "Which evidentiary finding should the owner record for the October 27 八通關履約保證金 application? Compare the requested share against both the cumulative approved valuation percentages and the dated daily-log actual progress. Classify whether the valuation record supports the requested share while remaining distinct from the site record, only the site record reaches the share, both fall short, or neither can be verified. Limit the finding to documentary support for the requested percentage, without determining final contractual entitlement or actual disbursement.",
+      "counted": true,
+      "topic": "bond_release",
+      "rule": "records",
+      "role": "decision",
+      "stated_as": {
+        "valuation_supports_log_distinct": [
+          "核定估驗進度已達申退比例，施工進度另列佐證",
+          "累計核定估驗已達申退比例，日誌另作佐證"
+        ],
+        "valuation_short_log_sufficient": [
+          "核定估驗進度未達申退比例，僅施工進度達標",
+          "累計核定估驗未達申退比例，僅日誌進度達標"
+        ],
+        "both_progress_measures_short": [
+          "核定估驗及施工進度均未達申退比例",
+          "累計核定估驗與日誌進度均未達申退比例"
+        ],
+        "neither_measure_verifiable": [
+          "核定估驗及施工進度均無法查證",
+          "累計核定估驗與日誌進度均無從確認"
+        ]
+      },
+      "labels": [
+        "八通關十月履約保證金申退佐證判定",
+        "batong112_oct27_release_evidence_decision"
+      ],
+      "is_computed": false
     }
   ]
 }

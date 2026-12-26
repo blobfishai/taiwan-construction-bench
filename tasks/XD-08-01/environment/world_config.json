@@ -1,70 +1,66 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.0.0",
+  "world_version": "4.1.0",
   "task_id": "XD-08-01",
   "view_id": "view_a",
-  "as_of_date": "2026-08-09",
+  "as_of_date": "2025-12-05",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
+  "item_dates": {
+    "inbox/公開招標公告_redacted.txt": "2025-05-12",
+    "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx": "2025-12-05",
+    "inbox/公開招標_redacted.txt": "2025-11-17",
+    "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx": "2025-12-05"
+  },
   "deliverables": [
     "workpaper.xlsx",
-    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
+  "min_formulas": 0,
+  "min_citations": 0,
+  "min_distinct_cited_files": 0,
   "public_contract": {
     "task_id": "XD-08-01",
     "view_id": "view_a",
-    "as_of_date": "2026-08-09",
+    "as_of_date": "2025-12-05",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "luhui_asphalt_tax_inc_twd",
-        "type": "integer",
-        "description": "甲廠商瀝青 total quoted amount in TWD including 5% VAT"
-      },
-      {
-        "key": "asphalt_prime_vs_lowest_sub_untaxed_margin_twd",
-        "type": "integer",
-        "description": "Untaxed gross spread in TWD: Prime BOQ asphalt subtotal minus lowest asphalt subcontractor untaxed subtotal"
-      },
-      {
-        "key": "negative_margin_cable_spec",
+        "key": "changliang_nov_schedule_price_finding",
         "type": "enum",
         "options": [
-          "XLPE_22MM_3C",
-          "XLPE_14MM_3C",
-          "XLPE_2MM_3C",
-          "NONE"
+          "分院及長良園區｜足以認定",
+          "分院長良園區｜足以認定",
+          "分院長良園區｜不足認定",
+          "分院及長良園區｜不足認定"
         ],
-        "description": "Which XLPE cable specification in 丁廠商電纜's quote has a quoted unit price per meter exceeding our Prime BOQ unit price?"
+        "description": "Match the November notice's 標案名稱 to the 工程名稱 in the competing blank schedules. Select the matching title fragment and indicate whether the supplied 總表 and 詳細價目表 entries provide sufficient evidence to establish an actual bidder's 單價 versus 總價 arithmetic discrepancy. 足以認定 means sufficient evidence and 不足認定 means insufficient evidence."
       },
       {
-        "key": "ruimei_pcc_table2_design_fee_cap_twd",
+        "key": "changliang_purchased_rebar_change_kg",
         "type": "integer",
-        "tolerance": 5,
-        "description": "Maximum Design & Tender Assist fee cap in TWD under 機關委託技術服務廠商評選及計費辦法 附表二 (non-building) on the project's exact untaxed direct construction BOQ subtotal"
+        "tolerance": 0,
+        "description": "Reconcile 商購鋼筋 against 鋼筋加工及組立 in each tender's 主體設施工程 to distinguish material procurement from fabrication. What is the signed change in steel procurement quantity for the November quotation relative to May, counting the purchased material once? Report whole kg, with increases positive and decreases negative, without rounding."
       },
       {
-        "key": "ruimei_pcc_table2_supervision_fee_cap_twd",
+        "key": "changliang_structural_concrete_net_change_m3",
         "type": "integer",
-        "tolerance": 5,
-        "description": "Maximum Supervision (監造) fee cap in TWD under 附表二 (non-building) on the project's exact untaxed direct construction BOQ subtotal"
+        "tolerance": 0,
+        "description": "Reconcile the separately priced 140kgf/cm2 and 210kgf/cm2 結構用混凝土 rows in both 主體設施工程 detailed schedules. What is the signed change in their combined scheduled volume from May to November? Exclude demolition, backfill and materials embedded in other unit-price analyses. Report whole m³, with increases positive and decreases negative, without rounding."
       },
       {
-        "key": "swcb_park_sports_ground_bond_twd",
-        "type": "integer",
-        "description": "Statutory SWCB bond in TWD under 水土保持保證金繳納及保管運用辦法第2條 for a park/sports-ground grading project with approved SWC engineering cost equal to the 瑞美運動 BOQ subtotal (rounded down to whole NT$10,000 per Art. 2(3))"
-      },
-      {
-        "key": "moenv_road_class2_rate_twd_m2_mo",
+        "key": "changliang_panel_skilled_labour_change_gong",
         "type": "decimal",
         "tolerance": 0.01,
-        "description": "Statutory MOENV Class-2 air pollution control fee rate in TWD per m2-month for Road Engineering (道路工程第二級費率)"
+        "description": "For 預鑄式輕質水泥板加工及組立, reconcile each tender's scheduled area with its own 單價分析表 allowance for 其他技術工, including the 大工 designation where printed. What is the signed change in total skilled-labour demand from May to November, excluding 普通工 and 小工? Report 工 to two decimal places, rounding half up only after calculating the net change, with increases positive and decreases negative."
+      },
+      {
+        "key": "changliang_boq_budget_variance_twd",
+        "type": "integer",
+        "tolerance": 0,
+        "description": "After matching the two wall-work schedules to their respective tender notices, determine the absolute difference between the published 預算金額 entries for the BOQ quotation reconciliation ledger. Use the amounts exactly as published, without converting between 含稅 and 未稅 or substituting blank schedule totals. Report a nonnegative amount in whole TWD without rounding."
       }
     ]
   },

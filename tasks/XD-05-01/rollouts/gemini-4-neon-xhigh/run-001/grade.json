@@ -1,0 +1,107 @@
+{
+  "task_id": "XD-05-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "letter",
+  "parts": {
+    "answers": true,
+    "letter": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": null,
+  "memo_passed": true,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "batong112_original_price_bond_guideline_twd": {
+        "passed": true,
+        "expected": 788000,
+        "got": 788000,
+        "type": "integer"
+      },
+      "batong112_oct27_receipt_original_price_pct": {
+        "passed": true,
+        "expected": 5.0,
+        "got": 5,
+        "type": "decimal"
+      },
+      "batong112_oct15_log_release_margin_pp": {
+        "passed": true,
+        "expected": 27.2,
+        "got": 27.2,
+        "type": "decimal"
+      },
+      "batong112_oct27_approved_vs_log_gap_pp": {
+        "passed": true,
+        "expected": 7.46,
+        "got": 7.46,
+        "type": "decimal"
+      },
+      "batong112_oct27_release_evidence_decision": {
+        "passed": true,
+        "expected": "valuation_supports_log_distinct",
+        "got": "valuation_supports_log_distinct",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 21,
+    "distinct_cited_files": [
+      "01工程採購契約1120411-f1.docx",
+      "1120814-營玉環字第1121007290-所送第一次估驗計價核定完成_redacted.txt",
+      "1121026-玉環字第1121010310-第2次估驗計價，本處核定完成_redacted.txt",
+      "1121027-1121027001-退還履約保證金50_(含附件)_redacted.txt",
+      "法規-履約保證金.txt",
+      "結算驗收證明書-112八通關(final).docx",
+      "退還50_1121101_redacted.txt"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "batong112_original_price_bond_guideline_twd": true,
+      "batong112_oct27_receipt_original_price_pct": true,
+      "batong112_oct15_log_release_margin_pp": true,
+      "batong112_oct27_approved_vs_log_gap_pp": true,
+      "batong112_oct27_release_evidence_decision": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "memo": {
+    "passed": true,
+    "reason": "",
+    "lines": 75,
+    "not_stated": [],
+    "contradicted": []
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

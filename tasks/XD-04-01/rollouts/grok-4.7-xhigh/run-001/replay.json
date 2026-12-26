@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 31,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-04-01",
+    "view_id": "view_a",
+    "as_of_date": "2023-09-27",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "96f92c1ab141e4f1be2f261ea447919effc6550ea384eb59fe02c75f8e92f2c7",
+    "visible_count": 2,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/東岳-議價單1120927_redacted.txt",
+      "inbox/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt"
+    ],
+    "opened_count": 2,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-04-01-RFI1",
+        "subject": "請提供112-d10-cc01第1次變更設計新增工作項目議價案之議價金額、歷次減價標價及底價完整價格紀錄",
+        "recipient_role": "AGENCY_PM",
+        "ruling_code": "GPA-52",
+        "rationale": "截至2023-09-27，玉環字第1121008935號函（發文日期中華民國112年9月22日）邀請東岳營造有限公司就「112年八通關越道東段設施整修工程」第1次變更設計新增工作項目限制性招標議價案辦理議價；簽認議價紀錄載明時間為112年09月27日上午10時30分，標的名稱及議價原則均限於第1次變更設計新增工作項目限制性招標議價。決標審查須以同一總價基礎之整數新臺幣比較議定金額與底價，並核對標價與歷次減價後之標價。現有議價單之標價（新臺幣柒 抬萱萬位仟伍五何陸拾零元整）、第一至第三次減價後之標價（仅見未填寫之拾萬仟佰拾元整欄位）、議定金額（新盡幣柒抬零闔擦仟零伯零 抬零元些）及議價過程敘述（新臺幣榮 拾零 萬故）仟零佰零檢學元整）均無法在不推認缺漏金額用字之前提下，得出整數新臺幣。結語底價「總價新臺幣 柒拾零萬捌仟零佰雪 拾零元整」之拾位為非金額用字「雪」，亦不能還原完整底價。請機關提供同一總價基礎、可辨識之完整價格紀錄，至少包括：議定金額、原標價與歷次減價後之標價、核定底價，以及議價紀錄所載電子資料傳輸議價之報價與減價原始資料，供完成決標審查。請勿以改寫後文字替代原始資料。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 4,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

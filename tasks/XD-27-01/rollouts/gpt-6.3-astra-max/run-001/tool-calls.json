@@ -1,0 +1,251 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33a88243ee427cda8e68f9da3d53db9b5cbd81b4503dce8732bca87b501651a7"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "bd057ca42434b521c87ca011b1d903729f1dea9adb360c6ec7bdb379918b3b98"
+  },
+  {
+    "seq": 3,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/3.預算彙整總表.pdf",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aa88f9daa23ad66c3ef7f7d03fccdd32821a88354a7f233a1c250b7484408ada"
+  },
+  {
+    "seq": 4,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/3.預算彙整總表.pdf",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aa88f9daa23ad66c3ef7f7d03fccdd32821a88354a7f233a1c250b7484408ada"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/4.統計表_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6952f2955a2437054c9dfeaf4fb14350d338f45278a932efff826d646b698c9e"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/5.概要表_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5d3355ecd2a3a74734daa159d8bb3ab440aceb9817290b3cfecafb213c219a09"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/5.概要表_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "184e4c98c8c55298803e881bb772d4a81ccefe6e19ae538818a8578505efcb50"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "inbox/3.預算彙整總表.pdf",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cd9acd14382bd93b2b3976653b99bcd2fc036a5bac65b72e0353abe112321e2b"
+  },
+  {
+    "seq": 9,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[19946561-19701000,159310+590000,749310-42525,19701000+706785,44726+21102+22172+203954+133534+82008,abs(-42525)+abs(0)+abs(73700)+abs(53530),-42525+0+73700+53530,44726-42525+0+73700+21102+22172+203954+133534+53530+82008,706785-(44726-42525+0+73700+21102+22172+203954+133534+53530+82008),749310-(44726+73700+21102+22172+203954+133534+53530+82008),749310+42525]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "29ac57dd2ca4cccb36d6b4da883358cea3d4be6967121ec05dc81c65ce6b7850"
+  },
+  {
+    "seq": 10,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[(Decimal(\"749310\") * 100 / Decimal(\"19701000\")).quantize(Decimal(\"0.01\"),rounding=ROUND_HALF_UP), (Decimal(\"749310\") * 100 / Decimal(\"19946561\")).quantize(Decimal(\"0.01\"),rounding=ROUND_HALF_UP), (Decimal(\"590000\") * 100 / Decimal(\"19701000\")).quantize(Decimal(\"0.01\"),rounding=ROUND_HALF_UP), (Decimal(\"791835\") * 100 / Decimal(\"19701000\")).quantize(Decimal(\"0.01\"),rounding=ROUND_HALF_UP), (Decimal(\"169755\") * 100 / Decimal(\"19701000\")).quantize(Decimal(\"0.01\"),rounding=ROUND_HALF_UP), (Decimal(\"507496\") * 100 / Decimal(\"19701000\")).quantize(Decimal(\"0.01\"),rounding=ROUND_HALF_UP), (Decimal(\"84705\") * 100 / Decimal(\"19701000\")).quantize(Decimal(\"0.01\"),rounding=ROUND_HALF_UP)]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "36a73828abf5f348cf98fea1aae7db87fe09c92b23f843473487ba5599b226b4"
+  },
+  {
+    "seq": 11,
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "item_code": "XD-27-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 114584,
+      "statutory_basis": "第一次契約變更設計（統計表所列契約依據第28條）。依預算彙整總表第(9)項「歷次契約變更加、減帳淨值」及統計表「壹.發包工作費」，扣除概要表第1至10項增減淨額。",
+      "notes": "2019-02-21｜壹.發包工作費，不含貳.間接工程費。契約變更淨增706,785元，概要表水保審查淨增507,496元、設計單位淨增84,705元，合計淨增592,201元。未列明細差額為正114,584元。兩表減帳均為42,525元，差額全在增帳。僅作勾稽，已含於變更後契約金額，不重複加計，亦不歸責設計單位。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8278062c06877e7d1f310ae05544d91a78d657746322c68b9f7ce0112a48fe48"
+  },
+  {
+    "seq": 12,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "shanfeng_signed_contract_addition_ratio_pct": 3.8,
+        "shanfeng_budget_vs_signed_base_gap_twd": 245561,
+        "shanfeng_design_fault_abs_change_twd": 169755,
+        "shanfeng_contract_vs_itemized_gap_twd": 114584,
+        "shanfeng_change_order_audit_ruling": "correct_ratio_base_and_confirm_within_limits",
+        "citations": [
+          {
+            "file": "inbox/3.預算彙整總表.pdf",
+            "quote": "原契約金額"
+          },
+          {
+            "file": "inbox/3.預算彙整總表.pdf",
+            "quote": "(1)契約簽訂後預算(發包)金額"
+          },
+          {
+            "file": "inbox/3.預算彙整總表.pdf",
+            "quote": "19,946,561.00\n   \n19,701,000.00"
+          },
+          {
+            "file": "inbox/3.預算彙整總表.pdf",
+            "quote": "(8 )歷次契約變更加帳累計【(3)+(7)】金額(元)\n占原契約總金額：3.76%\n(9 )歷次契約變更加、減帳淨值【(3)-(5)+(7)】金額(元)"
+          },
+          {
+            "file": "inbox/3.預算彙整總表.pdf",
+            "quote": "749,310.00\n      \n706,785.00"
+          },
+          {
+            "file": "inbox/4.統計表_redacted.txt",
+            "quote": "原預算"
+          },
+          {
+            "file": "inbox/4.統計表_redacted.txt",
+            "quote": "壹.發包工作費 19,946,561      19,701,000   19,701,000   1   749,310   - 42,525   706,785   20,407,785"
+          },
+          {
+            "file": "inbox/4.統計表_redacted.txt",
+            "quote": "第28條   無        300日曆天"
+          },
+          {
+            "file": "inbox/4.統計表_redacted.txt",
+            "quote": "貳.間接工程費    2,213,244     2,191,036   2,191,036    1    71,185          -    71,185    2,262,221"
+          },
+          {
+            "file": "inbox/4.統計表_redacted.txt",
+            "quote": "累計新增項目金額/原契約金額 = 590,000元 / 19,701,000 元 = 2.99% < 50%"
+          },
+          {
+            "file": "inbox/4.統計表_redacted.txt",
+            "quote": "累計增帳金額+—累計減帳— = (159,310 元 + 590,000 元) + |-42,525| 元 = 791,835 元"
+          },
+          {
+            "file": "inbox/4.統計表_redacted.txt",
+            "quote": "契約變更百分比=(累計增帳金額+—累計減帳—+累計新增項目金額)/原契約金額 = 791,835 元 / 19,701,000 元 = 4.02% < 5%"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "1.   本表增減數量或金額前以(+)(-)符號註明"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "2.   項目(1)(5)(6)(7)(8)(10)為簡易水土保持申報案現勘審查會議意見,金額合計 507,496元,比重(絕對值) +2.58%。"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "3.   項目(2)(3)(4)(9)為設計單位追加施作項目,金額合計 84,705元,比重(絕對值) +0.86%。"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "4.   未超過 公共工程委員會設計監造契約罰款 第十四條 第九款 「乙方計算數量錯誤或項目漏列,致該採購結算增加金額與減少金額絕對值合計,逾採購契約價金總額百分之五者"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "+44,726元        議紀錄意見(5)辦理"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "額-42,525元"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "格梁補強示意圖        修正格梁補強示意圖說D02                  無            無         無"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "格梁植筋           修正格梁植筋示意圖說D03                  無            無   保持申報案現勘審查會         無"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "更為使出舊抗風索       +73,700元"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "+21,102元            議紀錄意見(5)辦理"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "一.41 工防災設施         工防災設施        池施工防災設施           施金額金額+22,172"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "+203,954元           議紀錄意見(16)辦理"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "+133,534元"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "台金額+53,530元"
+          },
+          {
+            "file": "drive/5.概要表_redacted.txt",
+            "quote": "土設施金額+82,008   無   保持申報案現勘審查會        無"
+          }
+        ]
+      },
+      "workpaper_xlsx_b64_chars": 58636,
+      "workpaper_xlsx_sha256": "8d64ad758d35d246d035009421b02840e2a792b3bc1963dcf607de537a04683c"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ecf8037e1e86db8040ac936e40031a97bf46c5aa7e4803f664d4d933d50cefd5"
+  }
+]

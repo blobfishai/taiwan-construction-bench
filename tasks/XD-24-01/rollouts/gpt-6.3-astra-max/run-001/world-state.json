@@ -1,0 +1,35 @@
+{
+  "task_id": "XD-24-01",
+  "view_id": "view_a",
+  "as_of_date": "2026-01-15",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "00743926cc1e44a11dda4437e8f7f2cba6299278b4e1467f505811f57ef0bad6",
+  "visible_count": 2,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+    "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx"
+  ],
+  "opened_count": 2,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [
+    {
+      "rfi_id": "XD-24-01-RFI1",
+      "subject": "長良園區圍牆整建工程第（三）項土方挖除數量疑義｜請確認方格網計算式及設計單位核實之結案佐證",
+      "recipient_role": "SUPERVISOR",
+      "ruling_code": "XD-24-01-Q03",
+      "rationale": "114年度玉里分院長良園區圍牆整建工程，東岳營造有限公司於2026-01-08以鑫榮圍字第1150108001號函提出「土方挖除數量明顯不足」。隆成工程顧問有限公司2026-01-12發文之115隆（長良）字第1150112001號函說明二（三）請施工廠商以方格網法提供土方計算式，供設計單位核實現場土方，並說明現場整地平衡及優先包覆柱基礎、地樑。請監造單位確認，施工廠商提送方格網土方計算式時，是否須檢附方格網圖、現況測量高程、整地目標高程及分格挖填方明細？設計單位核實後，應以何種書面核實結果及數量差異處理紀錄作為結案依據？現有兩函未見計算式及核實結果，第（一）項整地方案與第（十三）項結構計算函分屬其他疑義，本項暫列待核實。"
+    }
+  ],
+  "submittal_dispositions": [],
+  "calc_calls": 1,
+  "submitted": true,
+  "has_workpaper_xlsx": true,
+  "tool_calls_used": 8,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

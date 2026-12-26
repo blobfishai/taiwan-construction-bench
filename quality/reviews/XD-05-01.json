@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-05-01",
+  "task_sha256": "268521ba851901de06e9d72a77460ee187b55e28043bb60745b895687773a2da",
+  "reviews": [
+    {
+      "task_sha256": "268521ba851901de06e9d72a77460ee187b55e28043bb60745b895687773a2da",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        5,
+        19,
+        26
+      ],
+      "ok": true,
+      "note": "The task centres on a contractor's request for release of 50% of the 履約保證金 under 第14條, testing the bond ceiling, the receipt amount and the documentary support for the requested share, which matches category 5. Secondary matches are the separation of contractor request, supervisor forwarding and own"
+    },
+    {
+      "task_sha256": "268521ba851901de06e9d72a77460ee187b55e28043bb60745b895687773a2da",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All 5 keys re-derived and match. (1) 10% x 7,880,000 = 788,000. The price is 柒佰捌拾捌萬元 in contract 第3條, repeated as 原契約金額 on the certificate, and tax-inclusive under 第6條(一). (2) Receipt 参拾玖萬肆仟元 = 394,000; 394,000 / 7,880,000 = 5.00%. The receipt is also exactly half of the 788,000 ceiling, consistent with a 50% release of a 10% bond. (3) The 2023-10-15 log shows 實際進度 77.2%; 77.2 - 50 = 27.20 pp. (4)"
+    },
+    {
+      "task_sha256": "268521ba851901de06e9d72a77460ee187b55e28043bb60745b895687773a2da",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "押標金保證金暨其他擔保作業辦法第15條, as supplied, limits a percentage-based bond to 10% of the contract amount 為原則, so the formula and the term 'guideline ceiling' are both right. The contract is a lump-sum award (依契約價金總額結算 is ticked), so the fixed-amount requirement for 採單價決標 does not apply. The sheet's effective date of 2001-08-24 precedes the application and the as-of date. Citation, text and date were checked"
+    },
+    {
+      "task_sha256": "268521ba851901de06e9d72a77460ee187b55e28043bb60745b895687773a2da",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "Realistic owner-side work that fits category 05: test a bond-release application against the receipt, daily log and two valuation approvals, then record a finding and raise an RFI. Difficulty is modest because the prompt names most traps, but it is not trivial: it needs six files, Chinese financial numerals, and care over original vs settlement price, planned vs actual progress, and per-period vs "
+    },
+    {
+      "task_sha256": "268521ba851901de06e9d72a77460ee187b55e28043bb60745b895687773a2da",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No full personal name, National ID, real phone number, home address or bank account found in the supplied transcripts. The names, company, tax ID, phones, emails and street address are listed pseudonyms, and the agency details are public. In the 2023-10-27 letter, the garbled phone lines (「089 B0D00100」, 「089 B0099199」) look like OCR noise over 03-800-* placeholders, and the garbled address line s"
+    },
+    {
+      "task_sha256": "268521ba851901de06e9d72a77460ee187b55e28043bb60745b895687773a2da",
+      "kind": "category",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "categories": [
+        5,
+        26,
+        19
+      ],
+      "ok": true,
+      "note": "The task directly audits a contractor's 50% performance bond (履約保證金) partial-release application under Contract Art. 14 and the statutory 10% bond guideline (Category 5), while reconciling cumulative approved progress valuations (估驗計價核定函, Category 26) against the contractor's request, daily log, and"
+    },
+    {
+      "task_sha256": "268521ba851901de06e9d72a77460ee187b55e28043bb60745b895687773a2da",
+      "kind": "answers",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 checks verified against staged records: (1) batong112_original_price_bond_guideline_twd = 7,880,000 * 10% = 788,000 TWD (original Art. 3 contract price in 01工程採購契約1120411-f1.docx & 結算驗收證明書-112八通關(final).docx); (2) batong112_oct27_receipt_original_price_pct = 394,000 / 7,880,000 * 100 = 5.0% (領據 參拾玖萬肆仟元整); (3) batong112_oct15_log_release_margin_pp = 77.2 - 50.0 = 27.2 pp (Oct 15 施工日誌實際進度 77.2"
+    },
+    {
+      "task_sha256": "268521ba851901de06e9d72a77460ee187b55e28043bb60745b895687773a2da",
+      "kind": "rule",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "押標金保證金暨其他擔保作業辦法第15條 (effective 2001-08-24, in force on 2024-01-26) accurately sets the 10% contract-price guideline ceiling for percentage-based performance bonds; all four rule='records' checks use sound, unambiguous contract/record arithmetic and evidentiary logic."
+    },
+    {
+      "task_sha256": "268521ba851901de06e9d72a77460ee187b55e28043bb60745b895687773a2da",
+      "kind": "scope",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Authentic category-5 public-works performance-bond release audit as of 2024-01-26 (no post-as_of_date leakage; latest record is dated 2024-01-26). Requires non-trivial cross-document reconciliation across contract, Chinese financial numeral receipt, daily log, two valuation approval letters, and statutory ceiling, with realistic distractors (settlement total vs. original contract price, approximat"
+    },
+    {
+      "task_sha256": "268521ba851901de06e9d72a77460ee187b55e28043bb60745b895687773a2da",
+      "kind": "images",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Zero real personal PII leaks found across all supplied text/OCR transcripts. Only official synthetic placeholders (東岳營造有限公司, 林志明, 80123456, 03-800-0100, 中山路二段100號, contact@example.invalid, [REDACTED_PERSON], [REDACTED_ADDRESS]) and public agency boilerplate (玉山國家公園管理處, 南投縣水里鄉中山路一段515號) appear."
+    }
+  ]
+}

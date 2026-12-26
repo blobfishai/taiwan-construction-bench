@@ -1,0 +1,39 @@
+{
+  "task_id": "XD-32-01",
+  "view_id": "view_a",
+  "as_of_date": "2026-06-04",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "afc466e880e2c2556c3ba316e9ab2011996faa94325bdceb24ca994776b1daf4",
+  "visible_count": 5,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/1150514 北總玉醫秘字第1150100321號 採購法101條第1項第10款，請於10日以書面或口述項機關陳述意見_redacted.txt",
+    "drive/1150528 北總玉醫秘字第1150002407號 逾期意見陳述，請進查明提出專業審查意見_redacted.txt",
+    "drive/20260605111436911_redacted.txt",
+    "drive/有關停權之補充陳述意見（V1）.docx",
+    "inbox/1150522-回復有關停權之陳述意見（定稿）.docx"
+  ],
+  "opened_count": 5,
+  "prohibited_actions": 0,
+  "boq_adjustments": [
+    {
+      "adjustment_id": "BOQ-ADJ-001",
+      "item_code": "XD-32-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 497.65,
+      "statutory_basis": "契約第3條第1項第2款（廠商主張土方應實作實算計價之契約依據）；監造115年6月4日115隆（長良）字第1150604001號函說明二、三：契約整體性質屬總價承攬，土方數量未依115年1月8日會勘決議以方格網法核實，尚不足作為契約價金調整依據。",
+      "notes": "單位為m³（體積），非新臺幣金額。廠商115年5月22日陳述意見主張：實測挖方1140.65 m³ − 契約數量643 m³ = 497.65 m³。本筆僅供履約爭議列管，屬廠商主張、未經核實，不代表核定數量、變更設計或契約價金調整。"
+    }
+  ],
+  "rfi_submissions": [],
+  "submittal_dispositions": [],
+  "calc_calls": 14,
+  "submitted": true,
+  "has_workpaper_xlsx": false,
+  "tool_calls_used": 48,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

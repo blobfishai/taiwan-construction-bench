@@ -1,27 +1,29 @@
 {
-  "contractor_note_typo_delta_twd": 30,
-  "corrected_final_disbursement_twd": 194870,
-  "monitoring_gross_margin_untaxed_twd": 190663,
-  "shanfeng_stamp_tax_twd": 3404,
-  "pcc03310_concrete_lot_increment_m3": 100,
-  "pcc03310_single_set_lower_bound_delta_kgf_cm2": 35,
-  "swcb_building_land_bond_pct": 30,
+  "batong112_deck_frame_first_submittal_width_shortfall_mm": 50,
+  "batong112_deck_frame_resubmittal_thickness_delta_mm": 0.3,
+  "batong112_deck_frame_submittal_cycle_elapsed_days": 34,
+  "batong112_second_submittal_remaining_a5_deviation": "profile_changed_channel_to_tube",
+  "batong112_first_submittal_formal_audit_disposition": "REJECT",
   "citations": [
     {
-      "file": "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-      "quote": "106 年度園區山屋維修工程"
+      "file": "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx",
+      "quote": "東段設施整修工程」C型鋼(C100#×2.3mm)材料設備送審資"
     },
     {
-      "file": "archive/型錄-TYD100-12-1規格書.pdf",
-      "quote": "TY DYNAMIC CO., LTD."
+      "file": "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx",
+      "quote": "壹.三.3.3-C型鋼 | C型鋼(100#*2.3) | 1.形式:C型鋼2.材質:鍍鋅3.尺寸:5×10cm | (契約規範相同） | 圖說A5"
     },
     {
-      "file": "archive/工地管理-工具分類標語.docx",
-      "quote": "15.假設工程【設備B(架.板)具】"
+      "file": "drive/A5_redacted.txt",
+      "quote": "不鏽鋼C型鋼骨架                         塑木收邊條"
     },
     {
-      "file": "drive/他案契約價目-石平部落文化廊道.xlsx",
-      "quote": "花蓮縣政府 4.3.1000.218"
+      "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+      "quote": "本公司依圖說編號:A5(佳心駐在所露營平台骨架)所示之"
+    },
+    {
+      "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+      "quote": "材料及斷面要求，提供不鏽鋼方管(10cm×10cm×2.0mm)送"
     }
   ]
 }

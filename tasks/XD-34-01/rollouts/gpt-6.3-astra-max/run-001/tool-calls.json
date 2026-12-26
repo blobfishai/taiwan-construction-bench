@@ -1,0 +1,534 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "85afb0c6378a60d1fe29e17cca252f7d438b6ebaf1232f2518c28563f8f2a733"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "9d49ad90993d863268effa24fa2dd359381543bc99aa46bb1ede194ec80ec07e"
+  },
+  {
+    "seq": 3,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7aab5a03d9d15013c17aef6a293e43899795f5e8bae17d10158fac40ceb7c8f6"
+  },
+  {
+    "seq": 4,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6a0657b3bdedbddd92c6da9da83076e9ecef1c0281c43ef5818074a0ee7c2509"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a02defa6ee04aaf26c10474815bcffe7d503ae51e89a423cdd43accc115ba4eb"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9d9c60ca01bfce8eafd7ffa2c356f0628dc521565da5a584767341b1a416b8c3"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ca5ea3474a540a04a319201bb40b003842cc0f0b953d729463b79acd02990e01"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ab9a830314b1dfd945ed3341dbb90cafa10d7a9c49451cf62c118df04e39899d"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "91ada0375522ee7bea3d3cdd008a203d8d6425fd0a3b4ff2b853126ba683b86e"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 240,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "30dbb9124b8d985dc2dbc2625d7d281a0908f198dc006a98ff00d342d482a17f"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 320,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "84b552d116ac6f76a7c7bd46137fcd7c6f066b4d4522742ba5383963431b2ce5"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 400,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d7b9ccb04dfefa53f12ea691e239aac22131dad86aa823ee0b3ced9cfbfe4727"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 480,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "80106bd18c07f70402833ed3dca6a007337ec6fd5d9d86e6b5af6ea145e54d24"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 560,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3a1b7706fe197c084e02817ffc2a19e6493194e695ff2c2a1387c2b031352302"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 640,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "82c1903e5b28f593441463a916e150ca2a8239396d46405a73f9cfeb95098b81"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 720,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f5599275ff2b7d23c9e499bfc5fc4b9812e198c0978ece4653f1c848b921e8dc"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 800,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c0c1ceb4e25d735b6ab0c0aea2c12e4238138116d4d4f7ec7686b57c02af39b3"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 880,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b5ffbf7f8b11052775b3fa53a883baefe8cf15326573b2db873da39a5d310b9f"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 960,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "936ca1f0539a667d85d01880c8efb1752d1106ee2c2a5d1b2ecda97f1a5d1b71"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 1040,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7f47118b25adc1057abbf59fb021ba20648bd2f1b4e44feae4a9a14b5897a4a6"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "offset": 1120,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e357e721a20ff93d0b9089bf44ba1be3dce9988ea5264f49a43730a16c7e56f9"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "2506589"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "077c3f5f39020a8bc3f8defe44760b06869a6abfa95fbcebc1694e337e5c82db"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "SD280W"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "576c90112226c822083b6611975d2512cb570438054cf9b8c5518bb08596b586"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "R008038"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "51805bf29d636097e7dd1afcfea431c3595754a6dca217c6518d8280147a7038"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "CNS 560:2018"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "08533b16e11d3ed75ba80e3d8a38fba0efa15038b03e2855a05c46d5a0ac429c"
+  },
+  {
+    "seq": 28,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[round(Decimal(\"28.720\")+Decimal(\"28.980\")+Decimal(\"28.460\"),2),7210+7130+14380,19510+9470,19130+4660+4670,380-338,481-420,31-18,338-280,494-420,round(494/338,2),329-280,33-18,round(481/329,2)]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a1046a62507b88f4fb7387b4e99da568049ba05601497abec02abeb7c6d1d45c"
+  },
+  {
+    "seq": 29,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[7210+7130+14380==28720,19510+9470==28980,19130+4660+4670==28460,(28720+28980+28460)/1000]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "64e2f50d96f264f6cb3444c438feab0946a070d31a81de5b1eb32b0ef6bf925c"
+  },
+  {
+    "seq": 30,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[0.7<=1.0<=1.4,0.7<=0.9<=1.4,10.1<=11.1,10.1<=11.1,3.3<=6.2,3.1<=6.2,1.48<=1.58<=1.64,280<=338<=380,494>=420,31>=18,round(494/338,2)==1.46,494/338>=1.25,1.46>=1.25]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b1aea34e7d75a7c19bdb23eaa66597a094c602f9de77365a598ad9aa7373a4f2"
+  },
+  {
+    "seq": 31,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[0.4<=0.7<=0.8,0.4<=0.6<=0.8,6.3<=6.7,6.3<=6.7,1.8<=3.7,2.0<=3.7,0.526<=0.553<=0.594,329>=280,481>=420,33>=18,481/329,481/329>=1.25]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a8523e1e04cc72cb4597a8f592c8d0779919dce1141c5562cd5029b26999d56b"
+  },
+  {
+    "seq": 32,
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "submittal_id": "XD-34-01-SUB1",
+      "disposition": "APPROVE",
+      "statutory_basis": "CNS 560:2018《鋼筋混凝土用鋼筋》（契約 YL1141029C）。依報告 2601882（D16 SD280W）及 2601941（D10 SD280）所列適用規範值，逐項核對節高、節距、間隙寬、單位質量、降伏點、抗拉強度、伸長率、適用之拉降比與 180° 彎曲結果。",
+      "notes": "2026-05-22 核准本次兩份柱梁試驗報告。佳暐實業有限公司工程材料實驗室（TAF 2641）未出具符合性聲明，由監造依實測值判定。D16 SD280W 降伏點 338（280–380）、抗拉強度 494（≥420）N/mm²、伸長率 31%（≥18%）、拉降比 1.46（≥1.25）。D10 SD280 降伏點 329（≥280）、抗拉強度 481（≥420）N/mm²、伸長率 33%（≥18%），由 481/329 另算拉降比約 1.46。兩試體兩側外形及單位質量均合格，斷點均在 B 區，180° 彎曲均無裂痕，無須複驗。北總玉醫秘字第1150000051號核定三份品質證明書共 86.16 TON，無放射性污染證明書不重複計量。核准範圍為本次試驗結果。251218D0022 所列 R008038 為 D16 SD280，報告 2601882 為 SD280W，應另以進料及取樣紀錄核對爐號與鋼種，不據此認定為同一爐批。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f06fee64e0e233701ff52cc3ee1dc3d1a33395f285ae75566bfa0ed1866555b0"
+  },
+  {
+    "seq": 33,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "changliang_mill_cert_total_tonnage": 86.16,
+        "d16_sd280w_yield_upper_margin_n_mm2": 42,
+        "d10_sd280_tensile_excess_n_mm2": 61,
+        "d16_sd280w_elongation_surplus_pct": 13,
+        "changliang_rebar_test_submittal_disposition": "APPROVE",
+        "citations": [
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "發文日期:中華民國115年1月13日\n發文字號:北總玉醫秘字第1150000051號"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "主旨:檢送貴公司提送「114年度玉里分院長良園區圍牆整建工\n程」(契約編號:YL1141029C)鋼筋(仟吉鐵材有限公\n司)材料核定資料1式3份,請查照。"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "二、旨揭工程貴公司提送材料送審資料,經監造廠商依權責\n審查符合契約約定,本院同意核定。\n三、隨函檢附核定之鋼筋材料送審資料正本各一份。"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "協勝發鋼鐵廠股份有限公司\nSHYEH SHENG FUAT STEEL & IRON WORKS CO., LTD\n品質證明書\nQUALITY TEST CERTIFICATE"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "251114D0032"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "總重量\nTOTAL\nWEIGHT(TON)\n12\n28.720"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "無放射性污染證明書\n編號:\n251114D0032"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "28.720"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "251218D0022"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "總重量\nTOTAL\nWEIGHT(TON)\n28.980"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "R008038 D16\nSD280"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "無放射性污染證明書\n1/1\n編號:251218D0022"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "28.980"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "251113D0049"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "總重量\nTOTAL\nWEIGHTCTON)\n28.460"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "2506589\nD10\nSD280"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "無放射性污染證明書\n1/1\n編號:251113D0049"
+          },
+          {
+            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+            "quote": "28.460"
+          },
+          {
+            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "佳暐實業有限公司 工程材料實驗室"
+          },
+          {
+            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "鋼筋混凝土用竹節鋼筋試驗報告\n*工程名稱:114年度玉里分院長良園區圍牆整建工程\n*業主:臺北榮民總醫院玉里分院\n*監造單位:隆成工程顧問有限公司"
+          },
+          {
+            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "送驗時間\n115/03/08 08:40"
+          },
+          {
+            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "會驗時間\n115/08/04 16:49"
+          },
+          {
+            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "D16\n1.0\n0.9\nSD280W\n0.7~1.4\n節距\n平均值\n(m)\nA側|B側\n*規範值\n10.110.1\n≤11.1"
+          },
+          {
+            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "間隙寬\n平均值\n(m)\nA側|B側\n*規範值\n3.3 3.1\n≤6.2\n單位\n質量\n(kg/m)\n試驗值\n*規範值\n1.58\n1.48~1.64"
+          },
+          {
+            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "降伏點\n抗拉\n強度\nNmm?\nN/mm?\n試驗值\n試驗值\n*規範值\n*規範值\n338\n494\n280~380\n420以上"
+          },
+          {
+            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "2641\n報告編號:2601882\n頁次:第01頁;共01頁\n收件日期:115/03/03 08:40\n試驗日期\n:115/03/04 16:49\n報告日期:115/03/04"
+          },
+          {
+            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "試驗方法:CNS 560:2018"
+          },
+          {
+            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "伸長率 拉降比\n%\n試驗值\n•試驗值\n*規範值*規範值\n31\n1.46\n18以上\n1.25以上"
+          },
+          {
+            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "B區\n彎曲\n試驗\n(180')\n試驗\n結果\n無裂痕"
+          },
+          {
+            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "附註:C1)本費驗室報告不具符合性聲明:若有耗供規範位時,該規範值僅供參書,合格之判定以會的會正兼需事整容。"
+          },
+          {
+            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "(3).本實驗室為公共工程材料實驗室認證服務計畫認可實驗室。\n(4). 本報告\"*部分為實驗室依據顧客所提供之資料登載。"
+          },
+          {
+            "file": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "D10\nSD280\n平均值\n(m)\nA側B側\n*規範值\n0.70.6\n0.4~0.8\n平均值\n(mm)\nA側 B側\n*規範值\n6.3 6.3\n≤6.7\n間隙寬\n平均值\n(m)\nA側 B側\n*規範值\n1.82.0\n≤3.7"
+          },
+          {
+            "file": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "報告編號:2601941\n頁次:第01頁;共01頁\n收件日期:115/03/05 09:40\n試驗日期:115/03/10 14:46\n報告日期:115/03/10"
+          },
+          {
+            "file": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "試驗方法:CNS 560:2018"
+          },
+          {
+            "file": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "單位\n降伏點\n抗拉\n質量\n強度\n伸長率 拉降比\n:斷點\n彎曲\n(kg/m)\nN/m?\nN/mm?\n區域\n試驗\n%\n(180\")"
+          },
+          {
+            "file": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "0. 553\n329\n481\n33\nB區\n無裂痕\n0.526-0.594 280以上420以上\n18以上\n1.2506589"
+          },
+          {
+            "file": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "附註:(1).本實驗室報告不具符合性罄明;若有捉供規範值時,該規範值僅供我考:拿挣之判定必發託單但實際要求為主。"
+          },
+          {
+            "file": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
+            "quote": "(3).本實驗室為公共工程材料實驗室認證服務計畫認可實驗室。\n(4). 本報告\"*\"部分為實驗室依據顧客所提供之資料登載。"
+          }
+        ]
+      },
+      "deliverable_markdown_chars": 1772,
+      "deliverable_markdown_sha256": "9061540e26d915b0ab777ebfce805aaab5707eb610255e64cd5093c97c5a885c",
+      "workpaper_xlsx_b64_chars": 85560,
+      "workpaper_xlsx_sha256": "fbd14e2e21d567f491ceebb08609843a3135aae044bf6dfff1bd4e4f0e2d4b39"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ecf3b3973decb232356ade0f29dcf386c74f42ca71e9f52c0474bd23642d3c38"
+  }
+]

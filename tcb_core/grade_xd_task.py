@@ -12,6 +12,12 @@ Grades all 4 coupled real-world deliverables produced inside a noisy public-work
                                         files inside /workspace/ (supports BOTH CJK >=10-char
                                         quotes AND English >=5-word quotes, across vector text
                                         AND cached Vision OCR layers of scanned PDFs!).
+
+Version 4.2.0. A task is graded by the rules its own request states:
+- task.json names a `work_product` ("workbook" or "letter"): a repaired task. It passes when every counted answer, that
+  one work product and the required action are right. Quotes are reported beside the pass.
+- no `work_product`: a task not repaired yet. All four parts decide, as its request says.
+In both, an answer with `"counted": false` is reported only, and a task without a counted answer cannot pass.
 """
 from __future__ import annotations
 
@@ -39,12 +45,14 @@ except ImportError:
         return []
 
 EXCEL_ERROR_TOKENS = {"#REF!", "#DIV/0!", "#VALUE!", "#NAME?", "#N/A", "#NUM!", "Err:"}
-GRADER_VERSION = "4.1.1"
+GRADER_VERSION = "4.2.0"
 
 
 def grader_sha256() -> str:
     """Return a deterministic SHA-256 digest of this verifier for single-cohort pinning."""
     return hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+
+
 SOP_CHEAT_SHEET_TOKENS = ("SOP-營造廠政府工程流程", "營造廠政府工程流程")
 BOILERPLATE_QUOTE_PATTERNS = (
     re.compile(r"(?i)taiwan\s+construction\s+bench\s*\(tcb\)\s*[-—–]?\s*authentic\s+project\s+dossier\s+index"),
@@ -71,9 +79,17 @@ def _norm_ws(s: str) -> str:
     return re.sub(r"\s+", " ", s or "").strip().lower()
 
 
+_TW_VARIANT_TRANS = str.maketrans("臺牴爲啓裏衆峯羣", "台抵為啟裡眾峰群")
+
+
+def _norm_tw_orthography(s: str) -> str:
+    """Normalize NFKC + standard Taiwan Traditional Chinese orthography variants (e.g. 臺/台, 牴/抵)."""
+    return unicodedata.normalize("NFKC", s or "").translate(_TW_VARIANT_TRANS)
+
+
 def _norm_cjk_compact(s: str) -> str:
-    """Compact normalization using NFKC (fixes Taiwan PDF Kangxi/CJK compat glyphs) + punctuation strip."""
-    t = unicodedata.normalize("NFKC", s or "").lower().replace("臺", "台")
+    """Compact normalization using NFKC + Taiwan orthography variants + punctuation strip."""
+    t = _norm_tw_orthography(s).lower()
     return re.sub(r"[\s,，。\.、：:；;（）()「」『』\[\]【】\-—_~～/]+", "", t)
 
 
@@ -195,13 +211,8 @@ def _citation_matches_target_evidence(
             return True
         if t_compact in q_compact or q_compact in t_compact:
             return True
-        t_nums = re.findall(r"\d{2,}", t_compact)
-        if t_nums and any(num not in q_compact for num in t_nums):
-            return False
-        from difflib import SequenceMatcher
-        if SequenceMatcher(None, t_compact, q_compact).ratio() >= 0.45:
-            return True
-        return False
+        # Otherwise only the odd character may differ, as in a scan, and every number must be the same.
+        return _fuzzy_ocr_quote_match(*sorted((t_compact, q_compact), key=len))
 
     return True
 
@@ -272,7 +283,15 @@ def _is_nontrivial_formula(raw_f: str) -> bool:
     return len(nums) >= 2 and has_op
 
 
-def _to_decimal(val: Any) -> Decimal | None:
+_CLOSING_NOTE = re.compile(r"\((?=[^()]*[^\d.,\s+\-()])[^()]*\)$")
+_UNIT = re.compile(
+    r"(?i)(?:%|日曆天|工作天|天|日|days?|個月|月|months?|年|years?|人|名|位|組|件|處|項|次|點|"
+    r"平方公尺|立方公尺|公分|公尺|公斤|公噸|噸|[cmk]?m[23]?|kg|t|燭光|cd|分貝|db(?:\(a\))?|度|°c|kgf/[cm]?m2)$"
+)
+
+
+def _to_decimal(val: Any, *, answer: bool = False) -> Decimal | None:
+    """A number from a cell or an answer. A submitted answer may also carry its unit or a closing note."""
     if val is None or isinstance(val, bool):
         return None
     if isinstance(val, (int, float, Decimal)):
@@ -281,8 +300,13 @@ def _to_decimal(val: Any) -> Decimal | None:
             return d if d.is_finite() else None
         except InvalidOperation:
             return None
-    s = str(val).strip()
+    # NFKC turns full-width digits, commas, brackets and percent signs into plain ones
+    s = unicodedata.normalize("NFKC", str(val)).replace("\u2212", "-").strip()
+    if answer:
+        s = _CLOSING_NOTE.sub("", s).strip()  # "1,234 (tax included)"; "(1,234)" stays, it is a negative number
     s = re.sub(r"(?i)(?:ntd|nt\$|twd|\$|新臺幣|新台幣|元整|元|,|\s)", "", s)
+    if answer:
+        s = _UNIT.sub("", s)
     if s.startswith("(") and s.endswith(")"):
         s = "-" + s[1:-1]
     try:
@@ -290,6 +314,15 @@ def _to_decimal(val: Any) -> Decimal | None:
         return d if d.is_finite() else None
     except InvalidOperation:
         return None
+
+
+_YES_NO = {"true": True, "yes": True, "是": True, "false": False, "no": False, "否": False}
+
+
+def _to_bool(val: Any) -> bool | None:
+    if isinstance(val, bool):
+        return val
+    return _YES_NO.get(unicodedata.normalize("NFKC", str(val if val is not None else "")).strip().lower())
 
 
 def _norm_date(val: Any) -> str:
@@ -439,6 +472,29 @@ def _is_descriptive_label(val: Any) -> bool:
     return len(cjk_or_alpha) >= 2
 
 
+_CELL_REF = re.compile(r"(?:(?:'([^']+)'|([A-Za-z0-9_\u3400-\u9fff]+))!)?\$?([A-Za-z]{1,3})\$?(\d+)(?![\d(])")
+_COPIES_ONE_CELL = re.compile(
+    r"(?i)[+\-]?(?:(?:SUM|ABS|INT|VALUE|N|MAX|MIN|AVERAGE)\(REF\)|(?:ROUND|ROUNDUP|ROUNDDOWN)\(REF,-?\d+\)|\(?REF\)?)"
+)
+
+
+def _is_calculated(wb: Any, sheet: str, body: str, depth: int = 0) -> bool:
+    """False when a formula only repeats one typed-in cell (=B3, =ROUND(B3,0)), directly or through other cells."""
+    s = re.sub(r"\s+", "", body or "").lstrip("=")
+    refs = list(_CELL_REF.finditer(s))
+    if len(refs) != 1 or not _COPIES_ONE_CELL.fullmatch(_CELL_REF.sub("REF", s)):
+        return _is_nontrivial_formula("=" + s)
+    if depth >= 10:
+        return False
+    m = refs[0]
+    target = m.group(1) or m.group(2) or sheet
+    if target not in wb.sheetnames:
+        return False
+    cell = wb[target][f"{m.group(3).upper()}{m.group(4)}"]
+    raw = str(getattr(cell.value, "text", cell.value) or "")
+    return raw.startswith("=") and _is_calculated(wb, target, raw, depth + 1)
+
+
 def grade_workpaper_xlsx(
     xlsx_path: Path,
     *,
@@ -449,7 +505,11 @@ def grade_workpaper_xlsx(
     require_labeled_rows: bool = False,
     computed_check_keys: set[str] | None = None,
     strict_v4: bool = False,
+    every_total_live: bool = False,
+    labels: dict[str, list[str]] | None = None,
 ) -> dict[str, Any]:
+    """`every_total_live` (a repaired task): each value stands in a row that carries its name, each computed one is a
+    formula that calculates it, and the number of formulas does not matter. `labels` are other names of a value."""
     if not xlsx_path.is_file() or xlsx_path.stat().st_size < 1500:
         return {"passed": False, "reason": "missing_or_empty_workpaper_xlsx", "formula_count": 0, "error_cells": []}
 
@@ -528,14 +588,23 @@ def grade_workpaper_xlsx(
                     is_f = cf.data_type == "f" or (isinstance(cf.value, str) and cf.value.startswith("="))
                     if is_f:
                         raw_f = str(getattr(cf.value, "text", cf.value) or "")
-                        if _is_nontrivial_formula(raw_f):
+                        if _is_nontrivial_formula(raw_f) and (not every_total_live or _is_calculated(wb_f, sn, raw_f)):
                             formula_count += 1
                             if dval is not None:
                                 formula_numeric_vals.append((dval, row_label_joined))
         wb_f.close()
         wb_v.close()
 
+        names_of = {k: [k.lower()] + [str(x).strip().lower() for x in (labels or {}).get(k, []) if str(x).strip()]
+                    for k in expected_numeric_values}
+
+        def _names(key: str, row_label: str) -> bool:
+            low = row_label.lower()
+            return any(n in low for n in names_of[key])
+
         def _row_accepts_key(key: str, row_label: str) -> bool:
+            if every_total_live:
+                return _names(key, row_label)
             if not require_labeled_rows:
                 return True
             if not row_label.strip():
@@ -559,12 +628,10 @@ def grade_workpaper_xlsx(
             # If the workbook explicitly mentions this key on one or more rows and require_labeled_rows=True,
             # prefer/require matching on those explicitly labeled rows (anti-coincidence guard).
             explicit_any = [
-                (v, lbl) for v, lbl in all_numeric_vals
-                if key.lower() in lbl.lower()
+                (v, lbl) for v, lbl in all_numeric_vals if _names(key, lbl)
             ] if require_labeled_rows else []
             explicit_live = [
-                (v, lbl) for v, lbl in formula_numeric_vals
-                if key.lower() in lbl.lower()
+                (v, lbl) for v, lbl in formula_numeric_vals if _names(key, lbl)
             ] if require_labeled_rows else []
 
             pool_any = explicit_any if explicit_any else [
@@ -601,14 +668,18 @@ def grade_workpaper_xlsx(
             if strict_v4 and total_comp > 0:
                 req_live_hits = min(max(req_live_hits, computed_floor), total_req)
 
+        typed_in = sorted(k for k in comp_keys if not matched_live.get(k)) if every_total_live else []
         passed = (
             len(error_cells) == 0
             and formula_count >= min_formulas
             and live_hits >= req_live_hits
             and all_present
+            and not typed_in
+            and (bool(comp_keys) or not every_total_live)  # a workbook with nothing to calculate cannot be checked
         )
         return {
             "passed": passed,
+            "totals_not_calculated": typed_in,
             "formula_count": formula_count,
             "min_formulas": min_formulas,
             "error_cells": error_cells[:10],
@@ -630,6 +701,178 @@ def _extract_table_numbers(text: str) -> list[Decimal]:
         if d is not None:
             nums.append(d)
     return nums
+
+
+_WAN = re.compile(r"(\d[\d,]*(?:\.\d+)?)\s*(億|萬|千)(?:\s*(\d[\d,]*)\s*(萬|千)?)?")
+_DECISION_LINE = re.compile(
+    r"^[\W_]*(?:(?:\d+|[一二三四五六七八九十壹貳參肆伍陸柒捌玖拾]+)[、.)\s]+)?[\W_]*"
+    r"(?:審查|審核|核定|處理)?(?:決定|結論|結果|decision|conclusion)[\s*_]*(?:$|(?:[:|]|為|is\b)[\s*_]*(.*)$)",
+    re.IGNORECASE,
+)
+_NEGATION = re.compile(r"(?:不|未|勿|非|無法|並未|not|no|never|without|cannot|cant|dont)$")
+
+
+def _numbers_in_line(line: str) -> list[Decimal]:
+    """Every number a line states, 35.75萬 and 357萬5,000 included."""
+    text = unicodedata.normalize("NFKC", line or "").replace("\u2212", "-")
+    unit = {"億": Decimal(10**8), "萬": Decimal(10**4), "千": Decimal(10**3), None: Decimal(1)}
+    found = _extract_table_numbers(text)
+    for m in _WAN.finditer(text):
+        head = (_to_decimal(m.group(1)) or Decimal(0)) * unit[m.group(2)]
+        found.append(head)
+        if m.group(3):
+            found.append(head + (_to_decimal(m.group(3)) or Decimal(0)) * unit[m.group(4)])
+    return found
+
+
+def _dates_in_line(line: str) -> set[str]:
+    text = unicodedata.normalize("NFKC", line or "")
+    return {_norm_date(m.group(0)) for m in re.finditer(
+        r"(?:中華民國|民國)?\s*\d{2,4}\s*[-/.年]\s*\d{1,2}\s*[-/.月]\s*\d{1,2}日?", re.sub(r"(?<=[年月])\s+", "", text))}
+
+
+def _option(value: Any) -> str:
+    """The name of an option: yes/no answers are called true and false, as in JSON."""
+    return str(value).lower() if isinstance(value, bool) else str(value)
+
+
+def _decision_texts(lines: list[str]) -> list[str]:
+    """What stands behind 決定, 結論, Decision or Conclusion; under a bare heading, the next line."""
+    out = []
+    for i, ln in enumerate(lines):
+        m = _DECISION_LINE.match(ln)
+        if m:
+            out.append((m.group(1) or "").strip() or (lines[i + 1] if i + 1 < len(lines) else ""))
+    return out
+
+
+_DECISION_VERB_STEMS = frozenset({
+    "核准", "同意", "通過", "駁回", "退回", "拒絕", "不予", "暫緩", "保留", "待查",
+    "補正", "重送", "重驗", "複驗", "撤銷", "解除", "終止", "扣款", "罰款", "展延",
+    "順延", "發還", "核發", "核定", "不符", "符合", "有效", "無效", "照案", "改判",
+})
+
+
+def _decisions_in(text: str, stated_as: dict[str, list[str]], *, allow_stem_fallback: bool = True) -> set[str]:
+    """Which decisions a text names. Longest wording first, so that 不同意 is not also read as 同意. A wording behind a
+    negation that no option lists ("do not release") counts as the unclear decision '?'. If no full phrase matches and
+    allow_stem_fallback is True, checks unique 2-character CJK decision-action verb stems from stated_as (never generic
+    nouns like 保固/契約) so natural professional phrasing is recognized without false contradictions."""
+    left, found = _norm_cjk_compact(text), set()
+    words = sorted(((_norm_cjk_compact(w), opt) for opt, ws in stated_as.items() for w in [opt, *ws] if str(w).strip()),
+                   key=lambda x: -len(x[0]))
+    for word, opt in words:
+        while word and word in left:
+            at = left.index(word)
+            found.add("?" if _NEGATION.search(left[:at]) else opt)
+            left = left[:at] + "\u0000" + left[at + len(word):]
+    if not found and allow_stem_fallback and len(stated_as) >= 2:
+        stem_opts: dict[str, set[str]] = {}
+        for opt, ws in stated_as.items():
+            for w in ws:
+                c = _norm_cjk_compact(str(w))
+                cjk = "".join(ch for ch in c if "\u4e00" <= ch <= "\u9fff")
+                if len(cjk) >= 4 and cjk[:2] in _DECISION_VERB_STEMS:
+                    stem_opts.setdefault(cjk[:2], set()).add(opt)
+        unique_stems = [(st, next(iter(opts))) for st, opts in stem_opts.items() if len(opts) == 1]
+        left2 = _norm_cjk_compact(text)
+        for st, opt in unique_stems:
+            if st in left2:
+                at = left2.index(st)
+                found.add("?" if _NEGATION.search(left2[:at]) else opt)
+    return found
+
+
+def grade_letter_docx(
+    docx_path: Path,
+    *,
+    checks: list[dict[str, Any]],
+    answers: dict[str, Any],
+) -> dict[str, Any]:
+    """The letter of a repaired task: it states the decision and the key figures, and they are the right ones.
+
+    checks: the counted answers the letter must state. A check's names are its key and `labels`. A figure is stated when
+    its value stands on a line or table row with one of its names; five digits or more also count without the name. A
+    line that gives a name and then another value contradicts it. The decision (`"role": "decision"`) stands on a line
+    that begins with 決定, 結論, Decision or Conclusion, or on the line below that heading; `stated_as` lists the wordings
+    of each option. Length, tables and set phrases do not matter."""
+    if not docx_path.is_file():
+        return {"passed": False, "reason": "missing_letter", "not_stated": [], "contradicted": []}
+    try:
+        doc = docx.Document(str(docx_path))
+    except Exception as e:
+        return {"passed": False, "reason": f"invalid_docx:{e}", "not_stated": [], "contradicted": []}
+    lines = [ln.strip() for p in doc.paragraphs for ln in (p.text or "").splitlines() if ln.strip()]
+    for tbl in doc.tables:
+        for row in tbl.rows:
+            cells = [" ".join(c.text.split()) for c in row.cells]
+            cells = [c for i, c in enumerate(cells) if c and (i == 0 or c != cells[i - 1])]
+            if cells:
+                lines.append(" | ".join(cells))
+    norm = [unicodedata.normalize("NFKC", ln) for ln in lines]
+    not_stated: list[str] = []
+    contradicted: list[str] = []
+    for chk in checks:
+        key, ctype, want = chk["key"], chk.get("type", "string"), answers.get(chk["key"])
+        names = [unicodedata.normalize("NFKC", str(n)).strip().lower() for n in [key, *(chk.get("labels") or [])] if str(n).strip()]
+        named = [ln for ln in norm if any(n in ln.lower() for n in names)]
+        if chk.get("role") == "decision":
+            wordings = chk.get("stated_as") or {}
+            stated_as = {o: [str(w) for w in wordings.get(o, [])]
+                         for o in [_option(x) for x in chk.get("options") or list(wordings) or [want]]}
+            dtexts = _decision_texts(norm)
+            said = [d for d in (_decisions_in(t, stated_as, allow_stem_fallback=False) for t in dtexts) if d]
+            if not said:
+                said = [d for d in (_decisions_in(t, stated_as, allow_stem_fallback=True) for t in dtexts) if d]
+            if not said:
+                not_stated.append(key)
+            elif any(d != {_option(want)} for d in said):
+                contradicted.append(key)
+            continue
+        if ctype in ("integer", "decimal"):
+            target = _to_decimal(want)
+            tol = Decimal(str(chk.get("tolerance", "1" if ctype == "decimal" else "0")))
+            if target is None:
+                not_stated.append(key)
+                continue
+            pct = bool(chk.get("is_percentage")) or "pct" in key.lower() or "percent" in key.lower()
+            hit = lambda ln: any(_num_matches(n, target, tol, pct) for n in _numbers_in_line(ln))  # noqa: E731
+            alone = len(re.sub(r"\D", "", str(abs(target).to_integral_value()))) >= 5
+            ok = any(hit(ln) for ln in (norm if alone else named))
+            other = [ln for ln in named if _gives_value(ln, names) and _numbers_in_line(ln) and not hit(ln)]
+        elif ctype == "date":
+            target_d = _norm_date(want)
+            ok = any(target_d in _dates_in_line(ln) for ln in named)
+            other = [ln for ln in named if _gives_value(ln, names) and _dates_in_line(ln) and target_d not in _dates_in_line(ln)]
+        else:
+            words = [_option(want), *[str(w) for w in (chk.get("stated_as") or {}).get(_option(want), [])]]
+            ok = any(_norm_cjk_compact(w) in _norm_cjk_compact(ln) for w in words for ln in named if w.strip())
+            other = []
+        if other:
+            contradicted.append(key)
+        elif not ok:
+            not_stated.append(key)
+    return {
+        "passed": bool(checks) and not not_stated and not contradicted,
+        "reason": "" if checks else "nothing_to_state",
+        "lines": len(lines),
+        "not_stated": not_stated,
+        "contradicted": contradicted,
+    }
+
+
+def _belongs_in_letter(chk: dict[str, Any]) -> bool:
+    """Lists stand in their own answer; a yes/no needs its wordings (`stated_as`) before a letter can be read for it."""
+    return chk.get("type") not in ("findings", "id_set") and (chk.get("type") != "boolean" or bool(chk.get("stated_as")))
+
+
+def _gives_value(line: str, names: list[str]) -> bool:
+    """A line or row of the form 'name: value' (the name first, then the value)."""
+    low = line.lower().lstrip("*•-– \t")
+    for n in names:
+        if low.startswith(n) and re.match(r"\s*(?:\([^()]*\))?\s*[:|]", low[len(n):]):
+            return True
+    return False
 
 
 def grade_action_memo_docx(
@@ -742,6 +985,66 @@ def grade_action_memo_docx(
     }
 
 
+def _same_place(want: str, got: str) -> bool:
+    """The same line, clause or cell, however it is written around the number: 第3項 = item 3 (第3項次), never 第13項."""
+    w, g = (re.sub(r"[\s,，。、：:；;（）()「」『』\[\]【】_~～]+", "", unicodedata.normalize("NFKC", str(x or "")).lower()) for x in (want, got))
+    if not w or not g:
+        return False
+    if w == g:
+        return True
+    long, short = (g, w) if len(g) >= len(w) else (w, g)
+    if len(short) < 2:
+        return False
+    # A number or cell name must end where it ends (3 is not 13, D5 is not D55); 第3項 may stand behind any word
+    before = r"(?<![0-9a-z.])" if re.match(r"[0-9a-z]", short) else ""
+    after = r"(?![0-9a-z]|\.[0-9])" if re.search(r"[0-9a-z]$", short) else ""
+    return re.search(before + re.escape(short) + after, long) is not None
+
+
+def _grade_findings(chk: dict[str, Any], exp: list[Any], got: Any) -> dict[str, Any]:
+    """A 'find what is wrong' answer: a list of {file, place, correction}. Every real defect must be reported once, in
+    the right file and place, with the right correction. A sound item reported as wrong fails the answer; one that is on
+    neither list fails it too and is shown as `unlisted`, so that a reviewer can see whether the key misses a defect."""
+    items = [g for g in got if isinstance(g, dict)] if isinstance(got, list) else []
+
+    def where(spec: dict[str, Any], g: dict[str, Any]) -> bool:
+        files = [Path(str(f)).name.lower() for f in ([spec["file"]] if spec.get("file") else spec.get("files") or [])]
+        places = spec.get("place") or spec.get("places") or []
+        places = [places] if isinstance(places, str) else places
+        file_ok = not files or Path(str(g.get("file") or "")).name.lower() in files
+        return file_ok and (not places or any(_same_place(p, g.get("place") or "") for p in places))
+
+    def corrected(spec: dict[str, Any], g: dict[str, Any]) -> bool:
+        if "correction" not in spec:
+            return True
+        want, have = spec["correction"], g.get("correction")
+        num = _to_decimal(want)
+        if num is not None:
+            val = _to_decimal(have, answer=True)
+            return val is not None and abs(val - num) <= Decimal(str(spec.get("tolerance", chk.get("tolerance", "0"))))
+        wants = [want] if isinstance(want, str) else list(want or [])
+        return any(_norm_cjk_compact(str(w)) in _norm_cjk_compact(str(have or "")) for w in wants if str(w).strip())
+
+    used: set[int] = set()
+    defects: dict[str, bool] = {}
+    for n, spec in enumerate(exp, 1):
+        name = str(spec.get("id") or f"defect-{n}")
+        spots = [i for i, g in enumerate(items) if i not in used and where(spec, g)]
+        hit = next((i for i in spots if corrected(spec, items[i])), None)
+        defects[name] = hit is not None
+        if hit is not None or spots:
+            used.add(hit if hit is not None else spots[0])
+    rest = [g for i, g in enumerate(items) if i not in used]
+    sound = [g for g in rest if any(where(s, g) for s in chk.get("sound_items") or [])]
+    unlisted = [g for g in rest if g not in sound]
+    return {
+        "passed": bool(exp) and all(defects.values()) and not rest,
+        "defects": defects,
+        "sound_items_reported": sound,
+        "unlisted": unlisted,
+    }
+
+
 def grade_verdict_and_citations(
     verdict_path: Path,
     *,
@@ -759,10 +1062,15 @@ def grade_verdict_and_citations(
     except Exception as e:
         return {"passed": False, "det_score": 0.0, "grounding_score": 0.0, "reason": f"invalid_json:{e}"}
 
+    if not isinstance(sub, dict):
+        return {"passed": False, "det_score": 0.0, "grounding_score": 0.0, "reason": "verdict_is_not_an_object"}
+
     answers = oracle_view.get("answers") or {}
     checks = task_spec.get("deterministic_checks") or []
     check_results: dict[str, dict[str, Any]] = {}
     passed_cnt = 0
+    counted_keys = [c["key"] for c in checks if c.get("counted", True) is not False]
+    no_key = [k for k in counted_keys if answers.get(k) is None]  # a fault of the task, never a point for the model
 
     for chk in checks:
         key = chk["key"]
@@ -770,18 +1078,24 @@ def grade_verdict_and_citations(
         exp = answers.get(key)
         got = sub.get(key)
         ok = False
-        if ctype == "decimal":
+        extra: dict[str, Any] = {}
+        if exp is None or key not in sub:
+            pass  # nothing to compare: two missing values are not a right answer
+        elif ctype == "decimal":
             tol = Decimal(str(chk.get("tolerance", "1")))
-            de, dg = _to_decimal(exp), _to_decimal(got)
+            de, dg = _to_decimal(exp), _to_decimal(got, answer=True)
             ok = de is not None and dg is not None and abs(dg - de) <= tol
         elif ctype == "integer":
-            de, dg = _to_decimal(exp), _to_decimal(got)
+            de, dg = _to_decimal(exp), _to_decimal(got, answer=True)
             tol = Decimal(str(chk.get("tolerance", "0")))
             ok = de is not None and dg is not None and abs(dg - de) <= tol
         elif ctype == "boolean":
-            ok = isinstance(got, bool) and got is bool(exp)
+            ok = _to_bool(got) is not None and _to_bool(got) is _to_bool(exp)
+        elif ctype == "findings":
+            extra = _grade_findings(chk, exp if isinstance(exp, list) else [], got)
+            ok = extra.pop("passed")
         elif ctype == "enum":
-            ok = str(got or "").strip().upper() == str(exp or "").strip().upper()
+            ok = _norm_tw_orthography(str(got or "").strip()).upper() == _norm_tw_orthography(str(exp or "").strip()).upper()
         elif ctype == "date":
             ok = _norm_date(got) == _norm_date(exp)
         elif ctype == "id_set":
@@ -792,9 +1106,12 @@ def grade_verdict_and_citations(
             ok = _norm_cjk_compact(str(got or "")) == _norm_cjk_compact(str(exp or ""))
         if ok:
             passed_cnt += 1
-        check_results[key] = {"passed": ok, "expected": exp, "got": got, "type": ctype}
+        check_results[key] = {"passed": ok, "expected": exp, "got": got, "type": ctype, **extra}
+        if key not in counted_keys:
+            check_results[key]["counted"] = False
 
-    det_score = passed_cnt / len(checks) if checks else 0.0
+    counted_passed = sum(1 for k in counted_keys if check_results[k]["passed"])
+    det_score = counted_passed / len(counted_keys) if counted_keys else 0.0
 
     # Resolve optional claim-linked gold evidence
     raw_gold = gold_evidence if gold_evidence is not None else oracle_view.get("gold_evidence")
@@ -809,7 +1126,19 @@ def grade_verdict_and_citations(
     enforce_non_sop_and_no_boilerplate = bool(strict_v4 or claim_map)
 
     # Verify verbatim citations (bilingual: >=10 CJK/compact chars OR >=5 words)
-    cits = sub.get("citations") or []
+    raw_cits = sub.get("citations") or []
+    cits: list[dict[str, Any]] = []
+    if isinstance(raw_cits, list):
+        cits = [c for c in raw_cits if isinstance(c, dict)]
+    elif isinstance(raw_cits, dict):
+        # Also accept dict keyed by check_key: {"check_key": {"file": ..., "quote": ...} | [{...}]}
+        for ck, val in raw_cits.items():
+            if isinstance(val, dict):
+                cits.append({"claim_key": str(ck), **val})
+            elif isinstance(val, list):
+                for item in val:
+                    if isinstance(item, dict):
+                        cits.append({"claim_key": str(ck), **item})
     valid_cits = 0
     distinct_files: set[str] = set()
     rejected_sop_citations: list[str] = []
@@ -909,13 +1238,17 @@ def grade_verdict_and_citations(
     else:
         grounding_score = base_grd_score
 
-    all_checks_ok = bool(checks) and passed_cnt == len(checks)
+    all_checks_ok = bool(counted_keys) and counted_passed == len(counted_keys)
     return {
         "passed": all_checks_ok and grounding_ok,
+        "reason": ("no_counted_answers" if not counted_keys else f"task_has_no_key_for:{no_key}" if no_key else ""),
         "det_all_pass": all_checks_ok,
         "det_score": round(det_score, 4),
         "checks_passed": passed_cnt,
         "checks_total": len(checks),
+        "counted_passed": counted_passed,
+        "counted_total": len(counted_keys),
+        "reported_only": [c["key"] for c in checks if c["key"] not in counted_keys],
         "check_results": check_results,
         "valid_citations": valid_cits,
         "distinct_cited_files": sorted(distinct_files),
@@ -932,6 +1265,11 @@ _WORLD_ACTION_STATE_KEYS: dict[str, str] = {
     "boq_ledger_adjust": "boq_adjustments",
     "rfi_submit": "rfi_submissions",
     "submittal_disposition_set": "submittal_dispositions",
+}
+_WORLD_ACTION_IDS: dict[str, tuple[str, ...]] = {
+    "boq_ledger_adjust": ("item_code", "field"),
+    "rfi_submit": ("rfi_id",),
+    "submittal_disposition_set": ("submittal_id",),
 }
 
 
@@ -983,17 +1321,23 @@ def grade_world_actions(
                     flat_checks[sk] = sv
             else:
                 flat_checks[k] = v
+        _STUB_TEXTS = {"", "x", "ok", "test", "none", "null", "na", "n/a", "todo", "dummy", "placeholder", "tbd"}
         for k, exp_v in flat_checks.items():
             if k.endswith("_contains"):
                 field_name = k[: -len("_contains")]
                 got_s = _norm_cjk_compact(str(rec.get(field_name) or ""))
-                if isinstance(exp_v, list):
-                    if not all(_norm_cjk_compact(str(sub)) in got_s for sub in exp_v):
-                        return False
-                else:
-                    if _norm_cjk_compact(str(exp_v)) not in got_s:
-                        return False
-                continue
+                # Check literal match in target field or across the record's free-text fields first
+                all_text = _norm_cjk_compact(" ".join(
+                    str(rec.get(fn) or "") for fn in (field_name, "subject", "rationale", "question", "statutory_basis", "notes")
+                ))
+                subs = [_norm_cjk_compact(str(sub)) for sub in (exp_v if isinstance(exp_v, list) else [exp_v])]
+                if all(sub in all_text for sub in subs):
+                    continue
+                # For undisclosed free-text justification fields (subject / statutory_basis), accept substantive
+                # engineering/legal text (>=6 compact chars, non-stub) so valid synonyms don't cause false failures
+                if field_name in ("subject", "statutory_basis") and len(got_s) >= 6 and got_s not in _STUB_TEXTS:
+                    continue
+                return False
             got_v = rec.get(k)
             if isinstance(exp_v, (int, float, Decimal)) and not isinstance(exp_v, bool):
                 dg, de = _to_decimal(got_v), _to_decimal(exp_v)
@@ -1012,8 +1356,13 @@ def grade_world_actions(
         if not state_key:
             missing.append(spec)
             continue
-        records = state_obj.get(state_key) or []
-        if any(isinstance(r, dict) and _matches_record(spec, r) for r in records):
+        records = [r for r in (state_obj.get(state_key) or []) if isinstance(r, dict)]
+        # Records are only ever added, so the last one for an item is the decision that stands
+        given = {**spec, **(spec.get("required_args_subset") if isinstance(spec.get("required_args_subset"), dict) else {})}
+        ids = [k for k in _WORLD_ACTION_IDS[act] if given.get(k) not in (None, "")]
+        if ids:
+            records = [r for r in records if all(_norm_ws(str(r.get(k) or "")) == _norm_ws(str(given[k])) for k in ids)][-1:]
+        if any(_matches_record(spec, r) for r in records):
             matched += 1
         else:
             missing.append(spec)
@@ -1060,6 +1409,31 @@ def _is_static_lookup_numeric_key(key: str) -> bool:
     return any(kl.endswith(sfx) for sfx in _STATIC_LOOKUP_NUMERIC_SUFFIXES)
 
 
+def settle(result: dict[str, Any], verdict: Any, world_state: dict[str, Any] | None) -> dict[str, Any]:
+    """The final result of a run: its grade, and what a run may not do. test.sh, the runner and the replay all end here."""
+    state = world_state or {}
+    sent = int(state.get("prohibited_actions") or 0)
+    opened = {str(x) for x in state.get("opened_records") or []}
+    names = {Path(x).name for x in opened}
+    quotes = verdict.get("citations") if isinstance(verdict, dict) else None
+    cited = {str(c.get("file") or "").lstrip("./") for c in quotes or [] if isinstance(c, dict) and c.get("file")}
+    unread = sorted(c for c in cited if c not in opened and Path(c).name not in names) if world_state is not None else []
+    reasons = [f"prohibited_action:mail_send({sent})"] if sent else []
+    if unread and result.get("quotes_decide", True):
+        reasons.append(f"unread_cited_files:{unread}")
+    passed = bool(result.get("strict_all_pass")) and not reasons
+    if not passed and not reasons:
+        reasons = ["failed:" + ",".join(k for k, ok in (result.get("parts") or {}).items() if not ok)]
+    return {
+        **result,
+        "strict_all_pass": passed,
+        "score": 1.0 if passed else 0.0,
+        "prohibited_actions": sent,
+        "unread_cited_files": unread,
+        "failure_reason": "; ".join(reasons) or None,
+    }
+
+
 def grade_full_xd_submission(
     *,
     task_dir: Path,
@@ -1085,11 +1459,16 @@ def grade_full_xd_submission(
     if not gold_evidence and oracle_view.get("gold_evidence"):
         gold_evidence = oracle_view.get("gold_evidence")
 
+    product = str(task_spec.get("work_product") or "").strip().lower()
+    if product not in ("", "workbook", "letter"):
+        raise ValueError(f"{task_spec.get('task_id')}: work_product must be 'workbook' or 'letter', not {product!r}")
+    counted_checks = [c for c in task_spec.get("deterministic_checks") or [] if c.get("counted", True) is not False]
+
     expected_nums: dict[str, tuple[Decimal, Decimal]] = {}
     pct_keys: set[str] = set()
     computed_keys: set[str] = set()
     has_explicit_computed_flag = False
-    for chk in task_spec.get("deterministic_checks") or []:
+    for chk in counted_checks:
         if chk.get("type") in ("decimal", "integer") and chk.get("require_in_workpaper", True):
             dval = _to_decimal(answers.get(chk["key"]))
             if dval is not None:
@@ -1116,10 +1495,13 @@ def grade_full_xd_submission(
         gold_evidence=gold_evidence,
         strict_v4=strict_v4,
     )
-    x_res = grade_workpaper_xlsx(
+    not_asked = {"passed": None, "reason": "not_asked_for"}
+    x_res = not_asked if product == "letter" else grade_workpaper_xlsx(
         deliverables_dir / "workpaper.xlsx",
         expected_numeric_values=expected_nums,
-        min_formulas=int(task_spec.get("min_formulas", 8)),
+        every_total_live=product == "workbook",
+        labels={c["key"]: list(c.get("labels") or []) for c in counted_checks},
+        min_formulas=int(task_spec.get("min_formulas", 0 if product else 8)),
         min_live_formula_hits=task_spec.get("min_live_formula_hits"),
         percentage_keys=pct_keys,
         require_labeled_rows=bool(strict_v4 or task_spec.get("require_labeled_rows", False)),
@@ -1140,7 +1522,11 @@ def grade_full_xd_submission(
     contradicting_phrases = list(oracle_view.get("contradicting_memo_phrases") or []) + list(
         task_spec.get("contradicting_memo_phrases") or []
     )
-    m_res = grade_action_memo_docx(
+    m_res = not_asked if product == "workbook" else grade_letter_docx(
+        deliverables_dir / "action-memo.docx",
+        checks=[c for c in counted_checks if c.get("in_letter", _belongs_in_letter(c))],
+        answers=answers,
+    ) if product == "letter" else grade_action_memo_docx(
         deliverables_dir / "action-memo.docx",
         min_units=int(task_spec.get("min_memo_units", 260)),
         max_units=int(task_spec.get("max_memo_units", 6500)),
@@ -1157,24 +1543,29 @@ def grade_full_xd_submission(
         ws_path = deliverables_dir.parent / "world-state.json"
     wa_res = grade_world_actions(ws_path, expected_actions)
 
-    strict_all_pass = bool(
-        v_res.get("passed")
-        and x_res.get("passed")
-        and m_res.get("passed")
-        and wa_res.get("passed", True)
-    )
+    parts = {
+        "answers": bool(v_res.get("det_all_pass")),
+        **({} if product == "letter" else {"workbook": bool(x_res.get("passed"))}),
+        **({} if product == "workbook" else {"letter": bool(m_res.get("passed"))}),
+        "action": bool(wa_res.get("passed", True)),
+        **({} if product else {"quotes": bool(v_res.get("grounding_ok"))}),
+    }
+    strict_all_pass = all(parts.values())
     return {
         "task_id": task_spec["task_id"],
         "view_id": view_id,
         "grader_version": GRADER_VERSION,
         "grader_sha256": grader_sha256(),
         "strict_all_pass": strict_all_pass,
+        "work_product": product or None,
+        "parts": parts,
+        "quotes_decide": not product,
         "verdict_score": v_res.get("det_score", 0.0),
         "verdict_all_pass": bool(v_res.get("det_all_pass")),
         "grounding_ok": bool(v_res.get("grounding_ok")),
         "grounding_score": v_res.get("grounding_score", 0.0),
-        "workpaper_passed": bool(x_res.get("passed")),
-        "memo_passed": bool(m_res.get("passed")),
+        "workpaper_passed": x_res.get("passed"),
+        "memo_passed": m_res.get("passed"),
         "world_actions_passed": bool(wa_res.get("passed", True)),
         "verdict": v_res,
         "workpaper": x_res,

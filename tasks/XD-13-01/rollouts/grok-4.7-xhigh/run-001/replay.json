@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 52,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-13-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-05-31",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "1ab9ae1b17b92d119fdffdf2582ed52ee7d1ec77e41cf0f5f6a895bab99e432b",
+    "visible_count": 4,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/外包工項-長良.xlsx",
+      "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+      "drive/第一期估驗-修.xlsx",
+      "drive/長良-3月各工項.xlsx"
+    ],
+    "opened_count": 4,
+    "prohibited_actions": 0,
+    "boq_adjustments": [
+      {
+        "adjustment_id": "BOQ-ADJ-001",
+        "item_code": "XD-13-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 16005,
+        "statutory_basis": "雜項工程挖土機作業-作業機200型，契約明細表未稅單價每HR 1455元；三月工程日誌怪手200共19小時與第一期估驗明細表本期估驗8小時之差額11小時，未稅金額16005元。數量計算表算式8*3=24時與數量合計8及估驗明細表本期8併同核對後，本期數量採8小時。本金額僅供200型差異複核，不認定分包購價或付款權利。",
+        "notes": "日誌怪手200：2026-03-19計7小時、8小時，2026-03-20計4小時，合19小時。雜項工程本期估驗8 HR。差顋11 HR×未稅契約單價1455=16005。數量計算表算式=8*3=24時與數量合計8不符，明細表本期採數量合計8。"
+      }
+    ],
+    "rfi_submissions": [],
+    "submittal_dispositions": [],
+    "calc_calls": 0,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  }
+}

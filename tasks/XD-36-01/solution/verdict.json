@@ -1,25 +1,29 @@
 {
-  "pcc03310_required_concrete_test_sets": 2,
-  "pcc03310_min_single_set_strength_kgf_cm2": 210,
-  "pcc_retention_deduction_twd": 36700,
-  "liquidated_damages_twd": 117900,
-  "pcc_cpi_general_escalation_triggered": false,
+  "changliang_march_expenditure_shortfall_twd": 4172080,
+  "changliang_remaining_days_audit_to_completion": 18,
+  "changliang_supervisor_recorded_deduction_points": 4,
+  "changliang_contractor_workstream_defects_total": 13,
+  "changliang_audit_rectification_submittal_disposition": "reject_incomplete_draft",
   "citations": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-      "quote": "工程專案審核基本資料表（XD-36-01）"
+      "file": "inbox/1150313 北總玉醫秘字第1159902388號-1150429查核全院區路面及排水設施改善工程(B區)及114年度_redacted.txt",
+      "quote": "訂於115年4月29日查核「全院區路面及排水設施改善工"
     },
     {
-      "file": "drive/01-調整後-_契約書_卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程1130124_ap_cnt.xlsx",
-      "quote": "花蓮縣政府 4.3.1000.218"
+      "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+      "quote": "二、經費累計支用：預定 6543.680 千元；實際 2371.600 千元。"
     },
     {
-      "file": "drive/02-20250306_144352.png",
-      "quote": "华溪鄉古凰村奇天秀出射耳場周邊設施改善工程"
+      "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+      "quote": "7.施工進度嚴重落後，監造單位未落實進度管理，且未監督承攬廠商提送趕工計畫。(扣 2 點)"
     },
     {
-      "file": "drive/03-20250306_144411.png",
-      "quote": "花蓮縣政府 （Hualien County Government）"
+      "file": "drive/改善-長良.docx",
+      "quote": "第13、14、15、16、17、18項請工地協助處理改善同角度前中後改善照片"
+    },
+    {
+      "file": "drive/改善-長良.docx",
+      "quote": "20.目前工期已使用近90%，而實際進度僅約38%，工程進度嚴重落後，施工進度管理不佳，且趕工計畫尚未核定，未符合相關規定。"
     }
   ]
 }

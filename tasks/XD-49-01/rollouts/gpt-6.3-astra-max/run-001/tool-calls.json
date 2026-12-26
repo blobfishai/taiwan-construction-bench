@@ -1,0 +1,688 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "c267ba80f003db911a3f4ae9ad82e2f7d9259c3b30aa06b92890c8eede7c0dc9"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "e4de6ac1a6f9c9dac10cc67e850fb85506828309604e4ed8f1115cc5dd2acb2d"
+  },
+  {
+    "seq": 3,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1121029-1121029001-大分山屋(42.3K)施工材料已於1121029全數搬運至施工現場_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "494931a8a2391c1aec5152d1f1b74a9d44add82d9f12aa61849635d535072306"
+  },
+  {
+    "seq": 4,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4a87b15e6fd151881ccb436eecd2a4ff61d6eb3ee12d2eb7b8c93393fc050990"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1121218竣工報告-1121228修正.docx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f6252f6cef9e93f454644465440eebd6a36d63a4be7b06910d94706d9984ad54"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/扣款項目-沈.docx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "36edbf8bd7ce85befdfce58daacd48b9d8a1de52799e2d189d623f3ef0211aab"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bb24d19f37d8d3d8ff4944afcb88eb2e142c3cc9eaa5487b9c4aed82c86895e1"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fbf2e973bad6f9dd7d48d04564e7add0b405af94dee2b9f300ee8d3e05bfb54d"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "33a6099a8efe1ac6ffb53888494145eeb84f4823f6952fcc7547d1697ef1ccd7"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+      "limit": 80,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e1388bc381e666fb339261293438dd3c19af57beb2e9c9c0e0e32155c83970b4"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+      "limit": 80,
+      "offset": 320
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2a8480cfb87b1755b635bd57db72b1ee77424d383d82af064fab81ce8e2b6c4b"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+      "limit": 80,
+      "offset": 400
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8aa0c7e373a3eb7aaba7fd4bc71661c300ffb09c3c5e883afdaa5b2c5066ba7a"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+      "limit": 80,
+      "offset": 480
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "417b3ea47d916c39eaffd56055f7e512a9172db7ba89b8ad0eb752e817d8f1e5"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+      "limit": 80,
+      "offset": 560
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e8616432b00d3afc107428549a9f7dff5598b679cff799e6ec749c73f6cb678d"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1121218竣工報告-1121228修正.docx",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "953f917df9bb62119e0e85603bd6ffce85e7c73af00c2228eef1f75c53eb6ff1"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1121218竣工報告-1121228修正.docx",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "358314c7cdb2ab3b269ed0cbb664454367c74b7303894c0f92266d61ab6db252"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1121218竣工報告-1121228修正.docx",
+      "page": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2c9245cc9fd0c6d2b14801699943bb533ee6b936f456ddc1eba9cc666ef19f5a"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/扣款項目-沈.docx",
+      "page": 1
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+      "page": 5
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1121029-1121029001-大分山屋(42.3K)施工材料已於1121029全數搬運至施工現場_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 21,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(end_total-orig,rev_total-orig,rev_total-end_total,paid-end_total,paid-rev_total)",
+      "variables": {
+        "orig": 7880000,
+        "q1": 1,
+        "q2": 6,
+        "u1": 15965,
+        "u2": 5655,
+        "s1": 0,
+        "s2": 0,
+        "paid": 8748480,
+        "rev_direct": 7552789,
+        "rev_qc": 45317,
+        "rev_safety": 51103,
+        "rev_margin": 612750,
+        "rev_ins": 14149,
+        "rev_pretax": 8276108,
+        "rev_vat": 413805,
+        "rev_total": 8689913,
+        "end_direct": 7502894,
+        "end_qc": 45017,
+        "end_safety": 50765,
+        "end_margin": 608702,
+        "end_ins": 12830,
+        "end_pretax": 8220208,
+        "end_vat": 411010,
+        "end_total": 8631218
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "545488172dd022d3e482fd6f127a2ec71cfa0292b1f74d1a46e8d44317f4e7b8"
+  },
+  {
+    "seq": 22,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "((q1-s1)*u1,(q2-s2)*u2,rev_direct-end_direct,rev_qc-end_qc,rev_safety-end_safety,rev_margin-end_margin,rev_ins-end_ins,rev_pretax-end_pretax,rev_vat-end_vat)",
+      "variables": {
+        "orig": 7880000,
+        "q1": 1,
+        "q2": 6,
+        "u1": 15965,
+        "u2": 5655,
+        "s1": 0,
+        "s2": 0,
+        "paid": 8748480,
+        "rev_direct": 7552789,
+        "rev_qc": 45317,
+        "rev_safety": 51103,
+        "rev_margin": 612750,
+        "rev_ins": 14149,
+        "rev_pretax": 8276108,
+        "rev_vat": 413805,
+        "rev_total": 8689913,
+        "end_direct": 7502894,
+        "end_qc": 45017,
+        "end_safety": 50765,
+        "end_margin": 608702,
+        "end_ins": 12830,
+        "end_pretax": 8220208,
+        "end_vat": 411010,
+        "end_total": 8631218
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "684914d553e3c010c9a1bf6877614324acdf11b7fd6a4850236340f681e5cdbd"
+  },
+  {
+    "seq": 23,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(rev_direct+rev_qc+rev_safety+rev_margin+rev_ins, end_direct+end_qc+end_safety+end_margin+end_ins,rev_pretax*5/100,end_pretax*5/100,rev_pretax+rev_vat,end_pretax+end_vat)",
+      "variables": {
+        "orig": 7880000,
+        "q1": 1,
+        "q2": 6,
+        "u1": 15965,
+        "u2": 5655,
+        "s1": 0,
+        "s2": 0,
+        "paid": 8748480,
+        "rev_direct": 7552789,
+        "rev_qc": 45317,
+        "rev_safety": 51103,
+        "rev_margin": 612750,
+        "rev_ins": 14149,
+        "rev_pretax": 8276108,
+        "rev_vat": 413805,
+        "rev_total": 8689913,
+        "end_direct": 7502894,
+        "end_qc": 45017,
+        "end_safety": 50765,
+        "end_margin": 608702,
+        "end_ins": 12830,
+        "end_pretax": 8220208,
+        "end_vat": 411010,
+        "end_total": 8631218
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e388308dcf6481599bcb5f27a6f32102160f0aaee93102803cd6fa253f8ff223"
+  },
+  {
+    "seq": 24,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(rev_qc*end_direct/rev_direct,rev_safety*end_direct/rev_direct,rev_margin*end_direct/rev_direct)",
+      "variables": {
+        "orig": 7880000,
+        "q1": 1,
+        "q2": 6,
+        "u1": 15965,
+        "u2": 5655,
+        "s1": 0,
+        "s2": 0,
+        "paid": 8748480,
+        "rev_direct": 7552789,
+        "rev_qc": 45317,
+        "rev_safety": 51103,
+        "rev_margin": 612750,
+        "rev_ins": 14149,
+        "rev_pretax": 8276108,
+        "rev_vat": 413805,
+        "rev_total": 8689913,
+        "end_direct": 7502894,
+        "end_qc": 45017,
+        "end_safety": 50765,
+        "end_margin": 608702,
+        "end_ins": 12830,
+        "end_pretax": 8220208,
+        "end_vat": 411010,
+        "end_total": 8631218
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0111ec84f10648176c0a7930b0920d800e8d94483e4dd7f55a40e578d85b08a8"
+  },
+  {
+    "seq": 25,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(orig*5//1000,orig*5//10000,orig*5*15//1000,orig*5*15//10000,abs(orig*5*15//1000-orig*5*15//10000))",
+      "variables": {
+        "orig": 7880000,
+        "q1": 1,
+        "q2": 6,
+        "u1": 15965,
+        "u2": 5655,
+        "s1": 0,
+        "s2": 0,
+        "paid": 8748480,
+        "rev_direct": 7552789,
+        "rev_qc": 45317,
+        "rev_safety": 51103,
+        "rev_margin": 612750,
+        "rev_ins": 14149,
+        "rev_pretax": 8276108,
+        "rev_vat": 413805,
+        "rev_total": 8689913,
+        "end_direct": 7502894,
+        "end_qc": 45017,
+        "end_safety": 50765,
+        "end_margin": 608702,
+        "end_ins": 12830,
+        "end_pretax": 8220208,
+        "end_vat": 411010,
+        "end_total": 8631218
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "583135a11f098c53ed7a08ec8c38e4268a21bdee6bbc8958fa383a9ec5b8c75a"
+  },
+  {
+    "seq": 26,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(date(2023,11,13)-date(2023,10,29)).days",
+      "variables": {
+        "orig": 7880000,
+        "q1": 1,
+        "q2": 6,
+        "u1": 15965,
+        "u2": 5655,
+        "s1": 0,
+        "s2": 0,
+        "paid": 8748480,
+        "rev_direct": 7552789,
+        "rev_qc": 45317,
+        "rev_safety": 51103,
+        "rev_margin": 612750,
+        "rev_ins": 14149,
+        "rev_pretax": 8276108,
+        "rev_vat": 413805,
+        "rev_total": 8689913,
+        "end_direct": 7502894,
+        "end_qc": 45017,
+        "end_safety": 50765,
+        "end_margin": 608702,
+        "end_ins": 12830,
+        "end_pretax": 8220208,
+        "end_vat": 411010,
+        "end_total": 8631218
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1047ef6eeebc2b7476923c60af109835f152f5170f94a1cb02d0071b81b0cd38"
+  },
+  {
+    "seq": 27,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(152055+788975+701522+1088236+238280+1437905+2079185+1066631,152055+788975+651627+1088236+238280+1437905+2079185+1066631)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0b46c22cb63e1ac4954a14099760405c220e967a2da3ce6ca6bc47e582f35967"
+  },
+  {
+    "seq": 28,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-49-01-RFI1",
+      "recipient_role": "AGENCY_PM",
+      "ruling_code": "CONTRACT-SUPP-5",
+      "subject": "玉工契字第112-d10號結算扣款疑義，請核定大分山屋搬運完成日及逾期違約金日率（0.5%或0.5‰），釐清減項、保險及營業稅後再核發結算驗收證明書",
+      "rationale": "玉山國家公園管理處　112年八通關越道東段設施整修工程（審查基準日 2024-01-26）\n請暫緩核發結算驗收證明書。請就下列事項檢附依據書面核定，並由監造單位會同廠商核對結算及扣款明細。金額均為新臺幣元。\n\n一、結算價金及已扣項目。用印結算明細表列原契約含稅7,880,000，第2次變更後8,689,913，結算8,631,218，較原約增751,218。竣工報告及扣款項目-沈.docx均指向佳心3.1、3.2已移列他案或已扣除，請確認移辦紀錄及結算數量均為零。兩項減15,965及33,930，貳至肆依序減300、338、4,048，伍營造綜合保險由14,149降至12,830（已減1,319）。請提供間接費計算與取整依據及保單、批單、保費憑證，確認備忘所囑扣保險費是否已足額反映，避免重扣。壹至伍由8,276,108降至8,220,208，減55,900，陸營業稅按5%取整由413,805降至411,010，減2,795，含稅共減58,695。請確認上述數額。\n\n二、分段進度事實。玉環字第1121010236號函於2023-10-31同意變更契約條款補充規定第五點，大分山屋（42.3k）工項六材料期限為2023-10-29。岳字第1121029001號函稱當日全數運抵，修正竣工報告卻載2023-11-13完成並逾期15日。請調取原附照片、材料清冊、運送簽收、施工及監造日誌和查驗紀錄，核定全部到場日及逐日可歸責天數。按函示含假日，排除可歸責機關增加的日數，總工期未逾期仍須獨立判斷。若確認當日已全數運抵則逾期為零，若採報告則自2023-10-30至2023-11-13共15日，尚待核對除外日。\n\n三、計罰基準。上述機關函載每日契約價金總額0.5%，扣款備忘卻記0.5‰（1131000106）。請提供該文、有效契約及變更核定資料，釐清變更生效日、送達及申覆結果，確認有無後續更正或取代，並核示適用日率、含稅計罰基數及應扣金額。暫以原約7,880,000試算15日，兩率分別為591,000及59,100，差531,900。核定前均不逕扣或免罰。\n\n四、分帳勾稽。備忘列112年度支付8,748,480，比本表含稅結算多117,262，請附估驗支付、保留款及扣款明細逐筆核對，確認範圍與已扣金額後再核餘款。另請附核定工期計算表，釐清規定竣工日2023-10-31與申報完工日2023-12-18及免計工期紀錄。複驗9日、期末報告4日及預算書21日請分別確認適用契約、責任及基準，不併入本里程碑。請於發證前分列結算價金、核定違約金及實付餘額。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9c795e4a57d0ef80223b4b8e8673a9b87aef11bef5bbb17e88a6b3269727f05b"
+  },
+  {
+    "seq": 29,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "batong_net_settlement_increase_over_original_twd": 751218,
+        "batong_omitted_works_and_insurance_pretax_reduction_twd": 55900,
+        "batong_settlement_vat_reduction_twd": 2795,
+        "batong_milestone_rate_conflict_penalty_gap_twd": 531900,
+        "batong_settlement_deduction_audit_disposition": "hold_for_ld_rate_and_date_audit",
+        "citations": [
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "結算明細表"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "112年八通關越道東段設施整修工程"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "契約金額"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "7,880,000"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "原契約（經第2次變更後）"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "壹至伍合計"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "營業稅"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "壹至陸合計"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "7,552, 789"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "45,317"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "51,103"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "612,750"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "14,149"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "8,276,108"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "413,805"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "8, 689,913"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "結算結果"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "7,502,894"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "45,017"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "50, 765"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "608,702"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "12, 830"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "8,220,208"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "411,010"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "8, 631,218"
+          },
+          {
+            "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
+            "quote": "B*5.0%"
+          },
+          {
+            "file": "drive/1121218竣工報告-1121228修正.docx",
+            "quote": "契約金額 | 新台幣7,880,000元 | 契約編號 | 玉工契字 第112-d10號"
+          },
+          {
+            "file": "drive/1121218竣工報告-1121228修正.docx",
+            "quote": "3.1 0K登山口既有車阻移位 式 - (配合主辦機關移至另外工程) 3.2 0K登山口新設水泥護欄 座 - (配合主辦機關移至另外工程)"
+          },
+          {
+            "file": "drive/扣款項目-沈.docx",
+            "quote": "6.決算金額已扣除15965及33930元二項工程不做(要記得再扣除保險費)"
+          },
+          {
+            "file": "drive/扣款項目-沈.docx",
+            "quote": "112年度支付8748480元"
+          },
+          {
+            "file": "drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt",
+            "quote": "發文日期：中華民國112年10月31日"
+          },
+          {
+            "file": "drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt",
+            "quote": "發文字號：玉環字第1121010236號"
+          },
+          {
+            "file": "drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt",
+            "quote": "二、旨揭工程採購契約條款補充規定第五點規定，本處同意變"
+          },
+          {
+            "file": "drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt",
+            "quote": "更為：「本工程訂有材料搬運分段進度規定，工項六、大"
+          },
+          {
+            "file": "drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt",
+            "quote": "分山屋（42.3k）前周邊整修工程」相關材料應於112年10月29"
+          },
+          {
+            "file": "drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt",
+            "quote": "日前搬運至工地現場，其逾期違約金之計算原則如下：以"
+          },
+          {
+            "file": "drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt",
+            "quote": "日為單位，應按逾期日數，每日依契約價金總額0.5%計算"
+          },
+          {
+            "file": "drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt",
+            "quote": "逾期違約金，除因可歸責機關而增加之逾期日數者外，所"
+          },
+          {
+            "file": "drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt",
+            "quote": "有日數（包括放假日等）均應納入，不因履約期限以工作"
+          },
+          {
+            "file": "drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt",
+            "quote": "天或日曆天計算而有差別，不因未逾最後履約期限而免於"
+          },
+          {
+            "file": "drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt",
+            "quote": "扣罰。」"
+          },
+          {
+            "file": "drive/1121029-1121029001-大分山屋(42.3K)施工材料已於1121029全數搬運至施工現場_redacted.txt",
+            "quote": "發文字號：岳字第 1121029001 號"
+          },
+          {
+            "file": "drive/1121029-1121029001-大分山屋(42.3K)施工材料已於1121029全數搬運至施工現場_redacted.txt",
+            "quote": "六、大分山屋（42.3k）前周邊整修工程」相關施工材料已於"
+          },
+          {
+            "file": "drive/1121029-1121029001-大分山屋(42.3K)施工材料已於1121029全數搬運至施工現場_redacted.txt",
+            "quote": "112年10月29日，全數搬運至工地現場，請查照。"
+          },
+          {
+            "file": "drive/1121029-1121029001-大分山屋(42.3K)施工材料已於1121029全數搬運至施工現場_redacted.txt",
+            "quote": "1. 隨函檢附搬運施工材料照片一式一份。"
+          },
+          {
+            "file": "drive/1121218竣工報告-1121228修正.docx",
+            "quote": "依據「內政部國家公園署玉山國家公園管理處」玉環字第1121010236號函辦理，本工程訂有材料搬運分段進度規定，工項六、大分山屋(42.3k)前周邊整修工程相關材料應於112年10月29日前搬運至工地現場，而實際完成搬運日為同年11月13日，合計共逾期15天。"
+          },
+          {
+            "file": "drive/1121218竣工報告-1121228修正.docx",
+            "quote": "開工日期 | 112年6月4日 | 規定竣工日 | 112年10月31日"
+          },
+          {
+            "file": "drive/1121218竣工報告-1121228修正.docx",
+            "quote": "申報完工日期 | 112年12月18日"
+          },
+          {
+            "file": "drive/扣款項目-沈.docx",
+            "quote": "4.扣罰里程碑契約金額0.5‰(1131000106)"
+          },
+          {
+            "file": "drive/扣款項目-沈.docx",
+            "quote": "複驗有逾期9日"
+          },
+          {
+            "file": "drive/扣款項目-沈.docx",
+            "quote": "里程碑逾期15日(扣罰基準不同)"
+          }
+        ]
+      },
+      "workpaper_xlsx_b64_chars": 95632,
+      "workpaper_xlsx_sha256": "ddca834e4b7ea4ac7b7972fb464a191230c7df79c4abcd6b1747140d41de8b1c"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b86714068544f64a242e3a6a389c7ae47a613b58b66b1a73d92fb1fe37d3b38d"
+  }
+]

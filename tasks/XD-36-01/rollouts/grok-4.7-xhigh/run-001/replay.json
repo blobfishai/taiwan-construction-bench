@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 45,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-36-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-05-14",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "03b803d271c166a304e792f4e31187f72adc00cacc1610ff44ee24d9c8e9ac47",
+    "visible_count": 3,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+      "drive/改善-長良.docx",
+      "inbox/1150313 北總玉醫秘字第1159902388號-1150429查核全院區路面及排水設施改善工程(B區)及114年度_redacted.txt"
+    ],
+    "opened_count": 3,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [],
+    "submittal_dispositions": [
+      {
+        "disposition_id": "SUB-001",
+        "submittal_id": "XD-36-01-SUB1",
+        "disposition": "REJECT",
+        "statutory_basis": "國軍退除役官兵輔導委員會工程施工查核小組查核紀錄（查核日期115年4月29日，查核分數76乙等）；工程施工查核小組作業辦法及公共工程施工品質管理作業要點。監造單位缺失代碼4.02.17.11、4.02.19明文各扣2點。承攬商內部改善追蹤稿尚未完成文書補正、同角度改善前中後照片與趕工修正進度表，不構成115年5月25日前檢附缺失改善成果報告之要件。",
+        "notes": "XD-36-01-SUB1 is the contractor internal rectification tracking draft (改善-長良.docx) as of 2026-05-14. Items 8, 9, 10, 11, 12 and 19 remain assigned as future paperwork; items 13-18 still request same-angle before/during/after photos; item 20 still requests the boss to issue the revised schedule and acceleration plan. Other recommendation excluded. Disposition REJECT / reject_incomplete_draft. March contract-basis shortfall NT$4,172,080; 18 calendar days from 2026-04-29 through 2026-05-17; supervision 扣點 on 4.02.17.11 and 4.02.19 total 4."
+      }
+    ],
+    "calc_calls": 6,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

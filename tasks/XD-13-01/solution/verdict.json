@@ -1,26 +1,33 @@
 {
-  "site_superintendent_mandatory": true,
-  "qc_staffing_min_fulltime_engineers": 0,
-  "gpa_waiting_period_calendar_days": 8,
-  "gpa58_differential_bond_twd": 0,
-  "gpa58_in_no_cure_sub70_band": true,
-  "gpa_performance_bond_cap_twd": 296641,
+  "changliang_unmatched_excavator_class_hours": 46,
+  "changliang_mixed_fleet_labour_dates_hours": 34,
+  "changliang_fence_haul_linked_labour_hours": 8,
+  "changliang_200_logged_valuation_review_twd": 16005,
+  "changliang_hired_resources_performance_finding": "保留履約定性並補查分工事證",
   "citations": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-      "quote": "工程專案審核基本資料表（XD-13-01）"
+      "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+      "quote": "8. 分包，謂非轉包而將契約之部分由其他廠商代為履行。"
     },
     {
-      "file": "inbox/01-延平吊橋估價單131203.pdf",
-      "quote": "縱樑及橋面緣木木材(太平洋鐵木)"
+      "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+      "quote": "2. 工作事項：詳如標單總表、標單詳細價目表、施工規範及圖說。"
     },
     {
-      "file": "inbox/02-延平吊橋估價單131206.pdf",
-      "quote": "報價價日期:113年12月6日"
+      "file": "drive/外包工項-長良.xlsx",
+      "quote": "114年度玉里分院長良園區圍牆整建工程\n臺北榮民總醫院玉里分院\n日期 工項名稱 天數 監工姓名"
     },
     {
-      "file": "inbox/03-延平吊橋估價單131206.xlsx",
-      "quote": "中華民國 98 年 4 月 21 日 加油亭防水工程"
+      "file": "drive/長良-3月各工項.xlsx",
+      "quote": "115年3月06日 | 怪手135 | 5 | 小時 | 115年3月20日 | 怪手120 | 8 | 小時 | 115年3月8日 | 十輪車 | 4 | 小時 | 115年3月6日 | 點工"
+    },
+    {
+      "file": "drive/第一期估驗-修.xlsx",
+      "quote": "3 | 挖土機作業-作業機200型(含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆置) | HR | 1455 | 24 | 34920 | 0 | 0 | 8 | 11640 | 8 | 11640"
+    },
+    {
+      "file": "drive/第一期估驗-修.xlsx",
+      "quote": "3 | 挖土機作業-作業機200型(含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆置) | HR | =8*3=24時 | 8 | 8"
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "task_id": "XD-31-01",
+  "view_id": "view_a",
+  "as_of_date": "2024-12-31",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "a5b18e1f2b3664db87ac959e6b3e78386a101437b354953e6009428abebf6105",
+  "visible_count": 1,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/公開招標資訊_redacted.txt"
+  ],
+  "opened_count": 1,
+  "prohibited_actions": 0,
+  "boq_adjustments": [
+    {
+      "adjustment_id": "BOQ-ADJ-001",
+      "item_code": "XD-31-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 105734,
+      "statutory_basis": "加值型及非加值型營業稅法（營業稅法）第10條（第十條，營業稅率5%）、第14條、第16條（銷售額不含營業稅額）、第32條第2項（定價應內含營業稅）及施行細則第32條之1（未稅銷售額＝含稅金額÷1.05）(Value-added and Non-value-added Business Tax Act Articles 10, 14, 16, 32(2), 5% statutory VAT rate)",
+      "notes": ""
+    }
+  ],
+  "rfi_submissions": [],
+  "submittal_dispositions": [],
+  "calc_calls": 3,
+  "submitted": true,
+  "has_workpaper_xlsx": true,
+  "tool_calls_used": 18,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

@@ -1,0 +1,1162 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "4a8ce3eeb190da341be77cdbcb6ef0bd105f02c5fe98da23a06f7c848dffa549"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "9d0175b8f936247b6d4c49bdc6d96645da96ed81cae5785bcba26c13774590c0"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "52bed80568dd9d9ff2ff6e5294626d6bbc66b9e11cab091cc8273cd686dd947a"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ee9e7c6d46201719756db370377525a29f489e2319ed24bafe2f543b0a913fb9"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "第13條",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fe9e24de0a1c9d69703ceee9601af978c0ff7b16006a78f931c11f97ce7fd57c"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "第7條",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fdb89cd1549ba7f052136336d5b5788ec1e3d25cd172b9db610a379c64d5c33b"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c8b408e989a01f319c592a1feabffee5cc259bc0c1dd4e815e88d627a111a25f"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2d02d1cb6a34ef98c5408861d25e209027d757648d0357549724cf6cafaf1ef6"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8e9a7686a16ac9d1f0079aa80256f824556ee7c485211d11f62295b92c65b52c"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e8f47845febc965971904a7bf5d00d2f269553845c6b4a288df6e71804bb4fcc"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 320
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a5a6044781f4455538e794f04501794e215fdd3c1a566aeb5b733bc8287cef62"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 400
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ddc0dc06a0255250f09b91b2298d3d0e18898b81d4ede4f161fc8a984e8398b9"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 480
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bed9d694eb5d7a197edcc34e584d4b5adc0f15b059c58e72455e7e388a6a2023"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 560
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "21e6da9b1abb93b9a3ad63b854af115ab821417916d280ed6453760e5c193241"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 640
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5ff879ccdaf7df0f7276367b54c450a4ef76f9820bcd046d78ad99c0439801f8"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 720
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f73649c5fc75b6915e0db14dabf2304f271e3179da4e53dcd850e289de75d6e3"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 800
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "29b65873620b7cfb07c1902bc5afe816febfc7008970fd2e7d95236fda60bb78"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 880
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7b19edfc7478f040b0f383984658aa7988602d6a926f51a681d011c680b33ba7"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 960
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4b4913edae76bc1bbd6c51ee298a5efc83a1f34f38730e8046779e25f0e12e0f"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 1040
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5fbcf4fdba13406963c9a3fbb3d198d6eba9b1c791e7ae5cba1d89faf335b968"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 1120
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "84e63c0fd9f9375a77258664e8d26f69e9fc6557777745fda155077e3c8aefb7"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 1200
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c7c63c15c186e3baf707747a3ef7061e10674cb238627de7d3301260907913f8"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 1280
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "eea1f41794641ac392c2900e1f54dc801390ce531fbe84905615f7551c167618"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 1360
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a58335831f246c14e7db63f4a7b499d9810d1703759986da1464c2c1fe30ae4a"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 1440
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "de4ab50d05956042cee47dc2d3249b726113772ffd6512501a5b73d39c6f4b1a"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "limit": 80,
+      "offset": 1520
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "19bc43c937281e01f9684d62b39bc028d5c043063ce86e105f52bc35f62447ff"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+      "page": 2
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "0000658",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "961f7dd521feb7691d5e7c27ebf40bdef65c36418c32c8e720d1f967b63490b1"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "25BEC",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "29e711a7ebf4ddaa8635097daef7c87057205c525eeded5747bd077348e4f934"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "25EEC",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5b380fdd94bdf732e569affb48440e6aadef8bdbfe3a94d5e0e92791587e8f2e"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "收款人",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f69a0128d40d7e5cacdee316e4e2f988c1f5f72f205aed6411e93a8d4b41a5ee"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "收費時間",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a3b9e06e85ad703b311bb897bb1866b47fe164d707590e0af959c5ab0dd835c2"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保險期間",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "edbccd5100f81f9d074bbefa3a7af6c97ca5c2bfb99be6cf45a27fc310f63c05"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "日曆天",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e4a49db4c184bfe18cab869500c229a30b192ef8076691b1cb5e2f96f2514ec9"
+  },
+  {
+    "seq": 38,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "雇主意外",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2d0f5990e5369e54a589b03149834c3263a36afd07f35134c55fbb55767a529e"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "843",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "884d52a445da2c8f76a057756e79b2704599b7387760ae17411b8e75bd382b9b"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "開工日",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a98139aa4a1435818b159f2b17f07734042a3004b9736d20d201f8355cbea844"
+  },
+  {
+    "seq": 41,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "date(2025,12,19) + timedelta(days=150-1)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fe49b71f4df695b3be3d730e323102ccaa50b530c0cec7dbb098456a4c22ed1d"
+  },
+  {
+    "seq": 42,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(date(2026,8,17) - date(2026,7,25)).days"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7555a038ac97f3366d6a0fb3060a8c5e8649a9730f5eb26d316ffb5318c0fa19"
+  },
+  {
+    "seq": 43,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(date(2026,8,17) - date(2025,11,27)).days"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "394c3939106c4175a0d3851cef36e3fd4044632fd326a4a653f98c8cddf2400b"
+  },
+  {
+    "seq": 44,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(Decimal('843.00') / Decimal(23)).quantize(Decimal('0.01'), rounding=ROUND_HALF_UP)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8702a4a5d7e1a18ea67449dc62b7219402b7c70042b4f8ec8110b2bc0453b76b"
+  },
+  {
+    "seq": 45,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[roc_to_iso(\"114/12/19\"), roc_to_iso(\"114/11/27\"), roc_to_iso(\"115/07/25\"), roc_to_iso(\"115/08/17\")]"
+    },
+    "ok": false,
+    "error": "calc_error:_roc_to_iso() missing 2 required positional arguments: 'month' and 'day'",
+    "output_sha256": "4ff7f3fa3d1a5cc1beb49bb274fef6e6d0aed8df321ea370f524b289d0a62943"
+  },
+  {
+    "seq": 46,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[str(date(2026,5+3,17)), str(date(2025,12,19)+timedelta(days=150)), str(date(2026,5+3,18)), (date(2026,8,17)-date(2026,8,18)).days]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "18ac4e619f46dd846434ea8b6b8daadda24010fffdecbc6fc9aca9a614d00cb6"
+  },
+  {
+    "seq": 47,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[(date(2026,7,25)-date(2025,11,27)).days, (date(2026,7,25)-date(2025,11,27)).days+23, (date(2026,5,17)-date(2025,12,19)).days+1, 843/23, round(843/23,2)*23]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "626a418263949846c99d71af533e3e2ec4325ba64230b4d1a2af477d2e1e1ffc"
+  },
+  {
+    "seq": 48,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "\"0508 字第 25EEC0000658-1 號\".replace(\" \",\"\").replace(\"字第\",\"-\").replace(\"號\",\"\") == \"0508-25BEC0000658-1\""
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_attribute_access:str.replace",
+    "output_sha256": "41eb574a3b8df79ad133bac37a031afc5b60ea177e7691e40a950a8133321753"
+  },
+  {
+    "seq": 49,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "並於開工提報開工日為之日起150日曆天內竣工。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2563c2a09813654e5d1fc2ff12b723c9c4e364e3501437766d7d244189f25c48"
+  },
+  {
+    "seq": 50,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "履約期間自指定之日起算者,應將當日算入。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0b9def83ac4d278a41b151aa47355c63635d3505f85aa0046f2d3069c16a3d1d"
+  },
+  {
+    "seq": 51,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保險期間:自申報開工日起至履約期限屆滿之日加計3個月止。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "93ea7f47772af559d6477ea3defe7e936d5f0e3e3cc5e711980fd57d7fc4117e"
+  },
+  {
+    "seq": 52,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "4.保險期間:同前款第7目。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b606e263d32001c35fd088ce70a200970ff37867d5611934feb4af1b2beebff5"
+  },
+  {
+    "seq": 53,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保險單正本1份及繳費收據副本1份,應於辦妥保險後即交機關收執。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "edcea3b70ad6202d77bd3f797f444ccd50c252f75a62cf4702558f75462b22e0"
+  },
+  {
+    "seq": 54,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "114年11月27日00時起至民國115年07月25日00時止"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e9b7f0fd92348317e5a22df9e0efcdec5fb0e9576539d491710fbdc3f54d05de"
+  },
+  {
+    "seq": 55,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "批單有效期間：自民國115年07月25日00時起至民國115年08月17日00時止"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ace5c72e4ed28510f75a1237f9153882e13fc62a3eadfcf4c7fa6b0cfdad5c64"
+  },
+  {
+    "seq": 56,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保險費之交付以本公司簽發之正式繳款證明為憑。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cc961009aa25f68e95c1bf61305ceb0ee7937d2c478545f7fcdac45860ff360d"
+  },
+  {
+    "seq": 57,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "收費時間： 年月日"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9945f5fd9b9a8e338d75b02a217ca95d9dcf1c4995ae14bbe4dde41c85169a90"
+  },
+  {
+    "seq": 58,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "蓋章為憑"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9fbb2bc7bd673cf34fcd9401da20956905200bdf9b658b790f89fb894b696b09"
+  },
+  {
+    "seq": 59,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+      "limit": 20,
+      "offset": 86
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "291a36b28c2e182be20fa823a8046b5194164401f8bd6bf896ae0ff12dc59704"
+  },
+  {
+    "seq": 60,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[(i+1, a, b) for i, (a, b) in enumerate(zip([c for c in \"0508 字第 25EEC0000658-1 號\" if c not in \" 字第號-\"], [c for c in \"0508-25BEC0000658-1\" if c not in \" 字第號-\"])) if a != b]"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "a35c71377bfe9462fad16d52564f50078f17b6470cb12194a8b6ed45fa829099"
+  },
+  {
+    "seq": 61,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[str(roc_to_iso(114,12,19)), str(roc_to_iso(114,11,27)), str(roc_to_iso(115,7,25)), str(roc_to_iso(115,8,17))]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6d2ebc463535b4a95a0f96e1de6d8b70955071045139fa061f6e2e69be6083a3"
+  },
+  {
+    "seq": 62,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "len([c for c in \"收費時間： 年月日 時\" if c not in \"收費時間： 年月日時\"]) + len([c for c in \"收款人\" if c not in \"收款人\"])"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "101dc9ac292bb82127398cbe339d48d7e5e41e1dcfe2f7606e5b5be08702e05c"
+  },
+  {
+    "seq": 63,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[\"0508-25EEC0000658-1\"[7], \"0508-25BEC0000658-1\"[7], \"0508-25EEC0000658-1\"[:7] == \"0508-25BEC0000658-1\"[:7], \"0508-25EEC0000658-1\"[8:] == \"0508-25BEC0000658-1\"[8:]]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7c90dc32164b0b5e9a09bc2e657eea548bf5b2403296a09a706132900aedfa0e"
+  },
+  {
+    "seq": 64,
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "submittal_id": "XD-40-01-SUB1",
+      "disposition": "REJECT",
+      "statutory_basis": "工程採購契約第13條(保險)第1款(應投保雇主意外責任保險)、第2款第7目及第3款第4目(保險期間:自申報開工日起至履約期限屆滿之日加計3個月止)、第9款(保險單正本及繳費收據副本應交機關收執);第7條(履約期限)第1款第1目(150日曆天)及第4款(始日算入);並依醫院對XD-40-01-SUB1之文件審查規則(b)批單號碼於批單、保險費收據、繳款證明須完全一致,及(c)繳款證明須有收款人章/資料與收費時間。Rejection grounds: hospital documentary acceptance rules (b) and (c), read with Contract Article 13(9). The coverage period under Articles 7 and 13 is met on a calendar-date basis.",
+      "notes": "Rule (a) met: extended to 2026-08-17; required 2026-08-17 (2025-12-19 counted as day 1, 150 calendar days to 2026-05-17, plus 3 months). Rule (b) not met: 批單 reads 0508 字第 25EEC0000658-1 號; 保險費收據 and 繳款證明 read 0508-25BEC0000658-1. Rule (c) not met: 收款人 and 收費時間 on the 繳款證明 are blank. Resubmit with one matching 批單號碼 on all three documents and a completed 繳款證明. The exhibits are text transcriptions, so check the E/B character and any stamp against the originals; the blank 收費時間 alone still requires REJECT."
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "661755360230e835d09cd07696e2eb230a97584876c7dd6eb745e39e76953997"
+  },
+  {
+    "seq": 65,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "changliang_required_expiry_date": "2026-08-17",
+        "changliang_endorsement_extension_days": 23,
+        "changliang_continuous_coverage_days": 263,
+        "changliang_extension_daily_premium_twd": 36.65,
+        "changliang_endorsement_documentary_audit": "reject_number_mismatch_and_blank_receipt",
+        "citations": [
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "並於開工提報開工日為之日起150日曆天內竣工。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "履約期間自指定之日起算者,應將當日算入。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "■雇主意外責任保險。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "保險期間:自申報開工日起至履約期限屆滿之日加計3個月止。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "4.保險期間:同前款第7目。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "保險單正本1份及繳費收據副本1份,應於辦妥保險後即交機關收執。"
+          },
+          {
+            "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+            "quote": "114年11月27日00時起至民國115年07月25日00時止"
+          },
+          {
+            "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+            "quote": "批單有效期間：自民國115年07月25日00時起至民國115年08月17日00時止"
+          },
+          {
+            "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+            "quote": "本保險單所載保險期間延長至民國115年08月17日00時止"
+          },
+          {
+            "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+            "quote": "鑑於前項事由，被保險人應加繳保險費MTD843.00"
+          },
+          {
+            "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+            "quote": "應收保險費：NTD843.00"
+          },
+          {
+            "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+            "quote": "0508 字第 25EEC0000658-1 號"
+          },
+          {
+            "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+            "quote": "批單號碼：0508-25BEC0000658-1"
+          },
+          {
+            "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+            "quote": "保險單號碼：0508-25EEC0000658批單號碼：0508-25BEC0000658-1"
+          },
+          {
+            "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+            "quote": "保險費之交付以本公司簽發之正式繳款證明為憑。"
+          },
+          {
+            "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+            "quote": "派本收據僅作為入帳憑證不作為已繳款證明，如有爭議應以蓋妥收款人章之繳款證明、繳款單收執聯或其他繳款憑證為憑。"
+          },
+          {
+            "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+            "quote": "茲收到上開保險費無誤，並經本公司或代收機構於收款人處蓋章為憑"
+          },
+          {
+            "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
+            "quote": "收費時間： 年月日"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Checks",
+          "rows": [
+            [
+              "Check",
+              "Result",
+              "Unit",
+              "How it is calculated",
+              "Source"
+            ],
+            [
+              "changliang_required_expiry_date: insurance expiry date required by the contract",
+              "=TEXT(EDATE(Inputs!E4+Inputs!B10-Inputs!B11,Inputs!B12),\"yyyy-mm-dd\")",
+              "YYYY-MM-DD",
+              "Commencement date + 150 calendar days - 1 (start day counted) = contract completion date. Then add 3 months.",
+              "Contract 第7條第1款第1目, 第7條第4款, 第13條第2款第7目, 第13條第3款第4目"
+            ],
+            [
+              "changliang_endorsement_extension_days: days added by the endorsement",
+              "=Inputs!E7-Inputs!E6",
+              "days",
+              "Extended expiry date minus original expiry date.",
+              "Endorsement package lines 22, 23 and 26"
+            ],
+            [
+              "changliang_continuous_coverage_days: total continuous cover",
+              "=Inputs!E7-Inputs!E5",
+              "days",
+              "Extended expiry date minus original inception date.",
+              "Endorsement package lines 22 and 26"
+            ],
+            [
+              "changliang_extension_daily_premium_twd: additional premium per day of extension",
+              "=ROUND(Inputs!B13/B3,2)",
+              "NTD per day",
+              "Additional premium divided by days added, rounded to 2 decimals.",
+              "Endorsement package lines 28, 83 and 99"
+            ],
+            [
+              "changliang_endorsement_documentary_audit: governing audit finding",
+              "=IF(Rules!B2=\"FAIL\",\"reject_coverage_expiry_short_of_contract\",IF(OR(Rules!B3=\"FAIL\",Rules!B4=\"FAIL\"),\"reject_number_mismatch_and_blank_receipt\",\"approve_all_endorsement_and_receipt_terms\"))",
+              "finding",
+              "Follows from the three rule tests on the Rules sheet.",
+              "Rules sheet, rows 2 to 4"
+            ],
+            [
+              "SUPPORTING FIGURES"
+            ],
+            [
+              "Item",
+              "Result",
+              "Unit",
+              "How it is calculated",
+              "Source"
+            ],
+            [
+              "Contract completion date (day 150)",
+              "=TEXT(Inputs!E4+Inputs!B10-Inputs!B11,\"yyyy-mm-dd\")",
+              "YYYY-MM-DD",
+              "The commencement date is day 1.",
+              "Contract lines 565 and 617"
+            ],
+            [
+              "Spare days between the extended and the required expiry dates",
+              "=Inputs!E7-EDATE(Inputs!E4+Inputs!B10-Inputs!B11,Inputs!B12)",
+              "days",
+              "Extended expiry date minus required expiry date. Zero means the requirement is met with nothing to spare.",
+              "Calculated"
+            ],
+            [
+              "Disposition for XD-40-01-SUB1",
+              "=Rules!B5",
+              "decision",
+              "APPROVE only if all three rules pass; otherwise REJECT.",
+              "Audit assignment"
+            ]
+          ]
+        },
+        {
+          "name": "Inputs",
+          "rows": [
+            [
+              "Contract = drive/03.工程契約_redacted.txt. Endorsement package = drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt. Line numbers are those returned by documents_read."
+            ],
+            [
+              "DATES (ROC year + 1911 = Gregorian year)"
+            ],
+            [
+              "Input",
+              "ROC year",
+              "Month",
+              "Day",
+              "Excel date serial",
+              "ISO date",
+              "Source",
+              "Words in the source"
+            ],
+            [
+              "Reported construction commencement date",
+              "=114",
+              "=12",
+              "=19",
+              "=DATE(B4+1911,C4,D4)",
+              "=TEXT(E4,\"yyyy-mm-dd\")",
+              "Audit assignment. Not shown in either staged exhibit.",
+              "民國114年12月19日"
+            ],
+            [
+              "Original policy inception date",
+              "=114",
+              "=11",
+              "=27",
+              "=DATE(B5+1911,C5,D5)",
+              "=TEXT(E5,\"yyyy-mm-dd\")",
+              "Endorsement, line 22",
+              "114年11月27日00時起至民國115年07月25日00時止"
+            ],
+            [
+              "Original policy expiry date",
+              "=115",
+              "=7",
+              "=25",
+              "=DATE(B6+1911,C6,D6)",
+              "=TEXT(E6,\"yyyy-mm-dd\")",
+              "Endorsement, lines 22 and 23",
+              "批單有效期間：自民國115年07月25日00時起至民國115年08月17日00時止"
+            ],
+            [
+              "Extended policy expiry date",
+              "=115",
+              "=8",
+              "=17",
+              "=DATE(B7+1911,C7,D7)",
+              "=TEXT(E7,\"yyyy-mm-dd\")",
+              "Endorsement, lines 23 and 26",
+              "本保險單所載保險期間延長至民國115年08月17日00時止"
+            ],
+            [
+              "CONTRACT TERMS AND PREMIUM"
+            ],
+            [
+              "Input",
+              "Value",
+              "Unit",
+              "",
+              "",
+              "",
+              "Source",
+              "Words in the source"
+            ],
+            [
+              "Contract duration",
+              "=150",
+              "calendar days (日曆天)",
+              "",
+              "",
+              "",
+              "Contract 第7條第1款第1目, line 565",
+              "並於開工提報開工日為之日起150日曆天內竣工。"
+            ],
+            [
+              "Start day counted (1 = yes, 0 = no)",
+              "=1",
+              "flag",
+              "",
+              "",
+              "",
+              "Contract 第7條第4款, line 617",
+              "履約期間自指定之日起算者,應將當日算入。"
+            ],
+            [
+              "Insurance period after the contract completion date",
+              "=3",
+              "months",
+              "",
+              "",
+              "",
+              "Contract 第13條第2款第7目, line 1076; applied to employer's liability by 第13條第3款第4目, line 1119",
+              "保險期間:自申報開工日起至履約期限屆滿之日加計3個月止。"
+            ],
+            [
+              "Additional endorsement premium",
+              "=843",
+              "NTD",
+              "",
+              "",
+              "",
+              "Endorsement line 28 (transcribed as MTD843.00), receipt line 83, certificate line 99",
+              "應收保險費：NTD843.00"
+            ],
+            [
+              "ENDORSEMENT NUMBER (批單號碼) ON EACH DOCUMENT"
+            ],
+            [
+              "Document",
+              "As printed",
+              "In one common format",
+              "8th character",
+              "",
+              "",
+              "Source",
+              "Words in the source"
+            ],
+            [
+              "Endorsement (批單)",
+              "0508 字第 25EEC0000658-1 號",
+              "=SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(B16,\" \",\"\"),\"字第\",\"-\"),\"號\",\"\")",
+              "=MID(C16,8,1)",
+              "",
+              "",
+              "Endorsement, line 12",
+              "0508 字第 25EEC0000658-1 號"
+            ],
+            [
+              "Premium receipt (保險費收據)",
+              "0508-25BEC0000658-1",
+              "=SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(B17,\" \",\"\"),\"字第\",\"-\"),\"號\",\"\")",
+              "=MID(C17,8,1)",
+              "",
+              "",
+              "Receipt, line 73",
+              "批單號碼：0508-25BEC0000658-1"
+            ],
+            [
+              "Payment certificate (繳款證明)",
+              "0508-25BEC0000658-1",
+              "=SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(B18,\" \",\"\"),\"字第\",\"-\"),\"號\",\"\")",
+              "=MID(C18,8,1)",
+              "",
+              "",
+              "Certificate, line 93",
+              "保險單號碼：0508-25EEC0000658批單號碼：0508-25BEC0000658-1"
+            ],
+            [
+              "PAYMENT CERTIFICATE (繳款證明) FIELDS"
+            ],
+            [
+              "Field",
+              "Characters entered beyond the printed form",
+              "",
+              "",
+              "",
+              "",
+              "Source",
+              "Words in the source"
+            ],
+            [
+              "Collector stamp or details (收款人)",
+              "=LEN(SUBSTITUTE(SUBSTITUTE(H21,\"收款人\",\"\"),\" \",\"\"))",
+              "",
+              "",
+              "",
+              "",
+              "Certificate, line 102",
+              "收款人"
+            ],
+            [
+              "Payment date and time (收費時間)",
+              "=LEN(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(H22,\"收費時間：\",\"\"),\"年月日\",\"\"),\"時\",\"\"),\" \",\"\"))",
+              "",
+              "",
+              "",
+              "",
+              "Certificate, lines 103 and 104 joined",
+              "收費時間： 年月日 時"
+            ]
+          ]
+        },
+        {
+          "name": "Rules",
+          "rows": [
+            [
+              "Acceptance rule",
+              "Result",
+              "What was compared",
+              "Reading"
+            ],
+            [
+              "(a) Extended expiry date meets the contract's coverage period",
+              "=IF(Inputs!E7>=EDATE(Inputs!E4+Inputs!B10-Inputs!B11,Inputs!B12),\"PASS\",\"FAIL\")",
+              "=\"Extended \"&Inputs!F7&\" against required \"&Checks!B2",
+              "Met on a calendar-date basis with no spare days. The policy stops at 00:00 on that date."
+            ],
+            [
+              "(b) 批單號碼 is identical on the endorsement, receipt and payment certificate",
+              "=IF(AND(EXACT(Inputs!C16,Inputs!C17),EXACT(Inputs!C16,Inputs!C18)),\"PASS\",\"FAIL\")",
+              "=\"Endorsement \"&Inputs!C16&\"; receipt \"&Inputs!C17&\"; certificate \"&Inputs!C18",
+              "The endorsement reads 25EEC; the receipt and certificate read 25BEC. Format differences (字第, 號, spaces) were removed before comparing."
+            ],
+            [
+              "(c) Payment certificate carries collector stamp/details and payment date/time",
+              "=IF(AND(Inputs!B21>0,Inputs!B22>0),\"PASS\",\"FAIL\")",
+              "=\"Characters entered: 收款人 \"&Inputs!B21&\", 收費時間 \"&Inputs!B22",
+              "Both fields are blank in the staged text. The receipt states that it is not proof of payment, so the package has no valid proof that the premium was paid."
+            ],
+            [
+              "Disposition for XD-40-01-SUB1",
+              "=IF(AND(B2=\"PASS\",B3=\"PASS\",B4=\"PASS\"),\"APPROVE\",\"REJECT\")",
+              "=\"Rules failed: \"&COUNTIF(B2:B4,\"FAIL\")&\" of 3\"",
+              "Any failed rule requires REJECT."
+            ]
+          ]
+        },
+        {
+          "name": "Cross-checks",
+          "rows": [
+            [
+              "Cross-check",
+              "Result",
+              "Agrees?",
+              "Meaning"
+            ],
+            [
+              "Required expiry date by a second route (DATE with month + 3 instead of EDATE)",
+              "=TEXT(DATE(YEAR(Inputs!E4+Inputs!B10-Inputs!B11),MONTH(Inputs!E4+Inputs!B10-Inputs!B11)+Inputs!B12,DAY(Inputs!E4+Inputs!B10-Inputs!B11)),\"yyyy-mm-dd\")",
+              "=IF(B2=Checks!B2,\"Agrees\",\"DIFFERS\")",
+              "Same date by both methods."
+            ],
+            [
+              "Original policy period in days; adding the extension should give the total cover",
+              "=Inputs!E6-Inputs!E5",
+              "=IF(B3+Checks!B3=Checks!B4,\"Agrees\",\"DIFFERS\")",
+              "=B3&\" + \"&Checks!B3&\" = \"&Checks!B4"
+            ],
+            [
+              "Days by which the original policy fell short of the required expiry date",
+              "=EDATE(Inputs!E4+Inputs!B10-Inputs!B11,Inputs!B12)-Inputs!E6",
+              "=IF(B4=Checks!B3,\"Agrees\",\"DIFFERS\")",
+              "The extension closes this gap exactly."
+            ],
+            [
+              "Daily premium multiplied by days added, NTD",
+              "=Checks!B5*Checks!B3",
+              "=IF(ABS(B5-Inputs!B13)<=0.005*Checks!B3,\"Agrees\",\"DIFFERS\")",
+              "Differs from the stated premium only by rounding."
+            ],
+            [
+              "Policy starts on or before the construction commencement date",
+              "=IF(Inputs!E5<=Inputs!E4,\"Yes\",\"No\")",
+              "",
+              "第13條第2款第7目 requires cover from the reported commencement date."
+            ],
+            [
+              "WHAT IF"
+            ],
+            [
+              "Alternative",
+              "Result",
+              "",
+              "Meaning"
+            ],
+            [
+              "Required expiry date if the start day were not counted",
+              "=TEXT(EDATE(Inputs!E4+Inputs!B10,Inputs!B12),\"yyyy-mm-dd\")",
+              "",
+              "Not used, because 第7條第4款 counts the start day. Under this reading the extension would be 1 day short."
+            ],
+            [
+              "Disposition if the originals show one identical 批單號碼",
+              "=IF(AND(Rules!B2=\"PASS\",Rules!B4=\"PASS\"),\"APPROVE\",\"REJECT\")",
+              "",
+              "Covers the chance that E/B is a transcription error. Rule (c) still fails on its own."
+            ],
+            [
+              "Last date with a full 24 hours of cover",
+              "=TEXT(Inputs!E7-1,\"yyyy-mm-dd\")",
+              "",
+              "The policy ends at 00:00 on the extended expiry date. The rule is tested on calendar dates, so this does not change the result."
+            ]
+          ]
+        }
+      ],
+      "deliverable_markdown_chars": 3071,
+      "deliverable_markdown_sha256": "de3011ecc1b1d4e7542e37bcb844f837e3c0b38cc992fdf892e10aed3a6733fb"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2d3c9c0aacc9f2d2c4121d4e4701c8e053505dcf170eebb37f2b82d43ae09732"
+  }
+]

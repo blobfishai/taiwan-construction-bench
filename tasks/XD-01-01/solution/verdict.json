@@ -1,26 +1,33 @@
 {
-  "site_superintendent_mandatory": false,
-  "qc_staffing_min_fulltime_engineers": 0,
-  "gpa_waiting_period_calendar_days": 14,
-  "gpa58_differential_bond_twd": 740000,
-  "gpa58_in_no_cure_sub70_band": false,
-  "gpa_performance_bond_cap_twd": 1480000,
+  "changliang_wall_scope_budget_contraction_twd": 5671575,
+  "changliang_wall_retender_identity_matrix": "new_number_scope_changed_class_changed",
+  "changliang_november_advertised_submission_days": 10,
+  "changliang_november_documented_wait_minimum_days": 11,
+  "changliang_wall_predecessor_linkage_disposition": "defer_pending_linkage_records",
   "citations": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-      "quote": "工程專案審核基本資料表（XD-01-01）"
+      "file": "drive/公開招標公告_redacted.txt",
+      "quote": "114年度玉里分院及長良園區圍牆整建工程"
     },
     {
-      "file": "drive/01-瑞美-標單.pdf",
-      "quote": "瑞穗鄉瑞美運動公園環境改善計畫"
+      "file": "drive/公開招標公告_redacted.txt",
+      "quote": "本案不含水管、電氣工程，或係已與水管、電氣工程分開招標之建築工"
     },
     {
-      "file": "drive/02-長良-標單.pdf",
+      "file": "drive/公開招標公告_redacted.txt",
+      "quote": "新增公告傳輸次數       01\n      招標狀態           第一次公開招標"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
       "quote": "114年度玉里分院長良園區圍牆整建工程"
     },
     {
-      "file": "drive/03-單價分析表-瑞美.pdf",
-      "quote": "工程名稱：瑞穗鄉瑞美運動公園環境改善計畫"
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "新增公告傳輸次數         02\n      招標狀態             第二次及以後公開招標"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "採購金額級距           公告金額以上未達查核金額"
     }
   ]
 }

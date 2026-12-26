@@ -1,27 +1,72 @@
 {
-  "pcc03310_required_concrete_test_sets": [
+  "total_photo_deficient_line_items": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "quote": "3.1 | 0K登山口既有車阻移位 | 式 | 1 | 含開挖、原有地面回填復原、相關零件損壞修復、安裝等 | 尚缺施工前中後照片"
+    },
+    {
+      "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "quote": "山風2號吊橋、黃麻一號吊橋、黃麻二號吊橋尚缺施工後照片 ；瓦拉米吊橋施工後照片不清楚"
     }
   ],
-  "pcc03310_min_single_set_strength_kgf_cm2": [
+  "trail_clearing_length_missing_after_photos_m": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "quote": "34.1K(10m)、37K(10m)，共488m。(第一次變更) | 37K尚缺施工後照片"
+    },
+    {
+      "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "quote": "路徑崩塌簡易清理(海葵颱風災損) | 式 | 1 | 路徑只需要清理出人員可通行寬度即可。共16處路徑崩塌，9.7K(20m)、20.6K(20m)、24.7K(35m)"
+    },
+    {
+      "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "quote": "33.2K(80m)，共383m。(第二次變更) | 24.7K尚缺施工後照片"
     }
   ],
-  "pcc_retention_deduction_twd": [
+  "dafen_defect_items_missing_photos": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "quote": "6.2 | 42.3K大分山屋電力設施改善 | 式 | 1 | 含安裝費及相關五金零件等。 | 尚缺施工中後照片"
+    },
+    {
+      "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "quote": "6.3 | 42.3K大分山屋熱水器檢測與管線改善 | 式 | 1 | 尚缺施工前中後照片"
+    },
+    {
+      "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "quote": "6.4 | 42.3K大分山屋廁所改善 | 座 | 1 | 含安裝費及相關五金零件等。 | 尚缺施工前中後照片"
+    },
+    {
+      "file": "drive/驗收缺失紀錄_redacted.txt",
+      "quote": "缺失1：大分山屋廁所應改善，貓洞雖已施作完成，但廁所結構隔"
+    },
+    {
+      "file": "drive/驗收缺失紀錄_redacted.txt",
+      "quote": "缺失2：大分山屋之電池更新後相關電力系統功能，廠商應報請監"
+    },
+    {
+      "file": "drive/驗收缺失紀錄_redacted.txt",
+      "quote": "缺失3：大分山屋熱水器性能檢測，廠商應報請監造單位確認後再"
     }
   ],
-  "liquidated_damages_twd": [
+  "rectification_photo_report_deadline": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/驗收缺失紀錄_redacted.txt",
+      "quote": "施工廠商應於113年1月2日前以正式公文書函將"
+    },
+    {
+      "file": "drive/驗收缺失紀錄_redacted.txt",
+      "quote": "驗收缺失改善報告（含監造單位確核之改善照片等資料）送本處憑辦"
     }
   ],
-  "pcc_cpi_general_escalation_triggered": [
+  "photo_qc_settlement_disposition": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "quote": "3.2 | 0K登山口新設水泥護欄 | 座 | 6 | W60xD30xH40以上，含搬運費。 | 尚缺施工前中後照片"
+    },
+    {
+      "file": "drive/驗收缺失紀錄_redacted.txt",
+      "quote": "驗收缺失改善報告（含監造單位確核之改善照片等資料）送本處憑辦"
     }
   ]
 }

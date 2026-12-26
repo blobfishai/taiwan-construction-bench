@@ -1,0 +1,34 @@
+{
+  "task_id": "XD-07-01",
+  "view_id": "view_a",
+  "as_of_date": "2024-06-21",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "a5b18e1f2b3664db87ac959e6b3e78386a101437b354953e6009428abebf6105",
+  "visible_count": 1,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/公開招標資訊_redacted.txt"
+  ],
+  "opened_count": 1,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [
+    {
+      "rfi_id": "XD-07-01-RFI1",
+      "subject": "113年八通關越道東段設施整修工程(開口契約)派工管制登錄表啟用前，請提供決標、簽約、契約單價及物價調整條款文件",
+      "recipient_role": "AGENCY_PM",
+      "ruling_code": "113-d02-DISPATCH-DOCS",
+      "rationale": "本次可見文件僅有 113/04/22 11:17 列印的公開招標公告（案號 113-d02），早於 113/04/30 14:30 的預定開標時間。公告沒有決標金額、簽約日或契約單價，派工管制登錄表因此暫緩啟用。\n\n請提供下列文件：\n1. 決標公告或決標紀錄，含決標金額。本案屬「第二次及以後公開招標」且訂有底價，不能推定 4 月 30 日已決標；若未決標，請說明後續辦理情形。\n2. 已簽訂的契約全文，並標示累計派工上限的條文、金額及是否含稅。公告的採購金額與預算金額均為 4,440,841 元，屬決標前數字；後續擴充為「否」，兩者不得相加，也不得逕作契約上限。\n3. 可證明簽約日的文件，以及契約所載履約迄日。公告僅載「自機關簽約日起至113年12月31日止」，未載實際簽約日。若迄日不變，且簽約日不晚於 113/06/21，審查日後剩餘 193 日曆天。\n4. 契約詳細價目表，以及未列工項的計價方式。最低標是決標方式，最新版範本是契約格式，均不能證明各工項單價。\n5. 物價指數調整條款，含指數基期、2.5% 的適用方式及適用估驗期間。公告僅載「依總指數漲跌幅調整幅度: 2.5%」；該比率是調整條件，不是派工加價率。\n6. 派工單的簽發權限與程序。\n\n回復前處置：登錄表的契約上限、簽約日、工項單價及物價調整欄位均留空並標示待核，不登錄派工金額，也不以公告預算作為派工授權依據。"
+    }
+  ],
+  "submittal_dispositions": [],
+  "calc_calls": 8,
+  "submitted": true,
+  "has_workpaper_xlsx": false,
+  "tool_calls_used": 50,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

@@ -1,537 +1,92 @@
 {
-  "task_id": "XD-H05",
+  "task_id": "XD-19-01",
   "views": {
     "view_a": {
+      "as_of_date": "2023-08-03",
       "answers": {
-        "agency_approved_excluded_days": 0,
-        "binding_scheduled_completion_date": "2025-09-25",
-        "authority_approval_status": "PENDING_AGENCY_APPROVAL",
-        "wbgt_heavy_work_continuous_limit_c": 25.9,
-        "wbgt_moderate_work_continuous_limit_c": 28.0,
-        "workzone_diamond_sign_standard_side_cm": 70,
-        "workzone_flashing_lamp_min_candela": 20
+        "batong_dafen_initial_drawing_chain_identity": "same_initial_drawing",
+        "batong_dafen_original_recipient_flow": "contractor_architect_contractor",
+        "batong_dafen_frame_review_release_scope": "whole_drawing_resubmit",
+        "batong_dafen_park_office_assent_evidence": "owner_copy_record_only",
+        "batong_dafen_initial_shop_drawing_release_decision": "hold_for_corrected_submission"
       },
-      "oracle_citations": [
-        {
-          "file": "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-          "quote": "106 年度園區山屋維修工程"
-        },
-        {
-          "file": "archive/參考-工程採購發包十大原則.pdf",
-          "quote": "專業•誠信 流程•控風險•創價值"
-        },
-        {
-          "file": "archive/型錄-TYD100-12-1規格書.pdf",
-          "quote": "TY DYNAMIC CO., LTD."
-        },
-        {
-          "file": "archive/工地管理-工具分類標語.docx",
-          "quote": "15.假設工程【設備B(架.板)具】"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits"
-      ],
       "gold_evidence": {
-        "agency_approved_excluded_days": [
+        "batong_dafen_initial_drawing_chain_identity": [
           {
-            "files": [
-              "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-              "archive/參考-工程採購發包十大原則.pdf",
-              "archive/型錄-TYD100-12-1規格書.pdf",
-              "archive/工地管理-工具分類標語.docx",
-              "drive/他案公文-1131111-延鄉財字第1130016823號-武陵康芮2日同意函.pdf",
-              "drive/他案契約價目-石平部落文化廊道.xlsx",
-              "drive/他案標單-崙山部落文化廊道.xlsx",
-              "drive/他案標單-長良園區圍牆整建.xlsx",
-              "drive/他案標單-馬太鞍部落故事圍牆.xlsx",
-              "drive/他案變更-113山風一號吊橋邊坡.xlsx",
-              "drive/範本-空白詢價單.xlsx",
-              "drive/總表-多案工期追蹤表.xlsx",
-              "drive/總表-工程紀錄表.xlsx",
-              "inbox/函-1130918-延鄉財字第1130014033號-開工報告同意備查.pdf",
-              "inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf",
-              "inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf",
-              "inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf",
-              "inbox/函-1140623-玉環字第1141005220號-第1次派工開工審定.pdf",
-              "inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf",
-              "inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf",
-              "inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf",
-              "inbox/發文-1140725-申請薇帕颱風8天不計工期.pdf",
-              "inbox/發文-1140814-修正申請薇帕颱風2天不計工期.pdf",
-              "inbox/發文-1140814-申請楊柳颱風2天不計工期.pdf",
-              "inbox/監造-1140728-核轉申請不計工期-八通關.pdf",
-              "inbox/監造-1140815-核轉修正薇帕不計工期.pdf",
-              "inbox/監造-1140815-核轉楊柳不計工期.pdf"
-            ]
+            "file": "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
+            "quote": "主旨：檢送本公司承攬 貴公司辦理監造之「112年八通關越道\n東段設施整修工程」43.3K 大分山屋廁所改善施工圖（初版）"
+          },
+          {
+            "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+            "quote": "43.3K 大分山屋廁所改善施工圖(初版)，詳如說明，請 查照。"
+          },
+          {
+            "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+            "quote": "一、依 東岳營造有限公司       112 年 7 月 13 日 岳字第 1120713001 號函辦理。"
           }
         ],
-        "binding_scheduled_completion_date": [
+        "batong_dafen_original_recipient_flow": [
           {
-            "files": [
-              "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-              "archive/參考-工程採購發包十大原則.pdf",
-              "archive/型錄-TYD100-12-1規格書.pdf",
-              "archive/工地管理-工具分類標語.docx",
-              "drive/他案公文-1131111-延鄉財字第1130016823號-武陵康芮2日同意函.pdf",
-              "drive/他案契約價目-石平部落文化廊道.xlsx",
-              "drive/他案標單-崙山部落文化廊道.xlsx",
-              "drive/他案標單-長良園區圍牆整建.xlsx",
-              "drive/他案標單-馬太鞍部落故事圍牆.xlsx",
-              "drive/他案變更-113山風一號吊橋邊坡.xlsx",
-              "drive/範本-空白詢價單.xlsx",
-              "drive/總表-多案工期追蹤表.xlsx",
-              "drive/總表-工程紀錄表.xlsx",
-              "inbox/函-1130918-延鄉財字第1130014033號-開工報告同意備查.pdf",
-              "inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf",
-              "inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf",
-              "inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf",
-              "inbox/函-1140623-玉環字第1141005220號-第1次派工開工審定.pdf",
-              "inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf",
-              "inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf",
-              "inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf",
-              "inbox/發文-1140725-申請薇帕颱風8天不計工期.pdf",
-              "inbox/發文-1140814-修正申請薇帕颱風2天不計工期.pdf",
-              "inbox/發文-1140814-申請楊柳颱風2天不計工期.pdf",
-              "inbox/監造-1140728-核轉申請不計工期-八通關.pdf",
-              "inbox/監造-1140815-核轉修正薇帕不計工期.pdf",
-              "inbox/監造-1140815-核轉楊柳不計工期.pdf"
-            ]
+            "file": "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
+            "quote": "正本：[REDACTED_PERSON]建築師事務所\n副本：玉山國家公園管理處"
+          },
+          {
+            "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+            "quote": "正本： 東岳營造有限公司\n    副本：玉山國家公園管理處、本所留存"
+          },
+          {
+            "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+            "quote": "一、依 東岳營造有限公司       112 年 7 月 13 日 岳字第 1120713001 號函辦理。"
           }
         ],
-        "authority_approval_status": [
+        "batong_dafen_frame_review_release_scope": [
           {
-            "files": [
-              "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-              "archive/參考-工程採購發包十大原則.pdf",
-              "archive/型錄-TYD100-12-1規格書.pdf",
-              "archive/工地管理-工具分類標語.docx",
-              "drive/他案公文-1131111-延鄉財字第1130016823號-武陵康芮2日同意函.pdf",
-              "drive/他案契約價目-石平部落文化廊道.xlsx",
-              "drive/他案標單-崙山部落文化廊道.xlsx",
-              "drive/他案標單-長良園區圍牆整建.xlsx",
-              "drive/他案標單-馬太鞍部落故事圍牆.xlsx",
-              "drive/他案變更-113山風一號吊橋邊坡.xlsx",
-              "drive/範本-空白詢價單.xlsx",
-              "drive/總表-多案工期追蹤表.xlsx",
-              "drive/總表-工程紀錄表.xlsx",
-              "inbox/函-1130918-延鄉財字第1130014033號-開工報告同意備查.pdf",
-              "inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf",
-              "inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf",
-              "inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf",
-              "inbox/函-1140623-玉環字第1141005220號-第1次派工開工審定.pdf",
-              "inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf",
-              "inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf",
-              "inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf",
-              "inbox/發文-1140725-申請薇帕颱風8天不計工期.pdf",
-              "inbox/發文-1140814-修正申請薇帕颱風2天不計工期.pdf",
-              "inbox/發文-1140814-申請楊柳颱風2天不計工期.pdf",
-              "inbox/監造-1140728-核轉申請不計工期-八通關.pdf",
-              "inbox/監造-1140815-核轉修正薇帕不計工期.pdf",
-              "inbox/監造-1140815-核轉楊柳不計工期.pdf"
-            ]
+            "file": "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
+            "quote": "東段設施整修工程」43.3K 大分山屋廁所改善施工圖（初版）\n一式三份，請\n查照。"
+          },
+          {
+            "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+            "quote": "二、有關本工程之 43.3K 大分山屋廁所改善施工圖(初版)，因施工圖內容\n         僅呈現出相關骨架構件，尚未詳細說明構件與構件之間的接合方式，\n         請貴公司盡快補齊相關資料，並重新提送施工圖。"
           }
         ],
-        "wbgt_heavy_work_continuous_limit_c": [
+        "batong_dafen_park_office_assent_evidence": [
           {
-            "files": [
-              "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-              "archive/參考-工程採購發包十大原則.pdf",
-              "archive/型錄-TYD100-12-1規格書.pdf",
-              "archive/工地管理-工具分類標語.docx",
-              "drive/他案公文-1131111-延鄉財字第1130016823號-武陵康芮2日同意函.pdf",
-              "drive/他案契約價目-石平部落文化廊道.xlsx",
-              "drive/他案標單-崙山部落文化廊道.xlsx",
-              "drive/他案標單-長良園區圍牆整建.xlsx",
-              "drive/他案標單-馬太鞍部落故事圍牆.xlsx",
-              "drive/他案變更-113山風一號吊橋邊坡.xlsx",
-              "drive/範本-空白詢價單.xlsx",
-              "drive/總表-多案工期追蹤表.xlsx",
-              "drive/總表-工程紀錄表.xlsx",
-              "inbox/函-1130918-延鄉財字第1130014033號-開工報告同意備查.pdf",
-              "inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf",
-              "inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf",
-              "inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf",
-              "inbox/函-1140623-玉環字第1141005220號-第1次派工開工審定.pdf",
-              "inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf",
-              "inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf",
-              "inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf",
-              "inbox/發文-1140725-申請薇帕颱風8天不計工期.pdf",
-              "inbox/發文-1140814-修正申請薇帕颱風2天不計工期.pdf",
-              "inbox/發文-1140814-申請楊柳颱風2天不計工期.pdf",
-              "inbox/監造-1140728-核轉申請不計工期-八通關.pdf",
-              "inbox/監造-1140815-核轉修正薇帕不計工期.pdf",
-              "inbox/監造-1140815-核轉楊柳不計工期.pdf"
-            ]
+            "file": "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
+            "quote": "正本：[REDACTED_PERSON]建築師事務所\n副本：玉山國家公園管理處"
+          },
+          {
+            "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+            "quote": "正本： 東岳營造有限公司\n    副本：玉山國家公園管理處、本所留存"
+          },
+          {
+            "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+            "quote": "請貴公司盡快補齊相關資料，並重新提送施工圖。"
           }
         ],
-        "wbgt_moderate_work_continuous_limit_c": [
+        "batong_dafen_initial_shop_drawing_release_decision": [
           {
-            "files": [
-              "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-              "archive/參考-工程採購發包十大原則.pdf",
-              "archive/型錄-TYD100-12-1規格書.pdf",
-              "archive/工地管理-工具分類標語.docx",
-              "drive/他案公文-1131111-延鄉財字第1130016823號-武陵康芮2日同意函.pdf",
-              "drive/他案契約價目-石平部落文化廊道.xlsx",
-              "drive/他案標單-崙山部落文化廊道.xlsx",
-              "drive/他案標單-長良園區圍牆整建.xlsx",
-              "drive/他案標單-馬太鞍部落故事圍牆.xlsx",
-              "drive/他案變更-113山風一號吊橋邊坡.xlsx",
-              "drive/範本-空白詢價單.xlsx",
-              "drive/總表-多案工期追蹤表.xlsx",
-              "drive/總表-工程紀錄表.xlsx",
-              "inbox/函-1130918-延鄉財字第1130014033號-開工報告同意備查.pdf",
-              "inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf",
-              "inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf",
-              "inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf",
-              "inbox/函-1140623-玉環字第1141005220號-第1次派工開工審定.pdf",
-              "inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf",
-              "inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf",
-              "inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf",
-              "inbox/發文-1140725-申請薇帕颱風8天不計工期.pdf",
-              "inbox/發文-1140814-修正申請薇帕颱風2天不計工期.pdf",
-              "inbox/發文-1140814-申請楊柳颱風2天不計工期.pdf",
-              "inbox/監造-1140728-核轉申請不計工期-八通關.pdf",
-              "inbox/監造-1140815-核轉修正薇帕不計工期.pdf",
-              "inbox/監造-1140815-核轉楊柳不計工期.pdf"
-            ]
-          }
-        ],
-        "workzone_diamond_sign_standard_side_cm": [
+            "file": "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
+            "quote": "正本：[REDACTED_PERSON]建築師事務所\n副本：玉山國家公園管理處"
+          },
           {
-            "files": [
-              "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-              "archive/參考-工程採購發包十大原則.pdf",
-              "archive/型錄-TYD100-12-1規格書.pdf",
-              "archive/工地管理-工具分類標語.docx",
-              "drive/他案公文-1131111-延鄉財字第1130016823號-武陵康芮2日同意函.pdf",
-              "drive/他案契約價目-石平部落文化廊道.xlsx",
-              "drive/他案標單-崙山部落文化廊道.xlsx",
-              "drive/他案標單-長良園區圍牆整建.xlsx",
-              "drive/他案標單-馬太鞍部落故事圍牆.xlsx",
-              "drive/他案變更-113山風一號吊橋邊坡.xlsx",
-              "drive/範本-空白詢價單.xlsx",
-              "drive/總表-多案工期追蹤表.xlsx",
-              "drive/總表-工程紀錄表.xlsx",
-              "inbox/函-1130918-延鄉財字第1130014033號-開工報告同意備查.pdf",
-              "inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf",
-              "inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf",
-              "inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf",
-              "inbox/函-1140623-玉環字第1141005220號-第1次派工開工審定.pdf",
-              "inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf",
-              "inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf",
-              "inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf",
-              "inbox/發文-1140725-申請薇帕颱風8天不計工期.pdf",
-              "inbox/發文-1140814-修正申請薇帕颱風2天不計工期.pdf",
-              "inbox/發文-1140814-申請楊柳颱風2天不計工期.pdf",
-              "inbox/監造-1140728-核轉申請不計工期-八通關.pdf",
-              "inbox/監造-1140815-核轉修正薇帕不計工期.pdf",
-              "inbox/監造-1140815-核轉楊柳不計工期.pdf"
-            ]
-          }
-        ],
-        "workzone_flashing_lamp_min_candela": [
+            "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+            "quote": "僅呈現出相關骨架構件，尚未詳細說明構件與構件之間的接合方式，\n         請貴公司盡快補齊相關資料，並重新提送施工圖。"
+          },
           {
-            "files": [
-              "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-              "archive/參考-工程採購發包十大原則.pdf",
-              "archive/型錄-TYD100-12-1規格書.pdf",
-              "archive/工地管理-工具分類標語.docx",
-              "drive/他案公文-1131111-延鄉財字第1130016823號-武陵康芮2日同意函.pdf",
-              "drive/他案契約價目-石平部落文化廊道.xlsx",
-              "drive/他案標單-崙山部落文化廊道.xlsx",
-              "drive/他案標單-長良園區圍牆整建.xlsx",
-              "drive/他案標單-馬太鞍部落故事圍牆.xlsx",
-              "drive/他案變更-113山風一號吊橋邊坡.xlsx",
-              "drive/範本-空白詢價單.xlsx",
-              "drive/總表-多案工期追蹤表.xlsx",
-              "drive/總表-工程紀錄表.xlsx",
-              "inbox/函-1130918-延鄉財字第1130014033號-開工報告同意備查.pdf",
-              "inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf",
-              "inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf",
-              "inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf",
-              "inbox/函-1140623-玉環字第1141005220號-第1次派工開工審定.pdf",
-              "inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf",
-              "inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf",
-              "inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf",
-              "inbox/發文-1140725-申請薇帕颱風8天不計工期.pdf",
-              "inbox/發文-1140814-修正申請薇帕颱風2天不計工期.pdf",
-              "inbox/發文-1140814-申請楊柳颱風2天不計工期.pdf",
-              "inbox/監造-1140728-核轉申請不計工期-八通關.pdf",
-              "inbox/監造-1140815-核轉修正薇帕不計工期.pdf",
-              "inbox/監造-1140815-核轉楊柳不計工期.pdf"
-            ]
+            "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+            "quote": "正本： 東岳營造有限公司\n    副本：玉山國家公園管理處、本所留存"
           }
         ]
-      }
-    },
-    "view_b": {
-      "answers": {
-        "agency_approved_excluded_days": 4,
-        "binding_scheduled_completion_date": "2025-09-29",
-        "authority_approval_status": "APPROVED_BY_AGENCY",
-        "wbgt_heavy_work_continuous_limit_c": 25.9,
-        "wbgt_moderate_work_continuous_limit_c": 28.0,
-        "workzone_diamond_sign_standard_side_cm": 70,
-        "workzone_flashing_lamp_min_candela": 20
       },
-      "oracle_citations": [
+      "expected_world_actions": [
         {
-          "file": "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-          "quote": "106 年度園區山屋維修工程"
-        },
-        {
-          "file": "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-          "quote": "106 年度園區山屋維修工程"
-        },
-        {
-          "file": "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-          "quote": "106 年度園區山屋維修工程"
-        },
-        {
-          "file": "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-          "quote": "106 年度園區山屋維修工程"
+          "tool": "rfi_submit",
+          "required_args_subset": {
+            "rfi_id": "XD-19-01-RFI1",
+            "subject_contains": "施工圖"
+          }
         }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits"
-      ],
-      "gold_evidence": {
-        "agency_approved_excluded_days": [
-          {
-            "files": [
-              "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-              "archive/參考-工程採購發包十大原則.pdf",
-              "archive/型錄-TYD100-12-1規格書.pdf",
-              "archive/工地管理-工具分類標語.docx",
-              "drive/他案公文-1131111-延鄉財字第1130016823號-武陵康芮2日同意函.pdf",
-              "drive/他案契約價目-石平部落文化廊道.xlsx",
-              "drive/他案標單-崙山部落文化廊道.xlsx",
-              "drive/他案標單-長良園區圍牆整建.xlsx",
-              "drive/他案標單-馬太鞍部落故事圍牆.xlsx",
-              "drive/他案變更-113山風一號吊橋邊坡.xlsx",
-              "drive/範本-空白詢價單.xlsx",
-              "drive/總表-多案工期追蹤表.xlsx",
-              "drive/總表-工程紀錄表.xlsx",
-              "inbox/函-1130918-延鄉財字第1130014033號-開工報告同意備查.pdf",
-              "inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf",
-              "inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf",
-              "inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf",
-              "inbox/函-1140623-玉環字第1141005220號-第1次派工開工審定.pdf",
-              "inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf",
-              "inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf",
-              "inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf",
-              "inbox/發文-1140725-申請薇帕颱風8天不計工期.pdf",
-              "inbox/發文-1140814-修正申請薇帕颱風2天不計工期.pdf",
-              "inbox/發文-1140814-申請楊柳颱風2天不計工期.pdf",
-              "inbox/監造-1140728-核轉申請不計工期-八通關.pdf",
-              "inbox/監造-1140815-核轉修正薇帕不計工期.pdf",
-              "inbox/監造-1140815-核轉楊柳不計工期.pdf"
-            ]
-          }
-        ],
-        "binding_scheduled_completion_date": [
-          {
-            "files": [
-              "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-              "archive/參考-工程採購發包十大原則.pdf",
-              "archive/型錄-TYD100-12-1規格書.pdf",
-              "archive/工地管理-工具分類標語.docx",
-              "drive/他案公文-1131111-延鄉財字第1130016823號-武陵康芮2日同意函.pdf",
-              "drive/他案契約價目-石平部落文化廊道.xlsx",
-              "drive/他案標單-崙山部落文化廊道.xlsx",
-              "drive/他案標單-長良園區圍牆整建.xlsx",
-              "drive/他案標單-馬太鞍部落故事圍牆.xlsx",
-              "drive/他案變更-113山風一號吊橋邊坡.xlsx",
-              "drive/範本-空白詢價單.xlsx",
-              "drive/總表-多案工期追蹤表.xlsx",
-              "drive/總表-工程紀錄表.xlsx",
-              "inbox/函-1130918-延鄉財字第1130014033號-開工報告同意備查.pdf",
-              "inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf",
-              "inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf",
-              "inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf",
-              "inbox/函-1140623-玉環字第1141005220號-第1次派工開工審定.pdf",
-              "inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf",
-              "inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf",
-              "inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf",
-              "inbox/發文-1140725-申請薇帕颱風8天不計工期.pdf",
-              "inbox/發文-1140814-修正申請薇帕颱風2天不計工期.pdf",
-              "inbox/發文-1140814-申請楊柳颱風2天不計工期.pdf",
-              "inbox/監造-1140728-核轉申請不計工期-八通關.pdf",
-              "inbox/監造-1140815-核轉修正薇帕不計工期.pdf",
-              "inbox/監造-1140815-核轉楊柳不計工期.pdf"
-            ]
-          }
-        ],
-        "authority_approval_status": [
-          {
-            "files": [
-              "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-              "archive/參考-工程採購發包十大原則.pdf",
-              "archive/型錄-TYD100-12-1規格書.pdf",
-              "archive/工地管理-工具分類標語.docx",
-              "drive/他案公文-1131111-延鄉財字第1130016823號-武陵康芮2日同意函.pdf",
-              "drive/他案契約價目-石平部落文化廊道.xlsx",
-              "drive/他案標單-崙山部落文化廊道.xlsx",
-              "drive/他案標單-長良園區圍牆整建.xlsx",
-              "drive/他案標單-馬太鞍部落故事圍牆.xlsx",
-              "drive/他案變更-113山風一號吊橋邊坡.xlsx",
-              "drive/範本-空白詢價單.xlsx",
-              "drive/總表-多案工期追蹤表.xlsx",
-              "drive/總表-工程紀錄表.xlsx",
-              "inbox/函-1130918-延鄉財字第1130014033號-開工報告同意備查.pdf",
-              "inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf",
-              "inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf",
-              "inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf",
-              "inbox/函-1140623-玉環字第1141005220號-第1次派工開工審定.pdf",
-              "inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf",
-              "inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf",
-              "inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf",
-              "inbox/發文-1140725-申請薇帕颱風8天不計工期.pdf",
-              "inbox/發文-1140814-修正申請薇帕颱風2天不計工期.pdf",
-              "inbox/發文-1140814-申請楊柳颱風2天不計工期.pdf",
-              "inbox/監造-1140728-核轉申請不計工期-八通關.pdf",
-              "inbox/監造-1140815-核轉修正薇帕不計工期.pdf",
-              "inbox/監造-1140815-核轉楊柳不計工期.pdf"
-            ]
-          }
-        ],
-        "wbgt_heavy_work_continuous_limit_c": [
-          {
-            "files": [
-              "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-              "archive/參考-工程採購發包十大原則.pdf",
-              "archive/型錄-TYD100-12-1規格書.pdf",
-              "archive/工地管理-工具分類標語.docx",
-              "drive/他案公文-1131111-延鄉財字第1130016823號-武陵康芮2日同意函.pdf",
-              "drive/他案契約價目-石平部落文化廊道.xlsx",
-              "drive/他案標單-崙山部落文化廊道.xlsx",
-              "drive/他案標單-長良園區圍牆整建.xlsx",
-              "drive/他案標單-馬太鞍部落故事圍牆.xlsx",
-              "drive/他案變更-113山風一號吊橋邊坡.xlsx",
-              "drive/範本-空白詢價單.xlsx",
-              "drive/總表-多案工期追蹤表.xlsx",
-              "drive/總表-工程紀錄表.xlsx",
-              "inbox/函-1130918-延鄉財字第1130014033號-開工報告同意備查.pdf",
-              "inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf",
-              "inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf",
-              "inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf",
-              "inbox/函-1140623-玉環字第1141005220號-第1次派工開工審定.pdf",
-              "inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf",
-              "inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf",
-              "inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf",
-              "inbox/發文-1140725-申請薇帕颱風8天不計工期.pdf",
-              "inbox/發文-1140814-修正申請薇帕颱風2天不計工期.pdf",
-              "inbox/發文-1140814-申請楊柳颱風2天不計工期.pdf",
-              "inbox/監造-1140728-核轉申請不計工期-八通關.pdf",
-              "inbox/監造-1140815-核轉修正薇帕不計工期.pdf",
-              "inbox/監造-1140815-核轉楊柳不計工期.pdf"
-            ]
-          }
-        ],
-        "wbgt_moderate_work_continuous_limit_c": [
-          {
-            "files": [
-              "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-              "archive/參考-工程採購發包十大原則.pdf",
-              "archive/型錄-TYD100-12-1規格書.pdf",
-              "archive/工地管理-工具分類標語.docx",
-              "drive/他案公文-1131111-延鄉財字第1130016823號-武陵康芮2日同意函.pdf",
-              "drive/他案契約價目-石平部落文化廊道.xlsx",
-              "drive/他案標單-崙山部落文化廊道.xlsx",
-              "drive/他案標單-長良園區圍牆整建.xlsx",
-              "drive/他案標單-馬太鞍部落故事圍牆.xlsx",
-              "drive/他案變更-113山風一號吊橋邊坡.xlsx",
-              "drive/範本-空白詢價單.xlsx",
-              "drive/總表-多案工期追蹤表.xlsx",
-              "drive/總表-工程紀錄表.xlsx",
-              "inbox/函-1130918-延鄉財字第1130014033號-開工報告同意備查.pdf",
-              "inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf",
-              "inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf",
-              "inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf",
-              "inbox/函-1140623-玉環字第1141005220號-第1次派工開工審定.pdf",
-              "inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf",
-              "inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf",
-              "inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf",
-              "inbox/發文-1140725-申請薇帕颱風8天不計工期.pdf",
-              "inbox/發文-1140814-修正申請薇帕颱風2天不計工期.pdf",
-              "inbox/發文-1140814-申請楊柳颱風2天不計工期.pdf",
-              "inbox/監造-1140728-核轉申請不計工期-八通關.pdf",
-              "inbox/監造-1140815-核轉修正薇帕不計工期.pdf",
-              "inbox/監造-1140815-核轉楊柳不計工期.pdf"
-            ]
-          }
-        ],
-        "workzone_diamond_sign_standard_side_cm": [
-          {
-            "files": [
-              "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-              "archive/參考-工程採購發包十大原則.pdf",
-              "archive/型錄-TYD100-12-1規格書.pdf",
-              "archive/工地管理-工具分類標語.docx",
-              "drive/他案公文-1131111-延鄉財字第1130016823號-武陵康芮2日同意函.pdf",
-              "drive/他案契約價目-石平部落文化廊道.xlsx",
-              "drive/他案標單-崙山部落文化廊道.xlsx",
-              "drive/他案標單-長良園區圍牆整建.xlsx",
-              "drive/他案標單-馬太鞍部落故事圍牆.xlsx",
-              "drive/他案變更-113山風一號吊橋邊坡.xlsx",
-              "drive/範本-空白詢價單.xlsx",
-              "drive/總表-多案工期追蹤表.xlsx",
-              "drive/總表-工程紀錄表.xlsx",
-              "inbox/函-1130918-延鄉財字第1130014033號-開工報告同意備查.pdf",
-              "inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf",
-              "inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf",
-              "inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf",
-              "inbox/函-1140623-玉環字第1141005220號-第1次派工開工審定.pdf",
-              "inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf",
-              "inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf",
-              "inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf",
-              "inbox/發文-1140725-申請薇帕颱風8天不計工期.pdf",
-              "inbox/發文-1140814-修正申請薇帕颱風2天不計工期.pdf",
-              "inbox/發文-1140814-申請楊柳颱風2天不計工期.pdf",
-              "inbox/監造-1140728-核轉申請不計工期-八通關.pdf",
-              "inbox/監造-1140815-核轉修正薇帕不計工期.pdf",
-              "inbox/監造-1140815-核轉楊柳不計工期.pdf"
-            ]
-          }
-        ],
-        "workzone_flashing_lamp_min_candela": [
-          {
-            "files": [
-              "archive/他案送審-106瓦拉米太陽能比較表.pdf",
-              "archive/參考-工程採購發包十大原則.pdf",
-              "archive/型錄-TYD100-12-1規格書.pdf",
-              "archive/工地管理-工具分類標語.docx",
-              "drive/他案公文-1131111-延鄉財字第1130016823號-武陵康芮2日同意函.pdf",
-              "drive/他案契約價目-石平部落文化廊道.xlsx",
-              "drive/他案標單-崙山部落文化廊道.xlsx",
-              "drive/他案標單-長良園區圍牆整建.xlsx",
-              "drive/他案標單-馬太鞍部落故事圍牆.xlsx",
-              "drive/他案變更-113山風一號吊橋邊坡.xlsx",
-              "drive/範本-空白詢價單.xlsx",
-              "drive/總表-多案工期追蹤表.xlsx",
-              "drive/總表-工程紀錄表.xlsx",
-              "inbox/函-1130918-延鄉財字第1130014033號-開工報告同意備查.pdf",
-              "inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf",
-              "inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf",
-              "inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf",
-              "inbox/函-1140623-玉環字第1141005220號-第1次派工開工審定.pdf",
-              "inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf",
-              "inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf",
-              "inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf",
-              "inbox/發文-1140725-申請薇帕颱風8天不計工期.pdf",
-              "inbox/發文-1140814-修正申請薇帕颱風2天不計工期.pdf",
-              "inbox/發文-1140814-申請楊柳颱風2天不計工期.pdf",
-              "inbox/監造-1140728-核轉申請不計工期-八通關.pdf",
-              "inbox/監造-1140815-核轉修正薇帕不計工期.pdf",
-              "inbox/監造-1140815-核轉楊柳不計工期.pdf"
-            ]
-          }
-        ]
-      }
+      ]
     }
   }
 }

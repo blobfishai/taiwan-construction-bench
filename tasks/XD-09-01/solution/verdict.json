@@ -1,26 +1,33 @@
 {
-  "osha_fulltime_level1_unit_required": true,
-  "osha_required_specialists_count": 1,
-  "wbgt_rest_protocol_triggered": false,
-  "pcc_table2_design_cap_twd": 10485000,
-  "pcc_table2_supervision_cap_twd": 8140000,
-  "agency_eng_mgmt_fee_cap_twd": 2411000,
+  "batong_huangma_bridge_embedded_site_cost": 113100,
+  "batong_safety_quality_build_up_spread": 5247,
+  "batong_insurance_annotated_rate_variance": -7717,
+  "batong_profit_balancing_adjustment": 7732,
+  "batong_safety_insurance_pricing_evidence": "職安待補證，保險待補證",
   "citations": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-      "quote": "工程專案審核基本資料表（XD-09-01）"
+      "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+      "quote": "4.1 | 黃麻一號、二號吊橋橋板更新 | 式 | 1 | 186040 | 186040 | 40片橋面板(南洋櫸木2.5*14*100cm)，含人工搬運費、安裝費及相關五金零件等。"
     },
     {
-      "file": "drive/01-臺北榮民總醫院玉里分院榮十六及榮十八病房耐震補強工程-發包後調整預算-PCCES版-單價分析表.pdf",
-      "quote": "H200*200*8*12型鋼"
+      "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+      "quote": "品管組織費用(含品質管理人員組織費及其他品管費用) | 式 | 1 | 15000 | 15000"
     },
     {
-      "file": "drive/02-單價分析-114年庫哈諾_1.pdf",
-      "quote": "工作項目：既有山屋鋼骨架除鏽"
+      "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+      "quote": "交通維持費(警示帶與警告標示) | 式 | 1 | 5000 | 5000"
     },
     {
-      "file": "drive/03-單價分析-_更_P3.pdf",
-      "quote": "高山技術工施工費(登山口至瓦拉米間)"
+      "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+      "quote": "伍 | 營造綜合保險(含第三人意外責任險、雇主意外責任保險) | 式 | 1 | 12830 | 12830 | A*0.3％"
+    },
+    {
+      "file": "drive/02工程採購投標須知1110513-f1_redacted.txt",
+      "quote": "職業安全衛生費項目及環境維護(保護)費項目之契約單價原則應按核定底價與發包預算總價之比例調整(若超底價決標，則按決標總價與發包預算總價之比例調整之)，如得標廠商擬依規定提出契約單價合理調整方案，該項調整後之契約單價應不低於前述金額。"
+    },
+    {
+      "file": "drive/02工程採購投標須知1110513-f1_redacted.txt",
+      "quote": "工程保險費項目﹙包括營造綜合保險、安裝工程綜合保險等﹚之契約單價原則應按決標價與發包預算總價之比例調整;如得標廠商標單工程保險費用之價格低於依前述原則調整後之價格，則依得標廠商標單所列價格為契約單價。"
     }
   ]
 }

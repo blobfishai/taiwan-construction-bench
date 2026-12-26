@@ -5,72 +5,139 @@
   "wing_name": "Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout",
   "category_id": 45,
   "category_slug": "45-site-photo-before-during-after-qc-audit",
-  "sop_stages": "Stage 6-7 (Nodes 83, 92)",
+  "practice_area": "Multimodal Construction QC Verification",
+  "work_type": "audit",
+  "sop_stages": "Stage 8-10 (Nodes 109-118)",
   "sop_stage_code": "S08",
-  "code_pillars": [
-    "Pillar 3: PCC 03310 Concrete Acceptance & Hidden-Work Proof",
-    "Pillar 12: 5% Retention & Progress Verification"
-  ],
-  "pilot_anchor_reference": "XD-H08",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "as_of_date": "2025-11-15",
-  "has_paired_view_b": true,
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits",
-    "liquidated damages exclude weekends and national holidays"
+  "world_version": "4.2.0",
+  "work_product": "workbook",
+  "as_of_date": "2023-12-27",
+  "item_dates": {
+    "drive/112八通關-竣工數量查驗單1121225.xlsx": "2023-12-25",
+    "drive/驗收缺失紀錄_redacted.txt": "2023-12-27"
+  },
+  "fact_source": "own_event",
+  "event_id": "C45-02",
+  "contract_id": "batong-112",
+  "written_by": "google",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "4cb060516fb2da4333875698ed66d37962b464ba6cb3bba726896f70d167b1a5",
+      "date": "2024-01-05",
+      "figures": []
+    },
+    {
+      "sha256": "0584bd3dec3797bed42bc5e98125e81611a84ccf059b3cdce518bb12ae76aa34",
+      "date": "2024-01-11",
+      "figures": []
+    },
+    {
+      "sha256": "32b12ea889dfa1bb369c02a004e203f135f45f8610d12980cb59df870b419c28",
+      "date": "2024-02-17",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
       "tool": "rfi_submit",
       "required_args_subset": {
-        "rfi_id": "XD-45-01-RFI1"
+        "rfi_id": "XD-45-01-RFI1",
+        "subject_contains": "照片"
       }
     }
   ],
-  "manifest_disjoint_file_count": 721,
-  "manifest_approx_mb": 810.66,
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "As licensed Taiwan public-works specialist auditing 114玉管處八通關開口 + 已完工 (XD-45-01, Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout, SOP S08 異議、申訴與履約爭議處理時效 / Stage 6-7 (Nodes 83, 92)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 3: PCC 03310 Concrete Acceptance & Hidden-Work Proof; Pillar 12: 5% Retention & Progress Verification), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "prompt": "As of 2023-12-27, you are conducting a three-stage construction photo evidence and completion quantity audit (施工前/施工中/施工後照片與竣工數量查驗) for Contract 112-d10 (112年八通關越道東段設施整修工程). Reconcile the 2023-12-25 completion quantity check sheet (竣工數量查驗單) against the 2023-12-27 acceptance inspection record (驗收紀錄) in `workpaper.xlsx` to quantify all unticked photo-deficient contract line items, compute the total typhoon landslide trail-clearing length lacking after-construction photos, cross-identify the Dafen Cabin acceptance defect item numbers lacking photo documentation, verify the formal rectification photo submission deadline, and determine the appropriate photo-QC settlement disposition. Submit formal RFI `XD-45-01-RFI1` to the supervision and contractor team documenting the missing construction photo evidence (照片) and required verification deliverables.",
   "views": {
     "view_a": {
-      "as_of_date": "2025-11-15"
-    },
-    "view_b": {
-      "as_of_date": "2026-01-15",
-      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (pcc03310_required_concrete_test_sets, pcc03310_min_single_set_strength_kgf_cm2, pcc_retention_deduction_twd)."
+      "as_of_date": "2023-12-27"
     }
   },
   "deterministic_checks": [
     {
-      "key": "pcc03310_required_concrete_test_sets",
+      "key": "total_photo_deficient_line_items",
       "type": "integer",
-      "description": "Required 28-day concrete cylinder test sets under PCC Chapter 03310 for the daily placement volume"
+      "tolerance": 0,
+      "description": "Total number of unticked active contract line items (符合 blank, excluding deducted item 2.4 減項) on the 2023-12-25 completion quantity check sheet (竣工數量查驗單) flagged in 備註2 for missing or unclear construction photos (尚缺施工...照片 or 施工後照片不清楚). Express as an exact integer count of line items.",
+      "counted": true,
+      "topic": "photo_evidence",
+      "rule": "records",
+      "labels": [
+        "尚缺或照片不清楚之未勾選竣工查驗項次總數",
+        "total_photo_deficient_line_items"
+      ],
+      "is_computed": true
     },
     {
-      "key": "pcc03310_min_single_set_strength_kgf_cm2",
+      "key": "trail_clearing_length_missing_after_photos_m",
       "type": "integer",
-      "description": "Minimum acceptable single-set 28-day compressive strength (f'c - 35 kgf/cm2) under PCC Chapter 03310"
+      "tolerance": 0,
+      "description": "Combined trail-clearing length in meters (m) across typhoon landslide clearing items 8.5 and 8.6 on the 2023-12-25 completion quantity check sheet (竣工數量查驗單) corresponding specifically to the mileage stations flagged in 備註2 as missing after-construction photos (尚缺施工後照片). Express as an exact integer in meters.",
+      "counted": true,
+      "topic": "photo_evidence",
+      "rule": "records",
+      "labels": [
+        "災損路徑崩塌清理尚缺施工後照片里程合計長度(m)",
+        "trail_clearing_length_missing_after_photos_m"
+      ],
+      "is_computed": true
     },
     {
-      "key": "pcc_retention_deduction_twd",
-      "type": "integer",
-      "tolerance": 2,
-      "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
+      "key": "dafen_defect_items_missing_photos",
+      "type": "id_set",
+      "tolerance": 0,
+      "description": "Exact set of contract line item numbers (項次) in Section 六 (大分山屋(42.3K)前周邊整修工程) that are both unticked for missing construction photos on the 2023-12-25 completion quantity check sheet (竣工數量查驗單) and cited as acceptance defects (缺失1至缺失3) requiring supervisor-verified rectification photos in the 2023-12-27 acceptance record (驗收紀錄).",
+      "counted": true,
+      "topic": "photo_evidence",
+      "rule": "records",
+      "labels": [
+        "大分山屋同時缺照片且列為驗收缺失之契約項次",
+        "dafen_defect_items_missing_photos"
+      ],
+      "is_computed": false
     },
     {
-      "key": "liquidated_damages_twd",
-      "type": "integer",
-      "tolerance": 2,
-      "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
+      "key": "rectification_photo_report_deadline",
+      "type": "date",
+      "tolerance": 0,
+      "description": "Formal submission deadline (YYYY-MM-DD, converted from ROC calendar date) stated in the 2023-12-27 acceptance record (驗收紀錄) by which the contractor must submit the formal defect rectification report containing supervisor-verified improvement photos (驗收缺失改善報告（含監造單位確核之改善照片等資料）).",
+      "counted": true,
+      "topic": "photo_evidence",
+      "rule": "records",
+      "labels": [
+        "驗收缺失改善報告及監造確核照片提送期限",
+        "rectification_photo_report_deadline"
+      ],
+      "is_computed": false
     },
     {
-      "key": "pcc_cpi_general_escalation_triggered",
-      "type": "boolean",
-      "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
+      "key": "photo_qc_settlement_disposition",
+      "type": "enum",
+      "tolerance": 0,
+      "options": [
+        "approve_full_settlement_without_photos",
+        "withhold_acceptance_pending_photo_audit",
+        "waive_missing_photos_via_site_log_only",
+        "terminate_contract_for_missing_photos"
+      ],
+      "description": "Appropriate photo-evidence QC and acceptance disposition as of 2023-12-27 given the unticked items lacking three-stage construction photos (施工前中後照片), unclear suspension-bridge after-photos, and three unresolved Dafen Cabin acceptance defects requiring supervisor-verified rectification photos.",
+      "counted": true,
+      "topic": "photo_evidence",
+      "rule": "records",
+      "role": "decision",
+      "stated_as": {
+        "withhold_acceptance_pending_photo_audit": [
+          "暫緩核定竣工結算並要求補齊施工照片及缺失複驗",
+          "withhold acceptance pending photo audit and defect re-inspection"
+        ]
+      },
+      "labels": [
+        "施工照片查驗與驗收處置建議",
+        "photo_qc_settlement_disposition"
+      ],
+      "is_computed": false
     }
   ]
 }

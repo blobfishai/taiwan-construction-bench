@@ -1,0 +1,760 @@
+[
+  {
+    "seq": 1,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "a5c10918968daf2422dbae1b900f03a4cfa044209728c8c52ee8bbd0e6c9fba7"
+  },
+  {
+    "seq": 2,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "93deb4f34b5b3f0db6cd455f6d3b016864b5d4d848d1f01a78c401f142d913fc"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "510969e423282161866a08dedfff3d31bcfe3cf341e322cd93cfd4cd1e9402a9"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "營業稅",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "02f0f25e01afbb01290f4d72ec6bed475de7513f9599cb7b135afdbf9b267be2"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "後續擴充",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "77f4aa85be259719851e6b7db77d1aa0fc11a7bd9e629b5d2f857025f6c19d7f"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7d77f54e220361aea79edd7f957f59870bda9e281a700e61dc66c62a6d1e3bcb"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "押標金",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "46598f873cb9e9a0d400457886c884fe5935d4d8b513b1376a1a9508b4e3b975"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "總指數",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "49b5f1042d23bd32c7ff5a5e9157ee63eacb3ff136b96e1201d5375acd16f2ab"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "113/12/31",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "444c3a7b4a303276e4d0930311bc45aa47e4319b2993efb972b07f0e816deb09"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "offset": 160,
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "151fa953d77b9b1157d5eae3b00b8dd16c24e8d66be1b7cb5fc5cf4bb5332630"
+  },
+  {
+    "seq": 13,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "date_diff_days(roc_to_iso('113/04/30'), roc_to_iso('113/12/31'))"
+    },
+    "ok": false,
+    "error": "calc_error:_roc_to_iso() missing 2 required positional arguments: 'month' and 'day'",
+    "output_sha256": "b592234567405f188055e3ec8a6aedbfdda0d1f2257a9dcf7705ee3819fb5058"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "加值型及非加值型營業稅法",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d345ba69889a88a9cd2523b44e10bed3c75b0cf222c9031fc827699a563611cf"
+  },
+  {
+    "seq": 15,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "date_diff_days(roc_to_iso(113,4,30), roc_to_iso(113,12,31))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "84dccb16ef27a7a36d6f39acc494195b06f8f64b933c74084f48c73d4ccfd5c7"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "百分之五",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "07a5944b3e069643fe3f464adfacfa91f2a8271032390df352c61ea61a50bae1"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "法規",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "10771a90d5300f0f9877218e932d9c77fa34e58946c0d101ad43b45f13e6694b"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "法規-營業稅.txt",
+      "limit": 40
+    },
+    "ok": false,
+    "error": "item_not_found_or_after_cutoff: 法規-營業稅.txt",
+    "output_sha256": "921be3fcc4de7d7c6089148b56ac331808e76a47163cadd3aede684e8e6dfd5a"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規-營業稅.txt",
+      "limit": 40
+    },
+    "ok": false,
+    "error": "item_not_found_or_after_cutoff: drive/法規-營業稅.txt",
+    "output_sha256": "4c97cb96ebb82f40355f9491d310c40713051b1247c8419efa23443a74494f98"
+  },
+  {
+    "seq": 20,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{'daily': int(Decimal('4440841') / Decimal('245')).__class__.__name__}"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_attribute:__name__",
+    "output_sha256": "88174ba0a06b1d8a42701fa0eae85bce65116fdd5da907584433cdc2603936fb"
+  },
+  {
+    "seq": 21,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "str((Decimal('4440841') / Decimal('245')).quantize(Decimal('1'), rounding=ROUND_HALF_UP))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "713d0b35207067739cfbb6eb557b802ad6320c65401b1512cd125d66883196ce"
+  },
+  {
+    "seq": 22,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "str((Decimal('222000') / Decimal('4440841') * Decimal('100')).quantize(Decimal('0.001'), rounding=ROUND_HALF_UP))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "89c2fcb98992251bb3566bc50f7317710fe789823632d839228ae9fb2666b052"
+  },
+  {
+    "seq": 23,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "str((Decimal('4440841') / Decimal('1.05') * Decimal('0.025')).quantize(Decimal('1'), rounding=ROUND_HALF_UP))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1d6467db8eb3fbcc7d276bdd31b004b3d30070ba5815efadeb391214041ebef3"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "1.05",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2011075a44f1c3091b075e6814c0aae870c09152a3f96bbaf9202dca2f9df4d5"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "statutes/法規-營業稅.txt",
+      "limit": 20
+    },
+    "ok": false,
+    "error": "item_not_found_or_after_cutoff: statutes/法規-營業稅.txt",
+    "output_sha256": "582abe8f584bec4a1a29011f0de338c1f67da62eebb10b577c6d1537f7afc10c"
+  },
+  {
+    "seq": 26,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "str((Decimal('222000') / Decimal('4440841') * Decimal('100')).quantize(Decimal('0.0000000001'), rounding=ROUND_HALF_UP))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7aec2a69356340436dc3ed5cf8481cad9ff02e81d90b7f94af978a40e9868433"
+  },
+  {
+    "seq": 27,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "str((Decimal('4440841') / Decimal('1.05')).quantize(Decimal('0.0001'), rounding=ROUND_HALF_UP))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3f4686765b91da2b6a030129822cf721a678423cc0294625df69533e7acf3874"
+  },
+  {
+    "seq": 28,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "str((Decimal('4440841') / Decimal('42')).quantize(Decimal('0.000001'), rounding=ROUND_HALF_UP))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d4765faa1801e5ac6bff290d97d0432fd5e370c1fbb72a897c017f0eb808abd6"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "開口契約",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c40cfdff99f11d29312b766a6572666feb2cf2886f6f894602067361ee8d3958"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "locator": "line:36"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2edf44620851da66861e9b0d8c994c7c209b9da29e8a6841ce4dd07367bbf234"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "locator": "line:51"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "55825030d00b506e5784b383eb86369c6487ec0cb144099d1ef20abbc7841adb"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "locator": "line:53"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "474a713b6e89685f2256eb40f08493b7426083e4b1b048a132d8613266c4206d"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "locator": "line:121"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7f7cf98de30059e47841a783beacb7fe5ebbac5d4340e88b5cc0dd48469b5ddf"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "locator": "line:125"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "efce1953009f8922a9c6f2a3241cba3f9946b2fe88f67e42cc17c0eada8b19e1"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "locator": "line:132"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d8e91069320aa9c6d8b88f7712a2658eb8ea9e0664a13549e080874bb8643bd6"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "locator": "line:146"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7c303ee707d4757ad0e8c873272d75bb8473422eca55be1d518a2494bea62e78"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標資訊_redacted.txt",
+      "locator": "line:147"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c8042a3857dc9c20aa02b8ab802a8976fed438ad75c0ffaeaf7b8aa70f12a020"
+  },
+  {
+    "seq": 38,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[roc_to_iso(113,4,30), roc_to_iso(113,12,31), date_diff_days('2024-04-30','2024-12-31')]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "71b60d56a764ba39deefb7b6dc2fc1db5b203bf56aee6370f6fb66bf97911ab6"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "law/法規-營業稅.txt",
+      "limit": 30
+    },
+    "ok": false,
+    "error": "item_not_found_or_after_cutoff: law/法規-營業稅.txt",
+    "output_sha256": "f6169e6754bc744cc6defa1af6fa28f9f4fe50b55979b649614aac31fb340e3c"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "corpus/法規-營業稅.txt",
+      "limit": 20
+    },
+    "ok": false,
+    "error": "item_not_found_or_after_cutoff: corpus/法規-營業稅.txt",
+    "output_sha256": "799b115aed857c12778f63a508f2549f40b625a6f706551c3961ca8d292a66c0"
+  },
+  {
+    "seq": 41,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "徵收率",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e9a95bd9da8f0fb87c91104fd89ce2f8dddafc966633f22ab0d50684e22816ff"
+  },
+  {
+    "seq": 42,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "預算金額        4,440,841元",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "709f2d83ff0549901f5894d03438750006d464c0dcc1ec17c10288ad5d8b2023"
+  },
+  {
+    "seq": 43,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "預算金額          4,440,841元",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "48314edb6678dff602ced7dc0f50ba26d89a0ed71149eb0ca73ec50f0e1a5179"
+  },
+  {
+    "seq": 44,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "開標時間        113/04/30",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e145229c8ecb4e857a9ad834333e10a395664bef051d01bcf99bfad29cb0498b"
+  },
+  {
+    "seq": 45,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "開標時間          113/04/30",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fdb4db1c04c9e39e5ccd5ee425c50fcdcd64efb335d472c09776847099e40f05"
+  },
+  {
+    "seq": 46,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "後續擴充          否",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "43ec9ad7305cab736cec8706024c3c931d8d980b274ea68738048c6bb4507be4"
+  },
+  {
+    "seq": 47,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "履約期限        自機關簽約日起至113年12月31日止。",
+      "limit": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cfe12841781c47bbc48b05ae9db7ace81105ce3deea402c43f02675f25f1e024"
+  },
+  {
+    "seq": 48,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "依總指數漲跌幅調整幅度: 2.5%",
+      "limit": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "23324089e282f0f196779a57f802abc84dbb5f660d0bd4d5db8d35e5fcf604c4"
+  },
+  {
+    "seq": 49,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "押標金額度：222000",
+      "limit": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "960f27125164d486dcb1206b07b5ca7102dd544d232ac8885d34ebf27ec64fd8"
+  },
+  {
+    "seq": 50,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "採購金額          4,440,841元",
+      "limit": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e219ebc5d8eb9cbe83a15acdccc8c6e9bac8d8cc2a02bbe936cc0ec9a774a0a6"
+  },
+  {
+    "seq": 51,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "113年八通關越道東段設施整修工程(開口契約)",
+      "limit": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6ce47d85a09120b99f350aa882b0c38043df642dc5c54b25c33f5996abaa24a2"
+  },
+  {
+    "seq": 52,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "標案案號          113-d02",
+      "limit": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7952292b6dbb84d65789497f7396e44fc9e776adcd4e65aa04e97fda0de3bb36"
+  },
+  {
+    "seq": 53,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "法規-營業稅",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6fef00c1dd531623753f07e36881d9afa1f83b42c9f90e4fefc963f30d03839f"
+  },
+  {
+    "seq": 54,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "法規/營業稅.txt",
+      "limit": 10
+    },
+    "ok": false,
+    "error": "item_not_found_or_after_cutoff: 法規/營業稅.txt",
+    "output_sha256": "0eae947cba2d0aeb3642b63df63731bcd110af4d935b1c90d929758408fc09a7"
+  },
+  {
+    "seq": 55,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "statute/法規-營業稅.txt",
+      "limit": 10
+    },
+    "ok": false,
+    "error": "item_not_found_or_after_cutoff: statute/法規-營業稅.txt",
+    "output_sha256": "71dc303e395297f954339e4d68dfe4bfab7574c1a8dbc2ac96bb5999906989e6"
+  },
+  {
+    "seq": 56,
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "item_code": "XD-31-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 105734,
+      "statutory_basis": "加值型及非加值型營業稅法第10條：營業稅稅率，除本法另有規定外，最低不得少於百分之五，最高不得超過百分之十；其徵收率，由行政院定之。現行徵收率為百分之五。未稅契約基數＝含稅預算金額÷（1＋5%）＝含稅預算金額÷1.05。同法第14條：銷項稅額尾數不滿通用貨幣一元者，按四捨五入計算。依總指數漲跌幅調整幅度2.5%以該未稅基數計算，四捨五入至整數元。",
+      "notes": "Case 113-d02. Tax-inclusive budget ceiling NT$4,440,841 ÷ 1.05 × 2.5% = NT$105,734.3095, ROUND_HALF_UP to NT$105,734. Recorded on XD-31-01-ADJ1 amount as the tax-exclusive 2.5% total-index price-escalation threshold."
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "882549ff804e7e6b8324d3d7d117e0e4a314e3a9123830c922c6a1de692a9aa3"
+  },
+  {
+    "seq": 57,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "batong113_open_end_daily_budget_ceiling_twd": 18126,
+        "batong113_bid_bond_to_budget_pct": 4.999,
+        "batong113_ex_tax_escalation_threshold_twd": 105734,
+        "batong113_open_end_extension_ceiling_status": "reject_expansion_enforce_hard_ceiling",
+        "citations": [
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "113年八通關越道東段設施整修工程(開口契約)"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "採購金額          4,440,841元"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "預算金額          4,440,841元"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "後續擴充          否"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "開標時間        113/04/30 14:30"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "押標金額度：222000"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "履約期限        自機關簽約日起至113年12月31日止。"
+          },
+          {
+            "file": "drive/公開招標資訊_redacted.txt",
+            "quote": "依總指數漲跌幅調整幅度: 2.5%"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Audit",
+          "rows": [
+            [
+              "label",
+              "value",
+              "note"
+            ],
+            [
+              "budget_tax_inclusive_twd",
+              4440841,
+              "預算金額 含稅 NT$"
+            ],
+            [
+              "bid_bond_twd",
+              222000,
+              "押標金額度 NT$"
+            ],
+            [
+              "bid_open_roc_year",
+              113,
+              "開標 113/04/30"
+            ],
+            [
+              "bid_open_month",
+              4,
+              "開標 month"
+            ],
+            [
+              "bid_open_day",
+              30,
+              "開標 day"
+            ],
+            [
+              "contract_exp_roc_year",
+              113,
+              "至113年12月31日止"
+            ],
+            [
+              "contract_exp_month",
+              12,
+              "expiration month"
+            ],
+            [
+              "contract_exp_day",
+              31,
+              "expiration day"
+            ],
+            [
+              "vat_rate",
+              0.05,
+              "營業稅徵收率 5%"
+            ],
+            [
+              "total_index_adjustment_rate",
+              0.025,
+              "依總指數漲跌幅調整幅度 2.5%"
+            ],
+            [
+              "subsequent_expansion",
+              "否",
+              "後續擴充"
+            ],
+            [
+              "bid_open_date",
+              "=DATE(B4+1911,B5,B6)",
+              "2024-04-30"
+            ],
+            [
+              "contract_expiration_date",
+              "=DATE(B7+1911,B8,B9)",
+              "2024-12-31"
+            ],
+            [
+              "day_difference_expiration_minus_opening",
+              "=B14-B13",
+              "expiration date minus opening date"
+            ],
+            [
+              "tax_exclusive_contract_base_twd",
+              "=B2/(1+B10)",
+              "未稅 = 含稅 / (1+5%)"
+            ],
+            [
+              "batong113_open_end_daily_budget_ceiling_twd",
+              "=ROUND(B2/(DATE(B7+1911,B8,B9)-DATE(B4+1911,B5,B6)),0)",
+              "TWD/day half-up"
+            ],
+            [
+              "batong113_bid_bond_to_budget_pct",
+              "=ROUND(B3/B2*100,3)",
+              "percent half-up to 3 decimals"
+            ],
+            [
+              "batong113_ex_tax_escalation_threshold_twd",
+              "=ROUND(B2/(1+B10)*B11,0)",
+              "TWD half-up on 未稅 base"
+            ],
+            [
+              "batong113_open_end_extension_ceiling_status",
+              "=IF(B12=\"否\",\"reject_expansion_enforce_hard_ceiling\",\"approve_expansion_under_open_end_clause\")",
+              "後續擴充 否 enforces the hard ceiling"
+            ]
+          ]
+        }
+      ],
+      "deliverable_markdown_chars": 1790,
+      "deliverable_markdown_sha256": "953f373a8a6504b55ea2b057203cd1b82f02bdb326a98ff847dc18c4dae334a2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ef705377080abe5ecf6855ff111898e802349ff0a64acca9b0f8a1822f8869f8"
+  }
+]

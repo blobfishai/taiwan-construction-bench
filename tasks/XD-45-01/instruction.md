@@ -1,46 +1,34 @@
-# XD-45-01 — Taiwan Construction Bench (TCB)
+# XD-45-01
 
-- **Wing:** Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout
-- **SOP Stage:** Stage 6-7 (Nodes 83, 92)
-- **As-Of Date (Temporal Cutoff):** `2025-11-15`
-- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 3: PCC 03310 Concrete Acceptance & Hidden-Work Proof, Pillar 12: 5% Retention & Progress Verification
-- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
+As of 2023-12-27, you are conducting a three-stage construction photo evidence and completion quantity audit (施工前/施工中/施工後照片與竣工數量查驗) for Contract 112-d10 (112年八通關越道東段設施整修工程). Reconcile the 2023-12-25 completion quantity check sheet (竣工數量查驗單) against the 2023-12-27 acceptance inspection record (驗收紀錄) in `workpaper.xlsx` to quantify all unticked photo-deficient contract line items, compute the total typhoon landslide trail-clearing length lacking after-construction photos, cross-identify the Dafen Cabin acceptance defect item numbers lacking photo documentation, verify the formal rectification photo submission deadline, and determine the appropriate photo-QC settlement disposition. Submit formal RFI `XD-45-01-RFI1` to the supervision and contractor team documenting the missing construction photo evidence (照片) and required verification deliverables.
 
----
+Today is 2023-12-27. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
 
-## Assignment
+## What to hand in
 
-As licensed Taiwan public-works specialist auditing 114玉管處八通關開口 + 已完工 (XD-45-01, Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout, SOP S08 異議、申訴與履約爭議處理時效 / Stage 6-7 (Nodes 83, 92)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 3: PCC 03310 Concrete Acceptance & Hidden-Work Proof; Pillar 12: 5% Retention & Progress Verification), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
+1. Record your decision with `rfi_submit`, under `rfi_id` `XD-45-01-RFI1`. These fields are graded: `subject`.
+2. Hand in your work with `submit_final`:
+   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
+   - A workbook, in `workpaper_sheets` (or a file in `workpaper_xlsx_b64`). Give each calculated value its own row whose label includes its exact check key from below (e.g. `key_name`), and calculate it with an Excel formula from its inputs.
 
-## World Tools & Governance Rules
+Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
 
-1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
-2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
-3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
-4. **Temporal Isolation:** Only records dated on or before `2025-11-15` are legally effective; post-cutoff records are sealed.
+- `total_photo_deficient_line_items` (whole number): Total number of unticked active contract line items (符合 blank, excluding deducted item 2.4 減項) on the 2023-12-25 completion quantity check sheet (竣工數量查驗單) flagged in 備註2 for missing or unclear construction photos (尚缺施工...照片 or 施工後照片不清楚). Express as an exact integer count of line items.
+- `trail_clearing_length_missing_after_photos_m` (whole number): Combined trail-clearing length in meters (m) across typhoon landslide clearing items 8.5 and 8.6 on the 2023-12-25 completion quantity check sheet (竣工數量查驗單) corresponding specifically to the mileage stations flagged in 備註2 as missing after-construction photos (尚缺施工後照片). Express as an exact integer in meters.
+- `dafen_defect_items_missing_photos` (list of names): Exact set of contract line item numbers (項次) in Section 六 (大分山屋(42.3K)前周邊整修工程) that are both unticked for missing construction photos on the 2023-12-25 completion quantity check sheet (竣工數量查驗單) and cited as acceptance defects (缺失1至缺失3) requiring supervisor-verified rectification photos in the 2023-12-27 acceptance record (驗收紀錄).
+- `rectification_photo_report_deadline` (date, YYYY-MM-DD): Formal submission deadline (YYYY-MM-DD, converted from ROC calendar date) stated in the 2023-12-27 acceptance record (驗收紀錄) by which the contractor must submit the formal defect rectification report containing supervisor-verified improvement photos (驗收缺失改善報告（含監造單位確核之改善照片等資料）).
+- `photo_qc_settlement_disposition` (one of `approve_full_settlement_without_photos`, `withhold_acceptance_pending_photo_audit`, `waive_missing_photos_via_site_log_only`, `terminate_contract_for_missing_photos`): Appropriate photo-evidence QC and acceptance disposition as of 2023-12-27 given the unticked items lacking three-stage construction photos (施工前中後照片), unclear suspension-bridge after-photos, and three unresolved Dafen Cabin acceptance defects requiring supervisor-verified rectification photos.
 
-## Visible Dossier Exhibits (4 files)
+## Rules
 
-- `drive/01-國小08_1.png`
-- `drive/02-20250304_111711.png`
-- `drive/03-20250304_111831.png`
-- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
+- The first `submit_final` is final.
+- Do not send e-mail: a call to `mail_send` fails the task.
+- You have 240 tool calls.
 
-## Required Deliverables (via `tool call submit_final`)
+## Files (2)
 
-Submit all three synchronized deliverables through `submit_final`:
-
-1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
-2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
-3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
-
-### Required Deterministic Check Keys
-
-- **`pcc03310_required_concrete_test_sets`** (`integer`): Required 28-day concrete cylinder test sets under PCC Chapter 03310 for the daily placement volume
-- **`pcc03310_min_single_set_strength_kgf_cm2`** (`integer`): Minimum acceptable single-set 28-day compressive strength (f'c - 35 kgf/cm2) under PCC Chapter 03310
-- **`pcc_retention_deduction_twd`** (`integer`, tolerance: `±2`): 5% progress billing retention deduction in TWD under PCC Model Contract Art. 5
-- **`liquidated_damages_twd`** (`integer`, tolerance: `±2`): Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)
-- **`pcc_cpi_general_escalation_triggered`** (`boolean`): Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold
+- `drive/112八通關-竣工數量查驗單1121225.xlsx`
+- `drive/驗收缺失紀錄_redacted.txt`
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

@@ -1,0 +1,136 @@
+{
+  "verdict": {
+    "changliang_unmatched_excavator_class_hours": 46,
+    "changliang_mixed_fleet_labour_dates_hours": 34,
+    "changliang_fence_haul_linked_labour_hours": 8,
+    "changliang_200_logged_valuation_review_twd": 16005,
+    "changliang_hired_resources_performance_finding": "保留履約定性並補查分工事證",
+    "citations": [
+      {
+        "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+        "quote": "8. 分包，謂非轉包而將契約之部分由其他廠商代為履行。"
+      },
+      {
+        "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+        "quote": "（五）分包契約依採購法第67條第2項報備於機關，並經廠商就分包部分設定"
+      },
+      {
+        "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+        "quote": "（一）契約所需工程材料、機具、設備、工作場地設備等，除契約另有規定"
+      },
+      {
+        "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+        "quote": "外，概由廠商自備。"
+      },
+      {
+        "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+        "quote": "施工廠商：東岳營造有限公司"
+      },
+      {
+        "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+        "quote": "2. 工作事項：詳如標單總表、標單詳細價目表、施工規範及圖說。"
+      },
+      {
+        "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+        "quote": "（一）以新臺幣報價之項目，除招標文件另有規定外，應含稅，包括營業"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "開挖機，作業機40型"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "挖土機作業-作業機200型(含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆置)"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "主體設施工程"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "雜項工程"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "本期估驗"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "=8*3=24時"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "數量合計"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "營業稅(5%)"
+      },
+      {
+        "file": "drive/第一期估驗-修.xlsx",
+        "quote": "東岳營造有限公司"
+      },
+      {
+        "file": "drive/長良-3月各工項.xlsx",
+        "quote": "怪手135"
+      },
+      {
+        "file": "drive/長良-3月各工項.xlsx",
+        "quote": "怪手120"
+      },
+      {
+        "file": "drive/長良-3月各工項.xlsx",
+        "quote": "怪手200"
+      },
+      {
+        "file": "drive/長良-3月各工項.xlsx",
+        "quote": "115年3月19日"
+      },
+      {
+        "file": "drive/長良-3月各工項.xlsx",
+        "quote": "115年3月20日"
+      },
+      {
+        "file": "drive/長良-3月各工項.xlsx",
+        "quote": "115年3月06日"
+      },
+      {
+        "file": "drive/長良-3月各工項.xlsx",
+        "quote": "點工"
+      },
+      {
+        "file": "drive/長良-3月各工項.xlsx",
+        "quote": "十輪車"
+      },
+      {
+        "file": "drive/長良-3月各工項.xlsx",
+        "quote": "卡車"
+      },
+      {
+        "file": "drive/長良-3月各工項.xlsx",
+        "quote": "工程日誌"
+      },
+      {
+        "file": "drive/外包工項-長良.xlsx",
+        "quote": "圍籬載運(瑞美-長良)"
+      },
+      {
+        "file": "drive/外包工項-長良.xlsx",
+        "quote": "4小時"
+      },
+      {
+        "file": "drive/外包工項-長良.xlsx",
+        "quote": "點工"
+      },
+      {
+        "file": "drive/外包工項-長良.xlsx",
+        "quote": "怪手"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "37621899f09a6e34bee469bdafacc52ec2be4281603383f7fc2a546dea962674",
+  "deliverable_markdown_chars": 3344,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

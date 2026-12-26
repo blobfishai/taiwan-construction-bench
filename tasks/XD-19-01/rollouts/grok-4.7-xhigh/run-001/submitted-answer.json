@@ -1,0 +1,84 @@
+{
+  "verdict": {
+    "batong_dafen_initial_drawing_chain_identity": "same_initial_drawing",
+    "batong_dafen_original_recipient_flow": "contractor_architect_contractor",
+    "batong_dafen_frame_review_release_scope": "whole_drawing_resubmit",
+    "batong_dafen_park_office_assent_evidence": "owner_copy_record_only",
+    "batong_dafen_initial_shop_drawing_release_decision": "hold_for_corrected_submission",
+    "citations": [
+      {
+        "file": "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
+        "quote": "東段設施整修工程」43.3K 大分山屋廁所改善施工圖（初版）"
+      },
+      {
+        "file": "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
+        "quote": "發文日期：中華民國112年7月13日"
+      },
+      {
+        "file": "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
+        "quote": "發文字號：岳字第 1120713001號"
+      },
+      {
+        "file": "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
+        "quote": "受文者：[REDACTED_PERSON]建築師事務所"
+      },
+      {
+        "file": "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
+        "quote": "正本：[REDACTED_PERSON]建築師事務所"
+      },
+      {
+        "file": "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
+        "quote": "副本：玉山國家公園管理處"
+      },
+      {
+        "file": "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
+        "quote": "一式三份，請"
+      },
+      {
+        "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+        "quote": "43.3K 大分山屋廁所改善施工圖(初版)，詳如說明，請 查照。"
+      },
+      {
+        "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+        "quote": "一、依 東岳營造有限公司       112 年 7 月 13 日 岳字第 1120713001 號函辦理。"
+      },
+      {
+        "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+        "quote": "二、有關本工程之 43.3K 大分山屋廁所改善施工圖(初版)，因施工圖內容"
+      },
+      {
+        "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+        "quote": "僅呈現出相關骨架構件，尚未詳細說明構件與構件之間的接合方式，"
+      },
+      {
+        "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+        "quote": "請貴公司盡快補齊相關資料，並重新提送施工圖。"
+      },
+      {
+        "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+        "quote": "受文者： 東岳營造有限公司"
+      },
+      {
+        "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+        "quote": "正本： 東岳營造有限公司"
+      },
+      {
+        "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+        "quote": "副本：玉山國家公園管理處、本所留存"
+      },
+      {
+        "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+        "quote": "發文日期：中華民國 112 年 7 月 31 日"
+      },
+      {
+        "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
+        "quote": "發文字號：郭建所字第 112130 號"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "4006da8507283166373e3a73cbb60c75820964dd9f66b6f7330563aaa7e8d354",
+  "deliverable_markdown_chars": 2448,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

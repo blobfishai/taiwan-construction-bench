@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 57,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-01-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-11-17",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "2551a26f089cffc28cb850db9185c667f3e4edac4d5952cd282ebd2150746739",
+    "visible_count": 3,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/2025-11-17_公開招標_redacted.txt",
+      "drive/公開招標公告_redacted.txt",
+      "drive/法規/法規-招標期限.txt"
+    ],
+    "opened_count": 3,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-01-01-RFI1",
+        "subject": "請補送前次招標關聯紀錄，以核實長良園區圍牆整建工程（YL1141029C）2025-11-17公告之10日等標期",
+        "recipient_role": "AGENCY_PM",
+        "ruling_code": "GPA-28",
+        "rationale": "一、審查發現（基準日 2025-11-17）\n1. 公告等標期：公告日 2025-11-17，截止投標 2025-11-27 11:00，共 10 日。\n2. 一般最低等標期：招標期限標準第2條第2項第2款為 14 日。公告載明公開閱覽「否」、電子領標「是」、電子投標「否」，依第9條只能縮短 3 日，最低為 11 日。現行期程短少 1 日。\n3. 再次招標：公告載明「新增公告傳輸次數 02」及「第二次及以後公開招標」，但卷內沒有前次招標的公告或結果，無法確認是否符合第8條的縮短要件（取消或暫停後六個月內，或流標、廢標、撤銷決標、解除契約後三個月內重行招標，且招標文件內容未經重大改變）。\n4. 5 月公告（YL1140430C）：與 11 月公告（YL1141029C）案號不同；標案名稱所列地點由玉里分院、長良園區兩處減為長良園區一處；建築工程認定由「是」改為「否」；預算由 15,649,200 元減為 9,977,625 元，減少 5,671,575 元。兩份公告沒有互相引用，不足以認定 5 月案就是前次招標。\n\n二、處置\ndefer_pending_linkage_records：暫緩認定，待補前次招標的關聯紀錄。\n\n三、請提供下列紀錄\n(1) YL1141029C 前次公告（傳輸次數 01）全文及公告傳輸歷程。\n(2) 該次招標的開標紀錄，以及流標、廢標、取消或暫停公告，須載明日期及原因。\n(3) YL1140430C 的招標結果；如曾決標，併附後續撤銷決標或解除契約文件。\n(4) 說明兩案關係的簽呈，包括改用新案號、標案名稱不再將玉里分院單獨列為施作地點、預算減少及建築工程認定變更的理由。\n(5) 前次與本次招標文件（圖說、詳細價目表、投標須知、契約）的差異對照，供判斷招標文件內容是否未經重大改變，並確認投標須知有無電子投標的規定。\n(6) 核定 10 日等標期的簽准文件及所引法令條次。\n(7) 本案刊登政府採購公報的日期證明，及 2025-11-17 公告當日的公告版本（卷附印本為 2025-11-25 列印）。\n\n四、回復期限及未能證明時的處理\n請於 2025-11-20 下班前回復；此日期是為預留更正公告的作業時間，不是法定期限。如無法證明符合縮短要件，請在 2025-11-27 11:00 截止投標前辦理更正公告，將截止投標延至 2025-11-28 11:00 或更晚，並同步調整開標時間。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 6,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

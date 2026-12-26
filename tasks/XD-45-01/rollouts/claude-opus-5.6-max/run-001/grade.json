@@ -1,0 +1,127 @@
+{
+  "task_id": "XD-45-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "workbook",
+  "parts": {
+    "answers": true,
+    "workbook": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": true,
+  "memo_passed": null,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "total_photo_deficient_line_items": {
+        "passed": true,
+        "expected": 17,
+        "got": 17,
+        "type": "integer"
+      },
+      "trail_clearing_length_missing_after_photos_m": {
+        "passed": true,
+        "expected": 45,
+        "got": 45,
+        "type": "integer"
+      },
+      "dafen_defect_items_missing_photos": {
+        "passed": true,
+        "expected": [
+          "6.2",
+          "6.3",
+          "6.4"
+        ],
+        "got": [
+          "6.2",
+          "6.3",
+          "6.4"
+        ],
+        "type": "id_set"
+      },
+      "rectification_photo_report_deadline": {
+        "passed": true,
+        "expected": "2024-01-02",
+        "got": "2024-01-02",
+        "type": "date"
+      },
+      "photo_qc_settlement_disposition": {
+        "passed": true,
+        "expected": "withhold_acceptance_pending_photo_audit",
+        "got": "withhold_acceptance_pending_photo_audit",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 30,
+    "distinct_cited_files": [
+      "112八通關-竣工數量查驗單1121225.xlsx",
+      "驗收缺失紀錄_redacted.txt"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "total_photo_deficient_line_items": true,
+      "trail_clearing_length_missing_after_photos_m": true,
+      "dafen_defect_items_missing_photos": true,
+      "rectification_photo_report_deadline": true,
+      "photo_qc_settlement_disposition": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": true,
+    "totals_not_calculated": [],
+    "formula_count": 406,
+    "min_formulas": 0,
+    "error_cells": [],
+    "matched_live_formulas": {
+      "total_photo_deficient_line_items": true,
+      "trail_clearing_length_missing_after_photos_m": true
+    },
+    "matched_any_cell": {
+      "total_photo_deficient_line_items": true,
+      "trail_clearing_length_missing_after_photos_m": true
+    },
+    "labeled_row_matches": {
+      "total_photo_deficient_line_items": true,
+      "trail_clearing_length_missing_after_photos_m": true
+    },
+    "require_labeled_rows": true,
+    "live_formula_hits": 2,
+    "min_live_formula_hits_required": 1,
+    "computed_checks_count": 2,
+    "live_formula_ratio": 1.0
+  },
+  "memo": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

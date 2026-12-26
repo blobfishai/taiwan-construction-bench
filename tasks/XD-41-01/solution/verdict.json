@@ -1,22 +1,33 @@
 {
-  "moenv_bridge_class_level": 2,
-  "moenv_bridge_air_fee_twd": 5116,
+  "batong_trail_air_fee_grade": 1,
+  "batong_statutory_base_air_fee_ntd": 21013,
+  "batong_calc_base_fee_shortfall_ntd": 13205,
+  "batong_mobilization_to_overdue_app_days": 59,
+  "batong_air_fee_submittal_disposition": "reject_wrong_category",
   "citations": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-      "quote": "工程專案審核基本資料表（XD-41-01）"
+      "file": "drive/01工程採購契約1120411-f1.docx",
+      "quote": "本工程契約價金計新台幣柒佰捌拾捌萬元整，詳如標單工程詳細表。"
     },
     {
-      "file": "drive/01-3..pdf",
-      "quote": "臺東縣海端鄉廣原國民小學"
+      "file": "drive/01工程採購契約1120411-f1.docx",
+      "quote": "其需繳納之規費(含空氣污染防制費)、審查評定費用不含於契約價金，由廠商代為繳納後機關覈實支付，但已明列項目而含於契約價金者，不在此限。"
     },
     {
-      "file": "drive/02-5.價目表印.pdf",
-      "quote": "工程名稱：廣原國小-113年營造"
+      "file": "drive/002工程契約條款補充規定1120105-f1.docx",
+      "quote": "廠商應於開工前備妥營建工程空氣污染防制費申報相關資料，送本處核章並代本處申報繳納後，向本處檢據核銷。"
     },
     {
-      "file": "drive/03-空污開工申報資料.pdf",
-      "quote": "高雄市營建工程空氣污染防制費申報表"
+      "file": "drive/04.開工切結書_redacted.txt",
+      "quote": "期 112 年 6 月 4 日，實際進場施作日期112年6月26日，特"
+    },
+    {
+      "file": "inbox/空污費逾期繳款申請書.docx",
+      "quote": "營建工程空氣汙染防制費逾期繳款申請書"
+    },
+    {
+      "file": "drive/16.空污費試算表.xlsx",
+      "quote": "4.估算申報繳納營建空污費為新臺幣 | $7,808 | 元整"
     }
   ]
 }

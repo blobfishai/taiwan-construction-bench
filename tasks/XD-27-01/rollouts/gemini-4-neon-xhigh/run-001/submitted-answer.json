@@ -1,0 +1,136 @@
+{
+  "verdict": {
+    "citations": [
+      {
+        "file": "inbox/3.預算彙整總表.pdf",
+        "quote": "19,946,561.00"
+      },
+      {
+        "file": "inbox/3.預算彙整總表.pdf",
+        "quote": "19,701,000.00"
+      },
+      {
+        "file": "inbox/3.預算彙整總表.pdf",
+        "quote": "749,310.00"
+      },
+      {
+        "file": "inbox/3.預算彙整總表.pdf",
+        "quote": "706,785.00"
+      },
+      {
+        "file": "inbox/3.預算彙整總表.pdf",
+        "quote": "(1)契約簽訂後預算(發包)金額"
+      },
+      {
+        "file": "inbox/3.預算彙整總表.pdf",
+        "quote": "(8 )歷次契約變更加帳累計【(3)+(7)】金額(元)"
+      },
+      {
+        "file": "inbox/3.預算彙整總表.pdf",
+        "quote": "占原契約總金額：3.76%"
+      },
+      {
+        "file": "inbox/3.預算彙整總表.pdf",
+        "quote": "(9 )歷次契約變更加、減帳淨值【(3)-(5)+(7)】金額(元)"
+      },
+      {
+        "file": "inbox/4.統計表_redacted.txt",
+        "quote": "壹.發包工作費 19,946,561      19,701,000   19,701,000   1   749,310   - 42,525   706,785   20,407,785"
+      },
+      {
+        "file": "inbox/4.統計表_redacted.txt",
+        "quote": "第28條   無        300日曆天"
+      },
+      {
+        "file": "inbox/4.統計表_redacted.txt",
+        "quote": "貳.間接工程費    2,213,244     2,191,036   2,191,036    1    71,185          -    71,185    2,262,221                依比例調整"
+      },
+      {
+        "file": "inbox/4.統計表_redacted.txt",
+        "quote": "累計增帳金額 = 159,310 元"
+      },
+      {
+        "file": "inbox/4.統計表_redacted.txt",
+        "quote": "累計減帳金額 = -42,525 元"
+      },
+      {
+        "file": "inbox/4.統計表_redacted.txt",
+        "quote": "累計新增項目金額 = 590,000 元"
+      },
+      {
+        "file": "inbox/4.統計表_redacted.txt",
+        "quote": "累計新增項目金額/原契約金額 = 590,000元 / 19,701,000 元 = 2.99% < 50%                     ok"
+      },
+      {
+        "file": "inbox/4.統計表_redacted.txt",
+        "quote": "契約變更百分比=(累計增帳金額+—累計減帳—+累計新增項目金額)/原契約金額 = 791,835 元 / 19,701,000 元 = 4.02% < 5%                             ok"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "+44,726元        議紀錄意見(5)辦理"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "額-42,525元"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "格梁補強示意圖        修正格梁補強示意圖說D02                  無            無         無"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "更為使出舊抗風索       +73,700元"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "+21,102元            議紀錄意見(5)辦理"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "一.41 工防災設施         工防災設施        池施工防災設施           施金額金額+22,172"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "與維護                                          +203,954元           議紀錄意見(16)辦理"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "+133,534元"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "台              台金額+53,530元"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "10.                                                        土設施金額+82,008   無   保持申報案現勘審查會        無"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "2.   項目(1)(5)(6)(7)(8)(10)為簡易水土保持申報案現勘審查會議意見,金額合計 507,496元,比重(絕對值) +2.58%。"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "3.   項目(2)(3)(4)(9)為設計單位追加施作項目,金額合計 84,705元,比重(絕對值) +0.86%。"
+      },
+      {
+        "file": "drive/5.概要表_redacted.txt",
+        "quote": "4.   未超過 公共工程委員會設計監造契約罰款 第十四條 第九款 「乙方計算數量錯誤或項目漏列,致該採購結算增加金額與減少金額絕對值合計,逾採購契約價金總額百分之五者,應就超過百"
+      },
+      {
+        "file": "drive/1080211展發1080102-107山風一號橋 議定書_redacted.txt",
+        "quote": "邊設施工程」【第一次變更設計】議定書一式三份,請查"
+      }
+    ],
+    "shanfeng_budget_vs_signed_base_gap_twd": 245561,
+    "shanfeng_change_order_audit_ruling": "correct_ratio_base_and_confirm_within_limits",
+    "shanfeng_contract_vs_itemized_gap_twd": 114584,
+    "shanfeng_design_fault_abs_change_twd": 169755,
+    "shanfeng_signed_contract_addition_ratio_pct": 3.8
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "5702eb81fd8acbd546bc48fd524057e3a12318912b4ccfce5c4660ca187f84be",
+  "deliverable_markdown_chars": 0,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "2306092b45329e5a246bad6b173b5587bd6237fe930e4bac8ec25fb37a864d7d"
+}

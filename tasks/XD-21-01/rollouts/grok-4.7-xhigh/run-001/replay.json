@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 87,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-21-01",
+    "view_id": "view_a",
+    "as_of_date": "2023-10-20",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "261427e8540043b14836c1303f79e42cd2cb9172e0a453587af3ad4b5470527b",
+    "visible_count": 3,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "drive/112八通關監造月報及記錄表(1121001-1121031)(用印_redacted.txt",
+      "drive/第2次變更後-112八通關越道東段1120928.xlsx"
+    ],
+    "opened_count": 3,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-21-01-RFI1",
+        "subject": "施工日誌（2023-10-18、2023-10-20）請監造提供具日期佐證紀錄並核對進度、出工人數、天氣、重要事項與剩餘工期",
+        "recipient_role": "SUPERVISOR",
+        "ruling_code": "公共工程施工品質管理作業要點-施工日誌與監造報表",
+        "rationale": "截至2023-10-20，承包商東岳營造有限公司之112年八通關越道東段設施整修工程施工日誌，2023-10-18與2023-10-20兩份紀錄互不相符，且現行監造月報及記錄表（112/10/01-112/10/31）僅見封面，無法作為當日現場佐證。請監造單位提供具日期之監造報表或同等原始紀錄，並就下列已紀錄差異辦理核對：（1）進度：2023-10-20施工日誌預定進度0.786、實際進度0.688，實際較預定落後9.80個百分點；同簿監工表實際進度為#REF!。（2）出工：小工累計人數由2023-10-18之528工日變為2023-10-20之513工日，較早期紀錄減少15工日，不符連續累計。（3）天氣與重要事項：兩日上午均為晴，下午由晴變為陰；「二、工程進行情況補充說明(重要事項記錄)」當日欄位均為數值0，無當日叙事。（4）工項進度：6.2大分山屋電力設施改善與8.1山風一號吊橋護坡修復之累計完成進度合計貢獻由0.0506降為0.0414（-0.92個百分點）。（5）工期：2023-10-18剩餘工期78天、累計工期137天；2023-10-20累計工期139天，結轉後剩餘應為76天，但報告剩餘工期為55天，差額-21天。上開差異僅屬施工日誌紀錄差異，尚未經監造具日期紀錄確認為現場狀況。請勿以未經記載之工期調整衡平剩餘工期。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 0,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  }
+}

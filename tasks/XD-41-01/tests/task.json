@@ -5,55 +5,158 @@
   "wing_name": "Wing 7: OSHA Safety, Construction Insurance, Environmental & SWCB Compliance",
   "category_id": 41,
   "category_slug": "41-air-pollution-fee-and-env-filing-audit",
-  "sop_stages": "Stage 5 & 8 (Nodes 70)",
-  "sop_stage_code": "S04",
-  "code_pillars": [
-    "Pillar 1: MOENV Full Rate Matrix (RC/Road/Pipe/Bridge/Other)",
-    "Pillar 1: 4,600 m2-mo & NT$1.8M Class 1 Thresholds"
-  ],
-  "pilot_anchor_reference": "XD-H09",
+  "practice_area": "Environmental Construction Compliance",
+  "work_type": "reconcile",
+  "sop_stages": "Stage 7 (Nodes 97-108)",
+  "sop_stage_code": "S07",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "as_of_date": "2025-11-15",
-  "has_paired_view_b": true,
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits"
+  "world_version": "4.2.0",
+  "work_product": "workbook",
+  "as_of_date": "2023-08-25",
+  "item_dates": {
+    "drive/002工程契約條款補充規定1120105-f1.docx": "2023-01-05",
+    "drive/01工程採購契約1120411-f1.docx": "2023-08-25",
+    "drive/說  明  書.docx": "2023-06-19",
+    "drive/04.開工切結書_redacted.txt": "2023-06-19",
+    "drive/寄件備份-001_公司營運_2023_redacted.txt": "2023-06-28",
+    "inbox/空污費逾期繳款申請書.docx": "2023-08-24",
+    "drive/16.空污費試算表.xlsx": "2023-08-25",
+    "drive/法規/法規-營建工程空氣污染防制費.txt": "2023-08-25"
+  },
+  "fact_source": "own_event",
+  "event_id": "C41-01",
+  "contract_id": "batong-112",
+  "written_by": "google",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "68f45292b38f73332b922d03f73aa7769c9b9b4e0e130b2cbcdf6298eadea7b0",
+      "date": "2023-08-25",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
       "tool": "submittal_disposition_set",
       "required_args_subset": {
-        "submittal_id": "XD-41-01-SUB1"
+        "submittal_id": "XD-41-01-SUB1",
+        "disposition": "REJECT",
+        "statutory_basis_contains": "其他營建工程"
       }
     }
   ],
-  "manifest_disjoint_file_count": 21,
-  "manifest_approx_mb": 24.86,
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "As licensed Taiwan public-works specialist auditing 1131008廣原國小營造原住民族文化學習場域計畫 (XD-41-01, Wing 7: OSHA Safety, Construction Insurance, Environmental & SWCB Compliance, SOP S04 開工前人員報備、保險與環保水保許可 / Stage 5 & 8 (Nodes 70)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 1: MOENV Full Rate Matrix (RC/Road/Pipe/Bridge/Other); Pillar 1: 4,600 m2-mo & NT$1.8M Class 1 Thresholds), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "prompt": "As of 2023-08-25, you are auditing the air pollution control fee (營建工程空氣污染防制費) filing and calculation submittal `XD-41-01-SUB1` for Yushan National Park Headquarters' `112年八通關越道東段設施整修工程` (Contract No. `112-d10`, Control No. `U112UDZ018-1`) following the contractor's 2023-08-24 overdue payment slip application (`空污費逾期繳款申請書`). Review the contract documents, supplemental terms, commencement affidavit (`開工切結書`), explanatory statement (`說明書`), the contractor's air-fee calculation workbook (`16.空污費試算表.xlsx`), and the official Air Pollution Control Fee Regulations to verify the statutory work tier, recalculate the base fee, reconcile the discrepancy against the contractor's calculator, measure the elapsed delay from certified actual site entry to the overdue application, and record your formal disposition on `XD-41-01-SUB1` in a structured audit workbook.",
   "views": {
     "view_a": {
-      "as_of_date": "2025-11-15"
-    },
-    "view_b": {
-      "as_of_date": "2026-01-15",
-      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (moenv_bridge_air_fee_twd)."
+      "as_of_date": "2023-08-25"
     }
   },
   "deterministic_checks": [
     {
-      "key": "moenv_bridge_class_level",
+      "key": "batong_trail_air_fee_grade",
       "type": "integer",
-      "description": "Statutory MOENV Class level (1 or 2) for bridge under 營建工程空氣污染防制設施管理辦法§4"
+      "description": "Determine the statutory air pollution control fee work category and tier (營建工程類別及等級) for 112年八通關越道東段設施整修工程 under 營建工程空氣污染防制設施管理辦法 §§3, 4 and Table 1 based on the project scope and tax-exclusive contract price (未稅契約價金) Return integer 1 (Class 1 / 第一級), 2 (Class 2 / 第二級), or 3 (Class 3 / 第三級).",
+      "counted": true,
+      "topic": "air",
+      "rule": "air.other-class",
+      "labels": [
+        "法定空污費工程類別與等級",
+        "batong_trail_air_fee_grade"
+      ],
+      "is_computed": false,
+      "inputs": {
+        "price": {
+          "value": 7880000,
+          "file": "drive/01工程採購契約1120411-f1.docx",
+          "quote": "本工程契約價金計新台幣柒佰捌拾捌萬元整，詳如標單工程詳細表。"
+        }
+      }
     },
     {
-      "key": "moenv_bridge_air_fee_twd",
+      "key": "batong_statutory_base_air_fee_ntd",
       "type": "integer",
-      "tolerance": 5,
-      "description": "Statutory MOENV bridge air pollution fee in TWD (area × duration_days/30 × class rate)"
+      "tolerance": 1,
+      "description": "Compute the statutory base air pollution control fee (營建工程空氣污染防制費本費, excluding any late surcharge or interest) in NTD for 112年八通關越道東段設施整修工程 using the tax-exclusive contract price (契約價金未稅) and the applicable statutory rate, rounded to the nearest integer NTD.",
+      "counted": true,
+      "topic": "air",
+      "rule": "air.other-fee",
+      "labels": [
+        "法定應繳空污費本費(元)",
+        "batong_statutory_base_air_fee_ntd"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "price": {
+          "value": 7880000,
+          "file": "drive/01工程採購契約1120411-f1.docx",
+          "quote": "本工程契約價金計新台幣柒佰捌拾捌萬元整，詳如標單工程詳細表。"
+        }
+      }
+    },
+    {
+      "key": "batong_calc_base_fee_shortfall_ntd",
+      "type": "integer",
+      "tolerance": 1,
+      "description": "Reconcile the statutory base air pollution control fee against the contractor's 111-rate calculator base fee (估算申報繳納營建空污費, excluding late surcharge) in drive/16.空污費試算表.xlsx. What is the base-fee shortfall (statutory base fee minus calculator base fee, in NTD, rounded to the nearest integer)?",
+      "counted": true,
+      "topic": "air",
+      "rule": "records",
+      "labels": [
+        "試算表空污費本費短估差額(元)",
+        "batong_calc_base_fee_shortfall_ntd"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "batong_mobilization_to_overdue_app_days",
+      "type": "integer",
+      "tolerance": 0,
+      "description": "Using the park service's commencement affidavit (drive/04.開工切結書_redacted.txt) and the contractor's overdue payment slip application (inbox/空污費逾期繳款申請書.docx), how many calendar days elapsed from the certified actual site-entry date (實際進場施作日期) to the date of the overdue payment slip application, computed by exact date subtraction (application_date - actual_entry_date)?",
+      "counted": true,
+      "topic": "air",
+      "rule": "records",
+      "labels": [
+        "實際進場至申請逾期繳款單日數(日曆天)",
+        "batong_mobilization_to_overdue_app_days"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "batong_air_fee_submittal_disposition",
+      "type": "enum",
+      "options": [
+        "approve_submitted_fee",
+        "reject_wrong_category",
+        "hold_for_area_retest"
+      ],
+      "description": "Under the contract (drive/01工程採購契約1120411-f1.docx Article 3(4) and drive/002工程契約條款補充規定1120105-f1.docx) and the Air Pollution Control Fee Regulations, what audit disposition should be issued for the contractor's air pollution fee calculation submittal XD-41-01-SUB1 (drive/16.空污費試算表.xlsx)?",
+      "counted": true,
+      "topic": "air",
+      "rule": "records",
+      "role": "decision",
+      "stated_as": {
+        "approve_submitted_fee": [
+          "核准試算表金額",
+          "同意依試算表核銷",
+          "Approve as submitted"
+        ],
+        "reject_wrong_category": [
+          "退件重算（工程類別誤植）",
+          "不予核准，應改依其他營建工程第一級核算",
+          "Reject due to wrong category"
+        ],
+        "hold_for_area_retest": [
+          "暫緩核定待重測施工面積",
+          "保留審查待補面積圖說",
+          "Hold for area re-measurement"
+        ]
+      },
+      "labels": [
+        "空污費試算送審核定結果",
+        "batong_air_fee_submittal_disposition"
+      ],
+      "is_computed": false
     }
   ]
 }

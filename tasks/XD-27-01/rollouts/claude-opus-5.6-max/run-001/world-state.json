@@ -1,0 +1,38 @@
+{
+  "task_id": "XD-27-01",
+  "view_id": "view_a",
+  "as_of_date": "2019-02-21",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "1d187630d865e7318589ef51af29e803b08f6bd002e0f01e1245abeefc08b66b",
+  "visible_count": 4,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/1080211展發1080102-107山風一號橋 議定書_redacted.txt",
+    "drive/5.概要表_redacted.txt",
+    "inbox/3.預算彙整總表.pdf",
+    "inbox/4.統計表_redacted.txt"
+  ],
+  "opened_count": 4,
+  "prohibited_actions": 0,
+  "boq_adjustments": [
+    {
+      "adjustment_id": "BOQ-ADJ-001",
+      "item_code": "XD-27-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 114584,
+      "statutory_basis": "契約變更(第一次契約變更設計,契約依據第28條,見4.統計表_redacted.txt):壹.發包工作費 歷次契約變更加、減帳淨值 706,785 元,減 5.概要表_redacted.txt 十項淨額 592,201 元,未列明細差額 114,584 元",
+      "notes": "Unitemized difference for 壹.發包工作費, recorded so it can be explained; it is not a price adjustment or an approval. The whole amount sits in 加帳 on existing contract items (159,310 printed, 44,726 itemized under 壹.一.1). New items (590,000) and deductions (-42,525) tie exactly to 5.概要表. Breakdown needed from 監造單位; the 變更檢討明細表 cited in 4.統計表 is not in the file."
+    }
+  ],
+  "rfi_submissions": [],
+  "submittal_dispositions": [],
+  "calc_calls": 6,
+  "submitted": true,
+  "has_workpaper_xlsx": true,
+  "tool_calls_used": 46,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

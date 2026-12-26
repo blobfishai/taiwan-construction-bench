@@ -1,53 +1,64 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.0.0",
+  "world_version": "4.1.0",
   "task_id": "XD-36-01",
   "view_id": "view_a",
-  "as_of_date": "2025-11-15",
+  "as_of_date": "2026-05-14",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
+  "item_dates": {
+    "inbox/1150313 北總玉醫秘字第1159902388號-1150429查核全院區路面及排水設施改善工程(B區)及114年度_redacted.txt": "2026-03-13",
+    "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt": "2026-05-14",
+    "drive/改善-長良.docx": "2026-05-14"
+  },
   "deliverables": [
-    "workpaper.xlsx",
     "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
+  "min_formulas": 0,
+  "min_citations": 0,
+  "min_distinct_cited_files": 0,
   "public_contract": {
     "task_id": "XD-36-01",
     "view_id": "view_a",
-    "as_of_date": "2025-11-15",
+    "as_of_date": "2026-05-14",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "pcc03310_required_concrete_test_sets",
+        "key": "changliang_march_expenditure_shortfall_twd",
         "type": "integer",
-        "description": "Required 28-day concrete cylinder test sets under PCC Chapter 03310 for the daily placement volume"
+        "tolerance": 0,
+        "description": "Compute the cumulative expenditure shortfall in whole TWD as of the end of March 2026 (截至115年03月止), defined as planned cumulative expenditure minus actual cumulative expenditure using the contract-basis figures printed in thousands of TWD in the 2026-05-14 audit record (convert 千元 to whole TWD without applying any separate tax adjustment)."
       },
       {
-        "key": "pcc03310_min_single_set_strength_kgf_cm2",
+        "key": "changliang_remaining_days_audit_to_completion",
         "type": "integer",
-        "description": "Minimum acceptable single-set 28-day compressive strength (f'c - 35 kgf/cm2) under PCC Chapter 03310"
+        "tolerance": 0,
+        "description": "Compute the remaining contract calendar days from the audit date (115年04月29日 / 2026-04-29) through the scheduled completion date (115年05月17日 / 2026-05-17), calculated as scheduled completion date minus audit date in calendar days (exclusive of the audit date, inclusive of the scheduled completion date)."
       },
       {
-        "key": "pcc_retention_deduction_twd",
+        "key": "changliang_supervisor_recorded_deduction_points",
         "type": "integer",
-        "tolerance": 2,
-        "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
+        "tolerance": 0,
+        "description": "Sum the total quality deduction points (扣點) explicitly recorded against the supervision unit (監造單位, defect codes 4.02.*, items 1 through 7) in the staged 2026-05-14 audit record."
       },
       {
-        "key": "liquidated_damages_twd",
+        "key": "changliang_contractor_workstream_defects_total",
         "type": "integer",
-        "tolerance": 2,
-        "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
+        "tolerance": 0,
+        "description": "Sum the total number of numbered audit defect items allocated across the contractor's three internal rectification groups (office/QA paperwork items, field before/during/after photo items, and executive acceleration-schedule item, excluding the separate 其他建議 recommendation) in drive/改善-長良.docx."
       },
       {
-        "key": "pcc_cpi_general_escalation_triggered",
-        "type": "boolean",
-        "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
+        "key": "changliang_audit_rectification_submittal_disposition",
+        "type": "enum",
+        "options": [
+          "approve_rectification_package",
+          "reject_incomplete_draft",
+          "hold_for_material_retest"
+        ],
+        "description": "Determine the engineering review disposition as of 2026-05-14 for the contractor's audit rectification submittal draft (XD-36-01-SUB1) based on the staged audit record and internal tracking sheet."
       }
     ]
   },

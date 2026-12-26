@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 81,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-34-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-05-22",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "81e0f97994986329751acfa47ae5943718a773362c92d3b7595fa454f1b22742",
+    "visible_count": 3,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+      "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt"
+    ],
+    "opened_count": 3,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [],
+    "submittal_dispositions": [
+      {
+        "disposition_id": "SUB-001",
+        "submittal_id": "XD-34-01-SUB1",
+        "disposition": "APPROVE",
+        "statutory_basis": "CNS 560:2018 鋼筋混凝土用鋼筋",
+        "notes": "Reports 2601882 (D16 SD280W) and 2601941 (D10 SD280), TAF 2641, tested to CNS 560:2018. Laboratory footnote declines a statement of conformity and states that any printed limits are reference only; conformity was judged from the measured values. D16 yield 338 N/mm2 is within 280-380 (upper margin 42); D16 elongation 31% exceeds 18% by 13 points; D16 tensile 494 N/mm2, ratio 1.46, unit mass, ribs, and 180-degree bend pass. D10 tensile 481 N/mm2 exceeds 420 by 61; yield 329, elongation 33%, ratio 1.46, unit mass, ribs, and bend pass. Mill certificate totals 28.720+28.980+28.460=86.16 T reconcile to the line items. No failing or invalid result requiring retest."
+      }
+    ],
+    "calc_calls": 12,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

@@ -5,68 +5,153 @@
   "wing_name": "Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement",
   "category_id": 12,
   "category_slug": "12-lump-sum-vs-unit-rate-quantity-risk-audit",
-  "sop_stages": "Stage 3 & 6 (Nodes 32-33, 87)",
+  "practice_area": "Quantity Surveying & Commercial Risk",
+  "work_type": "analyze",
+  "sop_stages": "Stage 2 (Nodes 21-38)",
   "sop_stage_code": "S02",
-  "code_pillars": [
-    "Pillar 6: PCC Table 2 Progressive Fee Cap",
-    "Pillar 5: SWCB 20%/30% Bond + NT$10k Floor"
-  ],
-  "pilot_anchor_reference": "XD-H02",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "as_of_date": "2025-11-15",
-  "has_paired_view_b": true,
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits",
-    "SWCB bond rounds up to the nearest NT$10,000"
+  "world_version": "4.2.0",
+  "work_product": "letter",
+  "as_of_date": "2023-09-28",
+  "item_dates": {
+    "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt": "2023-08-23",
+    "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt": "2023-08-31",
+    "inbox/112八通關-第二次變更(1120918(用印_redacted.txt": "2023-09-18"
+  },
+  "fact_source": "own_event",
+  "event_id": "C12-07",
+  "contract_id": "batong-112",
+  "written_by": "openai",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "f378a0da91b3fbd80d4c8d0a8f67b904bae8f450785ad328c2c935ff019deee1",
+      "date": "2023-09-28",
+      "figures": []
+    },
+    {
+      "sha256": "cf95343a2806d6beefd866ff3fa02dec945944c5df2f6a3293e2e2e9809ebee6",
+      "date": "2023-10-12",
+      "figures": []
+    },
+    {
+      "sha256": "f5bc07350838b49353a98ddded640adad9012414a2de5c7eb97bc268cdf91d34",
+      "date": null,
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
       "tool": "boq_ledger_adjust",
       "required_args_subset": {
-        "item_code": "XD-12-01-CO1"
+        "item_code": "XD-12-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 209118,
+        "statutory_basis_contains": "路徑崩塌簡易清理"
       }
     }
   ],
-  "manifest_disjoint_file_count": 87,
-  "manifest_approx_mb": 93.57,
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "As licensed Taiwan public-works specialist auditing 114玉管處八通關開口 + 113卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程 (XD-12-01, Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement, SOP S02 開標、減價比減與超底價決標 / Stage 3 & 6 (Nodes 32-33, 87)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 6: PCC Table 2 Progressive Fee Cap; Pillar 5: SWCB 20%/30% Bond + NT$10k Floor), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "prompt": "As of 2023-09-28, prepare an engineering review letter (action-memo.docx) for the 第二次變更設計預算書 of the 112年八通關越道東段設施整修工程. The submitted scope summaries identify 488 m of 路徑崩塌簡易清理 in the first change and an additional 383 m in the second change. Reconcile the August versions of 壹.八.8.6, compare the original and revised pricing bases for the additional length, and determine whether the records support a 總價結算數量差異 adjustment. State your recommendation on the 決定： line and submit a boq_ledger_adjust proposal for item_code XD-12-01-ADJ1, field amount, using the reviewed additional-work amount and identifying 路徑崩塌簡易清理 in statutory_basis.",
   "views": {
     "view_a": {
-      "as_of_date": "2025-11-15"
-    },
-    "view_b": {
-      "as_of_date": "2026-01-15",
-      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (swcb_statutory_bond_twd, pcc_table2_design_cap_twd, pcc_table2_supervision_cap_twd)."
+      "as_of_date": "2023-09-28"
     }
   },
   "deterministic_checks": [
     {
-      "key": "swcb_statutory_bond_twd",
+      "key": "batong_86_august_repricing_delta",
       "type": "integer",
-      "description": "Statutory SWCB bond in TWD under 水土保持保證金辦法§2 on the tax-exclusive SWC engineering cost, truncated down to whole NT$10,000"
+      "tolerance": 0,
+      "description": "What is the signed change in the first-change 壹.八.8.6 clearing amount between the 1120823 and 1120831 versions? Reconstruct the corrected amount against 累計新增項目金額 and the other five 壹.八 additions before comparing versions. Report corrected less original in whole TWD (未稅), excluding separately listed proportional charges.",
+      "counted": true,
+      "topic": "quantity_change",
+      "rule": "records",
+      "labels": [
+        "壹.八.8.6修正前後增減額",
+        "batong_86_august_repricing_delta"
+      ],
+      "is_computed": true
     },
     {
-      "key": "pcc_table2_design_cap_twd",
+      "key": "batong_second_reach_original_basis",
       "type": "integer",
-      "tolerance": 5,
-      "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+      "tolerance": 0,
+      "description": "What would the additional clearing length cost at the original 1120823 pricing basis? Recover the original metre rate from the first clearing amount and its documented scope length, then value only the September addition. Report TWD (未稅), rounding the extended amount to the nearest whole dollar.",
+      "counted": true,
+      "topic": "quantity_change",
+      "rule": "records",
+      "labels": [
+        "第二次清理按初編基準試算合價",
+        "batong_second_reach_original_basis"
+      ],
+      "is_computed": true
     },
     {
-      "key": "pcc_table2_supervision_cap_twd",
+      "key": "batong_second_reach_revised_extension",
       "type": "integer",
-      "tolerance": 5,
-      "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+      "tolerance": 0,
+      "description": "What is the additional clearing amount obtained by converting the 1120831 corrected 壹.八.8.6 lump sum into a metre rate for its original scope and extending that rate over the September addition? Round the rate to the nearest whole TWD/m before extending it and report the resulting whole TWD (未稅), excluding proportional charges.",
+      "counted": true,
+      "topic": "quantity_change",
+      "rule": "records",
+      "labels": [
+        "第二次清理按修正基準核算合價",
+        "batong_second_reach_revised_extension"
+      ],
+      "is_computed": true
     },
     {
-      "key": "agency_eng_mgmt_fee_cap_twd",
+      "key": "batong_86_rounding_exposure",
       "type": "integer",
-      "tolerance": 5,
-      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+      "tolerance": 0,
+      "description": "For the September clearing quantity, what signed amount is attributable solely to the timing of rounding the corrected first-change equivalent metre rate? Report the extension retaining full rate precision until final rounding less the extension using a whole-dollar metre rate, in whole TWD (未稅). Use nearest-dollar rounding in both valuations.",
+      "counted": true,
+      "topic": "quantity_change",
+      "rule": "records",
+      "labels": [
+        "第二次清理單價取整影響額",
+        "batong_86_rounding_exposure"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "batong_86_quantity_pricing_disposition",
+      "type": "enum",
+      "options": [
+        "original_change_estimate",
+        "revised_change_estimate",
+        "original_tolerance_adjustment",
+        "revised_tolerance_adjustment"
+      ],
+      "description": "Which disposition should the review letter recommend for the September clearing quantity after reconciling the August pricing versions and examining whether the submitted documents establish the applicable contractual quantity-tolerance provision and measured settlement quantities? Select the pricing basis and accounting treatment together.",
+      "counted": true,
+      "topic": "quantity_change",
+      "rule": "records",
+      "role": "decision",
+      "stated_as": {
+        "original_change_estimate": [
+          "沿用初編單價，列為變更估算",
+          "採初編單價辦理變更估算"
+        ],
+        "revised_change_estimate": [
+          "依修正額折算，列為變更估算",
+          "採修正折算單價辦理變更估算"
+        ],
+        "original_tolerance_adjustment": [
+          "沿用初編單價，依數量門檻調帳",
+          "採初編單價辦理門檻調帳"
+        ],
+        "revised_tolerance_adjustment": [
+          "依修正額折算，依數量門檻調帳",
+          "採修正折算單價辦理門檻調帳"
+        ]
+      },
+      "labels": [
+        "路徑崩塌清理計價及數量差異處置",
+        "batong_86_quantity_pricing_disposition"
+      ],
+      "is_computed": false
     }
   ]
 }

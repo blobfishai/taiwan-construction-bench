@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 22,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-47-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-07-30",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "c5e0e804b067ad28cf51b0eb259a850da97fb963e4189f6829a0eb2a3f6ae95b",
+    "visible_count": 3,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/1150714 北總玉醫秘字第1150003162號 於7月4日申報竣工案，業於115年7月8日辦理竣工查驗確認之驗收先_redacted.txt",
+      "drive/1150730 北總玉醫秘字第1150003338號 提送竣工結算相關資料一案，復如說明_redacted.txt",
+      "inbox/1150715北總玉醫秘字第1150100479號 工程竣工報告表_redacted.txt"
+    ],
+    "opened_count": 3,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-47-01-RFI1",
+        "subject": "114年度玉里分院長良園區圍牆整建工程（契約編號YL1141029C）竣工圖表及結算相關資料逾期未檢附暨遲延違約計罰審查處置（不予認可並依契約第15條第2款及第17條計罰，reject_and_assess_late_penalty）",
+        "recipient_role": "contractor",
+        "ruling_code": "reject_and_assess_late_penalty",
+        "rationale": "經核對「工程竣工報告表」（北總玉醫秘字第1150100479號函檢送）、115年7月8日「竣工確認紀錄」（北總玉醫秘字第1150003162號函檢送）及115年7月30日北總玉醫秘字第1150003338號函：\n1. 本案開工日期為114年12月19日（2025-12-19），訂約工期150日曆天（訂約竣工日期115年5月17日），實際竣工日期為115年7月4日（2026-07-04），實際總工期共計198日曆天（較訂約竣工日逾期48日曆天）。\n2. 115年7月8日依政府採購法施行細則第92條第1項辦理竣工查驗確認，核認符合竣工標準並核定工程竣工報告表；其中現場抽查3處「破損面修補 10cm 厚 140kg/cm2PC」實測寬度分別為東側110cm（+10cm）、北側02 0k+78處107cm（+7cm）、西側0k+37處104cm（+4cm），較圖說規定寬100cm合計超出21cm。\n3. 依工程契約第15條第2款，廠商應於竣工次日（115年7月5日）起15日曆天內提送工程竣工圖表等相關資料報請監造單位（隆成工程顧問有限公司）審查，故契約截止日為115年7月19日（2026-07-19）。\n4. 廠商東岳營造有限公司115年7月24日鑫榮圍字第1150724002號函雖敘明提送竣工資料，惟實際並未檢附，違約事實明確。爰不予認可該次未檢附附件之提送並暫緩排定正式驗收（惟不撤銷115年7月8日已核定之竣工確認），並依契約第17條及北總玉醫秘字第1150003338號函，自115年7月20日起算辦理遲延違約計罰（截至115年7月30日計11日曆天），至廠商齊備竣工相關資料送達監造單位審查之日止，相關違約金於工程結算款中扣抵（決定代碼：reject_and_assess_late_penalty）。另仍應督促廠商於正式驗收前完成部分柱子及地樑水泥粉光補強、混凝土施工改善計畫、新舊圍牆銜接、雜枯木運棄覆土及歷次會勘指示事項。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 8,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

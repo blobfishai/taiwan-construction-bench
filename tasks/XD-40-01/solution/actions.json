@@ -1,0 +1,10 @@
+[
+  {
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "disposition": "REJECT",
+      "statutory_basis": "保險",
+      "submittal_id": "XD-40-01-SUB1"
+    }
+  }
+]

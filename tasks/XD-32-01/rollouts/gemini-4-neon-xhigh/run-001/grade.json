@@ -1,0 +1,105 @@
+{
+  "task_id": "XD-32-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "letter",
+  "parts": {
+    "answers": true,
+    "letter": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": null,
+  "memo_passed": true,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "changliang_wall_claimed_excavation_overrun_m3": {
+        "passed": true,
+        "expected": 497.65,
+        "got": 497.65,
+        "type": "decimal"
+      },
+      "changliang_wall_april30_implied_scheduled_progress_pct": {
+        "passed": true,
+        "expected": 92.74,
+        "got": 92.74,
+        "type": "decimal"
+      },
+      "changliang_wall_post_inspection_survey_span_days": {
+        "passed": true,
+        "expected": 32,
+        "got": 32,
+        "type": "integer"
+      },
+      "changliang_wall_overdue_days_through_june4": {
+        "passed": true,
+        "expected": 18,
+        "got": 18,
+        "type": "integer"
+      },
+      "changliang_wall_dispute_and_art101_review_disposition": {
+        "passed": true,
+        "expected": "reject_claims_and_monitor_before_art101",
+        "got": "reject_claims_and_monitor_before_art101",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 19,
+    "distinct_cited_files": [
+      "1150514 北總玉醫秘字第1150100321號 採購法101條第1項第10款，請於10日以書面或口述項機關陳述意見_redacted.txt",
+      "1150522-回復有關停權之陳述意見（定稿）.docx",
+      "1150528 北總玉醫秘字第1150002407號 逾期意見陳述，請進查明提出專業審查意見_redacted.txt",
+      "20260605111436911_redacted.txt",
+      "有關停權之補充陳述意見（V1）.docx"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "changliang_wall_claimed_excavation_overrun_m3": true,
+      "changliang_wall_april30_implied_scheduled_progress_pct": true,
+      "changliang_wall_post_inspection_survey_span_days": true,
+      "changliang_wall_overdue_days_through_june4": true,
+      "changliang_wall_dispute_and_art101_review_disposition": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "memo": {
+    "passed": true,
+    "reason": "",
+    "lines": 68,
+    "not_stated": [],
+    "contradicted": []
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

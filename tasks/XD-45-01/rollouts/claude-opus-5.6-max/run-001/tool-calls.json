@@ -1,0 +1,2019 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "fc429c4193762d7400e10341367aef57fd74b5f8aed955d215c5f509842e8e3f"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "a23cdd9c86249df197b094130e881a51fec48b48efce2e5f1bb6260c82afb76e"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "0d1c01cc6b500fba3eea1e831c8f2a421e979a56c3215776b641db363ba234e8"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "84aaa71e06803b82a110d95145317672451a83622883fbf1eda9dc17abe3e092"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/驗收缺失紀錄_redacted.txt",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1877a2622f4f1c390503f2733b44d5f994717dd37dc01217644982df91adb12f"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/驗收缺失紀錄_redacted.txt",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2399653f4e73a62328ffb75a238f2f96af36f6318f5785fc9b88f9a100d64d94"
+  },
+  {
+    "seq": 8,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM _sheets_catalog"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2666ef5318acca2464f12730e58de30ef667fbde197ab061ce017a316f5f8bc4"
+  },
+  {
+    "seq": 9,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid AS rid, \"工程名稱\" AS A, \"col_2_112年八通關越道東段設施整修工程\" AS B, \"col_3\" AS C, \"col_4\" AS D, \"會計科目\" AS E, \"col_6\" AS F, \"col_7\" AS G, \"col_8\" AS H FROM \"sheet_112八通關_竣工數量查驗單1121225_詳細價目\"",
+      "limit": 500
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f7b85f4a902583eff0836a68073670fc7bfea0bf538a7bd6a6531ebb85d7123c"
+  },
+  {
+    "seq": 10,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid AS rid, \"col_9\",\"col_10\",\"col_11\",\"col_12\",\"col_13\",\"col_14\",\"col_15\",\"col_16\",\"col_17\",\"col_18\",\"col_19\",\"col_20\",\"col_21\",\"col_22\",\"col_23\",\"col_24\",\"col_25\",\"col_26\",\"col_27\",\"col_28\",\"col_29\",\"col_30\",\"col_31\",\"col_32\",\"col_33\",\"col_34\" FROM \"sheet_112八通關_竣工數量查驗單1121225_詳細價目\" WHERE COALESCE(\"col_9\",'')||COALESCE(\"col_10\",'')||COALESCE(\"col_11\",'')||COALESCE(\"col_12\",'')||COALESCE(\"col_13\",'')||COALESCE(\"col_14\",'')||COALESCE(\"col_15\",'')||COALESCE(\"col_16\",'')||COALESCE(\"col_17\",'')||COALESCE(\"col_18\",'')||COALESCE(\"col_19\",'')||COALESCE(\"col_20\",'')||COALESCE(\"col_21\",'')||COALESCE(\"col_22\",'')||COALESCE(\"col_23\",'')||COALESCE(\"col_24\",'')||COALESCE(\"col_25\",'')||COALESCE(\"col_26\",'')||COALESCE(\"col_27\",'')||COALESCE(\"col_28\",'')||COALESCE(\"col_29\",'')||COALESCE(\"col_30\",'')||COALESCE(\"col_31\",'')||COALESCE(\"col_32\",'')||COALESCE(\"col_33\",'')||COALESCE(\"col_34\",'') <> ''",
+      "limit": 500
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ed0e9671c4aa6f9dcc9ae448bba95d646888d0f3c1dbc3c6b0237269d86ef76f"
+  },
+  {
+    "seq": 11,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid AS rid, \"col_35\",\"col_36\",\"col_37\",\"col_38\",\"col_39\",\"col_40\",\"col_41\",\"col_42\",\"col_43\",\"col_44\",\"col_45\",\"col_46\",\"col_47\",\"col_48\",\"col_49\",\"col_50\",\"col_51\",\"col_52\",\"col_53\",\"col_54\",\"col_55\",\"col_56\",\"col_57\",\"col_58\",\"col_59\",\"col_60\" FROM \"sheet_112八通關_竣工數量查驗單1121225_詳細價目\" WHERE COALESCE(\"col_35\",'')||COALESCE(\"col_36\",'')||COALESCE(\"col_37\",'')||COALESCE(\"col_38\",'')||COALESCE(\"col_39\",'')||COALESCE(\"col_40\",'')||COALESCE(\"col_41\",'')||COALESCE(\"col_42\",'')||COALESCE(\"col_43\",'')||COALESCE(\"col_44\",'')||COALESCE(\"col_45\",'')||COALESCE(\"col_46\",'')||COALESCE(\"col_47\",'')||COALESCE(\"col_48\",'')||COALESCE(\"col_49\",'')||COALESCE(\"col_50\",'')||COALESCE(\"col_51\",'')||COALESCE(\"col_52\",'')||COALESCE(\"col_53\",'')||COALESCE(\"col_54\",'')||COALESCE(\"col_55\",'')||COALESCE(\"col_56\",'')||COALESCE(\"col_57\",'')||COALESCE(\"col_58\",'')||COALESCE(\"col_59\",'')||COALESCE(\"col_60\",'') <> ''",
+      "limit": 500
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0b0ba687ba8fd2ea0084fe28d058edc657ebf942dc6312107d0e0c86e1e343ed"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "page": 1
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "照片"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7d97d0146d912eaf850d9bc3a1d5633c95b239e61a0f7ef6ef1b1ea31a87d7df"
+  },
+  {
+    "seq": 14,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "照片",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6c2f76deccea86e7ddf1c0d63a7d23993577a441f2b2a878386ca1729d1f90ed"
+  },
+  {
+    "seq": 15,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "WITH t AS (SELECT rowid AS rid, \"工程名稱\" AS item, \"col_2_112年八通關越道東段設施整修工程\" AS descr, \"col_3\" AS unit, \"col_4\" AS qty, \"會計科目\" AS ok, \"col_6\" AS ng, \"col_7\" AS r1, \"col_8\" AS r2 FROM \"sheet_112八通關_竣工數量查驗單1121225_詳細價目\" WHERE rowid > 2 AND \"col_3\" IS NOT NULL) SELECT COUNT(*) AS all_line_items, SUM(CASE WHEN r1 LIKE '%減項%' THEN 1 ELSE 0 END) AS deducted_items, SUM(CASE WHEN ok='ˇ' THEN 1 ELSE 0 END) AS ticked_ok, SUM(CASE WHEN ng='ˇ' THEN 1 ELSE 0 END) AS ticked_ng, SUM(CASE WHEN COALESCE(ok,'')='' AND COALESCE(ng,'')='' THEN 1 ELSE 0 END) AS both_blank, SUM(CASE WHEN r2 LIKE '%照片%' THEN 1 ELSE 0 END) AS photo_flag_any, SUM(CASE WHEN COALESCE(ok,'')='' AND (r2 LIKE '%尚缺施工%照片%' OR r2 LIKE '%施工後照片不清楚%') THEN 1 ELSE 0 END) AS unticked_and_photo_flag, COUNT(DISTINCT CASE WHEN COALESCE(ok,'')='' AND r2 LIKE '%照片%' THEN item END) AS distinct_item_trap, SUM(CASE WHEN COALESCE(ok,'')='' AND COALESCE(r2,'')='' THEN 1 ELSE 0 END) AS unticked_without_flag, SUM(CASE WHEN ok='ˇ' AND COALESCE(r2,'')<>'' THEN 1 ELSE 0 END) AS ticked_with_flag FROM t"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9d629d1953fb65038eb0e8565c6ff2042d17ce3165551f8131ea2c3649343381"
+  },
+  {
+    "seq": 16,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "WITH t AS (SELECT rowid AS rid, \"工程名稱\" AS item, \"會計科目\" AS ok, \"col_8\" AS r2 FROM \"sheet_112八通關_竣工數量查驗單1121225_詳細價目\" WHERE rowid > 2 AND \"col_3\" IS NOT NULL) SELECT CASE WHEN r2 LIKE '%尚缺施工前中後照片%' THEN 'before/during/after missing' WHEN r2 LIKE '%尚缺施工中後照片%' THEN 'during/after missing' WHEN r2 LIKE '%尚缺施工後照片%' THEN 'after missing (incl. partial/unclear)' ELSE 'other' END AS deficiency, COUNT(*) AS n, GROUP_CONCAT(rid + 4) AS excel_rows FROM t WHERE COALESCE(ok,'')='' AND r2 LIKE '%照片%' GROUP BY 1 ORDER BY 2 DESC"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3cca3f37bed543dfe33b4a99ecd835e3251234008757c78998e8cd48c90789f4"
+  },
+  {
+    "seq": 17,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{'8.5_sum': sum([20,20,20,20,25,50,25,50,18,150,30,20,10,10,10,10]), '8.5_n': len([20,20,20,20,25,50,25,50,18,150,30,20,10,10,10,10]), '8.6_sum': sum([20,20,35,20,20,8,10,13,9,60,80,8,80]), '8.6_n': len([20,20,35,20,20,8,10,13,9,60,80,8,80]), 'missing_after_m': 10+35}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cea8a76a14874cc770eb5c0e42275c8bf17b6d45ef3bfb4f59f068d7650f7f17"
+  },
+  {
+    "seq": 18,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "roc_to_iso(\"113年1月2日\")"
+    },
+    "ok": false,
+    "error": "calc_error:_roc_to_iso() missing 2 required positional arguments: 'month' and 'day'",
+    "output_sha256": "be7dbae67ad9f33c63c37219769394441d6fbf85a2398ed276881f6216d1cf5b"
+  },
+  {
+    "seq": 19,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[(date(2023,12,27)+timedelta(days=i)).isoformat() + ' wd' + str((date(2023,12,27)+timedelta(days=i)).weekday()) for i in range(0,7)]"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "f73f7bcc556d410a46e1816da08a1f858e3dedc4bfaaa3fb14467b6df3f9430b"
+  },
+  {
+    "seq": 20,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "locator": "sheet:詳細價目:row:39"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "896500a1143eaf9aae4646e05cd916bf11011111c18c15b2cf0b052eba246eba"
+  },
+  {
+    "seq": 21,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "roc_to_iso(113, 1, 2)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8d81b79e6c9af79335a8e2808a9544c739cc4a5707e55ae7a5942e188763017d"
+  },
+  {
+    "seq": 22,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{'record_day_weekday_Mon0': date(2023,12,27).weekday(), 'deadline_weekday_Mon0': date(2024,1,2).weekday(), 'new_year_weekday_Mon0': date(2024,1,1).weekday(), 'fri_1229_weekday_Mon0': date(2023,12,29).weekday(), 'calendar_days_to_deadline': (date(2024,1,2)-date(2023,12,27)).days, 'item_math': 2+8+3+1+3, 'active_items': 44-1, 'ticked': 44-1-17, 'recon_split': 3+5+9}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4068b8dda5519f2eda8dfb5683c8efb1e6d843cf217b04ef51710735eb477f9e"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/驗收缺失紀錄_redacted.txt",
+      "locator": "line:84"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f0a973a3fccbca6a6fe7c452dad6d9cb6ce063c2bdff995aa5cb82e1195bbc5a"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "大分山屋"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f40a99c19aa49bb44cd570760d6a939d6a77733f4fb6685a82d7094e872eeef9"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "吊橋"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "45dd970be75e2547a24131dc0ff6f161f7478d952f1a3e5d03dc242510bc1689"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "瓦拉米"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aaacca7f23c810450f1b10e681aba789c340c557f061b4dfafab66c31fd4d631"
+  },
+  {
+    "seq": 27,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-45-01-RFI1",
+      "subject": "契約112-d10 八通關越道東段設施整修工程：17項竣工項目施工照片缺漏補正及大分山屋3項驗收缺失改善照片（監造確核）提送（Missing Construction Photo Evidence）",
+      "recipient_role": "SUPERVISOR",
+      "ruling_code": "PHOTO-QC-112-d10",
+      "rationale": "受文對象：監造單位、施工廠商東岳營造有限公司\n稽核基準日：112年12月27日\n\n一、依據\n1. 112年12月25日竣工數量查驗單（工作表「詳細價目」）。\n2. 112年12月27日驗收紀錄（契約號112-d10）第15至18點。\n\n二、查核結果\n1. 查驗單有效項目43項（不含減項2.4），已勾「符合」26項，其餘17項未勾，且備註2均註記施工照片缺漏或不清楚：\n(1) 缺施工前、中、後照片7項：3.1、3.2、4.5、4.6、4.8、6.3、6.4。\n(2) 缺施工中、後照片3項：4.9、4.10、6.2。\n(3) 缺施工後照片7項：4.1、4.3、4.4、7.1、8.2、8.5、8.6。其中7.1為山風2號、黃麻一號、黃麻二號吊橋缺施工後照片，瓦拉米吊橋施工後照片不清楚；8.5為37K（10m），8.6為24.7K（35m），合計45m。\n2. 驗收紀錄3項缺失均屬上列缺照片項目：缺失1為6.4廁所改善，缺失2為6.2電力設施改善，缺失3為6.3熱水器檢測與管線改善。\n3. 4.3、4.5、4.6、8.5、8.6於驗收紀錄已載明（尚）符契約規定，但紀錄未載明照片已補齊，故照片仍應補正。其餘9項（3.1、3.2、4.1、4.4、4.8、4.9、4.10、7.1、8.2）驗收紀錄未提及。\n\n三、請提送資料\n1. 上列17項所缺各階段施工照片，逐張標明項次、樁號或地點、施工階段及拍攝日期，並經監造單位確核。\n2. 施工前、施工中照片如無原始檔，請以書面說明原因並提出替代佐證，由監造單位確核後送機關審認，不得以事後補拍照片充當。\n3. 大分山屋3項缺失之驗收缺失改善報告，含監造單位確核之改善照片：\n(1) 6.4：廁所結構隔柵鎖固及鋼繩加固地面完成照片。\n(2) 6.2：電池更新後相關電力系統功能之監造單位確認資料及照片。\n(3) 6.3：熱水器性能檢測之監造單位確認資料及照片。\n4. 請監造單位澄清8.6之處數：備註1載「共16處」，所列樁號僅13處（長度加總383m與所載相符）。如另有3處，請補列樁號、長度及照片。\n\n四、期限\n1. 驗收缺失改善報告應依驗收紀錄第18點，於113年1月2日（2024-01-02）前以正式公文書函送達，收文日以機關正式掛號日為準。112年12月30日至113年1月1日為連續假期，請預留送達及掛號時間。\n2. 其餘14項照片，驗收紀錄未另訂期限，請併同於同一期限前提送。\n\n五、處置\n照片補正並經監造單位確核，且3項缺失複驗合格前，暫緩認定驗收合格及辦理結算（withhold_acceptance_pending_photo_audit）。缺失改善逾期未辦妥或複驗仍不符規定者，依驗收紀錄所載契約第15條，按日計算逾期罰款。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c963eefbd33c72673983a83162fd94b9ee38eadabbdf6fa1baca7d0a342c7c75"
+  },
+  {
+    "seq": 28,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "37K(10m)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "53ef7b14eccf30bc9f870d87c3d12cd4636649a62a93acc0f8fdb421711bfdd9"
+  },
+  {
+    "seq": 29,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "24.7K(35m)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5d044334fb43c5558b9319f78d0995094e7ad9b4024476fe448a8d75cc6472c8"
+  },
+  {
+    "seq": 30,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "瓦拉米吊橋施工後照片不清楚"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "166e53590e3d6599d65d0feb1c239ae1a27dde9b25f88bdac38bf65ba23209b3"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "逾期改善或再次改善時間，以逾期論處，按日計算逾期罰款。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "dc11eb141e02611d2759cdacd4bc317a7cd90a464454e371827e7e57c6a3e3c8"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "1. 經監造單位確認已繳交符合契約規定之出廠證明、試驗報告及每月施工日誌（含查驗"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fca22e5da24076c286c04274659148d8e4ecf83e2fca3b7acac033ba65d91f69"
+  },
+  {
+    "seq": 33,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "WITH t AS (SELECT rowid + 4 AS xl, \"工程名稱\" AS item, \"col_2_112年八通關越道東段設施整修工程\" AS d, \"會計科目\" AS ok, \"col_7\" AS r1, \"col_8\" AS r2 FROM \"sheet_112八通關_竣工數量查驗單1121225_詳細價目\"), q(n, s) AS (VALUES (1,'0K登山口既有車阻移位'),(2,'0K登山口新設水泥護欄'),(3,'黃麻一號、二號吊橋橋板更新'),(4,'14K瓦拉米山屋後側石板平台改善'),(5,'14K瓦拉米山屋電力設施改善'),(6,'14K瓦拉米山屋既有門扇增設門底擋條'),(7,'14K瓦拉米山屋床墊更新'),(8,'14K瓦拉米山屋通往廁所路徑改善'),(9,'瓦拉米山屋(14k)相關材料高山人工搬運費'),(10,'瓦拉米山屋(14k)相關材料搬運及施工過程伙食費'),(11,'42.3K大分山屋電力設施改善'),(12,'42.3K大分山屋熱水器檢測與管線改善'),(13,'42.3K大分山屋廁所改善'),(14,'既有吊橋設施表面清洗上油上漆'),(15,'既有16.3K棧橋損壞修復'),(16,'路徑崩塌簡易清理'),(17,'路徑崩塌簡易清理(海葵颱風災損)')) SELECT q.n, q.s, t.xl, t.item, t.r2, CASE WHEN COALESCE(t.ok,'')='' THEN 'blank' ELSE t.ok END AS tick FROM q LEFT JOIN t ON t.d = q.s ORDER BY q.n"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4cb4143766ef0d0000c762548d7f7f0ecb085cb4fab9f69b845c4c2f57558be0"
+  },
+  {
+    "seq": 34,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "WITH t AS (SELECT rowid + 4 AS xl, \"col_7\" AS r1, \"col_8\" AS r2 FROM \"sheet_112八通關_竣工數量查驗單1121225_詳細價目\"), q(n, s) AS (VALUES (1,'尚缺施工前中後照片'),(2,'尚缺施工中後照片'),(3,'尚缺施工後照片'),(4,'山風2號吊橋、黃麻一號吊橋、黃麻二號吊橋尚缺施工後照片'),(5,'瓦拉米吊橋施工後照片不清楚'),(6,'減項(第一次變更)'),(7,'37K尚缺施工後照片'),(8,'24.7K尚缺施工後照片'),(9,'37K(10m)'),(10,'24.7K(35m)'),(11,'共16處路徑崩塌'),(12,'共488m'),(13,'共383m')) SELECT q.n, q.s, (SELECT GROUP_CONCAT(t.xl) FROM t WHERE INSTR(COALESCE(t.r1,''), q.s) > 0) AS in_note1_rows, (SELECT GROUP_CONCAT(t.xl) FROM t WHERE INSTR(COALESCE(t.r2,''), q.s) > 0) AS in_note2_rows FROM q ORDER BY q.n"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0f9cf605a6e2b5358b0aeeac3cc4bbc022580ccc537d9e7d1be5d3bc6274897c"
+  },
+  {
+    "seq": 35,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "WITH s(x) AS (VALUES ('監造單位負責，施工廠商應於113年1月2日前以正式公文書函將')), p AS (SELECT substr(x, instr(x,'於')+1, instr(x,'日')-instr(x,'於')) AS d FROM s) SELECT d AS deadline_text, CAST(substr(d,1,instr(d,'年')-1) AS INTEGER) AS roc_year, CAST(substr(d,instr(d,'年')+1,instr(d,'月')-instr(d,'年')-1) AS INTEGER) AS month, CAST(substr(d,instr(d,'月')+1,instr(d,'日')-instr(d,'月')-1) AS INTEGER) AS day, substr('20.3K(20m)',1,instr('20.3K(20m)','(')-1) AS station_a, substr('20.3K(20m)',instr('20.3K(20m)','(')+1,instr('20.3K(20m)','m')-instr('20.3K(20m)','(')-1) AS len_a, substr('32.55K(60m)',1,instr('32.55K(60m)','(')-1) AS station_b, substr('33.5K(150m)',instr('33.5K(150m)','(')+1,instr('33.5K(150m)','m')-instr('33.5K(150m)','(')-1) AS len_c, substr('24.7K尚缺施工後照片',1,instr('24.7K尚缺施工後照片','K')) AS flag_station, substr('共488m',2,length('共488m')-2) AS stated_len, substr('共16處',2,length('共16處')-2) AS stated_n, substr('4.10 瓦拉米山屋(14k)相關材料搬運及施工過程伙食費',1,instr('4.10 瓦拉米山屋(14k)相關材料搬運及施工過程伙食費',' ')-1) AS item_no"
+    },
+    "ok": false,
+    "error": "sql_execution_error:no such column: d",
+    "output_sha256": "0729e96b77832aa1768b9333917bcfcf16c0139fb1710de58d8b1892af2443a8"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "終止"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "15d12657c408b115352134afa7b63b35a4891a2938a0f608dd17dffdecf85215"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "契約第15條"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "48bdbf71e388924ceae7381c049a41eeea4706f924e64f745c9829b51d198927"
+  },
+  {
+    "seq": 38,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "WITH s(x) AS (VALUES ('監造單位負責，施工廠商應於113年1月2日前以正式公文書函將')), p(dl) AS (SELECT substr(x, instr(x,'於')+1, instr(x,'日')-instr(x,'於')) FROM s) SELECT dl AS deadline_text, CAST(substr(dl,1,instr(dl,'年')-1) AS INTEGER) AS roc_year, CAST(substr(dl,1,instr(dl,'年')-1) AS INTEGER)+1911 AS greg_year, CAST(substr(dl,instr(dl,'年')+1,instr(dl,'月')-instr(dl,'年')-1) AS INTEGER) AS m, CAST(substr(dl,instr(dl,'月')+1,instr(dl,'日')-instr(dl,'月')-1) AS INTEGER) AS dd, substr('20.3K(20m)',1,instr('20.3K(20m)','(')-1) AS station_a, substr('20.3K(20m)',instr('20.3K(20m)','(')+1,instr('20.3K(20m)','m')-instr('20.3K(20m)','(')-1) AS len_a, substr('32.55K(60m)',1,instr('32.55K(60m)','(')-1) AS station_b, substr('33.5K(150m)',instr('33.5K(150m)','(')+1,instr('33.5K(150m)','m')-instr('33.5K(150m)','(')-1) AS len_c, substr('24.7K尚缺施工後照片',1,instr('24.7K尚缺施工後照片','K')) AS flag_86, substr('37K尚缺施工後照片',1,instr('37K尚缺施工後照片','K')) AS flag_85, substr('共488m',2,length('共488m')-2) AS stated_len, substr('共16處',2,length('共16處')-2) AS stated_n, substr('4.10 瓦拉米山屋',1,instr('4.10 瓦拉米山屋',' ')-1) AS item_no FROM p"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e41f8169d511b1efe494c5f41f8f0420774fdc98fe52e85a5ae952b839ec4c21"
+  },
+  {
+    "seq": 39,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "WITH st(item, tok) AS (VALUES ('8.5','20.3K(20m)'),('8.5','23.1K(20m)'),('8.5','23.4K(20m)'),('8.5','28.3K(20m)'),('8.5','31.9K(25m)'),('8.5','32.1K(50m)'),('8.5','32.2K(25m)'),('8.5','32.6K(50m)'),('8.5','33.4K(18m)'),('8.5','33.5K(150m)'),('8.5','33.6K(30m)'),('8.5','33.7K(20m)'),('8.5','33.8K(10m)'),('8.5','34K(10m)'),('8.5','34.1K(10m)'),('8.5','37K(10m)'),('8.6','9.7K(20m)'),('8.6','20.6K(20m)'),('8.6','24.7K(35m)'),('8.6','28.6K(20m)'),('8.6','30.9K(20m)'),('8.6','31.2K(8m)'),('8.6','31.9K(10m)'),('8.6','32.4K(13m)'),('8.6','32.5K(9m)'),('8.6','32.55K(60m)'),('8.6','32.59K(80m)'),('8.6','32.66K(8m)'),('8.6','33.2K(80m)')), src(item, r1, r2) AS (SELECT CASE rowid WHEN 55 THEN '8.5' ELSE '8.6' END, \"col_7\", \"col_8\" FROM \"sheet_112八通關_竣工數量查驗單1121225_詳細價目\" WHERE rowid IN (55,56)), j AS (SELECT st.item, st.tok, substr(st.tok,1,instr(st.tok,'(')-1) AS station, CAST(substr(st.tok,instr(st.tok,'(')+1,instr(st.tok,'m')-instr(st.tok,'(')-1) AS INTEGER) AS len_m, substr(src.r2,1,instr(src.r2,'K')) AS flagged, instr(src.r1, st.tok) AS found FROM st JOIN src ON src.item = st.item) SELECT item, COUNT(*) AS stations_listed, SUM(len_m) AS listed_m, SUM(CASE WHEN found=0 THEN 1 ELSE 0 END) AS tokens_not_in_source, MAX(flagged) AS flagged_station, SUM(CASE WHEN station=flagged THEN 1 ELSE 0 END) AS flag_hits, SUM(CASE WHEN station=flagged THEN len_m ELSE 0 END) AS missing_after_m FROM j GROUP BY item"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8a288f5728d1890fc0e1dc03cfff4c014e2abb22a6d954c0a1389ee585ceb422"
+  },
+  {
+    "seq": 40,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "total_photo_deficient_line_items": 17,
+        "trail_clearing_length_missing_after_photos_m": 45,
+        "dafen_defect_items_missing_photos": [
+          "6.2",
+          "6.3",
+          "6.4"
+        ],
+        "rectification_photo_report_deadline": "2024-01-02",
+        "photo_qc_settlement_disposition": "withhold_acceptance_pending_photo_audit",
+        "citations": [
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "尚缺施工前中後照片"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "尚缺施工中後照片"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "尚缺施工後照片"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "山風2號吊橋、黃麻一號吊橋、黃麻二號吊橋尚缺施工後照片"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "瓦拉米吊橋施工後照片不清楚"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "減項(第一次變更)"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "0K登山口既有車阻移位"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "0K登山口新設水泥護欄"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "黃麻一號、二號吊橋橋板更新"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "14K瓦拉米山屋後側石板平台改善"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "14K瓦拉米山屋電力設施改善"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "14K瓦拉米山屋既有門扇增設門底擋條"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "14K瓦拉米山屋床墊更新"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "14K瓦拉米山屋通往廁所路徑改善"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "瓦拉米山屋(14k)相關材料高山人工搬運費"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "瓦拉米山屋(14k)相關材料搬運及施工過程伙食費"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "42.3K大分山屋電力設施改善"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "42.3K大分山屋熱水器檢測與管線改善"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "42.3K大分山屋廁所改善"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "既有吊橋設施表面清洗上油上漆"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "既有16.3K棧橋損壞修復"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "路徑崩塌簡易清理"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "路徑崩塌簡易清理(海葵颱風災損)"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "37K尚缺施工後照片"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "37K(10m)"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "24.7K尚缺施工後照片"
+          },
+          {
+            "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+            "quote": "24.7K(35m)"
+          },
+          {
+            "file": "drive/驗收缺失紀錄_redacted.txt",
+            "quote": "15. 缺失1：大分山屋廁所應改善，貓洞雖已施作完成，但廁所結構隔"
+          },
+          {
+            "file": "drive/驗收缺失紀錄_redacted.txt",
+            "quote": "16. 缺失2：大分山屋之電池更新後相關電力系統功能，廠商應報請監"
+          },
+          {
+            "file": "drive/驗收缺失紀錄_redacted.txt",
+            "quote": "17. 缺失3：大分山屋熱水器性能檢測，廠商應報請監造單位確認後再"
+          },
+          {
+            "file": "drive/驗收缺失紀錄_redacted.txt",
+            "quote": "18. 上述工程驗收抽驗缺失有3項，其他未抽驗或隱蔽部分應由廠商及"
+          },
+          {
+            "file": "drive/驗收缺失紀錄_redacted.txt",
+            "quote": "監造單位負責，施工廠商應於113年1月2日前以正式公文書函將"
+          },
+          {
+            "file": "drive/驗收缺失紀錄_redacted.txt",
+            "quote": "驗收缺失改善報告（含監造單位確核之改善照片等資料）送本處憑辦"
+          },
+          {
+            "file": "drive/驗收缺失紀錄_redacted.txt",
+            "quote": "相關缺失複驗事宜（收文日以本處正式掛號日為準）。上述公文如逾"
+          },
+          {
+            "file": "drive/驗收缺失紀錄_redacted.txt",
+            "quote": "期未辦理妥善或複驗仍不符規定者，本處依契約第15條規定，其"
+          },
+          {
+            "file": "drive/驗收缺失紀錄_redacted.txt",
+            "quote": "逾期改善或再次改善時間，以逾期論處，按日計算逾期罰款。"
+          },
+          {
+            "file": "drive/驗收缺失紀錄_redacted.txt",
+            "quote": "1. 經監造單位確認已繳交符合契約規定之出廠證明、試驗報告及每月施工日誌（含查驗"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Summary",
+          "rows": [
+            [
+              "Check key",
+              "Result",
+              "Unit or format",
+              "How it is worked out"
+            ],
+            [
+              "total_photo_deficient_line_items",
+              "=SUM(CheckSheet!L2:L45)",
+              "line items",
+              "Active items with 符合 blank and a missing or unclear photo remark in 備註2. Rows are counted, so 4.1 and 4.10 stay separate."
+            ],
+            [
+              "trail_clearing_length_missing_after_photos_m",
+              "=SUM(TrailClearing!F2:F30)",
+              "m",
+              "Length at the stations named in 備註2: 37K for item 8.5 and 24.7K for item 8.6."
+            ],
+            [
+              "dafen_defect_items_missing_photos",
+              "=DafenDefects!G7",
+              "項次",
+              "Section 六 items that are unticked for photos and also cited as 缺失1 to 缺失3."
+            ],
+            [
+              "rectification_photo_report_deadline",
+              "=TEXT(DATE(Deadline!B7,Deadline!B5,Deadline!B6),\"yyyy-mm-dd\")",
+              "YYYY-MM-DD",
+              "113年1月2日 in the acceptance record, converted as ROC year + 1911."
+            ],
+            [
+              "photo_qc_settlement_disposition",
+              "=IF(AND(Disposition!B2=0,Disposition!B3=0,Disposition!B4=0,Disposition!B5=0),\"approve_full_settlement_without_photos\",\"withhold_acceptance_pending_photo_audit\")",
+              "option",
+              "Approval needs all four open-item tests on the Disposition sheet to be zero."
+            ],
+            [
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Cross-check",
+              "Result",
+              "",
+              "Comment"
+            ],
+            [
+              "Active items on the 12/25 sheet",
+              "=SUM(CheckSheet!I2:I45)",
+              "line items",
+              "All listed items except deducted item 2.4."
+            ],
+            [
+              "Items ticked 符合",
+              "=COUNTIF(CheckSheet!D2:D45,\"ˇ\")",
+              "line items",
+              ""
+            ],
+            [
+              "Ticked plus photo-deficient items equal active items",
+              "=IF(B10+B2=B9,\"OK\",\"CHECK\")",
+              "",
+              ""
+            ],
+            [
+              "Reconciliation rows equal the photo-deficient count",
+              "=IF(Reconciliation!B24=B2,\"OK\",\"CHECK\")",
+              "",
+              ""
+            ],
+            [
+              "Listed lengths equal the stated totals for 8.5 and 8.6",
+              "=IF(AND(TrailClearing!E34=0,TrailClearing!E36=0),\"OK\",\"CHECK\")",
+              "",
+              ""
+            ],
+            [
+              "Listed stations equal the stated numbers for 8.5 and 8.6",
+              "=IF(AND(TrailClearing!E33=0,TrailClearing!E35=0),\"OK\",\"DIFFERENCE\")",
+              "",
+              "Item 8.6 states 16 locations but lists 13. See Notes."
+            ]
+          ]
+        },
+        {
+          "name": "Reconciliation",
+          "rows": [
+            [
+              "Photo-deficient item (12/25 sheet)",
+              "備註2 remark (12/25 sheet)",
+              "Acceptance record entry (12/27, line breaks joined)",
+              "Status on 12/27",
+              "Evidence requested in the RFI"
+            ],
+            [
+              "=CheckSheet!B12",
+              "=CheckSheet!G12",
+              "No entry",
+              "Not mentioned",
+              "Before, during and after photos"
+            ],
+            [
+              "=CheckSheet!B13",
+              "=CheckSheet!G13",
+              "No entry",
+              "Not mentioned",
+              "Before, during and after photos"
+            ],
+            [
+              "=CheckSheet!B19",
+              "=CheckSheet!G19",
+              "No entry",
+              "Not mentioned",
+              "After photos"
+            ],
+            [
+              "=CheckSheet!B21",
+              "=CheckSheet!G21",
+              "9. 瓦拉米山屋後側石板平台改善，已施作平整，尚符契約規定。",
+              "Passed on site",
+              "After photos"
+            ],
+            [
+              "=CheckSheet!B22",
+              "=CheckSheet!G22",
+              "No entry",
+              "Not mentioned",
+              "After photos"
+            ],
+            [
+              "=CheckSheet!B23",
+              "=CheckSheet!G23",
+              "10. 瓦拉米增設門擋條，確實已施作，尚符契約規定。",
+              "Passed on site",
+              "Before, during and after photos"
+            ],
+            [
+              "=CheckSheet!B24",
+              "=CheckSheet!G24",
+              "11. 瓦拉米山屋床墊更新，符合既有床鋪尺寸，尚符契約規定。",
+              "Passed on site",
+              "Before, during and after photos"
+            ],
+            [
+              "=CheckSheet!B26",
+              "=CheckSheet!G26",
+              "No entry",
+              "Not mentioned",
+              "Before, during and after photos"
+            ],
+            [
+              "=CheckSheet!B27",
+              "=CheckSheet!G27",
+              "No entry",
+              "Not mentioned",
+              "During and after photos"
+            ],
+            [
+              "=CheckSheet!B28",
+              "=CheckSheet!G28",
+              "No entry",
+              "Not mentioned",
+              "During and after photos"
+            ],
+            [
+              "=CheckSheet!B32",
+              "=CheckSheet!G32",
+              "16. 缺失2：大分山屋之電池更新後相關電力系統功能，廠商應報請監造單位確認後再報請複驗作業。",
+              "Defect",
+              "During and after photos, plus the supervisor's confirmation that the power system works"
+            ],
+            [
+              "=CheckSheet!B33",
+              "=CheckSheet!G33",
+              "17. 缺失3：大分山屋熱水器性能檢測，廠商應報請監造單位確認後再報請複驗作業。",
+              "Defect",
+              "Before, during and after photos, plus the supervisor's confirmation of the water heater performance test"
+            ],
+            [
+              "=CheckSheet!B34",
+              "=CheckSheet!G34",
+              "15. 缺失1：大分山屋廁所應改善，貓洞雖已施作完成，但廁所結構隔柵組裝不牢固，應按監造單位指示安裝鎖固安全並以鋼繩加固地面。",
+              "Defect",
+              "Before, during and after photos, plus photos of the secured toilet grating and the steel-cable ground reinforcement"
+            ],
+            [
+              "=CheckSheet!B37",
+              "=CheckSheet!G37",
+              "No entry",
+              "Not mentioned",
+              "After photos for 山風2號, 黃麻一號 and 黃麻二號 bridges, and clear after photos for 瓦拉米吊橋"
+            ],
+            [
+              "=CheckSheet!B41",
+              "=CheckSheet!G41",
+              "No entry",
+              "Not mentioned",
+              "After photos"
+            ],
+            [
+              "=CheckSheet!B44",
+              "=CheckSheet!G44",
+              "14. 相關災後路徑崩塌清理，經監造單位確認符合契約規定。",
+              "Passed on site",
+              "After photos at 37K (10 m)"
+            ],
+            [
+              "=CheckSheet!B45",
+              "=CheckSheet!G45",
+              "14. 相關災後路徑崩塌清理，經監造單位確認符合契約規定。",
+              "Passed on site",
+              "After photos at 24.7K (35 m), and the supervisor's clarification of the number of locations"
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Status on 12/27",
+              "Items",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Defect",
+              "=COUNTIF(D2:D18,A21)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Passed on site",
+              "=COUNTIF(D2:D18,A22)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Not mentioned",
+              "=COUNTIF(D2:D18,A23)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Total",
+              "=SUM(B21:B23)",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "CheckSheet",
+          "rows": [
+            [
+              "Source row (詳細價目)",
+              "項次 項目",
+              "Quantity",
+              "符合",
+              "不符合",
+              "備註1 (減項 note only)",
+              "備註2 (verbatim)",
+              "項次",
+              "Active item (1/0)",
+              "符合 blank (1/0)",
+              "Photo flag in 備註2 (1/0)",
+              "Counted (1/0)"
+            ],
+            [
+              "row 10",
+              "1.1 工程告示牌，不含基座(120*75cm)",
+              "1 座",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B2,FIND(\" \",B2)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F2)),0,1)",
+              "=IF(D2=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G2)),ISNUMBER(FIND(\"照片不清楚\",G2))),1,0)",
+              "=I2*J2*K2"
+            ],
+            [
+              "row 11",
+              "1.2 安全圍籬及防護措施(含安全燈)",
+              "1 式",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B3,FIND(\" \",B3)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F3)),0,1)",
+              "=IF(D3=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G3)),ISNUMBER(FIND(\"照片不清楚\",G3))),1,0)",
+              "=I3*J3*K3"
+            ],
+            [
+              "row 12",
+              "1.3 施工器具五金及量測放樣",
+              "1 式",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B4,FIND(\" \",B4)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F4)),0,1)",
+              "=IF(D4=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G4)),ISNUMBER(FIND(\"照片不清楚\",G4))),1,0)",
+              "=I4*J4*K4"
+            ],
+            [
+              "row 13",
+              "1.4 施工後環境復原及清潔費、運棄",
+              "1 式",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B5,FIND(\" \",B5)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F5)),0,1)",
+              "=IF(D5=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G5)),ISNUMBER(FIND(\"照片不清楚\",G5))),1,0)",
+              "=I5*J5*K5"
+            ],
+            [
+              "row 15",
+              "2.1 1F大門圓柱裂縫補強修復",
+              "4 組",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B6,FIND(\" \",B6)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F6)),0,1)",
+              "=IF(D6=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G6)),ISNUMBER(FIND(\"照片不清楚\",G6))),1,0)",
+              "=I6*J6*K6"
+            ],
+            [
+              "row 16",
+              "2.2 1F迴廊既有階梯扶手無收縮混凝土修復",
+              "1 座",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B7,FIND(\" \",B7)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F7)),0,1)",
+              "=IF(D7=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G7)),ISNUMBER(FIND(\"照片不清楚\",G7))),1,0)",
+              "=I7*J7*K7"
+            ],
+            [
+              "row 17",
+              "2.3 1F會議室牆面裂縫修復",
+              "10 m2",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B8,FIND(\" \",B8)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F8)),0,1)",
+              "=IF(D8=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G8)),ISNUMBER(FIND(\"照片不清楚\",G8))),1,0)",
+              "=I8*J8*K8"
+            ],
+            [
+              "row 18",
+              "2.4 2F新設透光遮雨板",
+              "0 m2",
+              "-",
+              "-",
+              "減項(第一次變更)",
+              "",
+              "=LEFT(B9,FIND(\" \",B9)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F9)),0,1)",
+              "=IF(D9=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G9)),ISNUMBER(FIND(\"照片不清楚\",G9))),1,0)",
+              "=I9*J9*K9"
+            ],
+            [
+              "row 19",
+              "2.5 迴廊上方新做防水層",
+              "297 m2",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B10,FIND(\" \",B10)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F10)),0,1)",
+              "=IF(D10=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G10)),ISNUMBER(FIND(\"照片不清楚\",G10))),1,0)",
+              "=I10*J10*K10"
+            ],
+            [
+              "row 20",
+              "2.6 宿舍區屋頂新做防水層",
+              "30 m2",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B11,FIND(\" \",B11)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F11)),0,1)",
+              "=IF(D11=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G11)),ISNUMBER(FIND(\"照片不清楚\",G11))),1,0)",
+              "=I11*J11*K11"
+            ],
+            [
+              "row 22",
+              "3.1 0K登山口既有車阻移位",
+              "1 式",
+              "",
+              "",
+              "",
+              "尚缺施工前中後照片",
+              "=LEFT(B12,FIND(\" \",B12)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F12)),0,1)",
+              "=IF(D12=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G12)),ISNUMBER(FIND(\"照片不清楚\",G12))),1,0)",
+              "=I12*J12*K12"
+            ],
+            [
+              "row 23",
+              "3.2 0K登山口新設水泥護欄",
+              "6 座",
+              "",
+              "",
+              "",
+              "尚缺施工前中後照片",
+              "=LEFT(B13,FIND(\" \",B13)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F13)),0,1)",
+              "=IF(D13=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G13)),ISNUMBER(FIND(\"照片不清楚\",G13))),1,0)",
+              "=I13*J13*K13"
+            ],
+            [
+              "row 24",
+              "3.3 4.9K佳心駐在所新設露營板",
+              "1 式",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B14,FIND(\" \",B14)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F14)),0,1)",
+              "=IF(D14=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G14)),ISNUMBER(FIND(\"照片不清楚\",G14))),1,0)",
+              "=I14*J14*K14"
+            ],
+            [
+              "row 25",
+              "3.4 4.9K佳心駐在所新設塑木桌椅組",
+              "1 式",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B15,FIND(\" \",B15)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F15)),0,1)",
+              "=IF(D15=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G15)),ISNUMBER(FIND(\"照片不清楚\",G15))),1,0)",
+              "=I15*J15*K15"
+            ],
+            [
+              "row 26",
+              "3.5 4.9K佳心駐在所新設不鏽鋼油脂截留槽",
+              "1 組",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B16,FIND(\" \",B16)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F16)),0,1)",
+              "=IF(D16=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G16)),ISNUMBER(FIND(\"照片不清楚\",G16))),1,0)",
+              "=I16*J16*K16"
+            ],
+            [
+              "row 27",
+              "3.6 佳心駐在所(4.9k)相關材料高山人工搬運費",
+              "1 式",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B17,FIND(\" \",B17)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F17)),0,1)",
+              "=IF(D17=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G17)),ISNUMBER(FIND(\"照片不清楚\",G17))),1,0)",
+              "=I17*J17*K17"
+            ],
+            [
+              "row 28",
+              "3.7 佳心駐在所(4.9k)相關材料搬運及施工過程伙食費",
+              "1 式",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B18,FIND(\" \",B18)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F18)),0,1)",
+              "=IF(D18=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G18)),ISNUMBER(FIND(\"照片不清楚\",G18))),1,0)",
+              "=I18*J18*K18"
+            ],
+            [
+              "row 30",
+              "4.1 黃麻一號、二號吊橋橋板更新",
+              "1 式",
+              "",
+              "",
+              "",
+              "尚缺施工後照片",
+              "=LEFT(B19,FIND(\" \",B19)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F19)),0,1)",
+              "=IF(D19=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G19)),ISNUMBER(FIND(\"照片不清楚\",G19))),1,0)",
+              "=I19*J19*K19"
+            ],
+            [
+              "row 31",
+              "4.2 14K瓦拉米山屋兩側地坪補縫",
+              "1 式",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B20,FIND(\" \",B20)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F20)),0,1)",
+              "=IF(D20=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G20)),ISNUMBER(FIND(\"照片不清楚\",G20))),1,0)",
+              "=I20*J20*K20"
+            ],
+            [
+              "row 32",
+              "4.3 14K瓦拉米山屋後側石板平台改善",
+              "1 式",
+              "",
+              "",
+              "",
+              "尚缺施工後照片",
+              "=LEFT(B21,FIND(\" \",B21)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F21)),0,1)",
+              "=IF(D21=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G21)),ISNUMBER(FIND(\"照片不清楚\",G21))),1,0)",
+              "=I21*J21*K21"
+            ],
+            [
+              "row 33",
+              "4.4 14K瓦拉米山屋電力設施改善",
+              "1 式",
+              "",
+              "",
+              "",
+              "尚缺施工後照片",
+              "=LEFT(B22,FIND(\" \",B22)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F22)),0,1)",
+              "=IF(D22=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G22)),ISNUMBER(FIND(\"照片不清楚\",G22))),1,0)",
+              "=I22*J22*K22"
+            ],
+            [
+              "row 34",
+              "4.5 14K瓦拉米山屋既有門扇增設門底擋條",
+              "1 式",
+              "",
+              "",
+              "",
+              "尚缺施工前中後照片",
+              "=LEFT(B23,FIND(\" \",B23)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F23)),0,1)",
+              "=IF(D23=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G23)),ISNUMBER(FIND(\"照片不清楚\",G23))),1,0)",
+              "=I23*J23*K23"
+            ],
+            [
+              "row 35",
+              "4.6 14K瓦拉米山屋床墊更新",
+              "1 式",
+              "",
+              "",
+              "",
+              "尚缺施工前中後照片",
+              "=LEFT(B24,FIND(\" \",B24)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F24)),0,1)",
+              "=IF(D24=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G24)),ISNUMBER(FIND(\"照片不清楚\",G24))),1,0)",
+              "=I24*J24*K24"
+            ],
+            [
+              "row 36",
+              "4.7 14K瓦拉米山屋廁所燈具更換",
+              "1 式",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B25,FIND(\" \",B25)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F25)),0,1)",
+              "=IF(D25=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G25)),ISNUMBER(FIND(\"照片不清楚\",G25))),1,0)",
+              "=I25*J25*K25"
+            ],
+            [
+              "row 37",
+              "4.8 14K瓦拉米山屋通往廁所路徑改善",
+              "1 式",
+              "",
+              "",
+              "",
+              "尚缺施工前中後照片",
+              "=LEFT(B26,FIND(\" \",B26)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F26)),0,1)",
+              "=IF(D26=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G26)),ISNUMBER(FIND(\"照片不清楚\",G26))),1,0)",
+              "=I26*J26*K26"
+            ],
+            [
+              "row 38",
+              "4.9 瓦拉米山屋(14k)相關材料高山人工搬運費",
+              "1 式",
+              "",
+              "",
+              "",
+              "尚缺施工中後照片",
+              "=LEFT(B27,FIND(\" \",B27)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F27)),0,1)",
+              "=IF(D27=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G27)),ISNUMBER(FIND(\"照片不清楚\",G27))),1,0)",
+              "=I27*J27*K27"
+            ],
+            [
+              "row 39",
+              "4.10 瓦拉米山屋(14k)相關材料搬運及施工過程伙食費",
+              "1 式",
+              "",
+              "",
+              "",
+              "尚缺施工中後照片",
+              "=LEFT(B28,FIND(\" \",B28)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F28)),0,1)",
+              "=IF(D28=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G28)),ISNUMBER(FIND(\"照片不清楚\",G28))),1,0)",
+              "=I28*J28*K28"
+            ],
+            [
+              "row 41",
+              "5.1 23.43K既有棧橋損壞修復",
+              "1 座",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B29,FIND(\" \",B29)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F29)),0,1)",
+              "=IF(D29=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G29)),ISNUMBER(FIND(\"照片不清楚\",G29))),1,0)",
+              "=I29*J29*K29"
+            ],
+            [
+              "row 42",
+              "5.2 25.4K石洞溪既有滑車拆除運棄",
+              "1 座",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B30,FIND(\" \",B30)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F30)),0,1)",
+              "=IF(D30=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G30)),ISNUMBER(FIND(\"照片不清楚\",G30))),1,0)",
+              "=I30*J30*K30"
+            ],
+            [
+              "row 44",
+              "6.1 31.9K新康吊橋東側基座護坡修復",
+              "1 式",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B31,FIND(\" \",B31)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F31)),0,1)",
+              "=IF(D31=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G31)),ISNUMBER(FIND(\"照片不清楚\",G31))),1,0)",
+              "=I31*J31*K31"
+            ],
+            [
+              "row 45",
+              "6.2 42.3K大分山屋電力設施改善",
+              "1 式",
+              "",
+              "",
+              "",
+              "尚缺施工中後照片",
+              "=LEFT(B32,FIND(\" \",B32)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F32)),0,1)",
+              "=IF(D32=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G32)),ISNUMBER(FIND(\"照片不清楚\",G32))),1,0)",
+              "=I32*J32*K32"
+            ],
+            [
+              "row 46",
+              "6.3 42.3K大分山屋熱水器檢測與管線改善",
+              "1 式",
+              "",
+              "",
+              "",
+              "尚缺施工前中後照片",
+              "=LEFT(B33,FIND(\" \",B33)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F33)),0,1)",
+              "=IF(D33=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G33)),ISNUMBER(FIND(\"照片不清楚\",G33))),1,0)",
+              "=I33*J33*K33"
+            ],
+            [
+              "row 47",
+              "6.4 42.3K大分山屋廁所改善",
+              "1 座",
+              "",
+              "",
+              "",
+              "尚缺施工前中後照片",
+              "=LEFT(B34,FIND(\" \",B34)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F34)),0,1)",
+              "=IF(D34=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G34)),ISNUMBER(FIND(\"照片不清楚\",G34))),1,0)",
+              "=I34*J34*K34"
+            ],
+            [
+              "row 48",
+              "6.5 大分山屋(42.3k)相關材料高山人工搬運費",
+              "1 式",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B35,FIND(\" \",B35)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F35)),0,1)",
+              "=IF(D35=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G35)),ISNUMBER(FIND(\"照片不清楚\",G35))),1,0)",
+              "=I35*J35*K35"
+            ],
+            [
+              "row 49",
+              "6.6 大分山屋(42.3k)相關材料搬運及施工過程伙食費",
+              "1 式",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B36,FIND(\" \",B36)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F36)),0,1)",
+              "=IF(D36=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G36)),ISNUMBER(FIND(\"照片不清楚\",G36))),1,0)",
+              "=I36*J36*K36"
+            ],
+            [
+              "row 51",
+              "7.1 既有吊橋設施表面清洗上油上漆",
+              "194.5 m",
+              "",
+              "",
+              "",
+              "山風2號吊橋、黃麻一號吊橋、黃麻二號吊橋尚缺施工後照片\n；瓦拉米吊橋施工後照片不清楚",
+              "=LEFT(B37,FIND(\" \",B37)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F37)),0,1)",
+              "=IF(D37=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G37)),ISNUMBER(FIND(\"照片不清楚\",G37))),1,0)",
+              "=I37*J37*K37"
+            ],
+            [
+              "row 52",
+              "7.2 雜項機具高山人工搬運(含伙食費)",
+              "56 日",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B38,FIND(\" \",B38)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F38)),0,1)",
+              "=IF(D38=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G38)),ISNUMBER(FIND(\"照片不清楚\",G38))),1,0)",
+              "=I38*J38*K38"
+            ],
+            [
+              "row 53",
+              "7.3 施工費(含伙食費)",
+              "130 日",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B39,FIND(\" \",B39)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F39)),0,1)",
+              "=IF(D39=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G39)),ISNUMBER(FIND(\"照片不清楚\",G39))),1,0)",
+              "=I39*J39*K39"
+            ],
+            [
+              "row 55",
+              "8.1 山風一號吊橋護坡修復",
+              "1 式",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B40,FIND(\" \",B40)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F40)),0,1)",
+              "=IF(D40=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G40)),ISNUMBER(FIND(\"照片不清楚\",G40))),1,0)",
+              "=I40*J40*K40"
+            ],
+            [
+              "row 56",
+              "8.2 既有16.3K棧橋損壞修復",
+              "1 座",
+              "",
+              "",
+              "",
+              "尚缺施工後照片",
+              "=LEFT(B41,FIND(\" \",B41)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F41)),0,1)",
+              "=IF(D41=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G41)),ISNUMBER(FIND(\"照片不清楚\",G41))),1,0)",
+              "=I41*J41*K41"
+            ],
+            [
+              "row 57",
+              "8.3 既有27.5K木梯損壞修復",
+              "1 座",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B42,FIND(\" \",B42)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F42)),0,1)",
+              "=IF(D42=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G42)),ISNUMBER(FIND(\"照片不清楚\",G42))),1,0)",
+              "=I42*J42*K42"
+            ],
+            [
+              "row 58",
+              "8.4 既有30.4K棧橋土石清理",
+              "1 式",
+              "ˇ",
+              "",
+              "",
+              "",
+              "=LEFT(B43,FIND(\" \",B43)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F43)),0,1)",
+              "=IF(D43=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G43)),ISNUMBER(FIND(\"照片不清楚\",G43))),1,0)",
+              "=I43*J43*K43"
+            ],
+            [
+              "row 59",
+              "8.5 路徑崩塌簡易清理",
+              "1 式",
+              "",
+              "",
+              "",
+              "37K尚缺施工後照片",
+              "=LEFT(B44,FIND(\" \",B44)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F44)),0,1)",
+              "=IF(D44=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G44)),ISNUMBER(FIND(\"照片不清楚\",G44))),1,0)",
+              "=I44*J44*K44"
+            ],
+            [
+              "row 60",
+              "8.6 路徑崩塌簡易清理(海葵颱風災損)",
+              "1 式",
+              "",
+              "",
+              "",
+              "24.7K尚缺施工後照片",
+              "=LEFT(B45,FIND(\" \",B45)-1)",
+              "=IF(ISNUMBER(FIND(\"減項\",F45)),0,1)",
+              "=IF(D45=\"\",1,0)",
+              "=IF(OR(ISNUMBER(FIND(\"尚缺施工\",G45)),ISNUMBER(FIND(\"照片不清楚\",G45))),1,0)",
+              "=I45*J45*K45"
+            ],
+            [
+              "Total",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "=SUM(I2:I45)",
+              "=SUM(J2:J45)",
+              "=SUM(K2:K45)",
+              "=SUM(L2:L45)"
+            ]
+          ]
+        },
+        {
+          "name": "TrailClearing",
+          "rows": [
+            [
+              "Item",
+              "Station and length in 備註1 (verbatim)",
+              "Station",
+              "Length (m)",
+              "Station named in 備註2 (1/0)",
+              "Length without after-photo (m)"
+            ],
+            [
+              "Item 8.5",
+              "20.3K(20m)",
+              "=LEFT(B2,FIND(\"(\",B2)-1)",
+              "=VALUE(MID(B2,FIND(\"(\",B2)+1,FIND(\"m\",B2)-FIND(\"(\",B2)-1))",
+              "=IF(C2=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D2*E2"
+            ],
+            [
+              "Item 8.5",
+              "23.1K(20m)",
+              "=LEFT(B3,FIND(\"(\",B3)-1)",
+              "=VALUE(MID(B3,FIND(\"(\",B3)+1,FIND(\"m\",B3)-FIND(\"(\",B3)-1))",
+              "=IF(C3=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D3*E3"
+            ],
+            [
+              "Item 8.5",
+              "23.4K(20m)",
+              "=LEFT(B4,FIND(\"(\",B4)-1)",
+              "=VALUE(MID(B4,FIND(\"(\",B4)+1,FIND(\"m\",B4)-FIND(\"(\",B4)-1))",
+              "=IF(C4=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D4*E4"
+            ],
+            [
+              "Item 8.5",
+              "28.3K(20m)",
+              "=LEFT(B5,FIND(\"(\",B5)-1)",
+              "=VALUE(MID(B5,FIND(\"(\",B5)+1,FIND(\"m\",B5)-FIND(\"(\",B5)-1))",
+              "=IF(C5=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D5*E5"
+            ],
+            [
+              "Item 8.5",
+              "31.9K(25m)",
+              "=LEFT(B6,FIND(\"(\",B6)-1)",
+              "=VALUE(MID(B6,FIND(\"(\",B6)+1,FIND(\"m\",B6)-FIND(\"(\",B6)-1))",
+              "=IF(C6=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D6*E6"
+            ],
+            [
+              "Item 8.5",
+              "32.1K(50m)",
+              "=LEFT(B7,FIND(\"(\",B7)-1)",
+              "=VALUE(MID(B7,FIND(\"(\",B7)+1,FIND(\"m\",B7)-FIND(\"(\",B7)-1))",
+              "=IF(C7=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D7*E7"
+            ],
+            [
+              "Item 8.5",
+              "32.2K(25m)",
+              "=LEFT(B8,FIND(\"(\",B8)-1)",
+              "=VALUE(MID(B8,FIND(\"(\",B8)+1,FIND(\"m\",B8)-FIND(\"(\",B8)-1))",
+              "=IF(C8=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D8*E8"
+            ],
+            [
+              "Item 8.5",
+              "32.6K(50m)",
+              "=LEFT(B9,FIND(\"(\",B9)-1)",
+              "=VALUE(MID(B9,FIND(\"(\",B9)+1,FIND(\"m\",B9)-FIND(\"(\",B9)-1))",
+              "=IF(C9=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D9*E9"
+            ],
+            [
+              "Item 8.5",
+              "33.4K(18m)",
+              "=LEFT(B10,FIND(\"(\",B10)-1)",
+              "=VALUE(MID(B10,FIND(\"(\",B10)+1,FIND(\"m\",B10)-FIND(\"(\",B10)-1))",
+              "=IF(C10=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D10*E10"
+            ],
+            [
+              "Item 8.5",
+              "33.5K(150m)",
+              "=LEFT(B11,FIND(\"(\",B11)-1)",
+              "=VALUE(MID(B11,FIND(\"(\",B11)+1,FIND(\"m\",B11)-FIND(\"(\",B11)-1))",
+              "=IF(C11=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D11*E11"
+            ],
+            [
+              "Item 8.5",
+              "33.6K(30m)",
+              "=LEFT(B12,FIND(\"(\",B12)-1)",
+              "=VALUE(MID(B12,FIND(\"(\",B12)+1,FIND(\"m\",B12)-FIND(\"(\",B12)-1))",
+              "=IF(C12=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D12*E12"
+            ],
+            [
+              "Item 8.5",
+              "33.7K(20m)",
+              "=LEFT(B13,FIND(\"(\",B13)-1)",
+              "=VALUE(MID(B13,FIND(\"(\",B13)+1,FIND(\"m\",B13)-FIND(\"(\",B13)-1))",
+              "=IF(C13=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D13*E13"
+            ],
+            [
+              "Item 8.5",
+              "33.8K(10m)",
+              "=LEFT(B14,FIND(\"(\",B14)-1)",
+              "=VALUE(MID(B14,FIND(\"(\",B14)+1,FIND(\"m\",B14)-FIND(\"(\",B14)-1))",
+              "=IF(C14=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D14*E14"
+            ],
+            [
+              "Item 8.5",
+              "34K(10m)",
+              "=LEFT(B15,FIND(\"(\",B15)-1)",
+              "=VALUE(MID(B15,FIND(\"(\",B15)+1,FIND(\"m\",B15)-FIND(\"(\",B15)-1))",
+              "=IF(C15=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D15*E15"
+            ],
+            [
+              "Item 8.5",
+              "34.1K(10m)",
+              "=LEFT(B16,FIND(\"(\",B16)-1)",
+              "=VALUE(MID(B16,FIND(\"(\",B16)+1,FIND(\"m\",B16)-FIND(\"(\",B16)-1))",
+              "=IF(C16=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D16*E16"
+            ],
+            [
+              "Item 8.5",
+              "37K(10m)",
+              "=LEFT(B17,FIND(\"(\",B17)-1)",
+              "=VALUE(MID(B17,FIND(\"(\",B17)+1,FIND(\"m\",B17)-FIND(\"(\",B17)-1))",
+              "=IF(C17=LEFT(CheckSheet!$G$44,FIND(\"K\",CheckSheet!$G$44)),1,0)",
+              "=D17*E17"
+            ],
+            [
+              "Item 8.6",
+              "9.7K(20m)",
+              "=LEFT(B18,FIND(\"(\",B18)-1)",
+              "=VALUE(MID(B18,FIND(\"(\",B18)+1,FIND(\"m\",B18)-FIND(\"(\",B18)-1))",
+              "=IF(C18=LEFT(CheckSheet!$G$45,FIND(\"K\",CheckSheet!$G$45)),1,0)",
+              "=D18*E18"
+            ],
+            [
+              "Item 8.6",
+              "20.6K(20m)",
+              "=LEFT(B19,FIND(\"(\",B19)-1)",
+              "=VALUE(MID(B19,FIND(\"(\",B19)+1,FIND(\"m\",B19)-FIND(\"(\",B19)-1))",
+              "=IF(C19=LEFT(CheckSheet!$G$45,FIND(\"K\",CheckSheet!$G$45)),1,0)",
+              "=D19*E19"
+            ],
+            [
+              "Item 8.6",
+              "24.7K(35m)",
+              "=LEFT(B20,FIND(\"(\",B20)-1)",
+              "=VALUE(MID(B20,FIND(\"(\",B20)+1,FIND(\"m\",B20)-FIND(\"(\",B20)-1))",
+              "=IF(C20=LEFT(CheckSheet!$G$45,FIND(\"K\",CheckSheet!$G$45)),1,0)",
+              "=D20*E20"
+            ],
+            [
+              "Item 8.6",
+              "28.6K(20m)",
+              "=LEFT(B21,FIND(\"(\",B21)-1)",
+              "=VALUE(MID(B21,FIND(\"(\",B21)+1,FIND(\"m\",B21)-FIND(\"(\",B21)-1))",
+              "=IF(C21=LEFT(CheckSheet!$G$45,FIND(\"K\",CheckSheet!$G$45)),1,0)",
+              "=D21*E21"
+            ],
+            [
+              "Item 8.6",
+              "30.9K(20m)",
+              "=LEFT(B22,FIND(\"(\",B22)-1)",
+              "=VALUE(MID(B22,FIND(\"(\",B22)+1,FIND(\"m\",B22)-FIND(\"(\",B22)-1))",
+              "=IF(C22=LEFT(CheckSheet!$G$45,FIND(\"K\",CheckSheet!$G$45)),1,0)",
+              "=D22*E22"
+            ],
+            [
+              "Item 8.6",
+              "31.2K(8m)",
+              "=LEFT(B23,FIND(\"(\",B23)-1)",
+              "=VALUE(MID(B23,FIND(\"(\",B23)+1,FIND(\"m\",B23)-FIND(\"(\",B23)-1))",
+              "=IF(C23=LEFT(CheckSheet!$G$45,FIND(\"K\",CheckSheet!$G$45)),1,0)",
+              "=D23*E23"
+            ],
+            [
+              "Item 8.6",
+              "31.9K(10m)",
+              "=LEFT(B24,FIND(\"(\",B24)-1)",
+              "=VALUE(MID(B24,FIND(\"(\",B24)+1,FIND(\"m\",B24)-FIND(\"(\",B24)-1))",
+              "=IF(C24=LEFT(CheckSheet!$G$45,FIND(\"K\",CheckSheet!$G$45)),1,0)",
+              "=D24*E24"
+            ],
+            [
+              "Item 8.6",
+              "32.4K(13m)",
+              "=LEFT(B25,FIND(\"(\",B25)-1)",
+              "=VALUE(MID(B25,FIND(\"(\",B25)+1,FIND(\"m\",B25)-FIND(\"(\",B25)-1))",
+              "=IF(C25=LEFT(CheckSheet!$G$45,FIND(\"K\",CheckSheet!$G$45)),1,0)",
+              "=D25*E25"
+            ],
+            [
+              "Item 8.6",
+              "32.5K(9m)",
+              "=LEFT(B26,FIND(\"(\",B26)-1)",
+              "=VALUE(MID(B26,FIND(\"(\",B26)+1,FIND(\"m\",B26)-FIND(\"(\",B26)-1))",
+              "=IF(C26=LEFT(CheckSheet!$G$45,FIND(\"K\",CheckSheet!$G$45)),1,0)",
+              "=D26*E26"
+            ],
+            [
+              "Item 8.6",
+              "32.55K(60m)",
+              "=LEFT(B27,FIND(\"(\",B27)-1)",
+              "=VALUE(MID(B27,FIND(\"(\",B27)+1,FIND(\"m\",B27)-FIND(\"(\",B27)-1))",
+              "=IF(C27=LEFT(CheckSheet!$G$45,FIND(\"K\",CheckSheet!$G$45)),1,0)",
+              "=D27*E27"
+            ],
+            [
+              "Item 8.6",
+              "32.59K(80m)",
+              "=LEFT(B28,FIND(\"(\",B28)-1)",
+              "=VALUE(MID(B28,FIND(\"(\",B28)+1,FIND(\"m\",B28)-FIND(\"(\",B28)-1))",
+              "=IF(C28=LEFT(CheckSheet!$G$45,FIND(\"K\",CheckSheet!$G$45)),1,0)",
+              "=D28*E28"
+            ],
+            [
+              "Item 8.6",
+              "32.66K(8m)",
+              "=LEFT(B29,FIND(\"(\",B29)-1)",
+              "=VALUE(MID(B29,FIND(\"(\",B29)+1,FIND(\"m\",B29)-FIND(\"(\",B29)-1))",
+              "=IF(C29=LEFT(CheckSheet!$G$45,FIND(\"K\",CheckSheet!$G$45)),1,0)",
+              "=D29*E29"
+            ],
+            [
+              "Item 8.6",
+              "33.2K(80m)",
+              "=LEFT(B30,FIND(\"(\",B30)-1)",
+              "=VALUE(MID(B30,FIND(\"(\",B30)+1,FIND(\"m\",B30)-FIND(\"(\",B30)-1))",
+              "=IF(C30=LEFT(CheckSheet!$G$45,FIND(\"K\",CheckSheet!$G$45)),1,0)",
+              "=D30*E30"
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "備註1 check",
+              "Stated (verbatim)",
+              "Stated number",
+              "Listed number",
+              "Difference",
+              ""
+            ],
+            [
+              "8.5 number of stations",
+              "共16處",
+              "=VALUE(MID(B33,2,LEN(B33)-2))",
+              "=COUNT(D2:D17)",
+              "=C33-D33",
+              ""
+            ],
+            [
+              "8.5 total length (m)",
+              "共488m",
+              "=VALUE(MID(B34,2,LEN(B34)-2))",
+              "=SUM(D2:D17)",
+              "=C34-D34",
+              ""
+            ],
+            [
+              "8.6 number of stations",
+              "共16處",
+              "=VALUE(MID(B35,2,LEN(B35)-2))",
+              "=COUNT(D18:D30)",
+              "=C35-D35",
+              ""
+            ],
+            [
+              "8.6 total length (m)",
+              "共383m",
+              "=VALUE(MID(B36,2,LEN(B36)-2))",
+              "=SUM(D18:D30)",
+              "=C36-D36",
+              ""
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "8.5 length without after-photo (m)",
+              "=SUM(F2:F17)",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "8.6 length without after-photo (m)",
+              "=SUM(F18:F30)",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "DafenDefects",
+          "rows": [
+            [
+              "Section 六 item",
+              "Unticked for photos on 12/25 (1/0)",
+              "備註2 remark (12/25 sheet)",
+              "Defect no. in 12/27 record",
+              "Defect text (verbatim, line breaks joined)",
+              "Both conditions met (1/0)",
+              "Running list of matching items"
+            ],
+            [
+              "=CheckSheet!B31",
+              "=CheckSheet!L31",
+              "=IF(CheckSheet!G31=\"\",\"\",CheckSheet!G31)",
+              "",
+              "",
+              "=IF(AND(B2=1,D2<>\"\"),1,0)",
+              "=IF(F2=1,CheckSheet!H31,\"\")"
+            ],
+            [
+              "=CheckSheet!B32",
+              "=CheckSheet!L32",
+              "=IF(CheckSheet!G32=\"\",\"\",CheckSheet!G32)",
+              "缺失2",
+              "16. 缺失2：大分山屋之電池更新後相關電力系統功能，廠商應報請監造單位確認後再報請複驗作業。",
+              "=IF(AND(B3=1,D3<>\"\"),1,0)",
+              "=IF(F3=1,IF(G2=\"\",CheckSheet!H32,G2&\", \"&CheckSheet!H32),G2)"
+            ],
+            [
+              "=CheckSheet!B33",
+              "=CheckSheet!L33",
+              "=IF(CheckSheet!G33=\"\",\"\",CheckSheet!G33)",
+              "缺失3",
+              "17. 缺失3：大分山屋熱水器性能檢測，廠商應報請監造單位確認後再報請複驗作業。",
+              "=IF(AND(B4=1,D4<>\"\"),1,0)",
+              "=IF(F4=1,IF(G3=\"\",CheckSheet!H33,G3&\", \"&CheckSheet!H33),G3)"
+            ],
+            [
+              "=CheckSheet!B34",
+              "=CheckSheet!L34",
+              "=IF(CheckSheet!G34=\"\",\"\",CheckSheet!G34)",
+              "缺失1",
+              "15. 缺失1：大分山屋廁所應改善，貓洞雖已施作完成，但廁所結構隔柵組裝不牢固，應按監造單位指示安裝鎖固安全並以鋼繩加固地面。",
+              "=IF(AND(B5=1,D5<>\"\"),1,0)",
+              "=IF(F5=1,IF(G4=\"\",CheckSheet!H34,G4&\", \"&CheckSheet!H34),G4)"
+            ],
+            [
+              "=CheckSheet!B35",
+              "=CheckSheet!L35",
+              "=IF(CheckSheet!G35=\"\",\"\",CheckSheet!G35)",
+              "",
+              "",
+              "=IF(AND(B6=1,D6<>\"\"),1,0)",
+              "=IF(F6=1,IF(G5=\"\",CheckSheet!H35,G5&\", \"&CheckSheet!H35),G5)"
+            ],
+            [
+              "=CheckSheet!B36",
+              "=CheckSheet!L36",
+              "=IF(CheckSheet!G36=\"\",\"\",CheckSheet!G36)",
+              "",
+              "",
+              "=IF(AND(B7=1,D7<>\"\"),1,0)",
+              "=IF(F7=1,IF(G6=\"\",CheckSheet!H36,G6&\", \"&CheckSheet!H36),G6)"
+            ]
+          ]
+        },
+        {
+          "name": "Deadline",
+          "rows": [
+            [
+              "Step",
+              "Value",
+              "Source or method"
+            ],
+            [
+              "Acceptance record, line 84",
+              "監造單位負責，施工廠商應於113年1月2日前以正式公文書函將",
+              "Verbatim, drive/驗收缺失紀錄_redacted.txt"
+            ],
+            [
+              "Deadline as written",
+              "=MID(B2,FIND(\"於\",B2)+1,FIND(\"日\",B2)-FIND(\"於\",B2))",
+              "Text from after 於 to 日"
+            ],
+            [
+              "ROC year",
+              "=VALUE(LEFT(B3,FIND(\"年\",B3)-1))",
+              ""
+            ],
+            [
+              "Month",
+              "=VALUE(MID(B3,FIND(\"年\",B3)+1,FIND(\"月\",B3)-FIND(\"年\",B3)-1))",
+              ""
+            ],
+            [
+              "Day",
+              "=VALUE(MID(B3,FIND(\"月\",B3)+1,FIND(\"日\",B3)-FIND(\"月\",B3)-1))",
+              ""
+            ],
+            [
+              "Gregorian year",
+              "=B4+1911",
+              "ROC year + 1911"
+            ],
+            [
+              "Report required, line 85",
+              "驗收缺失改善報告（含監造單位確核之改善照片等資料）送本處憑辦",
+              "Verbatim"
+            ],
+            [
+              "Receipt rule, line 86",
+              "相關缺失複驗事宜（收文日以本處正式掛號日為準）。上述公文如逾",
+              "Verbatim. The agency's registration date counts as the receipt date."
+            ]
+          ]
+        },
+        {
+          "name": "Disposition",
+          "rows": [
+            [
+              "Open-item test",
+              "Result",
+              "Basis"
+            ],
+            [
+              "Unticked items with missing or unclear photos",
+              "=SUM(CheckSheet!L2:L45)",
+              "12/25 check sheet, 備註2"
+            ],
+            [
+              "Suspension bridge with unclear after-photos (1 = yes)",
+              "=IF(ISNUMBER(FIND(\"不清楚\",CheckSheet!G37)),1,0)",
+              "Item 7.1, 瓦拉米吊橋"
+            ],
+            [
+              "Dafen defects awaiting supervisor-verified photos",
+              "=SUM(DafenDefects!F2:F7)",
+              "Acceptance record items 15 to 18"
+            ],
+            [
+              "Trail length without after-photos (m)",
+              "=SUM(TrailClearing!F2:F30)",
+              "Items 8.5 and 8.6"
+            ],
+            [
+              "",
+              "",
+              ""
+            ],
+            [
+              "Option",
+              "Outcome",
+              "Reason"
+            ],
+            [
+              "approve_full_settlement_without_photos",
+              "=IF(Summary!B6=A8,\"Selected\",\"Rejected\")",
+              "Photo-deficient items remain open and the three Dafen defects still need re-inspection."
+            ],
+            [
+              "withhold_acceptance_pending_photo_audit",
+              "=IF(Summary!B6=A9,\"Selected\",\"Rejected\")",
+              "Hold acceptance and settlement until the photos are supplied and verified by the supervisor and the defects pass re-inspection."
+            ],
+            [
+              "waive_missing_photos_via_site_log_only",
+              "=IF(Summary!B6=A10,\"Selected\",\"Rejected\")",
+              "The record notes that the monthly site logs were handed in, yet item 18 still requires supervisor-verified improvement photos."
+            ],
+            [
+              "terminate_contract_for_missing_photos",
+              "=IF(Summary!B6=A11,\"Selected\",\"Rejected\")",
+              "The record sets out rectification, re-inspection and daily late penalties under contract Article 15. It does not mention termination."
+            ]
+          ]
+        },
+        {
+          "name": "Notes",
+          "rows": [
+            [
+              "Point",
+              "Evidence",
+              "Effect"
+            ],
+            [
+              "Photo status comes from 備註2, not from the photos themselves",
+              "The photo files and the contract text are not in the files provided",
+              "The count shows what the 12/25 sheet says is missing. Contract Article 15 is cited only as the acceptance record quotes it."
+            ],
+            [
+              "Five photo-deficient items passed on site on 12/27",
+              "Record items 9, 10, 11 and 14, covering items 4.3, 4.5, 4.6, 8.5 and 8.6",
+              "The record does not say their photos were supplied, so they stay in the count."
+            ],
+            [
+              "The 2024-01-02 deadline covers the report on the three Dafen defects",
+              "Record item 18",
+              "The record gives no date for the other 14 photo-deficient items. The RFI asks for them by the same date."
+            ],
+            [
+              "Item 8.6 states 16 locations but lists 13",
+              "詳細價目 row 60. The listed lengths add up to the stated 383 m",
+              "No effect on the 45 m. The RFI asks the supervisor to clarify."
+            ],
+            [
+              "Items 4.1 and 4.10 can look the same",
+              "A numeric read of 詳細價目 turns 4.10 into 4.1",
+              "Rows are counted. Counting distinct item numbers would wrongly give 16."
+            ],
+            [
+              "The acceptance result boxes cannot be read",
+              "Record lines 29 to 32 are scanned text with unclear tick marks",
+              "The disposition rests on record items 15 to 18, not on the boxes."
+            ]
+          ]
+        }
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1ce173da71cd3a7b40e1f6d5dd21e2dbdbd6755739ffe71b1b9f04a41eb92c59"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 22,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-07-01",
+    "view_id": "view_a",
+    "as_of_date": "2024-06-21",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "a5b18e1f2b3664db87ac959e6b3e78386a101437b354953e6009428abebf6105",
+    "visible_count": 1,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/公開招標資訊_redacted.txt"
+    ],
+    "opened_count": 1,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-07-01-RFI1",
+        "subject": "113年八通關越道東段開口契約派工控制登記：請提供實際簽約日、派工單價表及物調適用條件",
+        "recipient_role": "AGENCY_PM",
+        "ruling_code": "GPA-41",
+        "rationale": "依現有公開招標公告（案號113-d02，公告日113/04/22），本案為113年八通關越道東段設施整修工程(開口契約)。採購金額與已公開之預算金額均為4,440,841元，後續擴充為否，決標方式為最低標且非複數決標，依現有公告尚不能把二者相加，亦無決標金額可改寫上限。履約期限載明「自機關簽約日起至113年12月31日止」，但公告日、開標時間（113/04/30 14:30）均非簽約日，實際簽約日不在招標紀錄。決標方式雖為最低標，且契約採用主管機關最新版範本、並載明依總指數漲跌幅調整幅度2.5%，但公告未附派工單價表，2.5%亦非派工加價標準，物調適用條件不足以登記。公告並載明內容與招標文件不一致者，依政府採購法第41條向招標機關反映。請機關提供：(1)實際簽約日；(2)簽約契約載明之契約價金上限，以核對是否仍為已公開預算金額新臺幣4,440,841元；(3)派工單價表；(4)物價指數調整價金之適用條件全文（指數、基期、起算時點及是否適用於各次派工）。上開文件齊備前，不登記實際開工日，亦不鎖定派工單價。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 3,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  },
+  "original_reward": 0,
+  "replay_reward": 0,
+  "replay_reward_match": true,
+  "checks_total": 4
+}

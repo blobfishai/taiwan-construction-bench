@@ -1,0 +1,84 @@
+{
+  "verdict": {
+    "alc_panel_settlement_deduction_twd": 114072,
+    "east_drain_omission_direct_deduction_twd": 578406,
+    "fence_prorated_settlement_deduction_twd": 13435,
+    "indirect_and_tax_cascaded_deduction_twd": 140118,
+    "changliang_settlement_contract_mechanism": "art3_actual_quantity_and_prorated_settlement",
+    "citations": [
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "預鑄式輕質水泥板(厚度8~10cm)加工及組立\nM2\n1,260.000\n1,940\n2,444,400\n1,201.200\n2,330,328\n-58.80  依據115.8.10會議紀錄，實際施作數量結算"
+      },
+      {
+        "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+        "quote": "1201.2m2,較原契約數量 1260m2 減少58.8 m2(減少比例約"
+      },
+      {
+        "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+        "quote": "4. 本案本項工程結算,確認依契約第3條第(一)款(實作實算)規"
+      },
+      {
+        "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+        "quote": "定辦理,按實際施作數量1201.2m2及原契約單價辦理結算給付。"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "主體設施工程\n式\n1\n7,424,091\n7,424,091\n1\n7,424,091\n6,731,613\n(692,478)"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "依據會議記錄減做東側排水溝，扣除該工項數"
+      },
+      {
+        "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+        "quote": "鑑於廠商實質未設置圍籬天數共計 4 日曆天(115年4月26"
+      },
+      {
+        "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+        "quote": "日至29日),雙方同意按「實際依規定設置天數比例」辦理"
+      },
+      {
+        "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+        "quote": "13,435 元整於本期估驗款與竣工結算中予以扣減。"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "曆天/150日曆天*契約金額503,818元比例計價，得計490,383元"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "(一至二)小計\n8,151,044\n7,445,131"
+      },
+      {
+        "file": "drive/長良-工程結算書.pdf",
+        "quote": "總價(總計)\n9,680,000\n8,833,969\n(846,031)"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "■依實際施作或供應之項目及數量結算,以契約中所列履約標的項目"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "及單價,依完成履約實際供應之項目及數量給付。若有相關項目如"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "隨與該一式有關項目之結算金額與契約金額之比率增減之。但契約"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "2.工程之個別項目實作數量較契約所定數量減少逾30%時,依原契約單"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "(一)驗收結果與規定不符,而不妨礙安全及使用需求,亦無減少通常效用"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "8da7070c125d56128f6ecc9c02c10ecf64d7ea667b3e55874beed5306625825b",
+  "deliverable_markdown_chars": 0,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "bc5c93f8afc90165fa63afdb09d30724676a11d9170b1f1bb753ae91a4784b34"
+}

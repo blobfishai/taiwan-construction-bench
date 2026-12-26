@@ -1,0 +1,76 @@
+{
+  "verdict": {
+    "batong112_deck_frame_first_submittal_width_shortfall_mm": 50,
+    "batong112_deck_frame_resubmittal_thickness_delta_mm": 0.3,
+    "batong112_deck_frame_submittal_cycle_elapsed_days": 34,
+    "batong112_second_submittal_remaining_a5_deviation": "profile_changed_channel_to_tube",
+    "batong112_first_submittal_formal_audit_disposition": "REJECT",
+    "citations": [
+      {
+        "file": "drive/A5_redacted.txt",
+        "quote": "4.9K佳心駐在所新設露營板"
+      },
+      {
+        "file": "drive/A5_redacted.txt",
+        "quote": "不鏽鋼C型鋼骨架"
+      },
+      {
+        "file": "drive/A5_redacted.txt",
+        "quote": "(須封邊及防鏽處理，10*10cm，t = 2mm以上)"
+      },
+      {
+        "file": "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx",
+        "quote": "證明文件 參考頁數 | 審查結果 | 備註"
+      },
+      {
+        "file": "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx",
+        "quote": "壹.三.3.3- C型鋼 | C型鋼(100# *2.3) | 1.形式:C型鋼 2.材質:鍍鋅 3.尺寸:5×10cm | (契約規範相同） | 圖說A5 |  | 無 | 無 | 公司登記資料、無放射性汙染證明 | P1（應填入檢附證明文件之參考頁數） |  |"
+      },
+      {
+        "file": "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx",
+        "quote": "發文日期：中華民國112年6月14日"
+      },
+      {
+        "file": "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx",
+        "quote": "發文字號：岳字第1120614002號"
+      },
+      {
+        "file": "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx",
+        "quote": "C型鋼(C100#×2.3mm)"
+      },
+      {
+        "file": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+        "quote": "填報日期：112年6月14日（星期三）"
+      },
+      {
+        "file": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+        "quote": "2. 岳字第1120614002號函"
+      },
+      {
+        "file": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+        "quote": "C型鋼（C100#X2.3mm）材料設備送審資料一式三份，請查照。"
+      },
+      {
+        "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+        "quote": "發文日期：中華民國112年7月18日"
+      },
+      {
+        "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+        "quote": "發文字號：岳字第1120718001號"
+      },
+      {
+        "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+        "quote": "本公司依圖說編號:A5(佳心駐在所露營平台骨架)所示之"
+      },
+      {
+        "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+        "quote": "提供不鏽鋼方管(10cm×10cm×2.0mm)"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "2f3951e762e722dec6ddb9cf37bce12696a2bddddff311ad4917c3bf9ac6ba6f",
+  "deliverable_markdown_chars": 0,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "1c6adce0bdd389aff1030a03cd176683945e37323e516938a8b2303049d3e928"
+}

@@ -1,0 +1,36 @@
+{
+  "task_id": "XD-01-01",
+  "view_id": "view_a",
+  "as_of_date": "2025-11-17",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "2551a26f089cffc28cb850db9185c667f3e4edac4d5952cd282ebd2150746739",
+  "visible_count": 3,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/2025-11-17_公開招標_redacted.txt",
+    "drive/公開招標公告_redacted.txt",
+    "drive/法規/法規-招標期限.txt"
+  ],
+  "opened_count": 3,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [
+    {
+      "rfi_id": "XD-01-01-RFI1",
+      "subject": "YL1141029C 長良園區圍牆整建工程等標期審查：請補前次招標、流廢標及縮短等標期依據",
+      "recipient_role": "AGENCY_PM",
+      "ruling_code": "XD-01-01",
+      "rationale": "截至 2025-11-17，暫緩確認原訂等標期（defer_pending_linkage_records）。本案 2025-11-17 公告，預定 2025-11-27 11:00 截止，日期相差 10 日。依《招標期限標準》第 2 條及第 9 條，公告金額以上未達查核金額之公開招標以 14 日為基準。未辦公開閱覽，僅提供電子領標，未提供電子投標，通常最短 11 日，現差 1 日。公告列「第二次及以後公開招標」、傳輸 02，尚無法辨認前次招標。2025-05-12 公告 YL1140430C（第一次、01）列玉里分院及長良園區，屬建築工程，預算新臺幣 15,649,200 元。此次案名僅列長良園區，非建築工程，預算 9,977,625 元，減少 5,671,575 元，兩案銜接及文件有無重大改變尚待查明。\n請於原訂截止投標前儘速書面回覆並檢附下列資料，預留更正公告時間。\n一、YL1141029C 第一次（01）及各次公告、傳輸歷程、原等標期及實際公告日數。請指明擬援用之前案，說明與 YL1140430C 之關係，檢附改號、分案或重招核定紀錄。\n二、如援用第 8 條，請檢附截止前取消或暫停之紀錄及六個月內重行或續行之日期證明，或截止後流標、廢標、撤銷決標或解除契約之紀錄及三個月內重招之日期證明。請附前後招標文件、圖說、數量清單、預算與資格條件差異表，說明場址及建築工程認定變動，提供無重大改變之審認依據。\n三、請提供縮短等標期之法據、原定期限、可計入日數、縮短日數計算及簽核紀錄，並確認截止日收件及下班時間。若另有依據，請附證明。若無法及時證成原期程，請儘速更正公告、展延至符合通常期限並調整開標時間，回覆修正期程。"
+    }
+  ],
+  "submittal_dispositions": [],
+  "calc_calls": 5,
+  "submitted": true,
+  "has_workpaper_xlsx": false,
+  "tool_calls_used": 14,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

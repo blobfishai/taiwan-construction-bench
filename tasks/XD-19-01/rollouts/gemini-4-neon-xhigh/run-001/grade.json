@@ -1,0 +1,102 @@
+{
+  "task_id": "XD-19-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "letter",
+  "parts": {
+    "answers": true,
+    "letter": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": null,
+  "memo_passed": true,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "batong_dafen_initial_drawing_chain_identity": {
+        "passed": true,
+        "expected": "same_initial_drawing",
+        "got": "same_initial_drawing",
+        "type": "enum"
+      },
+      "batong_dafen_original_recipient_flow": {
+        "passed": true,
+        "expected": "contractor_architect_contractor",
+        "got": "contractor_architect_contractor",
+        "type": "enum"
+      },
+      "batong_dafen_frame_review_release_scope": {
+        "passed": true,
+        "expected": "whole_drawing_resubmit",
+        "got": "whole_drawing_resubmit",
+        "type": "enum"
+      },
+      "batong_dafen_park_office_assent_evidence": {
+        "passed": true,
+        "expected": "owner_copy_record_only",
+        "got": "owner_copy_record_only",
+        "type": "enum"
+      },
+      "batong_dafen_initial_shop_drawing_release_decision": {
+        "passed": true,
+        "expected": "hold_for_corrected_submission",
+        "got": "hold_for_corrected_submission",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 17,
+    "distinct_cited_files": [
+      "1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
+      "郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "batong_dafen_initial_drawing_chain_identity": true,
+      "batong_dafen_original_recipient_flow": true,
+      "batong_dafen_frame_review_release_scope": true,
+      "batong_dafen_park_office_assent_evidence": true,
+      "batong_dafen_initial_shop_drawing_release_decision": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "memo": {
+    "passed": true,
+    "reason": "",
+    "lines": 66,
+    "not_stated": [],
+    "contradicted": []
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-02-01",
+  "task_sha256": "d9417ca6ee98246aa7d2e5d26571aa5246ae48506f205b54f881ad5f59ee49c2",
+  "reviews": [
+    {
+      "task_sha256": "d9417ca6ee98246aa7d2e5d26571aa5246ae48506f205b54f881ad5f59ee49c2",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        2,
+        3,
+        13
+      ],
+      "ok": true,
+      "note": "The task centres on 營造業 qualification and the 承攬造價限額 review: which transaction amount the cap is tested against, the contractor's 丙等 grade and capital, and whether a grade or cap rejection is substantiated, with an RFI on 承攬造價限額. Secondary elements are treating missing qualification documents as an "
+    },
+    {
+      "task_sha256": "d9417ca6ee98246aa7d2e5d26571aa5246ae48506f205b54f881ad5f59ee49c2",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All 5 keys were re-derived independently and match. (1) shanfeng_july_supplier_qualification_substitution = express_permission_required: 投標須知 第二節五 bars replacing any bidder qualification with a subcontractor's unless the tender documents allow it, and 第二節六 applies only where they do. Both July quotes are material-supply offers from 正盛工業 to 東岳 and grant no such permission. (2) shanfeng_builder_cred"
+    },
+    {
+      "task_sha256": "d9417ca6ee98246aa7d2e5d26571aa5246ae48506f205b54f881ad5f59ee49c2",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All 5 checks are rule='records'. None relies on an external statute, an effective date or a numeric 承攬造價限額, so there is none to verify. The clauses the key depends on (第二節五、六、九; 第四節三; 第五節三(一)) exist, support the key and are not damaged by redaction. The tender revision of 2018-02-13 predates both July 2018 quotes and the as-of date. The gap formula is a correct absolute difference of two as-listed"
+    },
+    {
+      "task_sha256": "d9417ca6ee98246aa7d2e5d26571aa5246ae48506f205b54f881ad5f59ee49c2",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "Authentic contractor-qualification and cap-basis review, within category 2 and solvable from the 5 files. No cross-task contamination or held-back leakage seen. Non-blocking points: (a) Difficulty is modest: four 4-option enums plus one subtraction whose two fields the prompt names, and the RFI wording ('needed to substantiate the finding') hints at check 5. No pass-rate data was supplied. (b) No "
+    },
+    {
+      "task_sha256": "d9417ca6ee98246aa7d2e5d26571aa5246ae48506f205b54f881ad5f59ee49c2",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No real personal name, National ID, personal phone, home address or private bank account appears in the supplied text. The names, phones, IDs and addresses shown are official pseudonyms, redaction tags or public-agency details. 正盛工業股份有限公司 and the consultant company names on 手冊 pp.14-15 are not on the pseudonym list, but they are business names, not personal PII. Limits: the 投標須知 transcript is trun"
+    },
+    {
+      "task_sha256": "d9417ca6ee98246aa7d2e5d26571aa5246ae48506f205b54f881ad5f59ee49c2",
+      "kind": "category",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "categories": [
+        2,
+        3,
+        13
+      ],
+      "ok": true,
+      "note": "The task centers on reviewing a Class-C contractor's license, capital, and statutory contract-value cap (承攬造價限額) against tender instructions in a review letter (Category 2), while also auditing invalid-bid treatment at opening for missing qualification documents (Category 3) and rules restricting qu"
+    },
+    {
+      "task_sha256": "d9417ca6ee98246aa7d2e5d26571aa5246ae48506f205b54f881ad5f59ee49c2",
+      "kind": "answers",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 checks re-derived and verified: (1) shanfeng_july_supplier_qualification_substitution='express_permission_required' per 投標須知 §2.5–2.6 (subcontractor/supplier qualification cannot substitute unless tender documents expressly allow it; July quotes are material-only 不含施工); (2) shanfeng_builder_credentials_opening_treatment='opening_invalid' per 投標須知 §2, §4.3 (no post-bid supplementation unless "
+    },
+    {
+      "task_sha256": "d9417ca6ee98246aa7d2e5d26571aa5246ae48506f205b54f881ad5f59ee49c2",
+      "kind": "rule",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 checks use rule='records' grounded directly in the staged 投標須知 (107.02.13 revision), July 2018 material quotes, 107.09.27 營造業登記證/承攬工程手冊, and 第一次契約變更修正預算彙整總表. Contractual logic, tax-base/rounding instructions, and arithmetic (19,946,561 - 19,701,000 = 245,561) are exact and unambiguous."
+    },
+    {
+      "task_sha256": "d9417ca6ee98246aa7d2e5d26571aa5246ae48506f205b54f881ad5f59ee49c2",
+      "kind": "scope",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Authentic category-02 contractor grade and capital-cap procurement review work product (internal engineering review letter + RFI). Non-trivial cross-document synthesis across 5 staged files that appropriately tests evidentiary discipline (avoiding unsupported inference of disqualification/withdrawal) and exact monetary-basis distinction."
+    },
+    {
+      "task_sha256": "d9417ca6ee98246aa7d2e5d26571aa5246ae48506f205b54f881ad5f59ee49c2",
+      "kind": "images",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Zero real personal PII found across all 5 staged text/OCR transcripts. All personal names, IDs, addresses, phones, emails, and licence/tax IDs are either redacted ([REDACTED_PERSON], [REDACTED_ADDRESS], [TW_ID_REDACTED]), official synthetic placeholders (東岳營造有限公司, 林志明, 80123456, B90001, 03-800-0100/0199, contact@example.invalid, 中山路二段100號), or public government agency boilerplate."
+    }
+  ]
+}

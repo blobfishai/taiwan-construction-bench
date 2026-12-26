@@ -2,117 +2,88 @@
   "task_id": "XD-43-01",
   "views": {
     "view_a": {
+      "as_of_date": "2026-05-12",
       "answers": {
-        "osha_fulltime_level1_unit_required": false,
-        "osha_required_specialists_count": 1,
-        "wbgt_rest_protocol_triggered": false,
-        "site_superintendent_mandatory": false,
-        "qc_staffing_min_fulltime_engineers": 0
+        "changliang_concurrent_other_contracts_total_twd": 27340000,
+        "ruimei_concurrent_contract_superintendent_required": false,
+        "changliang_plan_submission_to_audit_elapsed_days": 145,
+        "changliang_pe_and_qc_concurrency_audit_finding": "pe_permitted_across_jobs_but_qc_barred_across_jobs",
+        "changliang_prestart_plan_submittal_disposition": "reject_and_replace_qc_staff"
       },
-      "oracle_citations": [
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "工程專案審核基本資料表（XD-43-01）"
-        },
-        {
-          "file": "drive/01-廣原國小-工地主任開工前切結書.docx",
-          "quote": "受聘於東岳營造有限公司，為承辦臺東縣海端鄉廣原國民小學"
-        },
-        {
-          "file": "drive/03-廣原國小-專任工程人員開工前切結書.docx",
-          "quote": "對於專任工程人員之責任，包括刑事、民事與行政責任"
-        },
-        {
-          "file": "inbox/02-1140620-玉環字第1140002193-有關申報開工1案_本處審定完成.pdf",
-          "quote": "內政部國家公園署玉山國家公園管理處 函"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits"
-      ],
       "gold_evidence": {
-        "osha_fulltime_level1_unit_required": [
+        "changliang_concurrent_other_contracts_total_twd": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/施工計畫_瑞穗鄉瑞美運動公園環境改善計畫1224_redacted.txt",
+            "quote": "契約金額:$16,780,000元"
+          },
+          {
+            "file": "drive/施工計畫_花蓮縣光復鄉馬太鞍部落故事牆工程_redacted.txt",
+            "quote": "契約金額:$6,780,000元"
+          },
+          {
+            "file": "drive/115-崙山-趕工計畫.docx",
+            "quote": "(十)、契約金額:$3,780,000元整(含稅)"
           }
         ],
-        "osha_required_specialists_count": [
+        "ruimei_concurrent_contract_superintendent_required": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/施工計畫_瑞穗鄉瑞美運動公園環境改善計畫1224_redacted.txt",
+            "quote": "契約金額:$16,780,000元"
           }
         ],
-        "wbgt_rest_protocol_triggered": [
+        "changliang_plan_submission_to_audit_elapsed_days": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "inbox/施工及品質計畫1218_redacted.txt",
+            "quote": "提報次數:第 1 次    提報日期:114 年 12 月 18 日"
+          },
+          {
+            "file": "drive/115-崙山-趕工計畫.docx",
+            "quote": "東岳營造有限公司 | 提報次數:第1次 | 提報日期:115年5月12日"
           }
         ],
-        "site_superintendent_mandatory": [
+        "changliang_pe_and_qc_concurrency_audit_finding": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/19.施工規範(merger)_redacted.txt",
+            "quote": "(四)品管人員:1 名,不得兼任,取得行政院公共工程委員會「公共工程品質管理訓練"
+          },
+          {
+            "file": "drive/19.施工規範(merger)_redacted.txt",
+            "quote": "另代表廠商(即營造廠商)之「專任工程人員」(即技師),不得擔任上述任何一項職"
+          },
+          {
+            "file": "drive/22.施工廠商品質管制補充規定.docx",
+            "quote": "註2:依照「公共工程施工品質管理作業要點」第四點第一項第二款規定,品管人員得同時擔任其他法規允許之職務(不包括乙方之公司監察人),但不得跨越其他標案,且契約施工期間應在工地執行職務。"
+          },
+          {
+            "file": "drive/115-崙山-趕工計畫.docx",
+            "quote": "工地負責人:林志明 品管人員:張淑芬 專任工程人員:陳建宏"
           }
         ],
-        "qc_staffing_min_fulltime_engineers": [
+        "changliang_prestart_plan_submittal_disposition": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ]
-      }
-    },
-    "view_b": {
-      "answers": {
-        "osha_fulltime_level1_unit_required": true,
-        "osha_required_specialists_count": 1,
-        "wbgt_rest_protocol_triggered": true,
-        "site_superintendent_mandatory": true,
-        "qc_staffing_min_fulltime_engineers": 1
-      },
-      "oracle_citations": [
-        {
-          "file": "drive/01-廣原國小-工地主任開工前切結書.docx",
-          "quote": "受聘於東岳營造有限公司，為承辦臺東縣海端鄉廣原國民小學"
-        },
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "契約總價（含5%營業稅）：新台幣 8,000,100 元"
-        },
-        {
-          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
-          "quote": "修正後契約總價（含5%營業稅）：新台幣 9,920,000 元"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits"
-      ],
-      "gold_evidence": {
-        "osha_fulltime_level1_unit_required": [
+            "file": "drive/19.施工規範(merger)_redacted.txt",
+            "quote": "(四)品管人員:1 名,不得兼任,取得行政院公共工程委員會「公共工程品質管理訓練"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "osha_required_specialists_count": [
+            "file": "drive/22.施工廠商品質管制補充規定.docx",
+            "quote": "註2:依照「公共工程施工品質管理作業要點」第四點第一項第二款規定,品管人員得同時擔任其他法規允許之職務(不包括乙方之公司監察人),但不得跨越其他標案,且契約施工期間應在工地執行職務。"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "wbgt_rest_protocol_triggered": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "site_superintendent_mandatory": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "qc_staffing_min_fulltime_engineers": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/施工計畫_瑞穗鄉瑞美運動公園環境改善計畫1224_redacted.txt",
+            "quote": "公司負責人林志明專任工程人員陳建宏工地負責人林志明品管人員張淑芬職安衛人員林志明"
           }
         ]
       },
-      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (osha_fulltime_level1_unit_required, wbgt_rest_protocol_triggered, site_superintendent_mandatory)."
+      "expected_world_actions": [
+        {
+          "tool": "submittal_disposition_set",
+          "required_args_subset": {
+            "submittal_id": "XD-43-01-SUB1",
+            "disposition": "REJECT",
+            "statutory_basis_contains": "品管"
+          }
+        }
+      ]
     }
   }
 }

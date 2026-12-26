@@ -2,113 +2,69 @@
   "task_id": "XD-35-01",
   "views": {
     "view_a": {
+      "as_of_date": "2023-12-04",
       "answers": {
-        "osha_fulltime_level1_unit_required": false,
-        "osha_required_specialists_count": 0,
-        "wbgt_rest_protocol_triggered": true,
-        "site_superintendent_mandatory": true,
-        "qc_staffing_min_fulltime_engineers": 1
+        "batong_rectification_elapsed_days": 19,
+        "batong_wpc_board_center_pitch_mm": 150,
+        "batong_steel_tube_clear_gap_cm": 20,
+        "batong_deck_rectification_disposition": "HOLD_FOR_RETEST"
       },
-      "oracle_citations": [
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "工程專案審核基本資料表（XD-35-01）"
-        },
-        {
-          "file": "drive/01-1151008-石牆-選色.pdf",
-          "quote": "（上圖本色填縫劑，下圖白色填縫劑）"
-        },
-        {
-          "file": "drive/02-老闆修改.pdf",
-          "quote": "內政部國家公園署玉山國家公園管理處"
-        },
-        {
-          "file": "drive/03-2025_0912_093436.pdf",
-          "quote": "內政部國家公園暑玉山國案公園管理處"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits"
-      ],
       "gold_evidence": {
-        "osha_fulltime_level1_unit_required": [
+        "batong_rectification_elapsed_days": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/3.1121204缺失改善_redacted.txt",
+            "quote": "依據112年11月15日玉環字第1121011096號函辦理。"
+          },
+          {
+            "file": "drive/3.1121204缺失改善_redacted.txt",
+            "quote": "發文日期:中華民國112年12月4日"
           }
         ],
-        "osha_required_specialists_count": [
+        "batong_wpc_board_center_pitch_mm": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/露營板自主檢查表1121015.pdf",
+            "quote": "塑木250cmx14cmx2cm"
+          },
+          {
+            "file": "drive/露營板自主檢查表1121015.pdf",
+            "quote": "塑木板-10mm"
           }
         ],
-        "wbgt_rest_protocol_triggered": [
+        "batong_steel_tube_clear_gap_cm": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/露營板自主檢查表1121015.pdf",
+            "quote": "不鏽鋼方管 250cmx10cmx10cmx2cm"
+          },
+          {
+            "file": "drive/露營板自主檢查表1121015.pdf",
+            "quote": "不鏽鋼方管-心對心30cm"
           }
         ],
-        "site_superintendent_mandatory": [
+        "batong_deck_rectification_disposition": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "qc_staffing_min_fulltime_engineers": [
+            "file": "drive/3.1121204缺失改善_redacted.txt",
+            "quote": "2. 檢附缺失改善照片。"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ]
-      }
-    },
-    "view_b": {
-      "answers": {
-        "osha_fulltime_level1_unit_required": false,
-        "osha_required_specialists_count": 1,
-        "wbgt_rest_protocol_triggered": false,
-        "site_superintendent_mandatory": true,
-        "qc_staffing_min_fulltime_engineers": 2
-      },
-      "oracle_citations": [
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "契約總價（含5%營業稅）：新台幣 54,850,000 元"
-        },
-        {
-          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
-          "quote": "修正後契約總價（含5%營業稅）：新台幣 68,014,000 元"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits"
-      ],
-      "gold_evidence": {
-        "osha_fulltime_level1_unit_required": [
+            "file": "drive/3.1121204缺失改善_redacted.txt",
+            "quote": "未依工程契約"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "osha_required_specialists_count": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "wbgt_rest_protocol_triggered": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "site_superintendent_mandatory": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "qc_staffing_min_fulltime_engineers": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/露營板自主檢查表1121015.pdf",
+            "quote": "表3-2 露營板工程自主檢查表"
           }
         ]
       },
-      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (osha_required_specialists_count, wbgt_rest_protocol_triggered, qc_staffing_min_fulltime_engineers)."
+      "expected_world_actions": [
+        {
+          "tool": "submittal_disposition_set",
+          "required_args_subset": {
+            "submittal_id": "XD-35-01-SUB1",
+            "disposition": "HOLD_FOR_RETEST",
+            "statutory_basis_contains": "自主檢查"
+          }
+        }
+      ]
     }
   }
 }

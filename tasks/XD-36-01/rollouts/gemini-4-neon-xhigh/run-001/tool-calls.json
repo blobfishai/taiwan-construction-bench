@@ -1,0 +1,482 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "ab4d40920c4f2fe679cfaf26b1eeae4b64bf576cfa3c713c188f72294e32a4bb"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "e6076245b874a6a1801234d0e6f62e9dd9da7b2e936816ee31a5c35bf6b3d216"
+  },
+  {
+    "seq": 3,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 4,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9e1450d69c3f79e7535484ea2fe9327025b71df6e2b4ba07c0961a9e88d1e44f"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/改善-長良.docx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "663c462c47dc8d96834a35de68f0d6c72b6b051c15259ceaf94aa504ba4ae296"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/1150313 北總玉醫秘字第1159902388號-1150429查核全院區路面及排水設施改善工程(B區)及114年度_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ee322a50cae1cacde4704987838c0d8eacb065f2e05d14258a5df623771b26da"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/改善-長良.docx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0ecfdfd6ece564c0b1406a880b9cb073818f94976300310ef2a0ce50ce92b37c"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "618fc40779aa28f29bffff57586cc90884601594abc7c5a9fae2adbd864cbe93"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/1150313 北總玉醫秘字第1159902388號-1150429查核全院區路面及排水設施改善工程(B區)及114年度_redacted.txt",
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ddd64f265c2a17147ade0d712bec07a1ca7a3bac40ffd5eb0204357941daef98"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/改善-長良.docx",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f0b6d45b06c5f3e07c1fc5bb7eaef018f06461c618c12d75682b2c13bd58ea83"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/改善-長良.docx",
+      "page": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "414431557af8b8530ca33a61ae8062db65d7af0bbe307908a44ca20592b4c319"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/改善-長良.docx",
+      "page": 4
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "082354ecd5d23c0217bbffccd88b692395f0c4e8c82bc19d3d9bc174877837af"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/改善-長良.docx",
+      "page": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "49b5645c741dc0859289b78ddac1a95c7e33c60764aac3ccb178e23c3d00be80"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_view",
+    "arguments": {
+      "box": [
+        0,
+        0,
+        1,
+        0.5
+      ],
+      "item_id": "drive/改善-長良.docx",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "29e16fb53472fae23cda3c8c5d2c19f415fa7c2b85c5bc464d8ac3eab8cc7fac"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_view",
+    "arguments": {
+      "box": [
+        0,
+        0.5,
+        1,
+        1
+      ],
+      "item_id": "drive/改善-長良.docx",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "911bae5780d747144d3fa0618a13c072ea31db06ef26025b1adc73672a62b466"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_view",
+    "arguments": {
+      "box": [
+        0,
+        0,
+        1,
+        0.5
+      ],
+      "item_id": "drive/改善-長良.docx",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3a8262ca9074e1a199cedfb42bf1237c54ac07af7cf51684aa2cd5441d30f67d"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_view",
+    "arguments": {
+      "box": [
+        0,
+        0.5,
+        1,
+        1
+      ],
+      "item_id": "drive/改善-長良.docx",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bcb74bc3b2463b685c2b84d3624672e684b8e178030fe7feef402ef6c3eeaa4e"
+  },
+  {
+    "seq": 19,
+    "tool": "python_calc",
+    "arguments": {
+      "code": "from datetime import date\n\n# Check 1: March 2026 cumulative expenditure shortfall (TWD)\nplanned_k = 6543.680\nactual_k = 2371.600\ncontract_k = 9680.000\nshortfall_twd = round((planned_k - actual_k) * 1000)\nassert round(contract_k * 0.6760 * 1000) == 6543680\nassert round(contract_k * 0.2450 * 1000) == 2371600\nassert shortfall_twd == 4172080\n\n# Check 2: Remaining contract calendar days from audit date to scheduled completion date\nstart_date = date(2025, 12, 19)\naudit_date = date(2026, 4, 29)\nas_of_date = date(2026, 5, 14)\ncompletion_date = date(2026, 5, 17)\ndeadline_date = date(2026, 5, 25)\n\nremaining_audit_to_completion = (completion_date - audit_date).days\ntotal_contract_days_inclusive = (completion_date - start_date).days + 1\nelapsed_to_audit_inclusive = (audit_date - start_date).days + 1\nelapsed_pct_at_audit = elapsed_to_audit_inclusive / total_contract_days_inclusive * 100\nremaining_as_of_to_completion = (completion_date - as_of_date).days\ndays_until_rectification_deadline = (deadline_date - as_of_date).days\n\n# Check 3: Supervisor recorded deduction points (items 1-7, 4.02.*)\nsupervisor_points = {1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 2, 7: 2}\ntotal_supervisor_points = sum(supervisor_points.values())\n\n# Check 4: Contractor internal rectification workstreams in 改善-長良.docx\noffice_qa_items = [8, 9, 10, 11, 12, 19]\nfield_photo_items = [13, 14, 15, 16, 17, 18]\nexec_schedule_items = [20]\nall_items = sorted(office_qa_items + field_photo_items + exec_schedule_items)\nassert all_items == list(range(8, 21))\ntotal_contractor_items = len(office_qa_items) + len(field_photo_items) + len(exec_schedule_items)\n\nprint({\n    \"changliang_march_expenditure_shortfall_twd\": shortfall_twd,\n    \"changliang_remaining_days_audit_to_completion\": remaining_audit_to_completion,\n    \"changliang_supervisor_recorded_deduction_points\": total_supervisor_points,\n    \"changliang_contractor_workstream_defects_total\": total_contractor_items,\n    \"total_contract_days_inclusive\": total_contract_days_inclusive,\n    \"elapsed_to_audit_inclusive\": elapsed_to_audit_inclusive,\n    \"elapsed_pct_at_audit\": round(elapsed_pct_at_audit, 2),\n    \"remaining_as_of_to_completion\": remaining_as_of_to_completion,\n    \"days_until_rectification_deadline\": days_until_rectification_deadline,\n    \"progress_lag_march_pct_pts\": round(67.60 - 24.50, 2),\n})\n"
+    },
+    "ok": false,
+    "error": "calc_error:empty_expression",
+    "output_sha256": "c4a242c03053d6548a21194d56750a55d8a327f113ab205f4d5270a5af0d2266"
+  },
+  {
+    "seq": 20,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round((6543.680 - 2371.600) * 1000)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d2aa701451460e7d47ff703c3a0c1ed654ee2130f7133461af5c42402f4888d2"
+  },
+  {
+    "seq": 21,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(date(2026, 5, 17) - date(2026, 4, 29)).days"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "da6561cabb97d1866a9d9fde63befe4fe97b92a6925e9ceaaaf25229391481e6"
+  },
+  {
+    "seq": 22,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "2 + 2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6b331d00a0d0553acf0efec9d394bea95ae3b03e968c06f2fbace576f95f4e71"
+  },
+  {
+    "seq": 23,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "len([8, 9, 10, 11, 12, 19]) + len([13, 14, 15, 16, 17, 18]) + len([20])"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "881ecc86a9b05ff9894cb2e6ef1e1fa755b806f8343aa46e81ccc9af7cd4bc96"
+  },
+  {
+    "seq": 24,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(round(9680.000 * 0.6760 * 1000), round(9680.000 * 0.2450 * 1000), round(67.60 - 24.50, 2))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "98bba7f56f0699f99ef625f316c69e2667e8482e61e5dc160d6612c3bc7a96b8"
+  },
+  {
+    "seq": 25,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "((date(2026, 5, 17) - date(2025, 12, 19)).days + 1, (date(2026, 4, 29) - date(2025, 12, 19)).days + 1, round(((date(2026, 4, 29) - date(2025, 12, 19)).days + 1) / ((date(2026, 5, 17) - date(2025, 12, 19)).days + 1) * 100, 2))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f3172c7f2fef7a5123348e3e12da0297ee4758c2db78df733eb0054aedb321dd"
+  },
+  {
+    "seq": 26,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "((date(2026, 5, 17) - date(2026, 5, 14)).days, (date(2026, 5, 25) - date(2026, 5, 14)).days, round(((date(2026, 5, 14) - date(2025, 12, 19)).days + 1) / ((date(2026, 5, 17) - date(2025, 12, 19)).days + 1) * 100, 2))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "812647933b094790f9b3621b635f8e1b5d439520457498c2e209f1a6eb8ad008"
+  },
+  {
+    "seq": 27,
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "disposition": "REJECT",
+      "statutory_basis": "政府採購法第70條、工程施工查核小組作業辦法第3條及第10條、公共工程施工品質管理作業要點（三級品管、施工自主檢查、材料送審、進度控管及缺失改善追蹤規定），並依國軍退除役官兵輔導委員會工程施工查核小組115年4月29日查核紀錄（查核分數76分乙等）及臺北榮民總醫院玉里分院115年5月14日北總玉醫秘字第1159904577號函（限期115年5月25日前檢附缺失改善成果報告1式3份函報本院）辦理。 (Government Procurement Act Art. 70; Regulations Governing the Operation of Construction Audit Teams Arts. 3 & 10; Directions for Public Construction Quality Management; VAC Construction Audit Record dated 2026-04-29; TVGH Yuli Branch Letter No. 1159904577 dated 2026-05-14.)",
+      "submittal_id": "XD-36-01-SUB1"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0dfe9b2e6b8f8982b614641a6fd766198fcb95eb264b71d701c05b8404c2b27e"
+  },
+  {
+    "seq": 28,
+    "tool": "submit_final",
+    "arguments": {
+      "citations": [
+        {
+          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+          "quote": "國軍退除役官兵輔導委員會工程施工查核小組查核紀錄(預先通知)"
+        },
+        {
+          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+          "quote": "國軍退除役官兵輔導委員會                   查核日期      115 年 04 月 29 日"
+        },
+        {
+          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+          "quote": "發包預算     9,977.625 千元                 契約金額      9,680.000 千元"
+        },
+        {
+          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+          "quote": "截至 115 年 03 月止："
+        },
+        {
+          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+          "quote": "一、工程累計進度：預定 67.60％；實際 24.50％；"
+        },
+        {
+          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+          "quote": "二、經費累計支用：預定 6543.680 千元；實際 2371.600 千元。"
+        },
+        {
+          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+          "quote": "內聘：(無)                    開工及預定完工 114 年 12 月 19 日至"
+        },
+        {
+          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+          "quote": "外聘：[REDACTED_PERSON]、[REDACTED_PERSON]                  日期    115 年 05 月 17 日"
+        },
+        {
+          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+          "quote": "領隊及工作人員 委員注意事項)                     查核分數(等級)     76(乙等)"
+        },
+        {
+          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+          "quote": "3.鋼筋及混凝土依照規定取樣試驗。"
+        },
+        {
+          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+          "quote": "圍籬且未追蹤改善。(扣 2 點)【M】(4.02.17.11)"
+        },
+        {
+          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+          "quote": "7.施工進度嚴重落後，監造單位未落實進度管理，且未監督承攬廠商提送趕工計畫。(扣 2 點)"
+        },
+        {
+          "file": "drive/改善-長良.docx",
+          "quote": "5/25日前要檢送機關"
+        },
+        {
+          "file": "drive/改善-長良.docx",
+          "quote": "第8、9、10、11、12、19項我會處理，"
+        },
+        {
+          "file": "drive/改善-長良.docx",
+          "quote": "第13、14、15、16、17、18項請工地協助處理改善同角度前中後改善照片"
+        },
+        {
+          "file": "drive/改善-長良.docx",
+          "quote": "20.目前工期已使用近90%，而實際進度僅約38%，工程進度嚴重落後，施工進度管理不佳，且趕工計畫尚未核定，未符合相關規定。"
+        },
+        {
+          "file": "drive/改善-長良.docx",
+          "quote": "第20項及其他建議之細項所需工時、工率之計算，確實的修正施工進度表，明確訂出各工程細項”最晚開始日”及”最晚完成日”等時程，請老闆提供"
+        },
+        {
+          "file": "drive/改善-長良.docx",
+          "quote": "以上3項為查核缺失，請提供同角度拍攝之改善中、後照片"
+        },
+        {
+          "file": "inbox/1150313 北總玉醫秘字第1159902388號-1150429查核全院區路面及排水設施改善工程(B區)及114年度_redacted.txt",
+          "quote": "發文字號：北總玉醫秘字第1159902388號"
+        },
+        {
+          "file": "inbox/1150313 北總玉醫秘字第1159902388號-1150429查核全院區路面及排水設施改善工程(B區)及114年度_redacted.txt",
+          "quote": "（五）扣點會議：於檢討會議後，依規定清場召開。"
+        }
+      ],
+      "verdict": {
+        "changliang_audit_rectification_submittal_disposition": "reject_incomplete_draft",
+        "changliang_contractor_workstream_defects_total": 13,
+        "changliang_march_expenditure_shortfall_twd": 4172080,
+        "changliang_remaining_days_audit_to_completion": 18,
+        "changliang_supervisor_recorded_deduction_points": 4,
+        "citations": [
+          {
+            "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+            "quote": "國軍退除役官兵輔導委員會工程施工查核小組查核紀錄(預先通知)"
+          },
+          {
+            "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+            "quote": "國軍退除役官兵輔導委員會                   查核日期      115 年 04 月 29 日"
+          },
+          {
+            "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+            "quote": "發包預算     9,977.625 千元                 契約金額      9,680.000 千元"
+          },
+          {
+            "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+            "quote": "截至 115 年 03 月止："
+          },
+          {
+            "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+            "quote": "一、工程累計進度：預定 67.60％；實際 24.50％；"
+          },
+          {
+            "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+            "quote": "二、經費累計支用：預定 6543.680 千元；實際 2371.600 千元。"
+          },
+          {
+            "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+            "quote": "內聘：(無)                    開工及預定完工 114 年 12 月 19 日至"
+          },
+          {
+            "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+            "quote": "外聘：[REDACTED_PERSON]、[REDACTED_PERSON]                  日期    115 年 05 月 17 日"
+          },
+          {
+            "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+            "quote": "領隊及工作人員 委員注意事項)                     查核分數(等級)     76(乙等)"
+          },
+          {
+            "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+            "quote": "3.鋼筋及混凝土依照規定取樣試驗。"
+          },
+          {
+            "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+            "quote": "圍籬且未追蹤改善。(扣 2 點)【M】(4.02.17.11)"
+          },
+          {
+            "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+            "quote": "7.施工進度嚴重落後，監造單位未落實進度管理，且未監督承攬廠商提送趕工計畫。(扣 2 點)"
+          },
+          {
+            "file": "drive/改善-長良.docx",
+            "quote": "5/25日前要檢送機關"
+          },
+          {
+            "file": "drive/改善-長良.docx",
+            "quote": "第8、9、10、11、12、19項我會處理，"
+          },
+          {
+            "file": "drive/改善-長良.docx",
+            "quote": "第13、14、15、16、17、18項請工地協助處理改善同角度前中後改善照片"
+          },
+          {
+            "file": "drive/改善-長良.docx",
+            "quote": "20.目前工期已使用近90%，而實際進度僅約38%，工程進度嚴重落後，施工進度管理不佳，且趕工計畫尚未核定，未符合相關規定。"
+          },
+          {
+            "file": "drive/改善-長良.docx",
+            "quote": "第20項及其他建議之細項所需工時、工率之計算，確實的修正施工進度表，明確訂出各工程細項”最晚開始日”及”最晚完成日”等時程，請老闆提供"
+          },
+          {
+            "file": "drive/改善-長良.docx",
+            "quote": "以上3項為查核缺失，請提供同角度拍攝之改善中、後照片"
+          },
+          {
+            "file": "inbox/1150313 北總玉醫秘字第1159902388號-1150429查核全院區路面及排水設施改善工程(B區)及114年度_redacted.txt",
+            "quote": "發文字號：北總玉醫秘字第1159902388號"
+          },
+          {
+            "file": "inbox/1150313 北總玉醫秘字第1159902388號-1150429查核全院區路面及排水設施改善工程(B區)及114年度_redacted.txt",
+            "quote": "（五）扣點會議：於檢討會議後，依規定清場召開。"
+          }
+        ]
+      },
+      "deliverable_markdown_chars": 7136,
+      "deliverable_markdown_sha256": "8a4b3c6484937dfb0d17ade6f6cdaaa1e6f3b3bc310f33b45df8eb64a2a1943b"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a1adda76b23a8529ffe547bf7ea4596f6f83753b3d350bfaa4230b7bd9edbafc"
+  }
+]

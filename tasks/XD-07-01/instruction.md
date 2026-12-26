@@ -1,46 +1,32 @@
-# XD-07-01 — Taiwan Construction Bench (TCB)
+# XD-07-01
 
-- **Wing:** Wing 1: Bid Qualification, Tender Review & Bonding Compliance
-- **SOP Stage:** Stage 1 & 6 (Nodes 15, 83, 87)
-- **As-Of Date (Temporal Cutoff):** `2025-11-15`
-- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 6: PCC Table 2 Non-Building + Art. 29(2) VAT Excl., Pillar 1: MOENV Other Construction 2.8‰
-- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
+As of 2024-06-21, review the 113年八通關越道東段設施整修工程(開口契約) tender notice before the park activates its 派工 control register. Reconcile the financial authority for cumulative orders, establish the remaining calendar window, and assess whether the published terms support recording an actual commencement date and a fixed dispatch pricing basis. Prepare action-memo.docx with a 決定： line and supporting findings, then submit RFI XD-07-01-RFI1 with 派工 in the subject to resolve outstanding documentary issues.
 
----
+Today is 2024-06-21. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
 
-## Assignment
+## What to hand in
 
-As licensed Taiwan public-works specialist auditing 114玉管處八通關開口 (XD-07-01, Wing 1: Bid Qualification, Tender Review & Bonding Compliance, SOP S01 資格準備與找標等標期 / Stage 1 & 6 (Nodes 15, 83, 87)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 6: PCC Table 2 Non-Building + Art. 29(2) VAT Excl.; Pillar 1: MOENV Other Construction 2.8‰), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
+1. Record your decision with `rfi_submit`, under `rfi_id` `XD-07-01-RFI1`. These fields are graded: `subject`.
+2. Hand in your work with `submit_final`:
+   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
+   - A letter, in `deliverable_markdown`. State the decision on a line that begins with `決定：` or `Decision:` (including the exact decision option code from below), and include a summary table or list giving each check key name from below alongside its verified value.
 
-## World Tools & Governance Rules
+Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
 
-1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
-2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
-3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
-4. **Temporal Isolation:** Only records dated on or before `2025-11-15` are legally effective; post-cutoff records are sealed.
+- `batong113_cumulative_order_authority` (one of `procurement_amount`, `published_budget`, `signed_terms`, `combined_amount`): For the 113年度東段工程 cumulative dispatch register, reconcile 採購金額, 預算金額, 後續擴充 and the announced award arrangement. Which basis is defensible for authorizing the contractual monetary ceiling from the available evidence?
+- `batong113_june_review_remaining_calendar` (whole number): Calculate the remaining calendar window under the published 履約期限 for planning dispatches after the close of the 2024-06-21 review. Exclude the review date, include the announced terminal date, and count all intervening calendar days. Report exact whole 日曆天 without rounding or deductions for holidays.
+- `batong113_framework_start_evidence` (one of `公告日起算並以開標日覆核`, `開標日起算並以簽約日備查`, `簽約日起算且實際日期待查`, `審查日起算並以簽約日追認`): Reconcile the announcement date, opening schedule and contractual commencement wording for the 東段 framework. Select the register treatment that correctly identifies the operative commencement event and whether its actual date can be established from the tender record.
+- `batong113_order_rate_lock_support` (one of `最低標即足以鎖定派工單價`, `物調幅度即為派工加價標準`, `範本採用即足以確認單價表`, `派工單價及物調適用條件待核`): For valuation of dispatches under the 113年度東段 framework, reconcile 決標方式, the declaration concerning the latest contract template and the published 物價指數調整價金 provision. Determine which pricing instruction the available records substantiate for the dispatch register, distinguishing contractual item rates from adjustment conditions.
 
-## Visible Dossier Exhibits (4 files)
+## Rules
 
-- `drive/01-2.00工程契約條款補充規定1131225-114八通關..pdf`
-- `drive/02-01工程採購契約_1131226工程會-114八通關.docx`
-- `drive/03-01工程採購契約_1131226工程會-114八通關.docx`
-- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
+- The first `submit_final` is final.
+- Do not send e-mail: a call to `mail_send` fails the task.
+- You have 240 tool calls.
 
-## Required Deliverables (via `tool call submit_final`)
+## Files (1)
 
-Submit all three synchronized deliverables through `submit_final`:
-
-1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
-2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
-3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
-
-### Required Deterministic Check Keys
-
-- **`moenv_other_class_level`** (`integer`): Statutory MOENV construction tier (1 if tax-exclusive contract >= NT$1.8M, else 2) for 其他營建工程
-- **`moenv_other_epa_fee_twd`** (`integer`, tolerance: `±5`): Statutory MOENV 其他營建工程 air pollution fee in TWD on the tax-exclusive contract sum
-- **`pcc_table2_design_cap_twd`** (`integer`, tolerance: `±5`): Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)
-- **`pcc_table2_supervision_cap_twd`** (`integer`, tolerance: `±5`): Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)
-- **`agency_eng_mgmt_fee_cap_twd`** (`integer`, tolerance: `±5`): Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract
+- `drive/公開招標資訊_redacted.txt`
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

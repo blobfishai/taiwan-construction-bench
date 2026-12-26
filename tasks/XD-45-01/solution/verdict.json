@@ -1,25 +1,37 @@
 {
-  "pcc03310_required_concrete_test_sets": 2,
-  "pcc03310_min_single_set_strength_kgf_cm2": 245,
-  "pcc_retention_deduction_twd": 441700,
-  "liquidated_damages_twd": 1514400,
-  "pcc_cpi_general_escalation_triggered": false,
+  "total_photo_deficient_line_items": 17,
+  "trail_clearing_length_missing_after_photos_m": 45,
+  "dafen_defect_items_missing_photos": [
+    "6.2",
+    "6.3",
+    "6.4"
+  ],
+  "rectification_photo_report_deadline": "2024-01-02",
+  "photo_qc_settlement_disposition": "withhold_acceptance_pending_photo_audit",
   "citations": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-      "quote": "工程專案審核基本資料表（XD-45-01）"
+      "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "quote": "3.1 | 0K登山口既有車阻移位 | 式 | 1 | 含開挖、原有地面回填復原、相關零件損壞修復、安裝等 | 尚缺施工前中後照片"
     },
     {
-      "file": "drive/01-國小08_1.png",
-      "quote": "棒球隊：棒球運動在本校是一項有優良傳統的運動項目，早自創校初期，即由日籍教師"
+      "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "quote": "山風2號吊橋、黃麻一號吊橋、黃麻二號吊橋尚缺施工後照片 ；瓦拉米吊橋施工後照片不清楚"
     },
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-      "quote": "中華民國 114 年 11 月 15 日（2025-11-15）核定基準版"
+      "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "quote": "34.1K(10m)、37K(10m)，共488m。(第一次變更) | 37K尚缺施工後照片"
     },
     {
-      "file": "drive/01-國小08_1.png",
-      "quote": "大力推展，真定本校棒球運動深厚的根基。創隊至今约莫70年，歷任教練分别為蔡慶"
+      "file": "drive/112八通關-竣工數量查驗單1121225.xlsx",
+      "quote": "33.2K(80m)，共383m。(第二次變更) | 24.7K尚缺施工後照片"
+    },
+    {
+      "file": "drive/驗收缺失紀錄_redacted.txt",
+      "quote": "施工廠商應於113年1月2日前以正式公文書函將"
+    },
+    {
+      "file": "drive/驗收缺失紀錄_redacted.txt",
+      "quote": "驗收缺失改善報告（含監造單位確核之改善照片等資料）送本處憑辦"
     }
   ]
 }

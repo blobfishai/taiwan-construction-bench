@@ -1,0 +1,135 @@
+{
+  "task_id": "XD-18-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": false,
+  "work_product": "workbook",
+  "parts": {
+    "answers": true,
+    "workbook": false,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": false,
+  "memo_passed": null,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "changliang_night_fence_time_deduction_twd": {
+        "passed": true,
+        "expected": 13435,
+        "got": 13435,
+        "type": "integer"
+      },
+      "changliang_0902_fence_measurement_gap_m": {
+        "passed": true,
+        "expected": 19.787,
+        "got": 19.787,
+        "type": "decimal"
+      },
+      "changliang_aug_claim_fence_note_cross_reference": {
+        "passed": true,
+        "expected": "雜項六與圍籬明細相符，註文誤引主體十三",
+        "got": "雜項六與圍籬明細相符，註文誤引主體十三",
+        "type": "enum"
+      },
+      "changliang_april_traffic_declaration_fence_audit": {
+        "passed": true,
+        "expected": "圍籬督導缺失與完整聲明牴觸，燈具仍待查證",
+        "got": "圍籬督導缺失與完整聲明牴觸，燈具仍待查證",
+        "type": "enum"
+      },
+      "changliang_fence_rental_version_accounting": {
+        "passed": true,
+        "expected": "八月版保留長度，九月掃描版改列折減長度",
+        "got": "八月版保留長度，九月掃描版改列折減長度",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 15,
+    "distinct_cited_files": [
+      "0812結算.pdf",
+      "0902-1_redacted.txt",
+      "1150226 北總玉醫字第1150001097號-115年2月11日召開第四次工程督導及工程管制會議_redacted.txt",
+      "1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+      "1150811 第2期估驗-一組圓柱(修)2.xlsx",
+      "20.(設計圖)114年度玉里分院長良園區圍牆整建工程_redacted.txt",
+      "3--工程施工執行資料表.docx"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "changliang_night_fence_time_deduction_twd": true,
+      "changliang_0902_fence_measurement_gap_m": true,
+      "changliang_aug_claim_fence_note_cross_reference": true,
+      "changliang_april_traffic_declaration_fence_audit": true,
+      "changliang_fence_rental_version_accounting": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": false,
+    "totals_not_calculated": [],
+    "formula_count": 45,
+    "min_formulas": 0,
+    "error_cells": [
+      "Fence_Calculations!E5=#VALUE!",
+      "Fence_Calculations!E8=#VALUE!",
+      "Fence_Calculations!E9=#VALUE!",
+      "Fence_Calculations!E10=#VALUE!",
+      "Fence_Calculations!E11=#VALUE!",
+      "Fence_Calculations!E12=#VALUE!",
+      "Fence_Calculations!E13=#VALUE!",
+      "Fence_Calculations!E19=#VALUE!",
+      "Fence_Calculations!E20=#VALUE!",
+      "Fence_Calculations!E23=#VALUE!"
+    ],
+    "matched_live_formulas": {
+      "changliang_night_fence_time_deduction_twd": true,
+      "changliang_0902_fence_measurement_gap_m": true
+    },
+    "matched_any_cell": {
+      "changliang_night_fence_time_deduction_twd": true,
+      "changliang_0902_fence_measurement_gap_m": true
+    },
+    "labeled_row_matches": {
+      "changliang_night_fence_time_deduction_twd": true,
+      "changliang_0902_fence_measurement_gap_m": true
+    },
+    "require_labeled_rows": true,
+    "live_formula_hits": 2,
+    "min_live_formula_hits_required": 1,
+    "computed_checks_count": 2,
+    "live_formula_ratio": 1.0
+  },
+  "memo": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 0.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": "failed:workbook"
+}

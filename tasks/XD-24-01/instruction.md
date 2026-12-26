@@ -1,46 +1,34 @@
-# XD-24-01 — Taiwan Construction Bench (TCB)
+# XD-24-01
 
-- **Wing:** Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions
-- **SOP Stage:** Stage 6 (Nodes 82, 88-89)
-- **As-Of Date (Temporal Cutoff):** `2025-11-15`
-- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 12: Cross-Project Distractor Rejection (HOLD), Pillar 11: Zone 1/2/3 Construction Noise Limits
-- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
+As of 2026-01-15, prepare workpaper.xlsx for the 114年度玉里分院長良園區圍牆整建工程 correspondence register. Reconcile the contractor’s 工程現況問題釋疑函 with the supervising consultant’s 現勘釋疑函 using the project title, issuance details, distribution lists and question sequence, and calculate the response interval and authorized material-processing area. Record the follow-up disposition for the earthwork, drainage and wire-installation questions, distinguishing the contractor’s requests from the written 現勘決議. Submit an RFI under XD-24-01-RFI1 with 土方 in the subject to clarify the evidence required for closing the earthwork issue.
 
----
+Today is 2026-01-15. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
 
-## Assignment
+## What to hand in
 
-As licensed Taiwan public-works specialist auditing 114玉管處八通關開口 + 114年庫哈諾辛山屋及步道設施整修工程 (XD-24-01, Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions, SOP S06 工地職安、噪音、交維、天候與契約變更 / Stage 6 (Nodes 82, 88-89)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 12: Cross-Project Distractor Rejection (HOLD); Pillar 11: Zone 1/2/3 Construction Noise Limits), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
+1. Record your decision with `rfi_submit`, under `rfi_id` `XD-24-01-RFI1`. These fields are graded: `subject`.
+2. Hand in your work with `submit_final`:
+   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
+   - A workbook, in `workpaper_sheets` (or a file in `workpaper_xlsx_b64`). Give each calculated value its own row whose label includes its exact check key from below (e.g. `key_name`), and calculate it with an Excel formula from its inputs.
 
-## World Tools & Governance Rules
+Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
 
-1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
-2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
-3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
-4. **Temporal Isolation:** Only records dated on or before `2025-11-15` are legally effective; post-cutoff records are sealed.
+- `changliang_jan08_request_jan12_reply_register` (one of `鑫榮圍字第1150108001號 → 115隆（長良）字第1150112001號`, `115隆（長良）字第1150112001號 → 鑫榮圍字第1150108001號`, `鑫榮圍字第1150108001號 → 鑫榮圍字第1150108001號`, `115隆（長良）字第1150112001號 → 115隆（長良）字第1150112001號`): Which ordered pair belongs in the 長良園區圍牆釋疑 register as the originating contractor letter followed by the consultant’s substantive response? Reconcile the issuing parties, project title, question sequence and original/copy distribution against each letter’s own 發文字號.
+- `changliang_site_query_reply_elapsed_days` (whole number): Calculate the elapsed calendar days from issuance of the contractor’s 長良圍牆施工疑義函 to issuance of the matching consultant response. Use the respective 發文日期, excluding the originating date and including the response date. Report exact whole days.
+- `changliang_southeast_staging_authorized_m2` (whole number): Reconcile the contractor’s requested dimensions for the 院內東南面置料及加工用區 with the consultant’s written disposition. What rectangular area may be entered as authorized in the site follow-up register? Report exact whole square metres without double-counting distributed copies.
+- `changliang_excavation_evidence_followup` (one of `施工廠商提方格網土方計算式，供設計單位核實`, `設計單位提方格網土方計算式，供施工廠商核實`, `施工廠商提技師結構計算函，供設計單位核實`, `施工廠商提現場整地施工方案，供保全單位核實`): For the contractor’s 土方挖除數量不足 objection, which responsible party, documentary deliverable and reviewing party should be recorded for follow-up under the consultant’s item-specific 現勘回覆? Distinguish this obligation from the responses about ground levels and structural design.
+- `changliang_ditch_wire_joint_disposition` (one of `水溝不予施作，刺絲網併圍牆工程施工整理`, `水溝重新施作，刺絲網併圍牆工程施工整理`, `水溝不予施作，刺絲網另案增列施工費用`, `水溝重新施作，刺絲網另案增列施工費用`): Reconcile the contractor’s questions about the narrower and shallower drainage section and the allegedly omitted 刮刀刺網費用 with their respective consultant responses. Which paired scope disposition should be entered in the 長良圍牆現勘追蹤表?
 
-## Visible Dossier Exhibits (4 files)
+## Rules
 
-- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
-- `inbox/01-1140513-玉環字第1141004056-檢送1140506施工前協調會議紀錄及簽到簿.pdf`
-- `inbox/02-玉山-八通關-0506會議記錄.pdf`
-- `inbox/03-1140623-玉環字第1141005237號-庫哈諾施工說明會議紀錄.pdf`
+- The first `submit_final` is final.
+- Do not send e-mail: a call to `mail_send` fails the task.
+- You have 240 tool calls.
 
-## Required Deliverables (via `tool call submit_final`)
+## Files (2)
 
-Submit all three synchronized deliverables through `submit_final`:
-
-1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
-2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
-3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
-
-### Required Deterministic Check Keys
-
-- **`noise_zone_evening_leq_db`** (`integer`): Statutory evening (19:00-22:00) construction Leq limit in dB(A) for the governing Noise Control Zone under 噪音管制標準§6
-- **`noise_zone_night_lmax_db`** (`integer`): Statutory nighttime construction Lmax limit in dB(A) for the governing Noise Control Zone under 噪音管制標準§6 (Class 1-2: 70 dB; Class 3-4: 75 dB)
-- **`pcc_retention_deduction_twd`** (`integer`, tolerance: `±2`): 5% progress billing retention deduction in TWD under PCC Model Contract Art. 5
-- **`liquidated_damages_twd`** (`integer`, tolerance: `±2`): Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)
-- **`pcc_cpi_general_escalation_triggered`** (`boolean`): Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold
+- `drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt`
+- `inbox/1150108-1150108001號-有關工程現況問題釋疑.docx`
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

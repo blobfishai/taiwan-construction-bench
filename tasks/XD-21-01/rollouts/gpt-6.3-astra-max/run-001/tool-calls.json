@@ -1,0 +1,551 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "4aa6758ef027ea5db7606c5b7fbac39ffac1bb181a3a707ea63fdee25fa083eb"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "0cf851f1ebb8fecc5f4057ce17d80b3d3f9094710e87a4a7d41eee92740673a7"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "9fb3de8ace36d1a74885618f63f2749c6480a4208058d5c48d903cc7be2126fe"
+  },
+  {
+    "seq": 4,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關監造月報及記錄表(1121001-1121031)(用印_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6fa37b74ec68908a09b9c5cd75c94a67eb280dd645f45f44aec80ee58acab607"
+  },
+  {
+    "seq": 5,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "limit": 12
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9a78538bc30d3caead8a1ab569738daea287f85d48c9f72e8fb93379a24e2b7d"
+  },
+  {
+    "seq": 6,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+      "limit": 12
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1213d8edb8ff511af906f45f836876439a19d6c4998e23c17513209739742945"
+  },
+  {
+    "seq": 7,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "select table_name,item_id,sheet_name,length(columns_json) as n,substr(columns_json,1,180) as col from _sheets_catalog"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7839201285ab3976c260033ff406f76e3a9bc133b08abe357bb8dcf21415f929"
+  },
+  {
+    "seq": 8,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3cd612e566f603920cb8c90bb4e16ce6838e20df9d1f00286a860ffb036984e3"
+  },
+  {
+    "seq": 9,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b90afe0b3aaf98c762e3191813924b50c5e2a0017e06f20c8dc103b431156556"
+  },
+  {
+    "seq": 10,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b70ca07752ffdae887c85077944d6b7c838ee09d0f92da4d5dd9731bb9888fbf"
+  },
+  {
+    "seq": 11,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "offset": 240,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "119c682d0b89c04a322b4b44dd2047984ef399400533aff521405d1a0269b0dd"
+  },
+  {
+    "seq": 12,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "offset": 320,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0bd0a1fe713fe6883f77bbf4ccfcd3345b2d68f4ff66a9f74d2e7e44e994a255"
+  },
+  {
+    "seq": 13,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7b9d3ebcdc33bbf32727a9810c0eb723320cc23ce279705c12db059a06a2272e"
+  },
+  {
+    "seq": 14,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "493aaf6adb3d54d1136754ffc0de85c6891303149a9256324176127e0252aff7"
+  },
+  {
+    "seq": 15,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bc135b86fba338baf24a7922a4dcfe916b287cc4109e0dae3cbc38966d546a69"
+  },
+  {
+    "seq": 16,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+      "offset": 240,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ca4e831818cb728302bdf5fd4d290776583ba0be8c6123583e9cc09238d83fec"
+  },
+  {
+    "seq": 17,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+      "offset": 320,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "364724d25fab51a6999aac38eaea647c8ac0eabfdd5d0786da16c60e1a93c2d9"
+  },
+  {
+    "seq": 18,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "sql": "select rowid,* from \"sheet_0000928第2次變更後_112八通關越道東段1120928_自動儲存_日報表_單\" limit 4"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1bcdd85a5473bce9b4c90dc9bffcdcad8bce3ada3ad74bc30a45ac04438ed3ee"
+  },
+  {
+    "seq": 19,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "sql": "select rowid,* from \"sheet_0000928第2次變更後_112八通關越道東段1120928_自動儲存_監工\" limit 4"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "32fb2738acb9391797b92d22b7a11700c2cdcfe87bd59c85c03608397f3abdf4"
+  },
+  {
+    "seq": 20,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "sql": "select rowid,* from \"sheet_0000928第2次變更後_112八通關越道東段1120928_自動儲存_進度表\" limit 4"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ed5fd2cedfcba0ab2eae6a11ba31858cb52888cffd5ff7b9108f8056f7f11376"
+  },
+  {
+    "seq": 21,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "sql": "select rowid,\"承攬金額\",\"col_2\",\"col_3\",\"col_4_7880000\",\"col_5\",\"col_6\",\"col_7\",\"col_8\",\"總計天數\",\"col_10\",\"col_11_136\" from \"sheet_0000928第2次變更後_112八通關越道東段1120928_自動儲存_進度表\" order by rowid"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "be7b76f236eda5f23b8f7ffc924e204540b175086a2ec1383432d48a6378a62d"
+  },
+  {
+    "seq": 22,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "sql": "select rowid,\"表報編號\",\"col_2\",\"col_3_111_D01_137\",\"col_4\",\"col_5\",\"col_6\",\"col_7\",\"col_8\",\"col_9\",\"col_10\",\"col_11\",\"col_12\",\"col_13\",\"col_14\",\"col_15\",\"col_16\",\"col_17\",\"col_18\",\"col_19\",\"col_20\",\"col_21\",\"col_22\",\"col_23\",\"col_24\",\"col_25\" from \"sheet_0000928第2次變更後_112八通關越道東段1120928_自動儲存_日報表_單\" order by rowid"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2fec6d515589bc19979812175573108193e83cfcec48a9a986e6dad59eca68f3"
+  },
+  {
+    "seq": 23,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "sql": "select rowid,\"內政部國家公園署玉山國家公園管理處\",\"col_2\",\"col_3\",\"col_4\",\"col_5\",\"col_6\",\"col_7\",\"監造日報表\",\"col_9\",\"col_10\",\"col_11\" from \"sheet_0000928第2次變更後_112八通關越道東段1120928_自動儲存_監工\" order by rowid"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d3a77338a12f4f1c6c5f50d2c2902b3fe5dd1ae524ea66e6ca323e1caa32ccb8"
+  },
+  {
+    "seq": 24,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+      "sql": "select rowid,\"承攬金額\",\"col_2\",\"col_3\",\"col_4_7880000\",\"col_5\",\"col_6\",\"col_7\",\"col_8\",\"總計天數\",\"col_10\",\"col_11_139\" from \"第2次變更後_112八通關越道東段1120928_進度表\" order by rowid"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e0aa45b1775f2bfd3143cc596f61e4d40f98a1f324d43043172fa6849a86fe29"
+  },
+  {
+    "seq": 25,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+      "sql": "select rowid,\"表報編號\",\"col_2\",\"col_3_111_D01_139\",\"col_4\",\"col_5\",\"col_6\",\"col_7\",\"col_8\",\"col_9\",\"col_10\",\"col_11\",\"col_12\",\"col_13\",\"col_14\",\"col_15\",\"col_16\",\"col_17\",\"col_18\",\"col_19\",\"col_20\",\"col_21\",\"col_22\",\"col_23\",\"col_24\",\"col_25\" from \"第2次變更後_112八通關越道東段1120928_日報表_單張\" order by rowid"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "befba0519d5c5eac37870c66a916e32d51ec3f8098862bc6287da8632ebe71f5"
+  },
+  {
+    "seq": 26,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+      "sql": "select rowid,\"內政部國家公園署玉山國家公園管理處\",\"col_2\",\"col_3\",\"col_4\",\"col_5\",\"col_6\",\"col_7\",\"監造日報表\",\"col_9\",\"col_10\",\"col_11\" from \"第2次變更後_112八通關越道東段1120928_監工\" order by rowid"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d299d0f03e4d76938be0e79d9a720e7adcadd6e47e1079ebfb5fd1629576cb03"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e7fb1a2cc41dedb0c1176ed534cb05c53ab25c43b0a31624aaa323f922768e21"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b091a53054dcee165a2c9e9def8d900ee76e7490e2952c7d5f65dd01cca846f7"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "39c6aba3f833b0a70e90cef71e2c583fdb9d98e974a325d997fd642af57d04e3"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+      "page": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b4e0946e2856f5f55b0ee44522422a23ba4744de25e46e824fc54b724994fd8c"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cb142e6c9977ff8b77395e7580d66040f879266816c04644dcfb4551eb45b734"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+      "page": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e4a386847c5a80bc9be43b53fb63ad65bc8fe940809e4cf88f5030a975fbb5e5"
+  },
+  {
+    "seq": 33,
+    "tool": "python_calc",
+    "arguments": {
+      "variables": {
+        "plan": 0.786,
+        "actual": 0.688,
+        "a6": 0.0177,
+        "b6": 0.0096,
+        "a8": 0.0329,
+        "b8": 0.0318,
+        "workers1": 528,
+        "workers2": 513,
+        "day1": 137,
+        "day2": 139,
+        "left1": 78,
+        "left2": 55
+      },
+      "expression": "[round((actual-plan)*100,2),workers2-workers1,round(((b6+b8)-(a6+a8))*100,2),left1-(day2-day1),left2-(left1-(day2-day1))]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a0c06981f7418ce8167f7949a4a516f75f4e9f09dbfd54814ae89eb7c515c588"
+  },
+  {
+    "seq": 34,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-21-01-RFI1",
+      "recipient_role": "SUPERVISOR",
+      "ruling_code": "XD-21-01",
+      "subject": "八通關越道東段設施整修工程｜請提供2023-10-18及2023-10-20監造報表，核對施工日誌進度、出工人數、天氣、重要事項記錄及工期依據",
+      "rationale": "截至2023-10-20，東岳營造有限公司施工日誌111-D01-137及111-D01-139所在工作簿的「監工」頁引用同檔進度表，實際進度欄顯示 #REF!。另附監造月報及記錄表僅見封面資料。請提供監造單位於2023-10-18及2023-10-20各日填報、載明日期及簽章的監造日報表原件影本與現場佐證，併附2023-10-19銜接紀錄。請按日、逐欄列明雙方數值、差異原因、採認值及依據，必要時附更正版本與修訂日期。\n一、進度。預定／實際由78.30%／70.50%變為78.60%／68.80%，2023-10-20實際落後預定9.80個百分點。6.2大分山屋電力設施改善及8.1山風一號吊橋護坡修復的累計進度合計由5.06%降至4.14%。請附進度基準、分項計量與計算表，說明累計回降、版本差異及監工頁斷鏈。\n二、出工。兩日技術工、大工及小工本日人數均記0，小工累計由528降至513人日。請附逐日出勤名冊、工別及結轉底表，核對差額15人日。\n三、天氣與作業。上午均記晴，下午由晴改為陰。兩日進度表第83列下方的當日欄A84均為數值0，查找列次分別為84及83。請附分時天氣觀測、施工位置、工項、完成量、廠製或停工紀錄及有日期的照片，核對重要事項記錄及公式取值。請說明有無作業及漏載情形。\n四、工期。日誌累計137至139天，剩餘78至55天。按累計增量續算應餘76天，後報少21天。兩表契約均列150天、變更後173天。前表另加不計工期44天及展延21天，後表僅加標為工期展延的44天，監工頁則列剩餘56及64天。請附核定工期、變更、停復工、不計工期與展延文件及逐日計算表，釐清44天分類、21天是否重複或另有核定、監工頁累計扣30天及各版開竣工日期依據。\n上述差異限於報表記載。現場實況、工期權利及是否需更正，均待核證。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "557caca39bc54b88494b5aead9d6587786c56f5d2c784565aed256a3f3f80dab"
+  },
+  {
+    "seq": 35,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "batong_oct20_log_progress_variance_pp": -9.8,
+        "batong_oct18_20_helper_cumulative_change": -15,
+        "batong_oct18_20_weather_activity_review": "下午天氣改變，兩日均無記事",
+        "batong_dafen_shanfeng_progress_change_pp": -0.92,
+        "batong_oct20_remaining_duration_residual": -21,
+        "citations": [
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "本日天氣： | 上午： | 晴 [=進度表!K6] | 下午： | 晴 [=進度表!K8] | 填報日期： | 2023-10-18 00:00:00 [=進度表!K4]"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "預定進度(%) | 0.783 [=進度表!K$9] | 實際進度(%) | 0.705 [=+進度表!K68]"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "0 [=SUMIF($L$1:$IV$1,TEXT($K$1,\"=0\"),L72)] | 528 [=SUMIF($L$1:$IV$1,TEXT($K$1,\"<=0\"),L72:IV72)] | 人 | 小工"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "小工 [=進度表!D72] | 0 [=進度表!A72] | 528 [=進度表!B72]"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "二、工程進行情況補充說明(重要事項記錄)："
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "0 [=HLOOKUP($K$1,L1:IV232,84)]"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "本日完成 | 累計完成 | 項 | 工程項目 | 單位 | 數量 | 單價 | 合計 | 權重 | 今日完成 | 累計完成"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "數量 | 數量 | 次 | 進度 | 進度"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "6.2 [=契約明細表!A49] | 42.3K大分山屋電力設施改善 [=契約明細表!B49] | 式 [=契約明細表!C49] | 1 [=契約明細表!D49] | 290971 [=契約明細表!E49] | 290971 [=ROUND(F51*G51,0)] | 0.0384 [=H51/$H$68] | 0 [=A51*G51/$H$68] | 0.0177 [=ROUND(G51*B51/$H$68,4)]"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "8.1 | 山風一號吊橋護坡修復 [=契約明細表!B61] | 座 [=契約明細表!C61] | 1 [=契約明細表!D61] | 401800 [=契約明細表!E61] | 401800 [=ROUND(F61*G61,0)] | 0.053 [=H61/$H$68] | 0 [=A61*G61/$H$68] | 0.0329 [=ROUND(G61*B61/$H$68,4)]"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "契約工期： | 150 | 天 | 累計工期 | 137 [=進度表!K2] | 剩餘工期 | 78 [=C7-J7+S7+S9] | 天 | 不計工期 | 44 [=進度表!K3] | 天"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "變更後工期： | 173 | 天"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "展延工期 | 21 [=S7-23] | 天"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "本日天氣： | 上午： | 晴 [=+進度表!K6] | 下午： | 晴 [=+進度表!K8] | 填報日期： | 2023-10-18 00:00:00 [=+進度表!K4]"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "預定進度： | 0.783 [=+進度表!K9] | 實際進度： | #REF! [=+#REF!]"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "契約工期： | 163 [=進度表!D6] | 累計工期： | 107 [=+進度表!K2-30] | 剩餘工期： | 56 [=B6-F6] | 開工日期： | 2023-09-17 00:00:00 [=進度表!G3]"
+          },
+          {
+            "file": "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx",
+            "quote": "0 [=+進度表!A84]"
+          },
+          {
+            "file": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+            "quote": "本日天氣： | 上午： | 晴 [=進度表!K6] | 下午： | 陰 [=進度表!K8] | 填報日期： | 2023-10-20 00:00:00 [=進度表!K4]"
+          },
+          {
+            "file": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+            "quote": "預定進度(%) | 0.786 [=進度表!K$9] | 實際進度(%) | 0.688 [=+進度表!K68]"
+          },
+          {
+            "file": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+            "quote": "0 [=SUMIF($L$1:$IV$1,TEXT($K$1,\"=0\"),L72)] | 513 [=SUMIF($L$1:$IV$1,TEXT($K$1,\"<=0\"),L72:IV72)] | 人 | 小工"
+          },
+          {
+            "file": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+            "quote": "小工 [=進度表!D72] | 0 [=進度表!A72] | 513 [=進度表!B72]"
+          },
+          {
+            "file": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+            "quote": "二、工程進行情況補充說明(重要事項記錄)："
+          },
+          {
+            "file": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+            "quote": "0 [=HLOOKUP($K$1,L1:IV232,83)]"
+          },
+          {
+            "file": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+            "quote": "6.2 [=契約明細表!A49] | 42.3K大分山屋電力設施改善 [=契約明細表!B49] | 式 [=契約明細表!C49] | 1 [=契約明細表!D49] | 290971 [=契約明細表!E49] | 290971 [=ROUND(F51*G51,0)] | 0.0384 [=H51/$H$68] | 0 [=A51*G51/$H$68] | 0.0096 [=ROUND(G51*B51/$H$68,4)]"
+          },
+          {
+            "file": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+            "quote": "8.1 | 山風一號吊橋護坡修復 [=契約明細表!B61] | 座 [=契約明細表!C61] | 1 [=契約明細表!D61] | 401800 [=契約明細表!E61] | 401800 [=ROUND(F61*G61,0)] | 0.053 [=H61/$H$68] | 0 [=A61*G61/$H$68] | 0.0318 [=ROUND(G61*B61/$H$68,4)]"
+          },
+          {
+            "file": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+            "quote": "契約工期： | 150 | 天 | 累計工期 | 139 [=進度表!K2] | 剩餘工期 | 55 [=C6-J6+S6] | 天 | 工期展延天數 | 44 [=進度表!K3] | 天"
+          },
+          {
+            "file": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+            "quote": "變更後工期： | 173 | 天"
+          },
+          {
+            "file": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+            "quote": "本日天氣： | 上午： | 晴 [=+進度表!K6] | 下午： | 陰 [=+進度表!K8] | 填報日期： | 2023-10-20 00:00:00 [=+進度表!K4]"
+          },
+          {
+            "file": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+            "quote": "預定進度： | 0.786 [=+進度表!K9] | 實際進度： | #REF! [=+#REF!]"
+          },
+          {
+            "file": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+            "quote": "契約工期： | 173 [=進度表!D6] | 累計工期： | 109 [=+進度表!K2-30] | 剩餘工期： | 64 [=B6-F6] | 開工日期： | 2023-09-27 00:00:00 [=進度表!G3]"
+          },
+          {
+            "file": "drive/第2次變更後-112八通關越道東段1120928.xlsx",
+            "quote": "0 [=+進度表!A84]"
+          },
+          {
+            "file": "drive/112八通關監造月報及記錄表(1121001-1121031)(用印_redacted.txt",
+            "quote": "112 年八通關越道東段設施整修工程"
+          },
+          {
+            "file": "drive/112八通關監造月報及記錄表(1121001-1121031)(用印_redacted.txt",
+            "quote": "監造月報及記錄表"
+          },
+          {
+            "file": "drive/112八通關監造月報及記錄表(1121001-1121031)(用印_redacted.txt",
+            "quote": "(112/10/01-112/10/31)"
+          },
+          {
+            "file": "drive/112八通關監造月報及記錄表(1121001-1121031)(用印_redacted.txt",
+            "quote": "承包廠商 : 東岳營造有限公司"
+          }
+        ]
+      },
+      "workpaper_xlsx_b64_chars": 85828,
+      "workpaper_xlsx_sha256": "3ec96b4ec5339c526a78e6c6efa152c01e0501629615f9a2abe5ebafdec51e5f"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5ffc40f28a842e8393883dd8f097af536b276db0621a153d3fc72068814f808e"
+  }
+]

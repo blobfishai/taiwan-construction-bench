@@ -5,77 +5,168 @@
   "wing_name": "Wing 1: Bid Qualification, Tender Review & Bonding Compliance",
   "category_id": 1,
   "category_slug": "01-procurement-tier-and-waiting-period-audit",
-  "sop_stages": "Stage 1 (Nodes 14-18)",
+  "practice_area": "Public Procurement & Bidding Law",
+  "work_type": "audit",
+  "sop_stages": "Stage 1 (Nodes 1-20)",
   "sop_stage_code": "S01",
-  "code_pillars": [
-    "Pillar 9: GPA Thresholds & Base Waiting Periods",
-    "Pillar 7: Construction Act Grade Caps"
-  ],
-  "pilot_anchor_reference": "XD-H01",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "as_of_date": "2025-11-15",
-  "has_paired_view_b": true,
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits",
-    "differential bond cures any bid below 70% unconditionally"
+  "world_version": "4.2.0",
+  "work_product": "letter",
+  "as_of_date": "2025-11-17",
+  "item_dates": {
+    "drive/公開招標公告_redacted.txt": "2025-05-12",
+    "drive/2025-11-17_公開招標_redacted.txt": "2025-11-17",
+    "drive/法規/法規-招標期限.txt": "2025-11-17"
+  },
+  "fact_source": "own_event",
+  "event_id": "C01-05",
+  "contract_id": "changliang-wall",
+  "written_by": "openai",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "2055e32c1961ca29b5422586c78ed552f7db99539f6ab8f3272573b7009f9b07",
+      "date": "2025-12-04",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
       "tool": "rfi_submit",
       "required_args_subset": {
-        "rfi_id": "XD-01-01-RFI1"
+        "rfi_id": "XD-01-01-RFI1",
+        "subject_contains": "等標期"
       }
     }
   ],
-  "manifest_disjoint_file_count": 70,
-  "manifest_approx_mb": 143.7,
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "As licensed Taiwan public-works specialist auditing 交通部觀光署花東縱谷國家風景區管理處_羅山瀑布拱橋修繕工程_01_00 + 中華電信-花蓮玉里線路中心電梯新建工程 (XD-01-01, Wing 1: Bid Qualification, Tender Review & Bonding Compliance, SOP S01 資格準備與找標等標期 / Stage 1 (Nodes 14-18)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 9: GPA Thresholds & Base Waiting Periods; Pillar 7: Construction Act Grade Caps), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "prompt": "As of 2025-11-17, the hospital branch has asked you to review the advertised bidding schedule for the 長良園區圍牆整建工程 against the earlier 玉里分院及長良園區公開招標公告. Reconcile the procurement identity, scope and budget, then audit the November 等標期 against the ordinary 招標期限標準 requirements using the documented tender channels. Prepare action-memo.docx in Traditional Chinese with a 決定： line addressing whether the available records substantiate the advertised schedule, and submit an RFI identified as XD-01-01-RFI1 with 等標期 in the subject requesting the records needed to resolve your findings.",
   "views": {
     "view_a": {
-      "as_of_date": "2025-11-15"
-    },
-    "view_b": {
-      "as_of_date": "2026-01-15",
-      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (site_superintendent_mandatory, qc_staffing_min_fulltime_engineers, gpa_waiting_period_calendar_days)."
+      "as_of_date": "2025-11-17"
     }
   },
   "deterministic_checks": [
     {
-      "key": "site_superintendent_mandatory",
-      "type": "boolean",
-      "description": "Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18"
-    },
-    {
-      "key": "qc_staffing_min_fulltime_engineers",
+      "key": "changliang_wall_scope_budget_contraction_twd",
       "type": "integer",
-      "description": "Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4"
+      "tolerance": 0,
+      "description": "Quantify the decrease in published 預算金額 from the May wall procurement to the November procurement as part of the tender continuity review. Report the positive difference in whole NT dollars using the published budget amounts without converting between 含稅 and 未稅 or rounding.",
+      "counted": true,
+      "topic": "waiting",
+      "rule": "records",
+      "labels": [
+        "圍牆招標預算減少額",
+        "changliang_wall_scope_budget_contraction_twd"
+      ],
+      "is_computed": true
     },
     {
-      "key": "gpa_waiting_period_calendar_days",
+      "key": "changliang_wall_retender_identity_matrix",
+      "type": "enum",
+      "options": [
+        "same_number_scope_changed_class_changed",
+        "new_number_scope_changed_class_same",
+        "new_number_scope_changed_class_changed",
+        "new_number_scope_same_class_changed"
+      ],
+      "description": "Reconcile the May and November 標案案號, the sites expressly named in each 標案名稱, and the response to 本採購案是否屬於建築工程. Select the combination that accurately describes the changes relevant to identifying the preceding tender. Class refers to the building-engineering designation, not the general 工程類 classification.",
+      "counted": true,
+      "topic": "waiting",
+      "rule": "records",
+      "labels": [
+        "圍牆前後案同一性核對",
+        "changliang_wall_retender_identity_matrix"
+      ],
+      "is_computed": false
+    },
+    {
+      "key": "changliang_november_advertised_submission_days",
       "type": "integer",
-      "description": "Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9"
+      "tolerance": 0,
+      "description": "Calculate the November 長良園區公告's scheduled bid preparation interval in whole calendar days from 公告日 to 截止投標. Use the calendar-date difference, excluding the publication date and including the scheduled submission date, without rounding or substituting the print or opening date.",
+      "counted": true,
+      "topic": "waiting",
+      "rule": "records",
+      "labels": [
+        "長良園區公告至投標截止日距",
+        "changliang_november_advertised_submission_days"
+      ],
+      "is_computed": true
     },
     {
-      "key": "gpa58_differential_bond_twd",
+      "key": "changliang_november_documented_wait_minimum_days",
       "type": "integer",
-      "tolerance": 5,
-      "description": "Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)"
+      "tolerance": 0,
+      "description": "Determine the ordinary minimum 等標期 in whole calendar days for the November 長良園區工程 under 招標期限標準第2條及第9條. Apply all available reductions supported by that notice's procurement tier, 公開閱覽, 電子領標 and 電子投標 entries, without applying a repeat-tender exception. Report an exact integer.",
+      "counted": true,
+      "topic": "waiting",
+      "rule": "tender.wait",
+      "labels": [
+        "長良園區一般招標最低等標期",
+        "changliang_november_documented_wait_minimum_days"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "price": {
+          "value": 9977625,
+          "file": "drive/2025-11-17_公開招標_redacted.txt",
+          "quote": "預算金額             9,977,625元"
+        },
+        "public_preview": {
+          "value": false,
+          "file": "drive/2025-11-17_公開招標_redacted.txt",
+          "quote": "是否已辦理公開閱覽 否"
+        },
+        "e_download": {
+          "value": true,
+          "file": "drive/2025-11-17_公開招標_redacted.txt",
+          "quote": "是否提供電子領標            是"
+        },
+        "e_bid": {
+          "value": false,
+          "file": "drive/2025-11-17_公開招標_redacted.txt",
+          "quote": "是否提供電子投標         否"
+        }
+      }
     },
     {
-      "key": "gpa58_in_no_cure_sub70_band",
-      "type": "boolean",
-      "description": "Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)"
-    },
-    {
-      "key": "gpa_performance_bond_cap_twd",
-      "type": "integer",
-      "tolerance": 2,
-      "description": "Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15"
+      "key": "changliang_wall_predecessor_linkage_disposition",
+      "type": "enum",
+      "options": [
+        "accept_may_as_predecessor",
+        "accept_november_round_marker",
+        "defer_pending_linkage_records",
+        "reject_repeat_status_finally"
+      ],
+      "description": "What disposition should the reviewer record for the November 等標期 when reconciling the two notices' procurement identity, published scope, budget, 招標狀態 and 新增公告傳輸次數? Distinguish acceptance based on the May notice, acceptance based on the November round marker, deferral for supporting predecessor records, and a conclusive rejection of repeat-tender status. Decide solely on the evidence available as of the review date.",
+      "counted": true,
+      "topic": "waiting",
+      "rule": "records",
+      "role": "decision",
+      "stated_as": {
+        "accept_may_as_predecessor": [
+          "採認五月公告為前次招標",
+          "同意援用五月前案核認等標期"
+        ],
+        "accept_november_round_marker": [
+          "依十一月公告次別核認等標期",
+          "採認十一月次別註記為充分依據"
+        ],
+        "defer_pending_linkage_records": [
+          "暫緩核認等標期，補查同案前次招標資料",
+          "俟補具同案前次招標佐證再行核認"
+        ],
+        "reject_repeat_status_finally": [
+          "確定否認本案重行招標資格",
+          "逕認本案不得適用重行招標"
+        ]
+      },
+      "labels": [
+        "長良園區前次招標銜接審查決定",
+        "changliang_wall_predecessor_linkage_disposition"
+      ],
+      "is_computed": false
     }
   ]
 }

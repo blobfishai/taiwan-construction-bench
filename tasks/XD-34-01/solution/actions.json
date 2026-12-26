@@ -1,0 +1,10 @@
+[
+  {
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "disposition": "APPROVE",
+      "statutory_basis": "CNS 560",
+      "submittal_id": "XD-34-01-SUB1"
+    }
+  }
+]

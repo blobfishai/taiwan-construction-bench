@@ -1,0 +1,2349 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "0e2818ad414443d15ef5d11d824c6c24c7b85323eb9d9a0b9cccb020ede1a0b4"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "d2072be162daadf60e99b0550e6b904bb8c65076ca0d8598e73e0a85a3835e10"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "211d4d884e7d3f2b11bd0c8be50b128884c161effbba40a3e2a5b040912916df"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/預付款使用計畫書-107山風.docx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7c7d4caf5fe984d9f7d85885bad36db850d9fed51694920e022a7f2ea26f7d37"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6167afc6a7b321fbb3bc3400708a84a0798e1d7ab31a5d635cca2403714a05a5"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/法規/法規-營業稅.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "17609fac1de8c287d862be83dee38c1d21da5ab9607c6227c8f89349cfbf5d43"
+  },
+  {
+    "seq": 8,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM _sheets_catalog"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7f7758442e821e44d1808233823d00d256f894913aa6b3e455caa96bd2eed28f"
+  },
+  {
+    "seq": 9,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ba4c86ffb31cfe58057b1b2704013ead374ab642e087fc8523efdc1bf8f8e12d"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9efbc8828efba207672bde177eae1943550f6471a214620a8d6dcb701ff9ae8a"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "預付款",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e858c58790e70bacdd327d71d176522440f4a8d34e7b656aae4b5c1acadac920"
+  },
+  {
+    "seq": 12,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "預付款",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "77cd3d598edac13219a8851a1a157f0b26af7748eea0e4651e3133ea2d9a741a"
+  },
+  {
+    "seq": 13,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c5c598bb4d85f994564e5a7b546269b6633923f8701165df676822f77928ae73"
+  },
+  {
+    "seq": 14,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM \"sheet_1080805_107山風吊橋_第3次估驗_預付款_請款單_第3次\""
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7970d1450ff8352fde1fbee21480941a3d53b5864d27d9bfd9236e6a9a263584"
+  },
+  {
+    "seq": 15,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid, \"工_程_名_稱\" AS A, col_2, \"col_3_107年度山風一號吊橋及周邊設施整修工程\" AS C, col_4 AS D, col_5 AS E, col_6 AS F, \"攬約編號\" AS G, col_8 AS H, \"col_9_107_玉環契字第107_d08號\" AS I, col_10 AS J, col_11 AS K, col_12 AS L, col_13 AS M, col_14 AS N, col_15 AS O, col_16 AS P, col_17 AS Q, col_18 AS R FROM \"sheet_1080805_107山風吊橋_第3次估驗_預付款_估驗單_第3次\""
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5fac495bf192ef2ac2317df471a0aadb3b888e578365077eb4a831add986af54"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "limit": 30,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4873d1d966fdd3a39fd0a85b796d611300ba5773caf0b077978c5b717bf824a3"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx"
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "inbox/預付款使用計畫書-107山風.docx"
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 19,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4efd624a38d0db70b6ce3a1116dd99fd982065a6b794d3cbaef43f8630b38622"
+  },
+  {
+    "seq": 20,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 80,
+      "offset": 560
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6397dda0404277505cf13163db5de587ec538ada0ec342d64e3ff399cf7dc8ea"
+  },
+  {
+    "seq": 21,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 80,
+      "offset": 640
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "824ddc03072c77846de822b88642f69333aaaa4e12a187cc2c4467fb346badc8"
+  },
+  {
+    "seq": 22,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 80,
+      "offset": 720
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ec926b4e83fd43c9cdebd8fff5d2e0deb166e4a4b004a96c343ab10e5d9cfbee"
+  },
+  {
+    "seq": 23,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 80,
+      "offset": 800
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3a1808988040f30d94d96168b7f13f0b342aa3568bfc5ee321a8afe248983b9d"
+  },
+  {
+    "seq": 24,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 80,
+      "offset": 880
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6cbf5e941e5256e42a8de8f39752026c353c8da395b527b93a76450e0008b6ea"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "補充規定",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a9f6be5d08a2b03b2f5bcecf3770a8175845727b73e0919959b8dc1c692bbba5"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:15:row:2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1b5e29caa42e85d2e89610a4ca15a20df53b25854a529b865049b9fb95c9b8ff"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "契約總價",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "591e8ec42489aabc6568d4c705567a95512371ea7cf9b2ab02c860866f90ef37"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "契約變更",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f779b918856a4263e0763f2662e40a6f599fcad566a2ac1286ca4c58c0b43ced"
+  },
+  {
+    "seq": 29,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"cap30\": 19701000*30//100, \"overstatement\": 11977910 - 19701000*30//100, \"half_release\": 5910300*50//100, \"half_release_exact\": Decimal(5910300)*Decimal(\"0.5\"), \"vat_delta\": 971799-938143, \"output_tax_32_1\": (Decimal(19701000)/(1+Decimal(\"0.05\"))*Decimal(\"0.05\")).quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP), \"sales_base_32_1\": Decimal(19701000)-(Decimal(19701000)/(1+Decimal(\"0.05\"))*Decimal(\"0.05\")).quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP), \"sales_base_direct\": (Decimal(19701000)/Decimal(\"1.05\")).quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP)}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3f674344d6d7083ff4c0627e53bfedfa240d2a25ede06c8ee813a1f5b03d281e"
+  },
+  {
+    "seq": 30,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([207382,151786,911772,1953644,87168,42525,1386656,283706,883947,384446,18540,543908,74388,67094,1669327,144720,878168,731808,2188000,141420,95460,370546,638535,209340,298844,290754,291390,453881,30366,155077,148344,8500,44502,51424,66753,198773,128561,249208])"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "db0bc6ae8739e2f133d475e7dbff77f25ff1522909b99a4d3f47334b078e7e08"
+  },
+  {
+    "seq": 31,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([252108,151786,911772,1953644,87168,0,1386656,283706,883947,384446,18540,543908,74388,67094,1669327,144720,878168,731808,2188000,141420,95460,370546,638535,209340,298844,290754,291390,453881,30366,155077,148344,8500,44502,51424,66753,198773,128561,249208,73700,3517*6,22172,203954,746*179,53530,1139*72])"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a02858491f8edbcf8a451317d4f06ca29748c448a6433ed496aa3182a0f2274d"
+  },
+  {
+    "seq": 32,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[int((Decimal(str(d))*Decimal(str(q))).quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP)) for d,q in [(252108,1),(151786,1),(227943,0.8),(488411,0.2),(43584,1.8),(42525,0),(20392,13.6),(2679,40.5),(8347,0),(2869,4),(4635,0),(271954,0),(37194,0),(33547,0),(15823,90.2),(3015,0),(109771,8),(91476,8),(87520,0),(70710,2),(148,345),(185273,2),(638535,0),(13956,0),(10673,0),(5013,0),(58278,1.4),(453881,1),(1446,0),(155077,0),(24724,2),(50,0),(44502,0.45),(51424,0.35),(66753,0.45),(198773,0.45),(128561,0.45),(249208,0.65),(73700,0),(3517,6),(22172,1),(203954,1),(746,179),(53530,1),(1139,72)]]"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "5219f038dc4a790703ad6d8e4e1412ca5b4d7d5f3224256f2d74678655ba85e4"
+  },
+  {
+    "seq": 33,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[int((Decimal(str(d))*Decimal(str(q))).quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP)) for d,q in [(252108,1),(151786,1),(227943,4.0),(488411,4.0),(43584,2.0),(42525,0),(20392,62),(2679,90),(8347,90.2),(2869,73.5),(4635,0),(271954,1.8),(37194,1.7),(33547,0),(15823,90.2),(3015,48),(109771,8),(91476,8),(87520,19),(70710,2),(148,645),(185273,2),(638535,0.1),(13956,0),(10673,0),(5013,0),(58278,4.5),(453881,1),(1446,21),(155077,0),(24724,2),(50,170),(44502,0.85),(51424,0.85),(66753,0.85),(198773,0.85),(128561,0.85),(249208,0.85),(73700,0),(3517,6),(22172,1),(203954,1),(746,179),(53530,1),(1139,72)]]"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "8cbb75f4278e04b67bb7ffd445afa8cd652919d2c686b2a603062fefaa49c96c"
+  },
+  {
+    "seq": 34,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "252108+151786+(227943*80+50)//100+(488411*20+50)//100+(43584*180+50)//100+0+(20392*1360+50)//100+(2679*4050+50)//100+0+2869*4+(15823*9020+50)//100+109771*8+91476*8+70710*2+148*345+185273*2+(58278*140+50)//100+453881+24724*2+(44502*45+50)//100+(51424*35+50)//100+(66753*45+50)//100+(198773*45+50)//100+(128561*45+50)//100+(249208*65+50)//100+0+3517*6+22172+203954+746*179+53530+1139*72"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5b452103b00e558ccf14e188c4599d68e0280ec5d341ec6335a7361b1e8f5d45"
+  },
+  {
+    "seq": 35,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "252108+151786+227943*4+488411*4+43584*2+0+20392*62+2679*90+(8347*9020+50)//100+(2869*7350+50)//100+(271954*180+50)//100+(37194*170+50)//100+(15823*9020+50)//100+3015*48+109771*8+91476*8+87520*19+70710*2+148*645+185273*2+(638535*10+50)//100+(58278*450+50)//100+453881+1446*21+24724*2+50*170+(44502*85+50)//100+(51424*85+50)//100+(66753*85+50)//100+(198773*85+50)//100+(128561*85+50)//100+(249208*85+50)//100+0+3517*6+22172+203954+746*179+53530+1139*72"
+    },
+    "ok": false,
+    "error": "calc_error:expression_ast_too_complex",
+    "output_sha256": "a67cf50777ed4b427cfebe309e3b8a6b59ccd7a5ae9b8d9d8692cb3647fe6d01"
+  },
+  {
+    "seq": 36,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"orig_direct_plus_oh_ex_tax\": 16480663+493760+41202+329613+1387619+30000, \"orig_total\": 16480663+493760+41202+329613+1387619+30000+938143, \"rev_ex_tax\": 17072864+511502+42683+341457+1437480+30000, \"rev_vat_check\": Decimal(17072864+511502+42683+341457+1437480+30000)*Decimal(\"0.05\"), \"rev_total\": 17072864+511502+42683+341457+1437480+30000+971799, \"contract_increase\": 17072864+511502+42683+341457+1437480+30000+971799-19701000, \"cap30_on_revised\": Decimal(17072864+511502+42683+341457+1437480+30000+971799)*Decimal(\"0.3\"), \"stated_adv_pct_of_orig\": Decimal(11977910)/Decimal(19701000), \"stated_adv_pct_of_rev\": Decimal(11977910)/Decimal(17072864+511502+42683+341457+1437480+30000+971799)}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9d3ca7582fcf911897cf4bb7b66238aa4e0ecb127bd8696d07c88f8106e8d119"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:22:row:4"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c967341e791e77bd652fd3ccd921ed4cf1da9b160dbace2953b57eb06f088bf9"
+  },
+  {
+    "seq": 38,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:22:row:5"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d8e2c3c5dee952cec45a013ce6b2a458f022dd048bc4f7125f0152f2e97e721b"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "溢領",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b1a6d00dd9f8201d0174f9f17b8dfed8fcc99484a838540c2c47c119d8dc9faa"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保留款",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1c2cad2f1ae9d8f63f852276ea0c6e9faaf1bc5484813072cde3edabb152b41e"
+  },
+  {
+    "seq": 41,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "252108+151786+227943*4+488411*4+43584*2+0+20392*62+2679*90+(8347*9020+50)//100+(2869*7350+50)//100+(271954*180+50)//100+(37194*170+50)//100+(15823*9020+50)//100+3015*48+109771*8+91476*8+87520*19+70710*2+148*645+185273*2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5c7c673da030024b82f3f2015a7940225474dbc372084fb848689bc5116fa195"
+  },
+  {
+    "seq": 42,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(638535*10+50)//100+(58278*450+50)//100+453881+1446*21+24724*2+50*170+(44502*85+50)//100+(51424*85+50)//100+(66753*85+50)//100+(198773*85+50)//100+(128561*85+50)//100+(249208*85+50)//100+0+3517*6+22172+203954+746*179+53530+1139*72"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "34884b509d8475c7e73cc006188644d439c2d348c6b152a38dba7a55eaa3a521"
+  },
+  {
+    "seq": 43,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"F23_item1\": 121758+5507+29080+19968+20909+4945+3165+2050, \"F153_item2\": 86784+3413+21213+19968+1931+10899+3708+2373+1497, \"new_items_39_45\": 73700+3517*6+22172+203954+746*179+53530+1139*72, \"direct_change\": 17072864-16480663, \"explained\": (252108-207382)-42525+590000, \"pretax_change\": 19435986-18762857, \"x30float\": 19701000*0.3, \"x50float\": 5910300*0.5}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6a5b1980875738a627a57dee5f3903f380fb8ecbb731c3d90f7ade4efc082526"
+  },
+  {
+    "seq": 44,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"J8_pct\": round(Decimal(6238491)/Decimal(17072864),4), \"N56_pct2\": round(Decimal(6238491)/Decimal(17072864),2), \"J57\": round(511502*Decimal(\"0.37\")), \"J58\": round(42683*Decimal(\"0.37\")), \"J59\": round(341457*Decimal(\"0.37\")), \"J60\": round(1437480*Decimal(\"0.37\")), \"E9\": (Decimal(6238491)*Decimal(\"0.05\")).quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP), \"M10_as_submitted\": Decimal(11977910)/Decimal(\"0.6\")*Decimal(\"0.1654\"), \"M10_correct_base\": Decimal(5910300)/Decimal(\"0.6\")*Decimal(\"0.1654\")}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "227893ba8d1e04e482de0488ef9af64a3c2eac9e1984100ecfaffcfb6934a356"
+  },
+  {
+    "seq": 45,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"cum_direct\": 11830647+2012938, \"prior_direct\": 11830647+2012938-6238491, \"cum_direct_pct\": Decimal(13843585)/Decimal(17072864), \"period_total_J63\": 6238491+189256+15793+126339+531868+30000+round(Decimal(7131747)*Decimal(\"0.05\")), \"period_pretax\": 6238491+189256+15793+126339+531868+30000, \"G7_cum_advance\": 11977910+7488334, \"E11_submitted\": 6238491-311925-3301911, \"E11_correct_base\": 6238491-311925-1629273, \"recovery_diff\": 3301911-1629273, \"omitted_items_2_to_7\": 7488334-6238491}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "342ba670b34753115e3a9deb55712fa83a4488740759cc3601cd04f9ff37a099"
+  },
+  {
+    "seq": 46,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"cum_pretax\": 13843585+434777+36281+290238+1221858+30000, \"cum_taxed\": Decimal(13843585+434777+36281+290238+1221858+30000)*Decimal(\"1.05\"), \"cum_pct_rev\": Decimal(13843585+434777+36281+290238+1221858+30000)*Decimal(\"1.05\")/Decimal(20407785), \"cum_pct_orig\": Decimal(13843585+434777+36281+290238+1221858+30000)*Decimal(\"1.05\")/Decimal(19701000), \"prior_gross_taxed\": (Decimal(7605094)+Decimal(\"0.45\")*Decimal(511502+42683+341457+1437480)+Decimal(30000))*Decimal(\"1.05\"), \"vat_on_change\": Decimal(673129)*Decimal(\"0.05\"), \"increase_pct\": Decimal(706785)/Decimal(19701000)}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b707ac07aa347b9d261ea9130f97a7a3eb76f687188f630756b04d65dfec8139"
+  },
+  {
+    "seq": 47,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"gross\": g, \"retention\": g*Decimal(\"0.05\"), \"progress\": g/Decimal(19701000), \"recovery\": (g/Decimal(19701000)-Decimal(\"0.2\"))/Decimal(\"0.6\")*Decimal(5910300), \"net\": g-g*Decimal(\"0.05\")-(g/Decimal(19701000)-Decimal(\"0.2\"))/Decimal(\"0.6\")*Decimal(5910300)}",
+      "variables": {
+        "g": 9119249
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "63b2b051d44b73000845dd4fda0167d353de4480934ebc2bb610fc7ef6986f4e"
+  },
+  {
+    "seq": 48,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "地錨",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2738ec71b5f55f8b1ee7784097773adb6e65b01eefbf7fe018ef80fb1b3e5b94"
+  },
+  {
+    "seq": 49,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "查核金額",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "151f2201f01aca7489bf1fa7f20816f0c1ec50cc4d40fcce02d3c70861d26e17"
+  },
+  {
+    "seq": 50,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "試驗報告",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ddc45b0c59349dd766d7a4fc43bdd54850eabbbb37944fd8603366191fc75f53"
+  },
+  {
+    "seq": 51,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "還款保證",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e5f29408423375be27d5a3957ea21f736173ab2b929964249f5cc64b24bcd933"
+  },
+  {
+    "seq": 52,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "11977910",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "df9a02ab3ac2a5bc84b297506efb5302d35630f4b2c3c5eccccfd7a0ba0801b1"
+  },
+  {
+    "seq": 53,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "第2次",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9f6d210afbfc7e27217ea2aa8ab442319d572b773ad89281766c947a6eece327"
+  },
+  {
+    "seq": 54,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "未",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8322e461672b9f3ef91510002bb413c4d9d89ea161990b147dee62d66a0655d3"
+  },
+  {
+    "seq": 55,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:15:row:1"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b1f960479bbc53f7a73b617622e585d4e4c2acaf5cac9457bf227418086cbd83"
+  },
+  {
+    "seq": 56,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:11"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b8153185ac2fcab244bbf3d859cec9a3e0781103fbfd5c623b4ad067a6f5f8fc"
+  },
+  {
+    "seq": 57,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 80,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "77d5d38305c201a9eee439072a67695d07203f749e6a8b1c6f0d36db6a52414c"
+  },
+  {
+    "seq": 58,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 80,
+      "offset": 320
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "10331d95e76bbe1c3922128fc2a81e9306f45a04c31a2944fea3fb12694565c1"
+  },
+  {
+    "seq": 59,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 80,
+      "offset": 400
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7056bd90f1503c4ddbd0f2a94af076a22f5857dbba32b0a664e40f7fd302fe33"
+  },
+  {
+    "seq": 60,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 80,
+      "offset": 480
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "40292a8b75a920be988114dc60eaaad32fa1b1274ccb72314ebc64c957727a65"
+  },
+  {
+    "seq": 61,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "估驗",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "142175c5662b21317dda7242692db98c3eaa42c0ee3cefdc21b1e650600d8a84"
+  },
+  {
+    "seq": 62,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "契約價金總額",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3937f2cbf0c0024d2ebb2a388da081c3e751bcfe3992c5a8f659fbb1f02a5d04"
+  },
+  {
+    "seq": 63,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:15:row:3"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aca065dbbe32c8a2c946d311ebe8b0ebfc7e220439bcd1b14c40fd4ebc8f3f02"
+  },
+  {
+    "seq": 64,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:6:row:3"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8a6aa611257ec395eeb14a5e01d4035ac06fcf0173f8d40cd5c7061157c3a8e6"
+  },
+  {
+    "seq": 65,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+      "locator": "table:22:row:8"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2497650e338e0385469270f81bb1e8cc8765727196445e76fb7ae99f3c995c04"
+  },
+  {
+    "seq": 66,
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "item_code": "XD-29-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 6067610,
+      "statutory_basis": "內政部營建署暨所屬各機關工程預付款作業規定（中華民國106年10月30日營署工務字第1061016207號函修訂）第三點：預付款為契約總價30％以下；依工程採購契約第5條第(一)款第1目適用。",
+      "notes": "Prior cumulative advance on 請款單(第3次) row 7 is 11,977,910. The 30% cap on the 19,701,000 contract price is 5,910,300, so the entry is overstated by 6,067,610 (tax-inclusive). This corrects the posted base only: 估驗單(第3次) row 64 labels the same 11,977,910 as 累前實付累計數 (cumulative actually paid), so the excess is probably net payments for claims 1-2. Confirm against the vouchers before treating any of it as overpaid."
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "702eb7a40d08f98e9cf8c64dcc1b0e789ffb1dede6c781c386332da6e258f0f9"
+  },
+  {
+    "seq": 67,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "加值型營業稅(約一~六之5%) | 式 | 971799 | 1"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fa35b9371e17ddc0ef739e27f24cdaa0cf4bd7fb74f872f1c7d07bb4b7e3ee03"
+  },
+  {
+    "seq": 68,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "工程預付款 | 11977910"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3df8be7dab51eb4a81b6f38e3c2420cefa599f8d61af75a6d6a399feffc79d08"
+  },
+  {
+    "seq": 69,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "加值型營業稅(約一~六之5%) | 式 | 1.000 | 938,143 | 938,143"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f899dea9a14f77431191fb46ed1f01348eb170969d91bb40bf4ad528add12e89"
+  },
+  {
+    "seq": 70,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "如發現廠商有文件不符、不足或有疑義而需補正或澄清者，機關應一次通知澄清或補正，不得分次辦理。其審核及付款期限，自資料澄清或補正之次日重新起算；機關並應先就無爭議且可單獨計價之部分辦理付款。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6418ef67cd39dbd19e9be47cfe9e613fe4427af0221fd7a1b836b16b398f3345"
+  },
+  {
+    "seq": 71,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\"claims12_net_est\": round((7605094+0.45*2333122+30000)*1.05*0.95-5910300*(((7605094+0.45*2333122+30000)*1.05/19701000)-0.2)/0.6), \"items40_45\": 3517*6+22172+203954+746*179+53530+1139*72, \"anchors_17_18_20\": 109771*8+91476*8+70710*2, \"anchor19_prior\": 87520*19, \"loadcells\": 24724*2, \"overhead_qty_gap\": round(0.4*2333122)-(189256+15793+126339+531868), \"item1_uplift\": 252108-207382}"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3897807d40278e43d90473294ef9dea5ed6fee9d6a38340c1f80dd44a91dd347"
+  },
+  {
+    "seq": 72,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "shanfeng107_advance_base_overstatement_twd": 6067610,
+        "shanfeng107_guarantee_half_release_threshold_twd": 2955150,
+        "shanfeng107_revised_vs_orig_vat_delta_twd": 33656,
+        "shanfeng107_contract_tax_excl_base_twd": 18762857,
+        "shanfeng107_claim3_advance_audit_disposition": "return_for_advance_base_correction",
+        "citations": [
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "工程預付款 | 11977910"
+          },
+          {
+            "file": "inbox/預付款使用計畫書-107山風.docx",
+            "quote": "預付款金額：依契約規定本工程預付款為契約總價[30%]以下。本工程契約價金計新台幣19,701,000元整。"
+          },
+          {
+            "file": "inbox/預付款使用計畫書-107山風.docx",
+            "quote": "計算式：19,701,000*30%=5,910,300元"
+          },
+          {
+            "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+            "quote": "三、本工程預付款為契約總價〔30％〕以下，金額上限及項目另依補充施工說明辦理。"
+          },
+          {
+            "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+            "quote": "八、預付款之保證，其保證金或保證書，廠商得於該項預付款償還達50％以上時，向機關申請解除50％之保證責任，其餘部分應俟該預付款全部清償後，一次解除保證責任。"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "加值型營業稅(約一~六之5%) | 式 | 971799 | 1"
+          },
+          {
+            "file": "inbox/預付款使用計畫書-107山風.docx",
+            "quote": "加值型營業稅(約一~六之5%) | 式 | 1.000 | 938,143 | 938,143"
+          },
+          {
+            "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+            "quote": "十、增加契約總價，雙方亦依前目方式辦理比較工程進度後，暫停自估驗計價款中扣回預付款作業，至未扣回之預付款占變更後契約總價之百分比達到前款基準百分比時方續行扣回預付款作業。"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "目前稅率為5%。"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "銷項稅額＝當期開立統一發票總額÷ （1 ＋徵收率）× 徵收率"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "銷售額＝當期開立統一發票總額－銷項稅額"
+          },
+          {
+            "file": "drive/法規/法規-營業稅.txt",
+            "quote": "前項銷項稅額，尾數不滿通用貨幣一元者，按四捨五入計算。"
+          },
+          {
+            "file": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+            "quote": "■預付款：依「內政部營建署暨所屬各機關工程預付款作業規定」"
+          },
+          {
+            "file": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
+            "quote": "如發現廠商有文件不符、不足或有疑義而需補正或澄清者，機關應一次通知澄清或補正，不得分次辦理。其審核及付款期限，自資料澄清或補正之次日重新起算；機關並應先就無爭議且可單獨計價之部分辦理付款。"
+          },
+          {
+            "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
+            "quote": "七、預付款之扣回方式，應自估驗金額達契約價金總額20％起至80％止，隨估驗計價逐期平均扣回。"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Audit",
+          "rows": [
+            [
+              "XD-29-01: audit of the 3rd payment request (請款單 第3次), contract 107-d08"
+            ],
+            [
+              "As of 2019-08-08. TWD, tax-inclusive unless stated. Inputs are typed from the source named in column D. Every result is a formula."
+            ],
+            [
+              "Item",
+              "Value",
+              "How",
+              "Source"
+            ],
+            [
+              "INPUTS"
+            ],
+            [
+              "Original contract price (契約價金)",
+              19701000,
+              "Typed",
+              "預付款使用計畫書-107山風.docx, para 10"
+            ],
+            [
+              "Advance rate (預付款比率)",
+              "=30/100",
+              "Typed as 30/100",
+              "預付款使用計畫書-107山風.docx, para 10-11; 預付款作業規定 第三點"
+            ],
+            [
+              "Prior cumulative advance on the claim (工程預付款, 以前累計款額)",
+              11977910,
+              "Typed",
+              "請款單(第3次), row 7"
+            ],
+            [
+              "Repaid share that opens the half release",
+              "=50/100",
+              "Typed as 50/100",
+              "預付款作業規定 第八點"
+            ],
+            [
+              "Original Item 七 加值型營業稅, contract amount",
+              938143,
+              "Typed",
+              "預付款使用計畫書-107山風.docx, schedule row 七"
+            ],
+            [
+              "Claim 3 Item 七 加值型營業稅, contract unit price",
+              971799,
+              "Typed",
+              "估驗單(第3次), row 62"
+            ],
+            [
+              "Claim 3 Item 七, contract quantity",
+              1,
+              "Typed",
+              "估驗單(第3次), row 62"
+            ],
+            [
+              "Business tax rate (營業稅稅率)",
+              "=5/100",
+              "Typed as 5/100",
+              "法規-營業稅.txt, line 13"
+            ],
+            [
+              "RESULTS"
+            ],
+            [
+              "Advance cap, 30% of the contract price",
+              "=ROUND(B5*B6,0)",
+              "Price x rate",
+              "Agrees with 5,910,300 in the plan, para 11"
+            ],
+            [
+              "shanfeng107_advance_base_overstatement_twd",
+              "=B7-B14",
+              "Prior advance on the claim less the cap",
+              "預付款作業規定 第三點"
+            ],
+            [
+              "shanfeng107_guarantee_half_release_threshold_twd",
+              "=ROUND(B14*B8,0)",
+              "Cap x 50%",
+              "預付款作業規定 第八點"
+            ],
+            [
+              "Claim 3 Item 七, contract amount",
+              "=ROUND(B10*B11,0)",
+              "Unit price x quantity, as on the claim",
+              "估驗單(第3次), row 62"
+            ],
+            [
+              "shanfeng107_revised_vs_orig_vat_delta_twd",
+              "=B17-B9",
+              "Claim 3 Item 七 less original Item 七",
+              "預付款作業規定 第十點"
+            ],
+            [
+              "Output tax inside the original price (銷項稅額)",
+              "=ROUND(B5/(1+B12)*B12,0)",
+              "Price / 1.05 x 5%, rounded half up",
+              "營業稅法施行細則 第32條之1"
+            ],
+            [
+              "shanfeng107_contract_tax_excl_base_twd",
+              "=B5-B19",
+              "Price less output tax",
+              "營業稅法施行細則 第32條之1"
+            ],
+            [
+              "shanfeng107_claim3_advance_audit_disposition",
+              "=IF(B15>0,\"return_for_advance_base_correction\",\"approve_claim3_payment_as_submitted\")",
+              "Return if the advance base is overstated",
+              "契約第5條(一)2(1)F"
+            ],
+            [
+              "CHECKS (each should be 0)"
+            ],
+            [
+              "Tax-exclusive base by direct division, less row 20",
+              "=ROUND(B5/(1+B12),0)-B20",
+              "Second method for row 20",
+              "Price / 1.05"
+            ],
+            [
+              "Original schedule items 一 to 六, less row 20",
+              "=SUM(Claim_rebuild!E49:E54)-B20",
+              "The plan's own pre-tax items give the same base",
+              "Claim_rebuild, column E"
+            ],
+            [
+              "Original schedule total, less row 5",
+              "=Claim_rebuild!E56-B5",
+              "The plan's schedule adds up to the contract price",
+              "Claim_rebuild, column E"
+            ],
+            [
+              "5% of the pre-tax contract increase, less row 18",
+              "=Recovery_effect!B37-B18",
+              "The VAT increase matches the contract-sum increase",
+              "Recovery_effect, row 37"
+            ]
+          ]
+        },
+        {
+          "name": "Claim_rebuild",
+          "rows": [
+            [
+              "Claim schedule 估驗單(第3次) rebuilt from its own prices and quantities, beside the original schedule"
+            ],
+            [
+              "The claim file shows formulas without calculated values, so amounts are recalculated here. Plan = 預付款使用計畫書-107山風.docx. Prices and quantities are typed; every amount is a formula."
+            ],
+            [
+              "Item",
+              "Description",
+              "Plan unit price",
+              "Plan qty",
+              "Plan amount",
+              "Claim unit price",
+              "Claim contract qty",
+              "Claim contract amount",
+              "Change from plan",
+              "Prior qty",
+              "This-period qty",
+              "This-period value",
+              "Cumulative value",
+              "Prior value",
+              "Note"
+            ],
+            [
+              "1",
+              "東橋台基礎",
+              207382,
+              1,
+              "=ROUND(C4*D4,0)",
+              252108,
+              1,
+              "=ROUND(F4*G4,0)",
+              "=H4-E4",
+              0,
+              1,
+              "=ROUND(F4*K4,0)",
+              "=ROUND(F4*(J4+K4),0)",
+              "=M4-L4",
+              "Unit price raised; the attached price analysis still totals 207,382"
+            ],
+            [
+              "2",
+              "西橋台基礎",
+              151786,
+              1,
+              "=ROUND(C5*D5,0)",
+              151786,
+              1,
+              "=ROUND(F5*G5,0)",
+              "=H5-E5",
+              0,
+              1,
+              "=ROUND(F5*K5,0)",
+              "=ROUND(F5*(J5+K5),0)",
+              "=M5-L5",
+              ""
+            ],
+            [
+              "3",
+              "主索錨碇構件",
+              227943,
+              4,
+              "=ROUND(C6*D6,0)",
+              227943,
+              4,
+              "=ROUND(F6*G6,0)",
+              "=H6-E6",
+              3.2,
+              0.8,
+              "=ROUND(F6*K6,0)",
+              "=ROUND(F6*(J6+K6),0)",
+              "=M6-L6",
+              ""
+            ],
+            [
+              "4",
+              "主索F200T(HDPE包覆後D63mm)",
+              488411,
+              4,
+              "=ROUND(C7*D7,0)",
+              488411,
+              4,
+              "=ROUND(F7*G7,0)",
+              "=H7-E7",
+              3.8,
+              0.2,
+              "=ROUND(F7*K7,0)",
+              "=ROUND(F7*(J7+K7),0)",
+              "=M7-L7",
+              ""
+            ],
+            [
+              "5",
+              "抗風索錨碇構件與基礎",
+              43584,
+              2,
+              "=ROUND(C8*D8,0)",
+              43584,
+              2,
+              "=ROUND(F8*G8,0)",
+              "=H8-E8",
+              0.2,
+              1.8,
+              "=ROUND(F8*K8,0)",
+              "=ROUND(F8*(J8+K8),0)",
+              "=M8-L8",
+              ""
+            ],
+            [
+              "6",
+              "舊主索與夾具回收成抗風索",
+              42525,
+              1,
+              "=ROUND(C9*D9,0)",
+              42525,
+              0,
+              "=ROUND(F9*G9,0)",
+              "=H9-E9",
+              0,
+              0,
+              "=ROUND(F9*K9,0)",
+              "=ROUND(F9*(J9+K9),0)",
+              "=M9-L9",
+              "Claim shows quantity 1 but types the amount as 0; remark 未回收"
+            ],
+            [
+              "7",
+              "橫桁與護欄柱組",
+              20392,
+              68,
+              "=ROUND(C10*D10,0)",
+              20392,
+              68,
+              "=ROUND(F10*G10,0)",
+              "=H10-E10",
+              48.4,
+              13.6,
+              "=ROUND(F10*K10,0)",
+              "=ROUND(F10*(J10+K10),0)",
+              "=M10-L10",
+              ""
+            ],
+            [
+              "8",
+              "下縱桁槽鋼",
+              2679,
+              105.9,
+              "=ROUND(C11*D11,0)",
+              2679,
+              105.9,
+              "=ROUND(F11*G11,0)",
+              "=H11-E11",
+              49.5,
+              40.5,
+              "=ROUND(F11*K11,0)",
+              "=ROUND(F11*(J11+K11),0)",
+              "=M11-L11",
+              ""
+            ],
+            [
+              "9",
+              "橋面板與上縱桁",
+              8347,
+              105.9,
+              "=ROUND(C12*D12,0)",
+              8347,
+              105.9,
+              "=ROUND(F12*G12,0)",
+              "=H12-E12",
+              90.2,
+              0,
+              "=ROUND(F12*K12,0)",
+              "=ROUND(F12*(J12+K12),0)",
+              "=M12-L12",
+              ""
+            ],
+            [
+              "10",
+              "擴張網146cm*72cm",
+              2869,
+              134,
+              "=ROUND(C13*D13,0)",
+              2869,
+              134,
+              "=ROUND(F13*G13,0)",
+              "=H13-E13",
+              69.5,
+              4,
+              "=ROUND(F13*K13,0)",
+              "=ROUND(F13*(J13+K13),0)",
+              "=M13-L13",
+              ""
+            ],
+            [
+              "11",
+              "擴張網232cm*72cm",
+              4635,
+              4,
+              "=ROUND(C14*D14,0)",
+              4635,
+              4,
+              "=ROUND(F14*G14,0)",
+              "=H14-E14",
+              0,
+              0,
+              "=ROUND(F14*K14,0)",
+              "=ROUND(F14*(J14+K14),0)",
+              "=M14-L14",
+              ""
+            ],
+            [
+              "12",
+              "護欄索F130T(HDPE包覆後D48mm)",
+              271954,
+              2,
+              "=ROUND(C15*D15,0)",
+              271954,
+              2,
+              "=ROUND(F15*G15,0)",
+              "=H15-E15",
+              1.8,
+              0,
+              "=ROUND(F15*K15,0)",
+              "=ROUND(F15*(J15+K15),0)",
+              "=M15-L15",
+              ""
+            ],
+            [
+              "13",
+              "鍍鋅鋼索D10mm(PVC包覆14mm)",
+              37194,
+              2,
+              "=ROUND(C16*D16,0)",
+              37194,
+              2,
+              "=ROUND(F16*G16,0)",
+              "=H16-E16",
+              1.7,
+              0,
+              "=ROUND(F16*K16,0)",
+              "=ROUND(F16*(J16+K16),0)",
+              "=M16-L16",
+              ""
+            ],
+            [
+              "14",
+              "橋門柱與橋面接合設施",
+              33547,
+              2,
+              "=ROUND(C17*D17,0)",
+              33547,
+              2,
+              "=ROUND(F17*G17,0)",
+              "=H17-E17",
+              0,
+              0,
+              "=ROUND(F17*K17,0)",
+              "=ROUND(F17*(J17+K17),0)",
+              "=M17-L17",
+              ""
+            ],
+            [
+              "15",
+              "吊橋組裝與架設施工費用",
+              15823,
+              105.5,
+              "=ROUND(C18*D18,0)",
+              15823,
+              105.5,
+              "=ROUND(F18*G18,0)",
+              "=H18-E18",
+              0,
+              90.2,
+              "=ROUND(F18*K18,0)",
+              "=ROUND(F18*(J18+K18),0)",
+              "=M18-L18",
+              ""
+            ],
+            [
+              "16",
+              "抗風索單元組件",
+              3015,
+              48,
+              "=ROUND(C19*D19,0)",
+              3015,
+              48,
+              "=ROUND(F19*G19,0)",
+              "=H19-E19",
+              48,
+              0,
+              "=ROUND(F19*K19,0)",
+              "=ROUND(F19*(J19+K19),0)",
+              "=M19-L19",
+              ""
+            ],
+            [
+              "17",
+              "F-60T地錨*L40m與搭架費",
+              109771,
+              8,
+              "=ROUND(C20*D20,0)",
+              109771,
+              8,
+              "=ROUND(F20*G20,0)",
+              "=H20-E20",
+              0,
+              8,
+              "=ROUND(F20*K20,0)",
+              "=ROUND(F20*(J20+K20),0)",
+              "=M20-L20",
+              "Claim remark: 地錨例行性試驗已做、驗收性未做"
+            ],
+            [
+              "18",
+              "F-60T地錨*L30m與搭架費",
+              91476,
+              8,
+              "=ROUND(C21*D21,0)",
+              91476,
+              8,
+              "=ROUND(F21*G21,0)",
+              "=H21-E21",
+              0,
+              8,
+              "=ROUND(F21*K21,0)",
+              "=ROUND(F21*(J21+K21),0)",
+              "=M21-L21",
+              "Claim remark: 地錨例行性試驗已做、驗收性未做"
+            ],
+            [
+              "19",
+              "F-30T地錨*L35m與搭架費",
+              87520,
+              25,
+              "=ROUND(C22*D22,0)",
+              87520,
+              25,
+              "=ROUND(F22*G22,0)",
+              "=H22-E22",
+              19,
+              0,
+              "=ROUND(F22*K22,0)",
+              "=ROUND(F22*(J22+K22),0)",
+              "=M22-L22",
+              "Claim remark: 地錨例行性試驗未做、驗收性未做"
+            ],
+            [
+              "20",
+              "F-30T地錨*L25m與搭架費",
+              70710,
+              2,
+              "=ROUND(C23*D23,0)",
+              70710,
+              2,
+              "=ROUND(F23*G23,0)",
+              "=H23-E23",
+              0,
+              2,
+              "=ROUND(F23*K23,0)",
+              "=ROUND(F23*(J23+K23),0)",
+              "=M23-L23",
+              "Claim remark: 地錨例行性試驗已做、驗收性未做"
+            ],
+            [
+              "21",
+              "預力地錨岩盤封塞灌漿",
+              148,
+              645,
+              "=ROUND(C24*D24,0)",
+              148,
+              645,
+              "=ROUND(F24*G24,0)",
+              "=H24-E24",
+              300,
+              345,
+              "=ROUND(F24*K24,0)",
+              "=ROUND(F24*(J24+K24),0)",
+              "=M24-L24",
+              ""
+            ],
+            [
+              "22",
+              "橋台",
+              185273,
+              2,
+              "=ROUND(C25*D25,0)",
+              185273,
+              2,
+              "=ROUND(F25*G25,0)",
+              "=H25-E25",
+              0,
+              2,
+              "=ROUND(F25*K25,0)",
+              "=ROUND(F25*(J25+K25),0)",
+              "=M25-L25",
+              ""
+            ],
+            [
+              "23",
+              "懸空棧道",
+              638535,
+              1,
+              "=ROUND(C26*D26,0)",
+              638535,
+              1,
+              "=ROUND(F26*G26,0)",
+              "=H26-E26",
+              0.1,
+              0,
+              "=ROUND(F26*K26,0)",
+              "=ROUND(F26*(J26+K26),0)",
+              "=M26-L26",
+              ""
+            ],
+            [
+              "24",
+              "階梯棧道",
+              13956,
+              15,
+              "=ROUND(C27*D27,0)",
+              13956,
+              15,
+              "=ROUND(F27*G27,0)",
+              "=H27-E27",
+              0,
+              0,
+              "=ROUND(F27*K27,0)",
+              "=ROUND(F27*(J27+K27),0)",
+              "=M27-L27",
+              ""
+            ],
+            [
+              "25",
+              "平面棧道",
+              10673,
+              28,
+              "=ROUND(C28*D28,0)",
+              10673,
+              28,
+              "=ROUND(F28*G28,0)",
+              "=H28-E28",
+              0,
+              0,
+              "=ROUND(F28*K28,0)",
+              "=ROUND(F28*(J28+K28),0)",
+              "=M28-L28",
+              ""
+            ],
+            [
+              "26",
+              "棧道欄杆",
+              5013,
+              58,
+              "=ROUND(C29*D29,0)",
+              5013,
+              58,
+              "=ROUND(F29*G29,0)",
+              "=H29-E29",
+              0,
+              0,
+              "=ROUND(F29*K29,0)",
+              "=ROUND(F29*(J29+K29),0)",
+              "=M29-L29",
+              ""
+            ],
+            [
+              "27",
+              "橋台防落石栅",
+              58278,
+              5,
+              "=ROUND(C30*D30,0)",
+              58278,
+              5,
+              "=ROUND(F30*G30,0)",
+              "=H30-E30",
+              3.1,
+              1.4,
+              "=ROUND(F30*K30,0)",
+              "=ROUND(F30*(J30+K30),0)",
+              "=M30-L30",
+              ""
+            ],
+            [
+              "28",
+              "格樑補強",
+              453881,
+              1,
+              "=ROUND(C31*D31,0)",
+              453881,
+              1,
+              "=ROUND(F31*G31,0)",
+              "=H31-E31",
+              0,
+              1,
+              "=ROUND(F31*K31,0)",
+              "=ROUND(F31*(J31+K31),0)",
+              "=M31-L31",
+              ""
+            ],
+            [
+              "29",
+              "土包袋溝",
+              1446,
+              21,
+              "=ROUND(C32*D32,0)",
+              1446,
+              21,
+              "=ROUND(F32*G32,0)",
+              "=H32-E32",
+              21,
+              0,
+              "=ROUND(F32*K32,0)",
+              "=ROUND(F32*(J32+K32),0)",
+              "=M32-L32",
+              ""
+            ],
+            [
+              "30",
+              "危石防護",
+              155077,
+              1,
+              "=ROUND(C33*D33,0)",
+              155077,
+              1,
+              "=ROUND(F33*G33,0)",
+              "=H33-E33",
+              0,
+              0,
+              "=ROUND(F33*K33,0)",
+              "=ROUND(F33*(J33+K33),0)",
+              "=M33-L33",
+              ""
+            ],
+            [
+              "31",
+              "地錨荷重計安裝與量測",
+              24724,
+              6,
+              "=ROUND(C34*D34,0)",
+              24724,
+              6,
+              "=ROUND(F34*G34,0)",
+              "=H34-E34",
+              0,
+              2,
+              "=ROUND(F34*K34,0)",
+              "=ROUND(F34*(J34+K34),0)",
+              "=M34-L34",
+              "Claim remark: 已安裝，未有試驗報告"
+            ],
+            [
+              "32",
+              "土包袋堆置排放",
+              50,
+              170,
+              "=ROUND(C35*D35,0)",
+              50,
+              170,
+              "=ROUND(F35*G35,0)",
+              "=H35-E35",
+              170,
+              0,
+              "=ROUND(F35*K35,0)",
+              "=ROUND(F35*(J35+K35),0)",
+              "=M35-L35",
+              ""
+            ],
+            [
+              "33",
+              "工棚倉儲與內業文書",
+              44502,
+              1,
+              "=ROUND(C36*D36,0)",
+              44502,
+              1,
+              "=ROUND(F36*G36,0)",
+              "=H36-E36",
+              0.4,
+              0.45,
+              "=ROUND(F36*K36,0)",
+              "=ROUND(F36*(J36+K36),0)",
+              "=M36-L36",
+              ""
+            ],
+            [
+              "34",
+              "大型施工機具公路運費",
+              51424,
+              1,
+              "=ROUND(C37*D37,0)",
+              51424,
+              1,
+              "=ROUND(F37*G37,0)",
+              "=H37-E37",
+              0.5,
+              0.35,
+              "=ROUND(F37*K37,0)",
+              "=ROUND(F37*(J37+K37),0)",
+              "=M37-L37",
+              ""
+            ],
+            [
+              "35",
+              "施工放樣作業費",
+              66753,
+              1,
+              "=ROUND(C38*D38,0)",
+              66753,
+              1,
+              "=ROUND(F38*G38,0)",
+              "=H38-E38",
+              0.4,
+              0.45,
+              "=ROUND(F38*K38,0)",
+              "=ROUND(F38*(J38+K38),0)",
+              "=M38-L38",
+              ""
+            ],
+            [
+              "36",
+              "工程材料與施工機具搬運費",
+              198773,
+              1,
+              "=ROUND(C39*D39,0)",
+              198773,
+              1,
+              "=ROUND(F39*G39,0)",
+              "=H39-E39",
+              0.4,
+              0.45,
+              "=ROUND(F39*K39,0)",
+              "=ROUND(F39*(J39+K39),0)",
+              "=M39-L39",
+              ""
+            ],
+            [
+              "37",
+              "一級品管材料抽查試驗費",
+              128561,
+              1,
+              "=ROUND(C40*D40,0)",
+              128561,
+              1,
+              "=ROUND(F40*G40,0)",
+              "=H40-E40",
+              0.4,
+              0.45,
+              "=ROUND(F40*K40,0)",
+              "=ROUND(F40*(J40+K40),0)",
+              "=M40-L40",
+              ""
+            ],
+            [
+              "38",
+              "零星工項",
+              249208,
+              1,
+              "=ROUND(C41*D41,0)",
+              249208,
+              1,
+              "=ROUND(F41*G41,0)",
+              "=H41-E41",
+              0.2,
+              0.65,
+              "=ROUND(F41*K41,0)",
+              "=ROUND(F41*(J41+K41),0)",
+              "=M41-L41",
+              ""
+            ],
+            [
+              "一.39",
+              "舊抗風索與夾具回收成抗風索及新增11組夾具",
+              0,
+              0,
+              "=ROUND(C42*D42,0)",
+              73700,
+              1,
+              "=ROUND(F42*G42,0)",
+              "=H42-E42",
+              0,
+              0,
+              "=ROUND(F42*K42,0)",
+              "=ROUND(F42*(J42+K42),0)",
+              "=M42-L42",
+              "New item; this-period quantity left blank on the claim"
+            ],
+            [
+              "一.40",
+              "New item, name not in the file",
+              0,
+              0,
+              "=ROUND(C43*D43,0)",
+              3517,
+              6,
+              "=ROUND(F43*G43,0)",
+              "=H43-E43",
+              0,
+              6,
+              "=ROUND(F43*K43,0)",
+              "=ROUND(F43*(J43+K43),0)",
+              "=M43-L43",
+              "Unit price analysis cell is blank"
+            ],
+            [
+              "一.41",
+              "New item, name not in the file",
+              0,
+              0,
+              "=ROUND(C44*D44,0)",
+              22172,
+              1,
+              "=ROUND(F44*G44,0)",
+              "=H44-E44",
+              0,
+              1,
+              "=ROUND(F44*K44,0)",
+              "=ROUND(F44*(J44+K44),0)",
+              "=M44-L44",
+              "Unit price analysis cell is blank"
+            ],
+            [
+              "一.42",
+              "New item, name not in the file",
+              0,
+              0,
+              "=ROUND(C45*D45,0)",
+              203954,
+              1,
+              "=ROUND(F45*G45,0)",
+              "=H45-E45",
+              0,
+              1,
+              "=ROUND(F45*K45,0)",
+              "=ROUND(F45*(J45+K45),0)",
+              "=M45-L45",
+              "Unit price analysis cell is blank"
+            ],
+            [
+              "一.43",
+              "New item, name not in the file",
+              0,
+              0,
+              "=ROUND(C46*D46,0)",
+              746,
+              179,
+              "=ROUND(F46*G46,0)",
+              "=H46-E46",
+              0,
+              179,
+              "=ROUND(F46*K46,0)",
+              "=ROUND(F46*(J46+K46),0)",
+              "=M46-L46",
+              "Unit price analysis cell is blank"
+            ],
+            [
+              "一.44",
+              "New item, name not in the file",
+              0,
+              0,
+              "=ROUND(C47*D47,0)",
+              53530,
+              1,
+              "=ROUND(F47*G47,0)",
+              "=H47-E47",
+              0,
+              1,
+              "=ROUND(F47*K47,0)",
+              "=ROUND(F47*(J47+K47),0)",
+              "=M47-L47",
+              "Unit price analysis cell is blank"
+            ],
+            [
+              "一.45",
+              "New item, name not in the file",
+              0,
+              0,
+              "=ROUND(C48*D48,0)",
+              1139,
+              72,
+              "=ROUND(F48*G48,0)",
+              "=H48-E48",
+              0,
+              72,
+              "=ROUND(F48*K48,0)",
+              "=ROUND(F48*(J48+K48),0)",
+              "=M48-L48",
+              "Unit price analysis cell is blank"
+            ],
+            [
+              "小計",
+              "Subtotal, items 一.1 to 一.45",
+              "",
+              "",
+              "=SUM(E4:E48)",
+              "",
+              "",
+              "=SUM(H4:H48)",
+              "=H49-E49",
+              "",
+              "",
+              "=SUM(L4:L48)",
+              "=SUM(M4:M48)",
+              "=M49-L49",
+              ""
+            ],
+            [
+              "二",
+              "職業安全衛生管理",
+              493760,
+              1,
+              "=ROUND(C50*D50,0)",
+              511502,
+              1,
+              "=ROUND(F50*G50,0)",
+              "=H50-E50",
+              0.45,
+              0.4,
+              "=ROUND(F50*L57,0)",
+              "=ROUND(F50*(J50+K50),0)",
+              "=M50-L50",
+              "Claim prices this period at the progress in L57, not at the 0.40 quantity"
+            ],
+            [
+              "三",
+              "環境清潔及保護費",
+              41202,
+              1,
+              "=ROUND(C51*D51,0)",
+              42683,
+              1,
+              "=ROUND(F51*G51,0)",
+              "=H51-E51",
+              0.45,
+              0.4,
+              "=ROUND(F51*L57,0)",
+              "=ROUND(F51*(J51+K51),0)",
+              "=M51-L51",
+              "Same as item 二"
+            ],
+            [
+              "四",
+              "品質管理費",
+              329613,
+              1,
+              "=ROUND(C52*D52,0)",
+              341457,
+              1,
+              "=ROUND(F52*G52,0)",
+              "=H52-E52",
+              0.45,
+              0.4,
+              "=ROUND(F52*L57,0)",
+              "=ROUND(F52*(J52+K52),0)",
+              "=M52-L52",
+              "Same as item 二"
+            ],
+            [
+              "五",
+              "包商利潤及管理費",
+              1387619,
+              1,
+              "=ROUND(C53*D53,0)",
+              1437480,
+              1,
+              "=ROUND(F53*G53,0)",
+              "=H53-E53",
+              0.45,
+              0.4,
+              "=ROUND(F53*L57,0)",
+              "=ROUND(F53*(J53+K53),0)",
+              "=M53-L53",
+              "Same as item 二"
+            ],
+            [
+              "六",
+              "營造綜合保險費",
+              30000,
+              1,
+              "=ROUND(C54*D54,0)",
+              30000,
+              1,
+              "=ROUND(F54*G54,0)",
+              "=H54-E54",
+              1,
+              0,
+              "=ROUND(F54,0)",
+              "=ROUND(F54*(J54+K54),0)",
+              "=M54-L54",
+              "Claim types 30,000 this period although this-period quantity is 0 and prior quantity is 1"
+            ],
+            [
+              "七",
+              "加值型營業稅",
+              938143,
+              1,
+              "=ROUND(C55*D55,0)",
+              971799,
+              1,
+              "=ROUND(F55*G55,0)",
+              "=H55-E55",
+              0.45,
+              0.4,
+              "=ROUND(SUM(L49:L54)*0.05,0)",
+              "=L55",
+              "=M55-L55",
+              "Claim sets the cumulative amount equal to this period's, so prior VAT reads 0"
+            ],
+            [
+              "合計",
+              "Total, items 一 to 七",
+              "",
+              "",
+              "=SUM(E49:E55)",
+              "",
+              "",
+              "=SUM(H49:H55)",
+              "=H56-E56",
+              "",
+              "",
+              "=SUM(L49:L55)",
+              "=SUM(M49:M55)",
+              "=M56-L56",
+              ""
+            ],
+            [
+              "",
+              "This-period direct progress the claim applies to items 二 to 五",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "=ROUND(L49/H49,2)",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "name": "Recovery_effect",
+          "rows": [
+            [
+              "Effect of the wrong advance base on this claim, and where the 11,977,910 probably comes from"
+            ],
+            [
+              "Line on 請款單(第3次)",
+              "As submitted",
+              "Same form, correct base",
+              "Difference",
+              "Note"
+            ],
+            [
+              "Prior cumulative advance (row 7)",
+              "=Audit!B7",
+              "=Audit!B14",
+              "=C3-B3",
+              ""
+            ],
+            [
+              "This-period valuation the form uses (row 8)",
+              "=Claim_rebuild!L49",
+              "=Claim_rebuild!L49",
+              "=C4-B4",
+              "Direct cost only. The form leaves out items 二 to 七"
+            ],
+            [
+              "5% retention (row 9)",
+              "=-ROUND(B4*0.05,0)",
+              "=-ROUND(C4*0.05,0)",
+              "=C5-B5",
+              ""
+            ],
+            [
+              "Progress the form uses (J8)",
+              "=ROUND(B4/Claim_rebuild!H49,4)",
+              "=ROUND(C4/Claim_rebuild!H49,4)",
+              "=C6-B6",
+              "This period only, not cumulative"
+            ],
+            [
+              "Progress above 20% (J10)",
+              "=B6-0.2",
+              "=C6-0.2",
+              "=C7-B7",
+              ""
+            ],
+            [
+              "Advance recovery (row 10)",
+              "=-ROUND(B3/0.6*B7,0)",
+              "=-ROUND(C3/0.6*C7,0)",
+              "=C8-B8",
+              "The wrong base inflates the deduction"
+            ],
+            [
+              "Payable this period (row 11)",
+              "=B4+B5+B8",
+              "=C4+C5+C8",
+              "=C9-B9",
+              "Column C isolates the base error. It is not an approved payable amount"
+            ],
+            [
+              "Half-release threshold (第八點)",
+              "=Audit!B16",
+              "=Audit!B16",
+              "=C10-B10",
+              ""
+            ],
+            [
+              "This claim's recovery alone passes the threshold?",
+              "=IF(-B8>=B10,\"yes\",\"no\")",
+              "=IF(-C8>=C10,\"yes\",\"no\")",
+              "",
+              "Recovery taken in claims 1-2 is not in the file"
+            ],
+            [
+              "PROGRESS AGAINST THE 20% TO 80% WINDOW (第七點), AS BILLED"
+            ],
+            [
+              "Direct cost billed to date",
+              "=Claim_rebuild!M49",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Share of contract direct cost",
+              "=ROUND(B13/Claim_rebuild!H49,4)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Billed to date, items 一 to 六 plus 5% VAT",
+              "=ROUND(SUM(Claim_rebuild!M49:M54)*(1+Audit!B12),0)",
+              "",
+              "",
+              "VAT recalculated, because the claim drops prior VAT"
+            ],
+            [
+              "Share of the revised contract total",
+              "=ROUND(B15/Claim_rebuild!H56,4)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Share of the original contract price",
+              "=ROUND(B15/Audit!B5,4)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Past the 80% end point on every measure?",
+              "=IF(MIN(B14,B16,B17)>=0.8,\"yes\",\"no\")",
+              "",
+              "",
+              "Before any disallowed items"
+            ],
+            [
+              "TEST: IS THE EXCESS NET CASH PAID ON CLAIMS 1-2? (estimate)"
+            ],
+            [
+              "Direct cost billed before this period",
+              "=Claim_rebuild!N49",
+              "",
+              "",
+              "From the prior quantities on 估驗單(第3次)"
+            ],
+            [
+              "Items 二 to 五 at the claim's prior quantity",
+              "=Claim_rebuild!J50*SUM(Claim_rebuild!H50:H53)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Item 六 insurance, prior quantity 1",
+              "=Claim_rebuild!H54*Claim_rebuild!J54",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Value of claims 1-2 with 5% VAT",
+              "=(B20+B21+B22)*(1+Audit!B12)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Less 5% retention",
+              "=-B23*0.05",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Progress on the original contract price",
+              "=B23/Audit!B5",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Less advance recovery on the correct base",
+              "=-Audit!B14*(B25-0.2)/0.6",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Estimated net paid on claims 1-2",
+              "=ROUND(B23+B24+B26,0)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Overstatement on the claim",
+              "=Audit!B15",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Gap",
+              "=B27-B28",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Gap as a share of the overstatement",
+              "=ROUND(B29/B28,4)",
+              "",
+              "",
+              "Close match. Supports misposted claim payments, but needs the claims 1-2 vouchers to confirm"
+            ],
+            [
+              "CONTRACT-SUM INCREASE BEHIND THE VAT CHANGE (第十點)"
+            ],
+            [
+              "Original contract total",
+              "=Claim_rebuild!E56",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Contract total on 估驗單(第3次)",
+              "=Claim_rebuild!H56",
+              "",
+              "",
+              "No approved change order in the file"
+            ],
+            [
+              "Increase",
+              "=B33-B32",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Increase as a share of the original total",
+              "=ROUND(B34/B32,4)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Increase before tax, items 一 to 六",
+              "=SUM(Claim_rebuild!H49:H54)-SUM(Claim_rebuild!E49:E54)",
+              "",
+              "",
+              ""
+            ],
+            [
+              "5% VAT on that increase",
+              "=ROUND(B36*Audit!B12,0)",
+              "",
+              "",
+              "Equals the Item 七 increase on the Audit sheet"
+            ]
+          ]
+        },
+        {
+          "name": "Findings",
+          "rows": [
+            [
+              "Corrections to put in one notice. 契約第5條(一)2(1)F requires a single notice, so nothing should be held back for a later one."
+            ],
+            [
+              "No.",
+              "Where",
+              "What the claim shows",
+              "Correction needed",
+              "Basis",
+              "Amount involved (TWD)",
+              "What the amount is"
+            ],
+            [
+              "1",
+              "請款單 row 7, prior",
+              "11,977,910 entered as advance against a 5,910,300 cap",
+              "Enter the advance actually paid, no more than 5,910,300, with its voucher. Move the rest to rows 8-10 as claims 1-2 if the vouchers confirm it",
+              "預付款作業規定 第三點; 契約第5條(一)1",
+              "=Audit!B15",
+              "Overstatement"
+            ],
+            [
+              "2",
+              "請款單 row 7, this period",
+              "Linked to 估驗單 J63, so this period's whole valuation reads as new advance",
+              "Enter 0. No new advance is due",
+              "預付款作業規定 第三點",
+              "=Claim_rebuild!L56",
+              "This period's total valuation"
+            ],
+            [
+              "3",
+              "請款單 row 8, this period",
+              "Linked to 估驗單 J56, which is direct cost only",
+              "Link to J63",
+              "契約第5條(一)2(1)A",
+              "=Claim_rebuild!L56-Claim_rebuild!L49",
+              "Items 二 to 七 left out"
+            ],
+            [
+              "4",
+              "請款單 rows 8-10, prior",
+              "Valuation, retention and recovery for claims 1-2 all entered as 0",
+              "Enter the approved claims 1-2 figures",
+              "契約第5條(一)2(2); 預付款作業規定 第七點",
+              "=Claim_rebuild!N49",
+              "Direct cost billed before this period"
+            ],
+            [
+              "5",
+              "請款單 row 10, this period",
+              "Recovery rate taken from this period's progress only",
+              "Use cumulative billing over the contract price. As billed it is past 80%, so the advance still unrecovered falls due, subject to No. 6",
+              "預付款作業規定 第七點",
+              "=-Recovery_effect!B8",
+              "Recovery as submitted"
+            ],
+            [
+              "6",
+              "估驗單 contract total",
+              "Higher than the original contract, with no approved change order in the file",
+              "Attach the approved change order and agreed price table, then do the progress comparison and pause test",
+              "預付款作業規定 第十點; 契約第20條",
+              "=Recovery_effect!B34",
+              "Increase in contract total"
+            ],
+            [
+              "7",
+              "估驗單 一.40 to 一.45",
+              "Billed at 100%. Unit price cells are blank, and item names come from a 詳細表 that is not in the workbook",
+              "Attach agreed prices. If not yet agreed, bill at 80% of the approved budget price",
+              "契約第5條(一)2(4); 第20條(三)",
+              "=SUM(Claim_rebuild!L43:L48)",
+              "Billed this period"
+            ],
+            [
+              "8",
+              "估驗單 item 1 東橋台基礎",
+              "Unit price 252,108 against 207,382 originally. The attached price analysis still totals 207,382",
+              "Attach the basis for the new price",
+              "契約第20條(三)",
+              "=Claim_rebuild!I4",
+              "Increase in the item"
+            ],
+            [
+              "9",
+              "估驗單 items 17, 18, 20 地錨",
+              "Billed at 100%. The claim's own remark says 驗收性未做",
+              "Attach acceptance test records, or bill only the share the contract allows",
+              "契約第5條(一)2(1)C; 2(2)",
+              "=Claim_rebuild!L20+Claim_rebuild!L21+Claim_rebuild!L23",
+              "Billed this period"
+            ],
+            [
+              "10",
+              "估驗單 item 19 地錨",
+              "19 anchors billed earlier. Remark says 地錨例行性試驗未做、驗收性未做",
+              "Same as No. 9",
+              "契約第5條(一)2(1)C; 2(2)",
+              "=Claim_rebuild!N22",
+              "Billed before this period"
+            ],
+            [
+              "11",
+              "估驗單 item 31 地錨荷重計",
+              "2 sets billed. Remark says 未有試驗報告",
+              "Attach the test report",
+              "契約第5條(一)2(1)C",
+              "=Claim_rebuild!L34",
+              "Billed this period"
+            ],
+            [
+              "12",
+              "估驗單 item 六 營造綜合保險費",
+              "Full premium billed this period with quantity 0. Prior quantity is already 1",
+              "Remove it from this period",
+              "契約第5條(一)2(1)A",
+              "=Claim_rebuild!L54",
+              "Billed this period"
+            ],
+            [
+              "13",
+              "估驗單 item 七 加值型營業稅",
+              "Cumulative VAT set equal to this period's, so VAT on claims 1-2 disappears",
+              "Rebuild cumulative VAT from the approved claims",
+              "契約第5條(一)2(1)A",
+              "=ROUND(Claim_rebuild!H55*Claim_rebuild!J55,0)",
+              "VAT at the claim's prior quantity of 0.45"
+            ],
+            [
+              "14",
+              "估驗單 items 二 to 五",
+              "Quantity says 0.40 but the amount is priced at 37%",
+              "Make quantity and amount agree",
+              "契約第5條(一)2(1)A",
+              "=ROUND(Claim_rebuild!K50*SUM(Claim_rebuild!H50:H53),0)-SUM(Claim_rebuild!L50:L53)",
+              "Difference between the two"
+            ],
+            [
+              "15",
+              "Supporting sheet and links",
+              "Unit price analysis is headed 第2次估驗, and 本期實付數 in 估驗單 row 64 links to the 2nd-claim file",
+              "Replace with 3rd-claim support and remove the external link",
+              "契約第5條(一)2(1)A",
+              "",
+              ""
+            ],
+            [
+              "16",
+              "請款單 note 2",
+              "Cites 第5條第(一)款第1目, the advance clause",
+              "Cite 第5條第(一)款第2目, the progress payment clause",
+              "契約第5條(一)2",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "deliverable_markdown_chars": 4204,
+      "deliverable_markdown_sha256": "8260535e20bf716909e8f63bbc83e8a1c682b6734845544ee1fb216d11d6ab76"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c4a2a7c621175688c4805d28035354bcb461cdc94cebd590806a0b4abde9009f"
+  }
+]

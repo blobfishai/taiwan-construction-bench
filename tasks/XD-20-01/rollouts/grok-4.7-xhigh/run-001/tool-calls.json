@@ -1,0 +1,738 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "62a4c6cc3820750da0737ddc47affededed58a1df78a53763ae322b7b3e9b03d"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "520872594eec9cf20fbc8281833325fb7d2822c9e1d0a3810be4542d1682e3a9"
+  },
+  {
+    "seq": 3,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 4,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ad5463f9456ca96c0065eb9dfd5e98e9929f569fb41541c5fcd1d03714e35f01"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "05f3056b06ff8c92ee046238bc43a9c0c7c689005de4c9a2c9c6120ee2c0b366"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "警報",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bf30ba1ef3aec3a98ceb064ced30bf21a6d021a981fcfd7296bd8b35385ec404"
+  },
+  {
+    "seq": 9,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "from datetime import datetime, timedelta\nsaola_start = datetime(2023,8,28)\nsaola_end = datetime(2023,8,31)\nhaikui_start = datetime(2023,9,1)\nhaikui_end = datetime(2023,9,5)\nsaola_days = (saola_end - saola_start).days + 1\nhaikui_days = (haikui_end - haikui_start).days + 1\noverlap_start = max(saola_start, haikui_start)\noverlap_end = min(saola_end, haikui_end)\noverlap = (overlap_end - overlap_start).days + 1 if overlap_end >= overlap_start else 0\nunique = saola_days + haikui_days - overlap\nclaim_start = datetime(2023,9,1,0,0)\nclaim_end = datetime(2023,9,6,0,0)\nsea_start = datetime(2023,9,1,20,30)\nsea_end = datetime(2023,9,5,8,30)\ninter_start = max(claim_start, sea_start)\ninter_end = min(claim_end, sea_end)\ninter_hours = (inter_end - inter_start).total_seconds()/3600 if inter_end > inter_start else 0\nclaim_hours = (claim_end - claim_start).total_seconds()/3600\noutside = claim_hours - inter_hours\nland_start = datetime(2023,9,2,11,30)\nland_end = datetime(2023,9,5,5,30)\nfull_days = []\nd = haikui_start\nwhile d <= haikui_end:\n    day_start = datetime(d.year, d.month, d.day)\n    day_end = day_start + timedelta(days=1)\n    covered = land_start <= day_start and land_end >= day_end\n    full_days.append((d.date().isoformat(), covered))\n    d += timedelta(days=1)\n(unique, saola_days, haikui_days, overlap, claim_hours, inter_hours, outside, full_days, sum(1 for _,c in full_days if c))"
+    },
+    "ok": false,
+    "error": "calc_error:invalid syntax (<unknown>, line 1)",
+    "output_sha256": "011c911bac370c543431b434b5b587d61049183a73cc3aa75a4ae90240f9d6c5"
+  },
+  {
+    "seq": 10,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "date_diff_days(date(2023,8,28), date(2023,8,31))",
+      "variables": {}
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d2414a2aa3bbe8ac01493516287122d3c28cea16f96e5bb29ea52e13cf8913ff"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "同意",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "23951ee6ba151bdc1a71470549df99d523aab064f925147221fe6c1a31a8b34b"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "2023-09",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "47c250a7beb134b89fbf7be7abf9ad68249dcdb322c946a173ab722d1480d094"
+  },
+  {
+    "seq": 13,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(datetime(2023,9,1,20,30) - datetime(2023,9,1)).total_seconds()/3600 + (datetime(2023,9,6) - datetime(2023,9,5,8,30)).total_seconds()/3600"
+    },
+    "ok": false,
+    "error": "calc_error:unknown_identifier:datetime",
+    "output_sha256": "d2d14c85a6e4da6bc9b934d706f5dfa15388a812f2f281fc16b01638aac6d225"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "蘇拉",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c59f48866d566b5756a49508f7f3cf23d4d9c166db3f3cbc69be1b985769690b"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "公告",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c50cd14559ed91fb0284231919a7a5fa785f3a8ec6e5ef96221e0986b703b732"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "第7條",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f0f992e003e90107bb7e445cb6677bc0d17d92db75635055a08a3e8c91dbf3fc"
+  },
+  {
+    "seq": 17,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "((date(2023,9,1) + timedelta(hours=20, minutes=30)) - date(2023,9,1)).total_seconds()/3600 + (date(2023,9,6) - (date(2023,9,5) + timedelta(hours=8, minutes=30))).total_seconds()/3600"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aa3ef1573618e576e039bb2dfd340d6c187a5dfb2c2c21bb0c1b048cd0520115"
+  },
+  {
+    "seq": 18,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(5*1440 - (min(5*1440, 4*1440 + 8*60 + 30) - max(0, 0*1440 + 20*60 + 30)))/60"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "43855f2e3805aad720296e393992bc7fca64a88c5a2f10b451072b20eb81d144"
+  },
+  {
+    "seq": 19,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "date_diff_days(date(2023,8,28), date(2023,8,31)) + 1 + date_diff_days(date(2023,9,1), date(2023,9,5)) + 1 - max(0, date_diff_days(max(date(2023,8,28), date(2023,9,1)), min(date(2023,8,31), date(2023,9,5))) + 1)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "90314c91e3f4b8baece07a2a04c08ed8e6a73828e8d95ae1d0f4d781af748c9e"
+  },
+  {
+    "seq": 20,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([1 if (1*1440+11*60+30) <= i*1440 and (4*1440+5*60+30) >= (i+1)*1440 else 0 for i in range(5)])"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "41e4d34cbf53db3ec730b8e276877e510418eda4829bbcabef33a27f25a0126e"
+  },
+  {
+    "seq": 21,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(1 if (1440+11*60+30)<=0 and (4*1440+5*60+30)>=1440 else 0)+(1 if (1440+11*60+30)<=1440 and (4*1440+5*60+30)>=2880 else 0)+(1 if (1440+11*60+30)<=2880 and (4*1440+5*60+30)>=4320 else 0)+(1 if (1440+11*60+30)<=4320 and (4*1440+5*60+30)>=5760 else 0)+(1 if (1440+11*60+30)<=5760 and (4*1440+5*60+30)>=7200 else 0)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4c0e6b1ea1eb38d3016054db0e5d516d388c709fd1f0ada789b887618b67a8c6"
+  },
+  {
+    "seq": 22,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "date_diff_days(date(2023,8,28), date(2023,8,31))+1"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "491392136effbe64c2af2eb6ea5ec05ff486b58b6d0cbf6a397f2fef6acfceb1"
+  },
+  {
+    "seq": 23,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-20-01-RFI1",
+      "subject": "請提供蘇拉颱風中央氣象局颱風警報發佈概況表並書面確認得登載核定不計工期清冊之日期",
+      "recipient_role": "AGENCY_PM",
+      "ruling_code": "契約第7條第3款",
+      "rationale": "截至民國112年9月15日，東岳營造有限公司岳字第1120907001號函（112年9月7日）就「112年八通關越道東段設施整修工程」申請蘇拉颱風不計工期，期間為112年8月28日至8月31日共四天。該函發文者為承商，主旨載「請准予同意不計工期」，係依工程採購契約第7條第3款提出之申請，尚非機關明示同意。說明2可查公告日期為112年8月28日營玉園字第1121008083號，但公告全文不在卷，不得擔作不計工期之核定。說明3稱檢附中央氣象局颱風警報發佈概況表，卷內並無蘇拉之海上、陸上警報起訖時刻；另函附件時刻標明為海葵（HAIKUI），不得移作蘇拉證據。天氣涵蓋與契約不計工期權源應分開記載，未經書面確認之日期不得登載核定不計工期清冊。請提供蘇拉颱風中央氣象局颱風警報發佈概況表（含警報發佈與解除時刻），並書面確認得登載核定不計工期清冊之日期。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "028556417e2ced57ce0ccdeca1fccb909ed11b0b0e19af3d9446203cdab6b9ca"
+  },
+  {
+    "seq": 24,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "batong_saola_haikui_unique_claim_days": 9,
+        "batong_haikui_claim_outside_sea_warning_hours": 36,
+        "batong_haikui_full_land_warning_claim_days": 2,
+        "batong_saola_notice_warning_evidence_status": "公告日期可查、警報起訖待核",
+        "batong_two_typhoons_express_consent_register": "兩案均未見明示同意",
+        "citations": [
+          {
+            "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+            "quote": "東段設施整修工程」因受「蘇拉」颱風影響，申請於112"
+          },
+          {
+            "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+            "quote": "年8月28日至8月31日共四天不計工期案，請准予同意不"
+          },
+          {
+            "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+            "quote": "計工期，請查照。"
+          },
+          {
+            "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+            "quote": "1、 依據工程採購契約第7條第3款辦理。"
+          },
+          {
+            "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+            "quote": "2、依據112年8月28日營玉園字第1121008083公告辦理。"
+          },
+          {
+            "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+            "quote": "3、檢附中央氣象局颱風警報發布概況表。"
+          },
+          {
+            "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+            "quote": "東岳營造有限公司"
+          },
+          {
+            "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+            "quote": "受文者：[REDACTED_PERSON]建築師事務所"
+          },
+          {
+            "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+            "quote": "副本：玉山國家公園管理處"
+          },
+          {
+            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+            "quote": "東段設施整修工程」因受「海葵」颱風影響，申請於112"
+          },
+          {
+            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+            "quote": "年9月1日至9月5日共五天不計工期案，請准予同意不"
+          },
+          {
+            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+            "quote": "計工期，請查照。"
+          },
+          {
+            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+            "quote": "1、 依據工程採購契約第7條第3款辦理。"
+          },
+          {
+            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+            "quote": "2、檢附中央氣象局颱風警報發布概況表。"
+          },
+          {
+            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+            "quote": "東岳營造有限公司"
+          },
+          {
+            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+            "quote": "副本：玉山國家公園管理處"
+          },
+          {
+            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+            "quote": "海葵 （HAIKUI）"
+          },
+          {
+            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+            "quote": "海上2023-09-01 20:30:00"
+          },
+          {
+            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+            "quote": "陸上2023-09-02 11:30:00"
+          },
+          {
+            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+            "quote": "陸上 2023-09-05 05:30:00"
+          },
+          {
+            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+            "quote": "海上2023-09-05 08:30:00"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Findings",
+          "rows": [
+            [
+              "project",
+              "112年八通關越道東段設施整修工程"
+            ],
+            [
+              "as_of_date",
+              "2023-09-15"
+            ],
+            [
+              "contract_clause",
+              "工程採購契約第7條第3款"
+            ],
+            [
+              "record_separation",
+              "天氣涵蓋與契約不計工期權源分開記載"
+            ],
+            [
+              "check_key",
+              "value",
+              "class"
+            ],
+            [
+              "batong_saola_haikui_unique_claim_days",
+              "=Claims!B11+Claims!C11-Claims!B13",
+              "requested calendar days"
+            ],
+            [
+              "batong_haikui_claim_outside_sea_warning_hours",
+              "=Warning!B12/60",
+              "weather hours outside sea warning"
+            ],
+            [
+              "batong_haikui_full_land_warning_claim_days",
+              "=Warning!D16+Warning!D17+Warning!D18+Warning!D19+Warning!D20",
+              "weather full civil dates"
+            ],
+            [
+              "batong_saola_notice_warning_evidence_status",
+              "=Evidence!B6",
+              "exhibit audit"
+            ],
+            [
+              "batong_two_typhoons_express_consent_register",
+              "=Evidence!B13",
+              "contractual entitlement"
+            ],
+            [
+              "approved_register_days_separate_from_weather",
+              "=IF(B10=\"兩案均未見明示同意\",0,IF(B10=\"僅蘇拉見明示同意\",Claims!B11,IF(B10=\"僅海葵見明示同意\",Claims!C11,Claims!B14)))",
+              "entitlement days not weather"
+            ]
+          ]
+        },
+        {
+          "name": "Claims",
+          "rows": [
+            [
+              "item",
+              "saola",
+              "haikui",
+              "note"
+            ],
+            [
+              "roc_year",
+              "112",
+              "112",
+              "函載民國112年"
+            ],
+            [
+              "gregorian_year",
+              "=(B2+0)+1911",
+              "=(C2+0)+1911",
+              "西元等於民國加1911"
+            ],
+            [
+              "claim_start_month",
+              "8",
+              "9",
+              "蘇拉8月28日；海葵9月1日"
+            ],
+            [
+              "claim_start_day",
+              "28",
+              "1",
+              ""
+            ],
+            [
+              "claim_end_month",
+              "8",
+              "9",
+              "蘇拉8月31日；海葵9月5日"
+            ],
+            [
+              "claim_end_day",
+              "31",
+              "5",
+              ""
+            ],
+            [
+              "stated_duration_days",
+              "4",
+              "5",
+              "函載共四天、共五天"
+            ],
+            [
+              "claim_start_date",
+              "=DATE((B3+0),(B4+0),(B5+0))",
+              "=DATE((C3+0),(C4+0),(C5+0))",
+              "含首日"
+            ],
+            [
+              "claim_end_date",
+              "=DATE((B3+0),(B6+0),(B7+0))",
+              "=DATE((C3+0),(C6+0),(C7+0))",
+              "含末日"
+            ],
+            [
+              "inclusive_calendar_days",
+              "=B10-B9+1",
+              "=C10-C9+1",
+              "與所載天數核對"
+            ],
+            [
+              "stated_minus_inclusive",
+              "=(B8+0)-B11",
+              "=(C8+0)-C11",
+              "零表示期間與天數相符"
+            ],
+            [
+              "overlap_days",
+              "=MAX(0,MIN(B10,C10)-MAX(B9,C9)+1)",
+              "",
+              "重疊日只計一次"
+            ],
+            [
+              "batong_saola_haikui_unique_claim_days",
+              "=B11+C11-B13",
+              "",
+              "兩案聯集日曆日"
+            ],
+            [
+              "saola_letter",
+              "岳字第1120907001號",
+              "112年9月7日",
+              "東岳營造申請"
+            ],
+            [
+              "haikui_letter",
+              "岳字第1120911001號",
+              "112年9月11日",
+              "東岳營造申請"
+            ],
+            [
+              "saola_notice",
+              "112年8月28日",
+              "營玉園字第1121008083公告",
+              "公告日期可查；全文不在卷"
+            ]
+          ]
+        },
+        {
+          "name": "Warning",
+          "rows": [
+            [
+              "field",
+              "month",
+              "day",
+              "hour",
+              "minute"
+            ],
+            [
+              "sea_warning_start",
+              "9",
+              "1",
+              "20",
+              "30"
+            ],
+            [
+              "sea_warning_end",
+              "9",
+              "5",
+              "8",
+              "30"
+            ],
+            [
+              "land_warning_start",
+              "9",
+              "2",
+              "11",
+              "30"
+            ],
+            [
+              "land_warning_end",
+              "9",
+              "5",
+              "5",
+              "30"
+            ],
+            [
+              "claim_window_start_date",
+              "=Claims!C9",
+              "",
+              "",
+              "海葵申請首日零時"
+            ],
+            [
+              "claim_window_end_exclusive",
+              "=Claims!C10+1",
+              "",
+              "",
+              "末日之次日零時"
+            ],
+            [
+              "claim_window_minutes",
+              "=(B7-B6)*1440",
+              "",
+              "",
+              "完整日曆區間分鐘"
+            ],
+            [
+              "sea_start_minutes",
+              "=(DATE((Claims!C3+0),(B2+0),(C2+0))-B6)*1440+(D2+0)*60+(E2+0)",
+              "",
+              "",
+              "海上發布"
+            ],
+            [
+              "sea_end_minutes",
+              "=(DATE((Claims!C3+0),(B3+0),(C3+0))-B6)*1440+(D3+0)*60+(E3+0)",
+              "",
+              "",
+              "海上解除"
+            ],
+            [
+              "sea_overlap_minutes",
+              "=MAX(0,MIN(B8,B10)-MAX(0,B9))",
+              "",
+              "",
+              "申請區間與海上警報重疊"
+            ],
+            [
+              "outside_sea_warning_minutes",
+              "=B8-B11",
+              "",
+              "",
+              "保留分鐘"
+            ],
+            [
+              "batong_haikui_claim_outside_sea_warning_hours",
+              "=B12/60",
+              "",
+              "",
+              "整除為小時"
+            ],
+            [
+              "land_start_minutes",
+              "=(DATE((Claims!C3+0),(B4+0),(C4+0))-B6)*1440+(D4+0)*60+(E4+0)",
+              "",
+              "",
+              "陸上發布"
+            ],
+            [
+              "land_end_minutes",
+              "=(DATE((Claims!C3+0),(B5+0),(C5+0))-B6)*1440+(D5+0)*60+(E5+0)",
+              "",
+              "",
+              "陸上解除"
+            ],
+            [
+              "0",
+              "=(A16+0)*1440",
+              "=(A16+0+1)*1440",
+              "=IF(AND($B$14<=B16,$B$15>=C16),1,0)",
+              "index start_min end_min full_flag"
+            ],
+            [
+              "1",
+              "=(A17+0)*1440",
+              "=(A17+0+1)*1440",
+              "=IF(AND($B$14<=B17,$B$15>=C17),1,0)",
+              ""
+            ],
+            [
+              "2",
+              "=(A18+0)*1440",
+              "=(A18+0+1)*1440",
+              "=IF(AND($B$14<=B18,$B$15>=C18),1,0)",
+              ""
+            ],
+            [
+              "3",
+              "=(A19+0)*1440",
+              "=(A19+0+1)*1440",
+              "=IF(AND($B$14<=B19,$B$15>=C19),1,0)",
+              ""
+            ],
+            [
+              "4",
+              "=(A20+0)*1440",
+              "=(A20+0+1)*1440",
+              "=IF(AND($B$14<=B20,$B$15>=C20),1,0)",
+              ""
+            ],
+            [
+              "batong_haikui_full_land_warning_claim_days",
+              "=D16+D17+D18+D19+D20",
+              "",
+              "",
+              "僅完整民事日"
+            ],
+            [
+              "hours_edge_crosscheck",
+              "=IF(ABS(B13-(MAX(0,B9)+MAX(0,B8-B10))/60)<0.000001,1,0)",
+              "",
+              "",
+              "1表示邊界加總與重疊法一致"
+            ]
+          ]
+        },
+        {
+          "name": "Evidence",
+          "rows": [
+            [
+              "input",
+              "value",
+              "note"
+            ],
+            [
+              "saola_announcement_date_identifiable",
+              "1",
+              "說明2載明112年8月28日營玉園字第1121008083公告"
+            ],
+            [
+              "saola_warning_start_in_named_exhibit",
+              "0",
+              "蘇拉函無警報起時"
+            ],
+            [
+              "saola_warning_end_in_named_exhibit",
+              "0",
+              "卷內時刻標明海葵HAIKUI，不得移用"
+            ],
+            [
+              "saola_both_timestamps_verifiable",
+              "=IF(AND((B3+0)=1,(B4+0)=1),1,0)",
+              "起訖須同屬蘇拉且均在卷"
+            ],
+            [
+              "batong_saola_notice_warning_evidence_status",
+              "=IF(AND((B2+0)=1,B5=1),\"公告日期可查、警報起訖可核\",IF(AND((B2+0)=1,B5=0),\"公告日期可查、警報起訖待核\",IF(AND((B2+0)=0,B5=1),\"公告日期待查、警報起訖可核\",\"公告日期待查、警報起訖待核\")))",
+              ""
+            ],
+            [
+              "saola_issuer_is_agency",
+              "0",
+              "發文者為東岳營造有限公司"
+            ],
+            [
+              "saola_wording_is_express_grant",
+              "0",
+              "請准予同意係請求，非同意"
+            ],
+            [
+              "haikui_issuer_is_agency",
+              "0",
+              "發文者為東岳營造有限公司"
+            ],
+            [
+              "haikui_wording_is_express_grant",
+              "0",
+              "請准予同意係請求，非同意"
+            ],
+            [
+              "saola_express_consent",
+              "=IF(AND((B7+0)=1,(B8+0)=1),1,0)",
+              "須機關發文且為明示同意"
+            ],
+            [
+              "haikui_express_consent",
+              "=IF(AND((B9+0)=1,(B10+0)=1),1,0)",
+              "須機關發文且為明示同意"
+            ],
+            [
+              "batong_two_typhoons_express_consent_register",
+              "=IF(AND(B11=1,B12=1),\"兩案均見明示同意\",IF(AND(B11=1,B12=0),\"僅蘇拉見明示同意\",IF(AND(B11=0,B12=1),\"僅海葵見明示同意\",\"兩案均未見明示同意\")))",
+              "截至2023-09-15"
+            ]
+          ]
+        }
+      ],
+      "deliverable_markdown_chars": 922,
+      "deliverable_markdown_sha256": "d68795689a70059d32c25cfd56f22d16460ba19b7592464d121b01e8b01346d5"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a9f0753200907cd8debd8f46cb7aba25dc054633898448add0eaef2e2f722621"
+  }
+]

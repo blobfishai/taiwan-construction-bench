@@ -1,23 +1,33 @@
 {
-  "osha_fulltime_level1_unit_required": false,
-  "osha_required_specialists_count": 1,
-  "wbgt_rest_protocol_triggered": false,
+  "changliang_dual_hat_plan_disposition": "reject_for_revision",
+  "changliang_dedicated_staff_headcount": 2,
+  "changliang_major_osha_violation_retention_pct": 10,
+  "changliang_heat_monitoring_plan_status": "weather_index_only_no_monitoring",
+  "changliang_plan_inapplicable_items_count": 3,
   "citations": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-      "quote": "工程專案審核基本資料表（XD-39-01）"
+      "file": "drive/19.施工規範(merger)_redacted.txt",
+      "quote": "（五）勞安衛生人員：1 名，不得兼任，取得中央主管機關認可之「勞工安全衛生管理人"
     },
     {
-      "file": "drive/03-卓溪古風崙天秀巒射耳祭場職安告示牌.pdf",
-      "quote": "(Labor Safety & Health Signboard) 年 月 日"
+      "file": "drive/19.施工規範(merger)_redacted.txt",
+      "quote": "工地負責人亦不得擔任其他「品管工程」或「勞安衛生」等人員"
     },
     {
-      "file": "inbox/01-1140708-玉環字第1141005741-加強防災防汛準備.pdf",
-      "quote": "內政部國家公園署玉山國家公園管理處 函"
+      "file": "drive/03.工程契約_redacted.txt",
+      "quote": "該項估驗款每期均應扣除5%作為保留款"
     },
     {
-      "file": "inbox/02-1140708-玉環字第1141005741-颱風來襲加強防災防汛.pdf",
-      "quote": "內政部國家公園署玉山國家公園管理處 函"
+      "file": "drive/03.工程契約_redacted.txt",
+      "quote": "安或環保規定且情節重大者，機關得將估驗計價保留款提高為"
+    },
+    {
+      "file": "drive/職安計畫1218_redacted.txt",
+      "quote": "措施： 提供陰涼休息處、充足飲用水及食鹽。監測氣象局之「熱指數」，當指數過高時應增加休息頻率。"
+    },
+    {
+      "file": "inbox/1141218-1141218001號-檢送計劃書.docx",
+      "quote": "主旨：檢送本公司承攬 貴院辦理之「114年度玉里分院長良園區圍牆整建工程」施工及品質計畫、職業安全衛生管理計畫一式三份，請 查照。"
     }
   ]
 }

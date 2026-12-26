@@ -1,0 +1,105 @@
+{
+  "task_id": "XD-50-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "letter",
+  "parts": {
+    "answers": true,
+    "letter": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": null,
+  "memo_passed": true,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "settled_price_discrepancy_twd": {
+        "passed": true,
+        "expected": 2952,
+        "got": 2952,
+        "type": "integer"
+      },
+      "warranty_bond_corrected_twd": {
+        "passed": true,
+        "expected": 265108,
+        "got": 265108,
+        "type": "integer"
+      },
+      "warranty_bond_adjustment_delta_twd": {
+        "passed": true,
+        "expected": 89,
+        "got": 89,
+        "type": "integer"
+      },
+      "non_structural_warranty_period_gap_years": {
+        "passed": true,
+        "expected": 1,
+        "got": 1,
+        "type": "integer"
+      },
+      "warranty_package_review_disposition": {
+        "passed": true,
+        "expected": "conditional_hold_for_reissue",
+        "got": "conditional_hold_for_reissue",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 14,
+    "distinct_cited_files": [
+      "03.工程契約_redacted.txt",
+      "1150910001-修正保固金額.docx",
+      "1150910001-修正保固金額_redacted.txt",
+      "19.施工規範(merger)_redacted.txt",
+      "長良-保固切結書.pdf"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "settled_price_discrepancy_twd": true,
+      "warranty_bond_corrected_twd": true,
+      "warranty_bond_adjustment_delta_twd": true,
+      "non_structural_warranty_period_gap_years": true,
+      "warranty_package_review_disposition": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "memo": {
+    "passed": true,
+    "reason": "",
+    "lines": 54,
+    "not_stated": [],
+    "contradicted": []
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

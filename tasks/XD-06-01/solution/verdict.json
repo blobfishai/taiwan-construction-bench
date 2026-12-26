@@ -1,25 +1,33 @@
 {
-  "pcc_table2_design_cap_twd": 460333,
-  "pcc_table2_supervision_cap_twd": 359905,
-  "agency_eng_mgmt_fee_cap_twd": 200250,
-  "tax_exclusive_base_twd": 7952381,
-  "contractor_stamp_tax_twd": 7952,
+  "batong_two_change_gross_award_reconciliation": 101913,
+  "batong_typhoon_items_before_tax_adjustments": 703931,
+  "batong_joint_agreement_increment_ex_vat": 771346,
+  "batong_oct12_combined_deed_stamp_due": 771,
+  "batong_joint_deed_stamp_clause_continuity": "both_parties_continue",
   "citations": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-      "quote": "工程專案審核基本資料表（XD-06-01）"
+      "file": "drive/2決標公告_redacted.txt",
+      "quote": "標案名稱       112年八通關越道東段設施整修工程第1次變更設計新增工作項目限制性招標議"
     },
     {
-      "file": "drive/01-3.契約文件及效力.pdf",
-      "quote": "招標機關：臺東縣延平鄉公所（以下簡稱機關）及得標廠商：東岳營造有限"
+      "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+      "quote": "3..第一次及第二次變更議價後增加預算金額= 809,913元"
     },
     {
-      "file": "drive/02-東岳-武陵_追加_2.pdf",
-      "quote": "客戶名稱：東岳營造有限公司"
+      "file": "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx",
+      "quote": "工程品質管制作業費、職業安全衛生管理費、承包商管理費及利潤、營造綜合保險、營業稅...等 依比例調整 增加金額 =105,982元"
     },
     {
-      "file": "inbox/03-1131216-延鄉財字第1130018947-訂於1131217下午14時第一次契約變更議價_.pdf",
-      "quote": "地址：953嘉東縣延平鄉桃源村昇平路一號"
+      "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+      "quote": "本工程以本處（原契約編號：112-d10）之原訂條款繼續有效，"
+    },
+    {
+      "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+      "quote": "本次契約變更加價為新台幣 809,913_元整。\n本次契約變更後總價為新台幣 8,689,913_元整。"
+    },
+    {
+      "file": "drive/01工程採購契約1120411-f1.docx",
+      "quote": "經雙方代表人或其授權人簽署契約正本2份，機關及廠商各執1份，並由雙方各依印花稅法之規定繳納印花稅。"
     }
   ]
 }

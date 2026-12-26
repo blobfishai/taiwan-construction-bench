@@ -1,0 +1,103 @@
+{
+  "task_id": "XD-36-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "letter",
+  "parts": {
+    "answers": true,
+    "letter": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": null,
+  "memo_passed": true,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "changliang_march_expenditure_shortfall_twd": {
+        "passed": true,
+        "expected": 4172080,
+        "got": 4172080,
+        "type": "integer"
+      },
+      "changliang_remaining_days_audit_to_completion": {
+        "passed": true,
+        "expected": 18,
+        "got": 18,
+        "type": "integer"
+      },
+      "changliang_supervisor_recorded_deduction_points": {
+        "passed": true,
+        "expected": 4,
+        "got": 4,
+        "type": "integer"
+      },
+      "changliang_contractor_workstream_defects_total": {
+        "passed": true,
+        "expected": 13,
+        "got": 13,
+        "type": "integer"
+      },
+      "changliang_audit_rectification_submittal_disposition": {
+        "passed": true,
+        "expected": "reject_incomplete_draft",
+        "got": "reject_incomplete_draft",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 20,
+    "distinct_cited_files": [
+      "1150313 北總玉醫秘字第1159902388號-1150429查核全院區路面及排水設施改善工程(B區)及114年度_redacted.txt",
+      "2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+      "改善-長良.docx"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "changliang_march_expenditure_shortfall_twd": true,
+      "changliang_remaining_days_audit_to_completion": true,
+      "changliang_supervisor_recorded_deduction_points": true,
+      "changliang_contractor_workstream_defects_total": true,
+      "changliang_audit_rectification_submittal_disposition": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "memo": {
+    "passed": true,
+    "reason": "",
+    "lines": 62,
+    "not_stated": [],
+    "contradicted": []
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

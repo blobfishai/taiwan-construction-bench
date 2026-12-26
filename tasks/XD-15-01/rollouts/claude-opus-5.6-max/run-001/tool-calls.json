@@ -1,0 +1,879 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "0be0bac5f056bbe1fa3cb2c7260285b04acff98315c6a719ce06d459df0aa8a9"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "174b2301240bff57ac1df14101dc39d7e7a65d2a470013915aaf598757b28f81"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "598f34a8af058826f7467081e444bd275054999a8839cc0a36447ad7319d0738"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f4c76c85cd5f343c4ef86ae15f105144b497e44b5d2fe0d7c97ee311624d426a"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fb8b32266536d7f75b73c952978814c1449f31167332ff982aa121a741fd3d9b"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "866793686f2068e55fb630f7d516688766e02bc34c7ec5947b36049a78049e19"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fde3995315a6afcd1e82b1f101754a267c229b9ffa8df837dd7926fb8e1816ef"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "074a5d7578230b2e1dd0bd94f774d0dc4a32bd695d95109eee366e0b6529f56b"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+      "limit": 80,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f7f658021027797d4145bbe64e052c7bb8fc84e752478319f23b29d7daefff33"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "23b9305b78b32cff5bc04484f54f032aa7da9afece64214d03acee597102ca09"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cfdb8623c0f3ddd1534b765f63d0303546b9ae364ddef0256c6acbb05d7805c9"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cf2b0be84574d3fa350dbe2df99d1f26f3f6f8c9bcf786e99b57c84211c1477b"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 80,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c4e5827c4428035ef07e608763be6fe96061d397393ef2d007ac426eb12aa387"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 80,
+      "offset": 320
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ed842d582c80ca4e764aafffe18102ea63180281346ca52bca3201178fe4d273"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 80,
+      "offset": 400
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "04ded8856ab145e94791f5524590d3f77cbb4318d04556582a449424103f0edc"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 80,
+      "offset": 480
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7029e7ba1fc02d24a0e658ab62bb4236c9189179a701e0b977b12d2daa64d574"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 80,
+      "offset": 560
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8e6accc8685bc2664872920f9e51fd31c29a0be1c8df4abe7391c510cebb052d"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 80,
+      "offset": 640
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4f1b10cd95d41e7e13e2b24fb9a6b83886bbbeb1032299d6fc603bdd11bbf35a"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 80,
+      "offset": 720
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "764902282263990b887c669f34a24c60d101e3bd2770b94fcf5a3b5b02d31271"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 80,
+      "offset": 800
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "540ca19219b4f8278e2eb6c90d40ad40a5f4e65c149a6edae5f3d17290850177"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 80,
+      "offset": 880
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bbd1af6179ee0500e7863b89b1c23bdcfb8b40e6b11b83eaf388cb829efa12f2"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 80,
+      "offset": 960
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "af2c0f7eee5535424f2f59f0ce890fd11531d0d2f07b55770f0e5aec4b7658bb"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "植筋",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "627b245488c003ad9340325d23f79f676da63cd3ddabae8371e43afca4e7ee05"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "圖號： D",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "76077bc0daa63939d78211563bfb7a0cd7dfec9d7e031fb8c9d9b26311d07051"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "D03",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4972a4a17bc9347e7dcd6c9ea301d4c9fbc81a41f417c524b0781d722da3a20e"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "D06",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "53e4c6248ac9b8ca6cbea06d79b395dd6a898b20e3c5e9b67790c73ab5447f43"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "locator": "line:1609"
+    },
+    "ok": false,
+    "error": "locator_not_found: line:1609",
+    "output_sha256": "6a91286cbe3a38594fa1ddcbd269a0940cc050cf3b6d4544f0229c9c9577e0d0"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "limit": 80,
+      "offset": 1034
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8699f6877e996e35f3350d1671ca2da23487e9ea1a38c4e4c7550d5f2c74739d"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+      "page": 1
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "格子梁",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e1eff77918fa79892d133644b3128910188a865059b1dfe394ed0cc1799fa6a3"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "格梁",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "191a9197c46af7b9bd5b916f0df8c36a5571dd29e0e48d002dcf1517f44791c5"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "格樑",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "998f93b35d0ee4c75c1ed3834e7da3dd66ebca0a5c496def611138bf7a2c180b"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "擋土牆",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "558bd3dca690fd05bc8934782307378221fb891e255a0adce553f264da89415e"
+  },
+  {
+    "seq": 38,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "#6",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c014345e9010131995db9c511b51f9924fbdb6e527b9446c0decb594e4e49df1"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "D19",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3b9dd7b38429b8c7435a4811e035a16b42aa6f39ee2d030d3ed5b917c48f6b70"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "D-0",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4861a5fc14a335f8a73bd3966a6674985286f16649f909a397de7a3001661afc"
+  },
+  {
+    "seq": 41,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "拉拔",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b1c8aa775fe639c06cd0d909a1f8acab0cf19f58e3c828ca22184c12ceeb2b69"
+  },
+  {
+    "seq": 42,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "深度",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5620a9e0fda494f19704b8942a27fc566b9ae472e0a6b8349a98b9ca601715d4"
+  },
+  {
+    "seq": 43,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "釋疑",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7040b9a0135e4d532704c98fe8662f98d6bb794a2f3fad5a8923e492d7579c57"
+  },
+  {
+    "seq": 44,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "請示",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "629b573af76ec9ee1fddd34a419076e462527c3bc0abcd55d823a4d1c223f1fd"
+  },
+  {
+    "seq": 45,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "圖說不明",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "916d18e38c59160b3e13976cf62030726198572e547fe11af22e77aeb7890d0e"
+  },
+  {
+    "seq": 46,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "變更設計",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5d48536f2d9a5ff030725be4e1676d7b6276082e5aa2b20d5755de4c5d7624dd"
+  },
+  {
+    "seq": 47,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "備查",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f766be7c17f30cb278a2528d588e1d13118a948696ffbc2ab06e527a39d52810"
+  },
+  {
+    "seq": 48,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "送審",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "52f6aa9dff76f63c1147df760c50196ff53b02f0904ea44f193ae3ec27b60c7a"
+  },
+  {
+    "seq": 49,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "圖號：",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d23561300dba1e6b9a210df459e9424ae143b0b753435b07af6122bb9f947987"
+  },
+  {
+    "seq": 50,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "詳圖D",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "28a65e749b9adb9704c553a31468d8aca846186654e9a2dbbc52ccd263d3950e"
+  },
+  {
+    "seq": 51,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "查驗",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9b677088cb3ac1c3462a7d070451d053a13844b26bec996cfd2b7849e2ae133b"
+  },
+  {
+    "seq": 52,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "錨栓",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1a2c20de4cc051e7a8052d20913eec792df63381dc02b60724a069b8efa11bd9"
+  },
+  {
+    "seq": 53,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "locator": "line:18"
+    },
+    "ok": false,
+    "error": "locator_not_found: line:18",
+    "output_sha256": "ef6d5781dcb6d4a4edc257d7dd663fb2b85561a353a7167fdc3c8b18db1ce9fb"
+  },
+  {
+    "seq": 54,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/44工程設計圖說_redacted.txt",
+      "locator": "line:28"
+    },
+    "ok": false,
+    "error": "locator_not_found: line:28",
+    "output_sha256": "4a4b81289eaff069e9f314ecadffec10457173f27448c73ad92f4b25531add6e"
+  },
+  {
+    "seq": 55,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{'d03_each': [max(25-m,0) for m in (16,21,26)], 'd03_total': sum(max(25-m,0) for m in (16,21,26)), 'd03_max': max(max(25-m,0) for m in (16,21,26)), 'd06_each': [max(30-m,0) for m in (16,21,26)], 'd06_total': sum(max(30-m,0) for m in (16,21,26)), 'd06_max': max(max(30-m,0) for m in (16,21,26)), 'net_offset_trap_d03': sum(25-m for m in (16,21,26))}"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "51ba7bb3a2c6dfc0f2e8fd5ca4d0477a24f930bd9a21aec2aec9e8eae32d09a0"
+  },
+  {
+    "seq": 56,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{'meeting_iso': roc_to_iso('107.12.04'), 'audit_iso': roc_to_iso('107.12.22'), 'days_between': date_diff_days('2018-12-04','2018-12-22'), 'meeting_weekday_mon0': date(2018,12,4).weekday(), 'filename_date_weekday_mon0': date(2018,11,4).weekday()}"
+    },
+    "ok": false,
+    "error": "calc_error:_roc_to_iso() missing 2 required positional arguments: 'month' and 'day'",
+    "output_sha256": "be7dbae67ad9f33c63c37219769394441d6fbf85a2398ed276881f6216d1cf5b"
+  },
+  {
+    "seq": 57,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "max(d-a,0) + max(d-b,0) + max(d-c,0)",
+      "variables": {
+        "d": 25,
+        "a": 16,
+        "b": 21,
+        "c": 26
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "63b8302fb4b6768bb0ae41f07d1c969b57453514c96896f9339cf5b3dced847c"
+  },
+  {
+    "seq": 58,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "max(max(d-a,0), max(d-b,0), max(d-c,0))",
+      "variables": {
+        "d": 30,
+        "a": 16,
+        "b": 21,
+        "c": 26
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2410ab508baab803d8d70880d0d71f5c20460a26b5347f173f2ddf96a38830db"
+  },
+  {
+    "seq": 59,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(max(25-16,0), max(25-21,0), max(25-26,0), max(30-16,0), max(30-21,0), max(30-26,0), max(30-16,0)+max(30-21,0)+max(30-26,0), (25-16)+(25-21)+(25-26))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "37e8d255b5cd5bc4638eb2c3641a8b2989e1a4e5dc310c78e27c1f055e3f8b86"
+  },
+  {
+    "seq": 60,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(roc_to_iso(107,12,4), roc_to_iso(107,12,22), date_diff_days('2018-12-04','2018-12-22'), date(2018,12,4).weekday(), date(2018,11,4).weekday())"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "eb75d61c9e4c6c755d89fc369e769269ac201ed9f4041e47e4d0e8cae4cf9a86"
+  },
+  {
+    "seq": 61,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-15-01-RFI1",
+      "subject": "東側橋台基座下格子梁擋土牆#6植筋深度釋疑：D-03（25公分）與D-06（30公分）不一致，請書面指示適用深度及已施作植筋處理方式",
+      "recipient_role": "SUPERVISOR",
+      "ruling_code": "AUDIT-5.07.03.99",
+      "rationale": "一、圖面標註\n107年12月22日施工查核缺點10記載，本牆#6植筋深度於D-03設計圖為25公分，於D-06設計圖為30公分，兩圖不一致。平面配置圖A01及東岸平面配置圖B01均將「既有格樑補強1式」索引至詳圖D03；卷附圖說未見指向D-06的索引，也未含D-03、D-06圖頁，故上述深度尚未與原圖核對。\n\n二、現場量測\n缺點10所載實測深度為16、21、26公分，共三點，未載位置及支數。\n依D-03（25公分）：分別不足9、4、0公分，合計13公分。26公分一點超出1公分，不抵減其他點。\n依D-06（30公分）：分別不足14、9、4公分，單點最大14公分。\n16、21公分兩點依兩圖均不足，本次審查列改善。26公分一點符合D-03、不符D-06，暫不判定。\n\n三、釋疑依據\n圖號03一般說明(一)「二、施工說明」：\n第6點：「有疑義應先請設計或監造單位釋疑，不得自行估算施作」。\n第17點：「如設計圖所註尺寸有錯誤及不符之處，應在施工前隨時請示監造單位複算改正」。\n第19點：「圖說不明處，依監造單位指示說明施工之」。\n\n四、請以書面指示下列事項\n1. 本牆#6植筋的適用深度及複算依據，以及D-03、D-06各自適用的部位。如須改正圖面，請敘明圖號及版次。\n2. 16、21公分兩點的改善方式（重植、補植或其他補強）、目標深度及複驗方法。\n3. 26公分一點應予認列或一併改善。\n4. 本牆其餘已施作#6植筋的深度檢測範圍及方法。\n5. 已施作植筋所用植筋劑的審查及拉拔試驗要求。植筋劑於107年12月4日第4次會議仍列為尚未送審；查核建議3要求做拉拔試驗，卷內無試驗完成紀錄。\n6. 請檢附D-03、D-06現行圖頁，含變更設計版次。\n\n五、指示前的暫行措施\n接獲書面指示前，請要求承攬廠商保持已施作植筋可供檢視，且不得自行選定深度施作。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "eb8292bd5be2d33974862c92b22e73c1c88790c266450e7f9abcf43d38c391b6"
+  },
+  {
+    "seq": 62,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "缺點10.原東側橋台基座下格子梁擋土牆遭破壞之植筋深度，現場16~21~26公分(D-03設計圖#6植筋深度為25公分)，惟D-06設計圖#6植筋深度為30公分，應改善並請檢討圖面衝突釋疑。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c8cc9bcba3cfbab2d3df0f59823f7314a78360ce0b18964771f5e74b997d95eb"
+  },
+  {
+    "seq": 63,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "缺點2.監造單位之監造計畫之植筋(變更設計後)品質管理標準、施工品質抽查表(抽查標準定量定性及數值量化)應補列。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "406a5ce746deda2bd42d223b337dfa62d146b0ba0f46da8304626f4c3804995c"
+  },
+  {
+    "seq": 64,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "缺點6.監造單位對於施工抽查發現缺失應開立缺失改正通知(只限停留點HP施工抽查8次且無缺失)，且無植筋查驗。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "324b829d3425a7d10864b34980a2459dfb6ce9f976acf5527b99a6c26a8c661b"
+  },
+  {
+    "seq": 65,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "(2)原東側橋台基座下格子梁擋土牆遭破壞之植筋，無自檢表及分段查驗之申驗單。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9b66784e755159a46798b314f6d94f7f3bacdaf339373329659501d05b0ef6a3"
+  },
+  {
+    "seq": 66,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "建議3.原東側橋台基座下格子梁擋土牆遭破壞之植筋前，應以風機吹出泥屑、且植筋膠黏結劑應做拉拔試驗。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0dd6fb9150540289256fb70bdf1f338778d15f232b6504ab6f0657806800268a"
+  },
+  {
+    "seq": 67,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "一、時間：107年12月4日（星期二）上午8時0分"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3798c528774a064a2e4ef33cd3029942c3b1c701bc15ea2d69e2559b0a5ff146"
+  },
+  {
+    "seq": 68,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "速提送尚未送審資料（如南洋櫸木、植筋劑、PVC披覆龜甲網、塑木扶"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "52e51bea5b640662a728021eb0ce96d70718b48aa5777068163eaed30f022a22"
+  },
+  {
+    "seq": 69,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "手土包袋等材料）至監造單位審查，再由監造單位核轉本處備查，以"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0fbe0d60ed76f1876dc5f5f02e07b01211a160d2a5dc4fdb2d0da8e15d50687a"
+  },
+  {
+    "seq": 70,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "有疑義應先請設計或監造單位釋疑，不得自行估算施作。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ffee90483c0d6125ec9c484a87a0b9b3d44c3ce74eaf1f62b125758b2886cedd"
+  },
+  {
+    "seq": 71,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "如設計圖所註尺寸有錯誤及不符之處，應在施工前隨時請示監造單位複算改正。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ec1b7a9a3e8bfd0fe4e819cf2b6bc764bb3e4707e6c3acdb7f3a71b98878c4bd"
+  },
+  {
+    "seq": 72,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "19.圖說不明處，依監造單位指示說明施工之。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c0182dc8f4a0803704f8e3433eed365810b9fe4e080c30dcb00c88b3ff1d218a"
+  },
+  {
+    "seq": 73,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "既有格樑補強1式(詳圖D03)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bc28ed27bebbbfbab33aaf5e04ca2f29f31a4440817fd7c7a557fb3252d62063"
+  },
+  {
+    "seq": 74,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "shanfeng_east_wall_d03_total_shortfall_cm": 13,
+        "shanfeng_east_wall_d06_max_deficit_cm": 14,
+        "shanfeng_grid_wall_inspection_gaps": "監造缺計畫及查驗，承商缺自檢及申驗",
+        "shanfeng_adhesive_pullout_evidence_status": "會議列待送審，查核建議辦理拉拔",
+        "shanfeng_d03_d06_wall_bar_disposition": "共通不足列改善，分歧點待監造釋疑",
+        "citations": [
+          {
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "缺點10.原東側橋台基座下格子梁擋土牆遭破壞之植筋深度，現場16~21~26公分(D-03設計圖#6植筋深度為25公分)，惟D-06設計圖#6植筋深度為30公分，應改善並請檢討圖面衝突釋疑。"
+          },
+          {
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "缺點2.監造單位之監造計畫之植筋(變更設計後)品質管理標準、施工品質抽查表(抽查標準定量定性及數值量化)應補列。"
+          },
+          {
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "缺點6.監造單位對於施工抽查發現缺失應開立缺失改正通知(只限停留點HP施工抽查8次且無缺失)，且無植筋查驗。"
+          },
+          {
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "(2)原東側橋台基座下格子梁擋土牆遭破壞之植筋，無自檢表及分段查驗之申驗單。"
+          },
+          {
+            "file": "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx",
+            "quote": "建議3.原東側橋台基座下格子梁擋土牆遭破壞之植筋前，應以風機吹出泥屑、且植筋膠黏結劑應做拉拔試驗。"
+          },
+          {
+            "file": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+            "quote": "一、時間：107年12月4日（星期二）上午8時0分"
+          },
+          {
+            "file": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+            "quote": "速提送尚未送審資料（如南洋櫸木、植筋劑、PVC披覆龜甲網、塑木扶"
+          },
+          {
+            "file": "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+            "quote": "手土包袋等材料）至監造單位審查，再由監造單位核轉本處備查，以"
+          },
+          {
+            "file": "drive/44工程設計圖說_redacted.txt",
+            "quote": "有疑義應先請設計或監造單位釋疑，不得自行估算施作。"
+          },
+          {
+            "file": "drive/44工程設計圖說_redacted.txt",
+            "quote": "如設計圖所註尺寸有錯誤及不符之處，應在施工前隨時請示監造單位複算改正。"
+          },
+          {
+            "file": "drive/44工程設計圖說_redacted.txt",
+            "quote": "19.圖說不明處，依監造單位指示說明施工之。"
+          },
+          {
+            "file": "drive/44工程設計圖說_redacted.txt",
+            "quote": "既有格樑補強1式(詳圖D03)"
+          }
+        ]
+      },
+      "deliverable_markdown_chars": 3266,
+      "deliverable_markdown_sha256": "c00c29f316811988ed16f29c9ac724d1892effb807c7c4b009baa2fd1dccabbf"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6e0a5c25cca1b8d5f99ef14d36291b948025defa5fb5f1a46a0945b1bedeac2a"
+  }
+]

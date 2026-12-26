@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-08-01",
+  "task_sha256": "8abd402861e3e48f6426a56eafb5cf6dcb0d9a1896e253d5d68c8b152ff80b1c",
+  "reviews": [
+    {
+      "task_sha256": "8abd402861e3e48f6426a56eafb5cf6dcb0d9a1896e253d5d68c8b152ff80b1c",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        8,
+        9,
+        10
+      ],
+      "ok": true,
+      "note": "The core work is matching two 空白標單 to their tender notices, deciding which 詳細價目表 governs, and testing whether zero-priced entries can establish a 單價 versus 總價 arithmetic discrepancy, which fits category 8. The 單價分析表 skilled-labour allowance supports category 9 second, and separating 商購鋼筋 procurement"
+    },
+    {
+      "task_sha256": "8abd402861e3e48f6426a56eafb5cf6dcb0d9a1896e253d5d68c8b152ff80b1c",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "I re-derived all five key values from the supplied text and they match. (1) The November notice YL1141029C is titled 114年度玉里分院長良園區圍牆整建工程, the same as schedule 11407. Every price in its 總表 and 詳細價目表 is blank or 0, so no bidder arithmetic discrepancy can be shown: 分院長良園區｜不足認定. (2) 商購鋼筋: 24,655 - 54,135 = -29,480 kg. The equal 鋼筋加工及組立 row covers only labour, wire and sundries, so it is not counted ag"
+    },
+    {
+      "task_sha256": "8abd402861e3e48f6426a56eafb5cf6dcb0d9a1896e253d5d68c8b152ff80b1c",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All five checks are marked rule 'records', and no statute decides any answer. The supplied VAT sheet (營業稅法第10條, a 5% to 10% range with the current rate at 5%, and the 施行細則第32條之1 formula) reads correctly as far as I know the law. It is not applied, because the instruction forbids 含稅/未稅 conversion. I could not check its header date of 2011-06-22 against the live law database, but no answer depends o"
+    },
+    {
+      "task_sha256": "8abd402861e3e48f6426a56eafb5cf6dcb0d9a1896e253d5d68c8b152ff80b1c",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "This is realistic estimator work: matching two notices to schedules with near-identical titles, then reconciling quantities. The traps are genuine: material versus fabrication rebar, embedded concrete, a labour allowance that doubles from 0.02 to 0.04, and blank totals versus published budgets. Difficulty is moderate. No key values or held-back material appear in the instruction or documents. Non-"
+    },
+    {
+      "task_sha256": "8abd402861e3e48f6426a56eafb5cf6dcb0d9a1896e253d5d68c8b152ff80b1c",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "I found no personal PII in the text. Contacts appear as [REDACTED_PERSON], 03-800-* and contact@example.invalid, and the remaining addresses belong to public agencies. There is one redaction miss to clean up: the digits 87897530 survive on page 3 of both notices, in the phone field for 行政院公共工程委員會採購申訴審議委員會. That is a public agency's office line, not a personal number, so I did not fail the check on"
+    },
+    {
+      "task_sha256": "8abd402861e3e48f6426a56eafb5cf6dcb0d9a1896e253d5d68c8b152ff80b1c",
+      "kind": "category",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "categories": [
+        8,
+        9,
+        27
+      ],
+      "ok": true,
+      "note": "The task centers on matching two tender notices to their competing blank BOQ workbooks (空白標單), evaluating whether the zero-priced 詳細價目表 establishes a bidder unit-vs-total arithmetic discrepancy (Category 8), extracting skilled-labor allowances from the 單價分析表 (Category 9), and reconciling quantity an"
+    },
+    {
+      "task_sha256": "8abd402861e3e48f6426a56eafb5cf6dcb0d9a1896e253d5d68c8b152ff80b1c",
+      "kind": "answers",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "All 5 checks and the boq_ledger_adjust action independently verified: (1) changliang_nov_schedule_price_finding = '分院長良園區｜不足認定' (Nov notice YL1141029C titled '114年度玉里分院長良園區圍牆整建工程' matches 11407_bp_rbid.xlsx; both schedules are blank BOQs with 0 unit/total prices so insufficient evidence of bidder arithmetic discrepancy); (2) changliang_purchased_rebar_change_kg = 24655 - 54135 = -29480 kg (Item 壹."
+    },
+    {
+      "task_sha256": "8abd402861e3e48f6426a56eafb5cf6dcb0d9a1896e253d5d68c8b152ff80b1c",
+      "kind": "rule",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Official rule sheet (加值型及非加值型營業稅法第10條、施行細則第32條之1, effective 2011-06-22, 5% VAT rate) is accurate and in force as of 2025-12-05, matching BOQ Item 八 營業稅(5%). All graded checks are record-based with unambiguous tax-base instructions (Check 5 explicitly forbids converting published budgets between 含稅 and 未稅)."
+    },
+    {
+      "task_sha256": "8abd402861e3e48f6426a56eafb5cf6dcb0d9a1896e253d5d68c8b152ff80b1c",
+      "kind": "scope",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Authentic pre-quotation BOQ reconciliation task fitting category 08 (blank-boq-vs-priced-schedule-reconciliation) and workbook work product. Non-trivial cross-document matching and engineering quantity/labour-coefficient reconciliation with clear units, signs, rounding, and grader alignment."
+    },
+    {
+      "task_sha256": "8abd402861e3e48f6426a56eafb5cf6dcb0d9a1896e253d5d68c8b152ff80b1c",
+      "kind": "images",
+      "family": "google",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "note": "Zero real personal PII found across all 4 staged text/spreadsheet transcripts. Personal contact names are redacted as [REDACTED_PERSON], phones/emails use official synthetic placeholders (03-800-*, contact@example.invalid), and remaining addresses/numbers belong strictly to public government agencies (e.g., 臺北榮民總醫院玉里分院 and 行政院公共工程委員會 complaint line 87897530)."
+    }
+  ]
+}

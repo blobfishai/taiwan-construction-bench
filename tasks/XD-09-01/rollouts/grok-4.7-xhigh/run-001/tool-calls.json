@@ -1,0 +1,1313 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "884266fa2abd5a769c6d720bd88b6b3c5554d1bdf3459f2b63d979dfb5b010e9"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "d17fa0b3e34b67f28cb075a7c6a26f994c7382b0b5f8037a1a6bb423741f8fad"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "cbc737c158bf79ad346073318e0b102ea546ca412f986024df1903ff1aa73a96"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+      "locator": "sheet:index",
+      "limit": 50
+    },
+    "ok": false,
+    "error": "locator_not_found: sheet:index",
+    "output_sha256": "3798408dae02f2fa3b2c79a0ecc2cd31e69800bad13e733b4f86630b372e8588"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "第八節",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "efe796dd613f6eb5c56b9b7aaa5fc500930a37b5cf07da20a88612fd0590270d"
+  },
+  {
+    "seq": 7,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "黃麻",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c07039e3f545194e084d67343f013b1931faacc16e8210b82ce5ac2f02a6872d"
+  },
+  {
+    "seq": 8,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+      "locator": "sheet:預算總表:row:1",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ddc80927fa67e90545415a1aad3dfdadabc81b24316e434aa4707d5546568160"
+  },
+  {
+    "seq": 9,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "品管費",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9d64beea3ec0ddeaf2d7971072439e0c289ede8f18bf529fb9fc685353a456a6"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02工程採購投標須知1110513-f1_redacted.txt",
+      "locator": "line:353",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4e0e69950ee7db3847b1e16059eb2324af1efdaa88659705c8df5739610a9e52"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02工程採購投標須知1110513-f1_redacted.txt",
+      "offset": 340,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "387209de155823f19f57b12b145148d030fe0543e41a04a3f5b71f9a85900613"
+  },
+  {
+    "seq": 12,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "74bbbbe3d108239303402ee60d4f1dda99adb49ccf5a481854d714ff7b572082"
+  },
+  {
+    "seq": 13,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "03c382b9ee6875ee886463c04ff2a4513b8280d4d28d8d2a9e4af45935dcf1c3"
+  },
+  {
+    "seq": 14,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e255418814a274032878433250f2de24750e6bf57e50f85134e36c276c921574"
+  },
+  {
+    "seq": 15,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "職業安全",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "40aa10830896eac8d70392a75101382c12ace0281a56519097aec84c91b0c1a0"
+  },
+  {
+    "seq": 16,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "營造綜合",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1a99077293776ea2275aeac2b7e924ea0a6c9a1a3b0a9a973fc6eb9c1c291abe"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "職業安全衛生",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bd89a89e6da783924e51f998161c1b3b365346e53d424c9637f9f2e17c4a7f44"
+  },
+  {
+    "seq": 18,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+      "offset": 240,
+      "limit": 76
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4204c1c922fc7fc6c664b07fee417a5a1f09658e81054d31ecf89cd6572cd113"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "工程保險",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e8131a877b9373bb2059dbcdcf695a83b24c6b7f7659a3d73a1625e698a335b2"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "品質管制",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "833c1ea9984b00c4939e067743a846f1233f159a3ae8e13ecd58bb823b94e213"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "管理費及利潤",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b3f557221218329fc6a63c3130fa8ab39d91e0d671d3b929f27a68beae3a8052"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "底價",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1bf1f4be0539373c9689f836314345c5b8aa26d7fc502bd6eba6f460a2898e8b"
+  },
+  {
+    "seq": 23,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "底價",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9c57bc1386a3e192faa4749f2c9096c2aba58d5317b97b9f045c2d74d42314ca"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "決標總價",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ecb2b2c24fa0af044e53988c090ae7d2cf1dad0c95d049d115ecdb2b85ca9daa"
+  },
+  {
+    "seq": 25,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "調整",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3038ec3ab030bb3819aa810ea824b4adf2a0bff12bbbdfdc1e47e3d7503801ad"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "營造綜合保險",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "996e92f9663647e56721364bc649a8877ec430bc37ea33bf4d8016c12ec78f4b"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "品管",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f083be8b7ab7534d65c9279935d8d4d92f51b78e8d4a7f41d0fb07601cf85d6b"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保險費",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8a88b6f983d2511672673699f5928e59996bc8048ada3499c5ff15db4fcbbad7"
+  },
+  {
+    "seq": 29,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "原預算",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "227b1a3d4ff7e48043ef789d53f3f56447d372ad2c0f7fe51aec8269ac7e472b"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02工程採購投標須知1110513-f1_redacted.txt",
+      "offset": 620,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b21a413bcd37545743fcbba4e6daafb21874f7a3a296191b874313a426f88998"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "職業安全衛生費",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fb4e57d5e04af035bd559937d5d960112cc982f4b46d09b8151fe4f668bb3d54"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "0.6",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "db6c72399592bdc1d5df465eb1f97a93ef820a239f290ae80cc1942359474ac8"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "管理費",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0ec6df0134318f4b1c1cb0703f0fb2d30ffba1b511e22915b96717961633bff4"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "預算金額",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5e4755b1587ab755e0289e08356946d98511912675e0994d1fb3f24fcb4a0545"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "八通關",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fdfec83f5ee356a688011c5f6b193d0c3d6dd3686da6f0963bf0ffb724f2993f"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "發包預算",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d392e40dc428baa897900ccbb78d53a11cd84c05525d23fce94e99f8b8129595"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02工程採購投標須知1110513-f1_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1afaee227f5778ff3b65027b104c8b8dc5f6c63c176718690d6be1455f71fd0d"
+  },
+  {
+    "seq": 38,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "%",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d7e1d04a10bc9ec9277e798508ef62eff4965fbf17ea2d1246c8d044bf566ba5"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+      "page": 1
+    },
+    "ok": false,
+    "error": "no_picture_1: the file holds 0 pictures",
+    "output_sha256": "89d0a7a47342d972b873654c5d34605b19654aebc93fc4803ff1a7c1b9b17841"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "東岳",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bff669667a23aa03e130895f3ce105df2bf3c53fb81d3c44f27307fc6c5a7d15"
+  },
+  {
+    "seq": 41,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02工程採購投標須知1110513-f1_redacted.txt",
+      "offset": 540,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6469d66f74ec59f44613b2f25715b763767fbe4d6b2a990ca2919c008e2ffd49"
+  },
+  {
+    "seq": 42,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "標單",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "22e547421ad536f780bb2fd4d79ebc22cc7923075cc42cc2bfba4bf6c836da29"
+  },
+  {
+    "seq": 43,
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "item_code": "XD-09-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 7732,
+      "statutory_basis": "詳細價目表將肆承包商管理費及利潤標註為直接工程基數A之8.0％。含稅發包工程費總計7880000元扣除記錄營業稅375238元、直接工程6848858元、工程品質管制作業費41093元、職業安全衛生管理費46340元及營造綜合保險12830元後，未稅可供承包商管理費及利潤之餘額為555641元，與表列肆金額一致。該餘額減按A×8.0％四捨五入至整數元之容許額547909元，差額為7732元。自辦工程未納入。此為百分比標註之算術差額，投標須知第八節另規定職業安全衛生費按核定底價比例、營造綜合保險按決標價比例或較低標單價核定，不以本差額代替該契約單價驗證。",
+      "notes": "XD-09-01 as of 2023-06-02. Residual available for 肆承包商管理費及利潤 equals the listed 肆 amount 555641. Signed adjustment versus ROUND(direct works A 6848858 * 8.0%, 0)=547909 is +7732. 自辦工程 excluded."
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4e6a4dab13aa4449ca1cbd291ea19797f989c3620dd66dc7a5128af605800930"
+  },
+  {
+    "seq": 44,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "batong_huangma_bridge_embedded_site_cost": 113100,
+        "batong_safety_quality_build_up_spread": 5247,
+        "batong_insurance_annotated_rate_variance": -7717,
+        "batong_profit_balancing_adjustment": 7732,
+        "batong_safety_insurance_pricing_evidence": "職安待補證，保險待補證",
+        "citations": [
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "黃麻一號、二號吊橋橋板更新"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "既有橋面板拆除運棄"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "南洋橿木"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "固定五金零件"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "機具租用,耗損及零星工料"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "高山人工搬運費(登山口至10K、11K)"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "施工費(登山口至10K、11K)"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "伙食費(登山口至10K、11K)"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "工作期間相關安全措施費用"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "工程品質管制作業費"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "A*0.6％"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "職業安全衛生管理費"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "工作項目：職業安全及環境衛生費"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "其他必要安全衛生設施費"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "承包商管理費及利潤"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "A*8.0％"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "營造綜合保險(含第三人意外責任險、雇主意外責任保險)"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "A*0.3％"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "壹至陸發包工程費總計"
+          },
+          {
+            "file": "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx",
+            "quote": "自辦工程"
+          },
+          {
+            "file": "drive/02工程採購投標須知1110513-f1_redacted.txt",
+            "quote": "第八節  簽訂契約"
+          },
+          {
+            "file": "drive/02工程採購投標須知1110513-f1_redacted.txt",
+            "quote": "其契約單價除另有規定外，應按決標總價與發包預算總價之比例調整之，但詳細價目表所列之人力項目單價，依本機關原列預算單價不予調低；廠商如有異議，應於訂約後1個月内負責舉證，並在決標總價不變原則下，提出合理調整方案，經本機關查證同意後得調整之。"
+          },
+          {
+            "file": "drive/02工程採購投標須知1110513-f1_redacted.txt",
+            "quote": "職業安全衛生費項目及環境維護(保護)費項目之契約單價原則應按核定底價與發包預算總價之比例調整(若超底價決標，則按決標總價與發包預算總價之比例調整之)，如得標廠商擬依規定提出契約單價合理調整方案，該項調整後之契約單價應不低於前述金額。"
+          },
+          {
+            "file": "drive/02工程採購投標須知1110513-f1_redacted.txt",
+            "quote": "工程保險費項目﹙包括營造綜合保險、安裝工程綜合保險等﹚之契約單價原則應按決標價與發包預算總價之比例調整;如得標廠商標單工程保險費用之價格低於依前述原則調整後之價格，則依得標廠商標單所列價格為契約單價。"
+          },
+          {
+            "file": "drive/02工程採購投標須知1110513-f1_redacted.txt",
+            "quote": "今願以總價新臺幣： 元整承包，另附詳細表供參考。"
+          },
+          {
+            "file": "drive/02工程採購投標須知1110513-f1_redacted.txt",
+            "quote": "本標單封內僅裝入工程標單、工程詳細價目表。（單價分析表免寄回）"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Sources",
+          "rows": [
+            [
+              "label",
+              "value",
+              "locator",
+              "note"
+            ],
+            [
+              "huangma_boq_untaxed_per_shi",
+              186040,
+              "詳細價目 row33",
+              "4.1 未稅元每式"
+            ],
+            [
+              "demo_qty",
+              40,
+              "單價分析表 row47",
+              "既有橋面板拆除運棄 片"
+            ],
+            [
+              "demo_unit_price",
+              217,
+              "單價分析表 row47",
+              "元"
+            ],
+            [
+              "timber_qty_cai",
+              56.4,
+              "單價分析表 row48",
+              "南洋橿木 才"
+            ],
+            [
+              "timber_unit_price",
+              1090,
+              "單價分析表 row48",
+              "元"
+            ],
+            [
+              "hardware_qty",
+              1,
+              "單價分析表 row49",
+              "固定五金零件"
+            ],
+            [
+              "hardware_unit_price",
+              1740,
+              "單價分析表 row49",
+              "元"
+            ],
+            [
+              "machinery_qty",
+              1,
+              "單價分析表 row50",
+              "機具租用耗損及零星工料"
+            ],
+            [
+              "machinery_unit_price",
+              1044,
+              "單價分析表 row50",
+              "元"
+            ],
+            [
+              "porter_qty",
+              1,
+              "單價分析表 row51",
+              "高山人工搬運費"
+            ],
+            [
+              "porter_unit_price",
+              54810,
+              "單價分析表 row51",
+              "元"
+            ],
+            [
+              "labor_crews",
+              2,
+              "單價分析表 row52",
+              "施工費 2*5*3915"
+            ],
+            [
+              "labor_days",
+              5,
+              "單價分析表 row52",
+              "施工費"
+            ],
+            [
+              "labor_day_rate",
+              3915,
+              "單價分析表 row52",
+              "元"
+            ],
+            [
+              "meal_porter_persons",
+              7,
+              "單價分析表 row53",
+              "伙食費 (7*2+2*5)*435"
+            ],
+            [
+              "meal_porter_days",
+              2,
+              "單價分析表 row53",
+              "伙食費"
+            ],
+            [
+              "meal_labor_persons",
+              2,
+              "單價分析表 row53",
+              "伙食費"
+            ],
+            [
+              "meal_labor_days",
+              5,
+              "單價分析表 row53",
+              "伙食費"
+            ],
+            [
+              "meal_day_rate",
+              435,
+              "單價分析表 row53",
+              "元"
+            ],
+            [
+              "bridge_safety_qty",
+              1,
+              "單價分析表 row54",
+              "工作期間相關安全措施費用"
+            ],
+            [
+              "bridge_safety_unit_price",
+              8700,
+              "單價分析表 row54",
+              "元"
+            ],
+            [
+              "q_report_qty",
+              1,
+              "單價分析表 row201",
+              "報表計畫書施工圖及竣工資料"
+            ],
+            [
+              "q_report_unit_price",
+              15000,
+              "單價分析表 row201",
+              "元"
+            ],
+            [
+              "q_org_qty",
+              1,
+              "單價分析表 row202",
+              "品管組織費用"
+            ],
+            [
+              "q_org_unit_price",
+              15000,
+              "單價分析表 row202",
+              "元"
+            ],
+            [
+              "q_closeout_qty",
+              1,
+              "單價分析表 row203",
+              "竣工圖及竣工資料編製移交"
+            ],
+            [
+              "q_closeout_unit_price",
+              11093,
+              "單價分析表 row203",
+              "配平單價，復價 11093"
+            ],
+            [
+              "s_staff_qty",
+              1,
+              "單價分析表 row209",
+              "勞工安全衛生人員費"
+            ],
+            [
+              "s_staff_unit_price",
+              12000,
+              "單價分析表 row209",
+              "元"
+            ],
+            [
+              "s_traffic_qty",
+              1,
+              "單價分析表 row210",
+              "交通維持費"
+            ],
+            [
+              "s_traffic_unit_price",
+              5000,
+              "單價分析表 row210",
+              "元"
+            ],
+            [
+              "s_ppe_qty",
+              10,
+              "單價分析表 row211",
+              "工地安全帽與反光背心租用"
+            ],
+            [
+              "s_ppe_unit_price",
+              500,
+              "單價分析表 row211",
+              "元"
+            ],
+            [
+              "s_sign_qty",
+              1,
+              "單價分析表 row212",
+              "勞工安全衛生告示牌租用"
+            ],
+            [
+              "s_sign_unit_price",
+              2000,
+              "單價分析表 row212",
+              "元"
+            ],
+            [
+              "s_aid_qty",
+              6,
+              "單價分析表 row213",
+              "工地急救箱"
+            ],
+            [
+              "s_aid_unit_price",
+              2500,
+              "單價分析表 row213",
+              "元"
+            ],
+            [
+              "s_other_qty",
+              1,
+              "單價分析表 row214",
+              "其他必要安全衛生設施費"
+            ],
+            [
+              "s_other_unit_price",
+              7340,
+              "單價分析表 row214",
+              "配平單價，復價 7340"
+            ],
+            [
+              "base_A_direct_works",
+              6848858,
+              "詳細價目 row61",
+              "壹合計基數A"
+            ],
+            [
+              "recorded_quality",
+              41093,
+              "詳細價目 row62",
+              "貳表列未稅"
+            ],
+            [
+              "recorded_safety",
+              46340,
+              "詳細價目 row63",
+              "參表列未稅"
+            ],
+            [
+              "recorded_profit",
+              555641,
+              "詳細價目 row64",
+              "肆表列未稅"
+            ],
+            [
+              "recorded_insurance",
+              12830,
+              "詳細價目 row65",
+              "伍表列未稅"
+            ],
+            [
+              "recorded_tax",
+              375238,
+              "詳細價目 row67",
+              "陸營業稅"
+            ],
+            [
+              "tax_inclusive_contract_total",
+              7880000,
+              "預算總表 row25",
+              "壹至陸發包工程費總計"
+            ],
+            [
+              "quality_annotation_rate",
+              0.006,
+              "詳細價目 row62",
+              "A*0.6％"
+            ],
+            [
+              "safety_annotation_rate",
+              0.006,
+              "詳細價目 row63",
+              "A*0.6％"
+            ],
+            [
+              "profit_annotation_rate",
+              0.08,
+              "詳細價目 row64",
+              "A*8.0％"
+            ],
+            [
+              "insurance_annotation_rate",
+              0.003,
+              "詳細價目 row65",
+              "A*0.3％"
+            ],
+            [
+              "safety_section8_evidence_complete",
+              0,
+              "投標須知 line356",
+              "0=底價發包預算與同意紀錄未備，職安待補證"
+            ],
+            [
+              "insurance_section8_evidence_complete",
+              0,
+              "投標須知 line357",
+              "0=決標價比例與標單保險價未備，保險待補證"
+            ]
+          ]
+        },
+        {
+          "name": "Huangma",
+          "rows": [
+            [
+              "item",
+              "amount_ntd",
+              "trace"
+            ],
+            [
+              "demolition_extension",
+              "=VALUE(Sources!B3)*VALUE(Sources!B4)",
+              "既有橋面板拆除運棄"
+            ],
+            [
+              "timber_extension",
+              "=VALUE(Sources!B5)*VALUE(Sources!B6)",
+              "南洋橿木"
+            ],
+            [
+              "hardware_extension",
+              "=VALUE(Sources!B7)*VALUE(Sources!B8)",
+              "固定五金零件"
+            ],
+            [
+              "machinery_extension",
+              "=VALUE(Sources!B9)*VALUE(Sources!B10)",
+              "機具租用耗損及零星工料"
+            ],
+            [
+              "removed_demolition_timber_hardware_machinery",
+              "=SUM(B2:B5)",
+              "自詳細價目單價扣除"
+            ],
+            [
+              "porterage_extension",
+              "=VALUE(Sources!B11)*VALUE(Sources!B12)",
+              "高山人工搬運費"
+            ],
+            [
+              "construction_extension",
+              "=VALUE(Sources!B13)*VALUE(Sources!B14)*VALUE(Sources!B15)",
+              "施工費 2*5*3915"
+            ],
+            [
+              "meal_extension",
+              "=(VALUE(Sources!B16)*VALUE(Sources!B17)+VALUE(Sources!B18)*VALUE(Sources!B19))*VALUE(Sources!B20)",
+              "伙食費 (7*2+2*5)*435"
+            ],
+            [
+              "work_period_safety_extension",
+              "=VALUE(Sources!B21)*VALUE(Sources!B22)",
+              "工作期間相關安全措施費用"
+            ],
+            [
+              "component_extensions_combined",
+              "=SUM(B7:B10)",
+              "與扣除法互核"
+            ],
+            [
+              "boq_price_minus_removed",
+              "=VALUE(Sources!B2)-B6",
+              "詳細價目單價減去四項組件"
+            ],
+            [
+              "tie_out_methods",
+              "=B12-B11",
+              "兩法差額應為0"
+            ],
+            [
+              "batong_huangma_bridge_embedded_site_cost",
+              "=ROUND(B12,0)",
+              "未稅元每式，四捨五入"
+            ]
+          ]
+        },
+        {
+          "name": "BuildUp",
+          "rows": [
+            [
+              "item",
+              "amount_ntd",
+              "trace"
+            ],
+            [
+              "q_report_extension",
+              "=VALUE(Sources!B23)*VALUE(Sources!B24)",
+              "貳 報表計畫"
+            ],
+            [
+              "q_org_extension",
+              "=VALUE(Sources!B25)*VALUE(Sources!B26)",
+              "貳 品管組織"
+            ],
+            [
+              "q_closeout_extension",
+              "=VALUE(Sources!B27)*VALUE(Sources!B28)",
+              "貳 竣工資料"
+            ],
+            [
+              "quality_sum_unrounded",
+              "=SUM(B2:B4)",
+              "貳數量乘單價合計"
+            ],
+            [
+              "quality_reconstructed_half_up",
+              "=ROUND(B5,0)",
+              "貳先四捨五入至整數元"
+            ],
+            [
+              "s_staff_extension",
+              "=VALUE(Sources!B29)*VALUE(Sources!B30)",
+              "參 人員費"
+            ],
+            [
+              "s_traffic_extension",
+              "=VALUE(Sources!B31)*VALUE(Sources!B32)",
+              "參 交通維持"
+            ],
+            [
+              "s_ppe_extension",
+              "=VALUE(Sources!B33)*VALUE(Sources!B34)",
+              "參 安全帽背心"
+            ],
+            [
+              "s_sign_extension",
+              "=VALUE(Sources!B35)*VALUE(Sources!B36)",
+              "參 告示牌"
+            ],
+            [
+              "s_aid_extension",
+              "=VALUE(Sources!B37)*VALUE(Sources!B38)",
+              "參 急救箱"
+            ],
+            [
+              "s_other_extension",
+              "=VALUE(Sources!B39)*VALUE(Sources!B40)",
+              "參 其他必要設施費，單價為配平數"
+            ],
+            [
+              "safety_sum_unrounded",
+              "=SUM(B7:B12)",
+              "參數量乘單價合計"
+            ],
+            [
+              "safety_reconstructed_half_up",
+              "=ROUND(B13,0)",
+              "參先四捨五入至整數元"
+            ],
+            [
+              "quality_annotation_allowance",
+              "=ROUND(VALUE(Sources!B41)*VALUE(Sources!B48),0)",
+              "詳細價目表標註 A*0.6％"
+            ],
+            [
+              "safety_annotation_allowance",
+              "=ROUND(VALUE(Sources!B41)*VALUE(Sources!B49),0)",
+              "詳細價目表標註 A*0.6％"
+            ],
+            [
+              "annotation_allowance_safety_minus_quality",
+              "=B16-B15",
+              "兩個百分比標註容許額相同"
+            ],
+            [
+              "safety_listed_minus_its_annotation",
+              "=VALUE(Sources!B43)-B16",
+              "參表列金額與其 0.6％標註之算術差"
+            ],
+            [
+              "quality_listed_minus_its_annotation",
+              "=VALUE(Sources!B42)-B15",
+              "貳表列金額與其 0.6％標註之算術差"
+            ],
+            [
+              "quality_rebuild_minus_listed",
+              "=B6-VALUE(Sources!B42)",
+              "重建與表列互核"
+            ],
+            [
+              "batong_safety_quality_build_up_spread",
+              "=B14-B6",
+              "參減貳，未稅元每式"
+            ]
+          ]
+        },
+        {
+          "name": "Insurance",
+          "rows": [
+            [
+              "item",
+              "amount_ntd",
+              "trace"
+            ],
+            [
+              "annotation_allowance_half_up",
+              "=ROUND(VALUE(Sources!B41)*VALUE(Sources!B51),0)",
+              "A*0.3％ 先四捨五入至整數元"
+            ],
+            [
+              "listed_adjusted_untaxed_insurance",
+              "=VALUE(Sources!B45)",
+              "伍調整後未稅金額"
+            ],
+            [
+              "batong_insurance_annotated_rate_variance",
+              "=B3-B2",
+              "表列金額減去百分比容許額；此為標註算術比較"
+            ],
+            [
+              "section8_contract_test_status",
+              "待補證",
+              "第八節保險契約價以決標價比例或較低標單價為準，與本欄算術差異分開認定"
+            ]
+          ]
+        },
+        {
+          "name": "Profit",
+          "rows": [
+            [
+              "item",
+              "amount_ntd",
+              "trace"
+            ],
+            [
+              "tax_inclusive_contract_total",
+              "=VALUE(Sources!B47)",
+              "含稅發包工程費總計，不含自辦工程"
+            ],
+            [
+              "recorded_business_tax",
+              "=VALUE(Sources!B46)",
+              "陸營業稅"
+            ],
+            [
+              "untaxed_subtotal",
+              "=B2-B3",
+              "壹至伍合計"
+            ],
+            [
+              "recorded_direct_works",
+              "=VALUE(Sources!B41)",
+              "壹直接工程 基數A"
+            ],
+            [
+              "recorded_quality",
+              "=VALUE(Sources!B42)",
+              "貳"
+            ],
+            [
+              "recorded_safety",
+              "=VALUE(Sources!B43)",
+              "參"
+            ],
+            [
+              "recorded_insurance",
+              "=VALUE(Sources!B45)",
+              "伍"
+            ],
+            [
+              "residual_available_for_profit",
+              "=B4-B5-B6-B7-B8",
+              "供肆承包商管理費及利潤之未稅餘額"
+            ],
+            [
+              "recorded_profit",
+              "=VALUE(Sources!B44)",
+              "表列肆"
+            ],
+            [
+              "crosscheck_residual_minus_listed",
+              "=B9-B10",
+              "餘額與表列肆互核"
+            ],
+            [
+              "annotation_allowance_half_up",
+              "=ROUND(VALUE(Sources!B41)*VALUE(Sources!B50),0)",
+              "A*8.0％ 先四捨五入"
+            ],
+            [
+              "batong_profit_balancing_adjustment",
+              "=B9-B12",
+              "餘額減去百分比容許額"
+            ],
+            [
+              "self_performed_works",
+              "排除",
+              "柒空氣污染防制費、蘱規劃設計技術服務費、玖工程管理費未討入餘額"
+            ]
+          ]
+        },
+        {
+          "name": "Compliance",
+          "rows": [
+            [
+              "item",
+              "result",
+              "basis"
+            ],
+            [
+              "batong_safety_insurance_pricing_evidence",
+              "=IF(AND(VALUE(Sources!B52)=1,VALUE(Sources!B53)=1),\"職安可驗證，保險可驗證\",IF(AND(VALUE(Sources!B52)=0,VALUE(Sources!B53)=1),\"職安待補證，保險可驗證\",IF(AND(VALUE(Sources!B52)=0,VALUE(Sources!B53)=0),\"職安待補證，保險待補證\",\"職安可驗證，保險待補證\")))",
+              "第八節簽訂契約"
+            ],
+            [
+              "safety_adjustment_basis",
+              "職業安全衛生費原則按核定底價與發包預算總價之比例調整；超底價決標時改按決標總價與發包預算總價之比例",
+              "投標須知第八節"
+            ],
+            [
+              "safety_exception",
+              "廠商合理調整方案之契約單價不得低於前述比例金額，並須經機關查證同意，決標總價維持不變",
+              "投標須知第八節"
+            ],
+            [
+              "safety_adjusted_untaxed_price",
+              46340,
+              "詳細價目表參",
+              "單價分析表名稱為職業安全及環境衛生費"
+            ],
+            [
+              "safety_missing_records",
+              "缺核定底價、發包預算總價、職安原列預算單價、是否超底價決標、決標總價、合理調整方案與查證同意",
+              "其他必要安全衛生設施費 7340 元為配平至表列 46340 元之差額"
+            ],
+            [
+              "insurance_adjustment_basis",
+              "營造綜合保險原則按決標價與發包預算總價之比例調整",
+              "投標須知第八節"
+            ],
+            [
+              "insurance_exception",
+              "得標廠商標單工程保險費用低於比例調整後價格時，契約單價依標單所列價格",
+              "投標須知第八節"
+            ],
+            [
+              "insurance_adjusted_untaxed_price",
+              12830,
+              "詳細價目表伍",
+              "單價分析表無伍項拆解"
+            ],
+            [
+              "insurance_missing_records",
+              "缺決標價、發包預算總價、保險原列預算單價，以及工程標單所列保險費用",
+              "附件11總價欄空白，另附詳細表未入卷"
+            ],
+            [
+              "annotation_versus_contract",
+              "保險標註差異與職安對 0.6％標註之差，記於 Insurance 與 BuildUp；第八節合約價格合規仍待上列單據",
+              "百分比差異與契約價格合規分開"
+            ]
+          ]
+        },
+        {
+          "name": "Checks",
+          "rows": [
+            [
+              "check_key",
+              "value",
+              "unit"
+            ],
+            [
+              "batong_huangma_bridge_embedded_site_cost",
+              "=Huangma!B14",
+              "未稅元每式"
+            ],
+            [
+              "batong_safety_quality_build_up_spread",
+              "=BuildUp!B20",
+              "參減貳，未稅元每式"
+            ],
+            [
+              "batong_insurance_annotated_rate_variance",
+              "=Insurance!B4",
+              "未稅元"
+            ],
+            [
+              "batong_profit_balancing_adjustment",
+              "=Profit!B13",
+              "未稅元"
+            ],
+            [
+              "batong_safety_insurance_pricing_evidence",
+              "=Compliance!B2",
+              "第八節結論"
+            ]
+          ]
+        }
+      ],
+      "deliverable_markdown_chars": 1630,
+      "deliverable_markdown_sha256": "03b8f4cedda7cedac85781a8caaec92b684166031fe3e7be8c3e87bd6b79f544"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b2a459ac246a862e3e8551c1514fabb97477fefc608c2249d78e64b86600ea73"
+  }
+]

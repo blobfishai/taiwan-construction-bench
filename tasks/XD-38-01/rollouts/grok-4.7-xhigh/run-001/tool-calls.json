@@ -1,0 +1,1498 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "f8903e4010c058186d33c76c9f96db8c1f176a46b406e402366bb1687c367d89"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "a0e1198e3f85d3708b0323d66df07d2fe3747d046ef8d2661f1c69d1a76532d9"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "211d4d884e7d3f2b11bd0c8be50b128884c161effbba40a3e2a5b040912916df"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "荷重計",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "afca7e4954dcfb92df19133e783ba2d30e88ee6d16a211fba5a80a0addf50b9c"
+  },
+  {
+    "seq": 6,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "荷重計",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2bd4d2a415d655c0aca2371008381a7b6d7386075888b9b009df3b36120462f8"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/107山風吊橋部分工程竣工報告.docx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4ab2a13099620e8d5a2966c728d442d9b57ea21ff4c4c6d56a486c708488f641"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "驗收性未做",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1f8d6eab029a18ef531f8a83b7a43700b815449cecd87775be0551f3bd414e6f"
+  },
+  {
+    "seq": 9,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT table_name, sheet_name, columns_json FROM _sheets_catalog",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c97d978f54ae91fe11222cdf1a138bbaa9880060454e85739bdbd7827429d504"
+  },
+  {
+    "seq": 10,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "驗收",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7f863319ef0f96e0f34e428471b6e705247b101bb52f7085f937023a95c9dd9f"
+  },
+  {
+    "seq": 11,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "地錨",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2075e58cb7e063c391c823827394d183329e66e0ade8575537559618de0c5203"
+  },
+  {
+    "seq": 12,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:1",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3f7f2af50e257746a1e93b053db543099779ae558797b816241b298944bd2130"
+  },
+  {
+    "seq": 13,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:單價分析表(估驗)(第二次舊):row:1040",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "64dedf7c77e62b07cce4f753b984ae70f73fc22e917d6cd15dbe3c38d30549ea"
+  },
+  {
+    "seq": 14,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "估驗日期",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fffa15c237826b101a1829694a61ce0fa84107525e96faf1d3b7a430c08b2b13"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "監測",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "80fd5679bae0d70b47f60b94b6b5a040d134ebc36d10f1582639886f97fa12fa"
+  },
+  {
+    "seq": 16,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM sheet_1080805_107山風吊橋_第3次估驗_預付款_估驗單_第3次 LIMIT 15",
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "39ed5b7a99444de363203e6e44fee6c21924a07085fdbd09ef8045d74a4370c8"
+  },
+  {
+    "seq": 17,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:6",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8365a8d1c67eb3cdc51fbcb4ab1a90e32a765aa550a0c1f207283de2c6e54f3d"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/20190923094113.pdf",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "96526a8bc2dc45400a93d3906cc25dc8c6ebed8d0fd361a97152b7cb01701b62"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "荷重",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6d3c95e6e0d17ce7cb7644757f5b03b4c12fe071c4609243e62e89d05b3b68dd"
+  },
+  {
+    "seq": 20,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid, * FROM sheet_1080805_107山風吊橋_第3次估驗_預付款_單價分析表_估驗_第二次舊 WHERE \"項次\" LIKE '%荷重%' OR \"工程編號_107_d08\" LIKE '%荷重%' OR col_3 LIKE '%荷重%' OR col_4 LIKE '%荷重%' OR col_5 LIKE '%荷重%' OR col_6 LIKE '%荷重%' OR col_7 LIKE '%荷重%'",
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3911de3d82262eddd8646941a72f645d0131d500ef8bfdb9cb96d1bfbabb1554"
+  },
+  {
+    "seq": 21,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "間接",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a3d5cd0e09118da388f997bf54b2f077f991f9680dfd59eda2526cede2f90cad"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/20190923094113.pdf",
+      "page": 1,
+      "box": [
+        0,
+        0.35,
+        1,
+        1
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "508a4c02bb099f33736d8d4c96fb9abf6cbabfbd8f3f5dee08c64f22bacbe63e"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "荷重計",
+      "limit": 20,
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "afca7e4954dcfb92df19133e783ba2d30e88ee6d16a211fba5a80a0addf50b9c"
+  },
+  {
+    "seq": 24,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid, \"項次\", \"工程編號_107_d08\", col_3, col_4, col_5, col_6, col_7 FROM sheet_1080805_107山風吊橋_第3次估驗_預付款_單價分析表_估驗_第二次舊 WHERE rowid BETWEEN 680 AND 760",
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ccec6b6c5fcaa039ee777d279f2050ae29ac83fcd31b4e2f3dd179d1e55184f6"
+  },
+  {
+    "seq": 25,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:單價分析表(估驗)(第二次舊):row:1048",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e86ae405e9e9765012b1008eb4be7b241f88fbf18ca39fb86694265a936e9ed1"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "監測",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "80fd5679bae0d70b47f60b94b6b5a040d134ebc36d10f1582639886f97fa12fa"
+  },
+  {
+    "seq": 27,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:單價分析表(估驗)(第二次舊):row:1054",
+      "limit": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b863a8aace106e9d34391822546db8f2239b73859e729dd7985c287e385fd8e7"
+  },
+  {
+    "seq": 28,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "每 組 單價計",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bc2106f0924be8db14150e6e6c686f9a047447cb8c253648ccea406543611f70"
+  },
+  {
+    "seq": 29,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "營業稅",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6078ea99b1d2f5e8dc9bd454dc2ea2233813b951f3c7707c6b6baf7595f39009"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "地錨",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2ba6a0735b72226f85141205d22e18598daf094c4f20b61c2f762898558eae59"
+  },
+  {
+    "seq": 31,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:單價分析表(估驗)(第二次舊):row:1050",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "69f5a3443eb0b2276652dc15b28555070f9cf9a5e0a4fbe7ee042be736f799c8"
+  },
+  {
+    "seq": 32,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "直接",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5a9d0ff100a54429b80c0b649062575b634104226839a86b6aa606f693ac38bd"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "試驗",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "967c8e8232755535c81c104b99e88acd449ee56dc2b6e0e354eeb5051f49924e"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "offset": 0,
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cb0aee5698e28df243b7aaf880d470b8e4dca5b3ccc733a639578b41ffb91016"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "觀測",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "61cb1beea9f5bf05e7ae3926219f126517a8de863eba632a71bfae00e2dd7ad4"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "量測",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e464dc44ebad87216f8a7aba8f917a2393c8064473920bee6d71c12eae9d242c"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "計讀",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8ca427e1eb0c51d1424f850b77d6162012dc2c5737579a4345e073107732439f"
+  },
+  {
+    "seq": 38,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "安全監測",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a90c59cf104b3420460aa99c019158e09ef0c94edb9885e342f47464b47a92f4"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "offset": 40,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "243cbef273b515a5257093928379d463dbe3ddb4b34db15b418d9302d23f673d"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "測",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7c115f15b5eec732f9da9ef2d11efc0c7c2c5c1dc2b479551cd4dc07924d5d51"
+  },
+  {
+    "seq": 41,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "驗收",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ceb22bed59691cf9d52bca4f8b5e4a3d67fb2061d5a936a0ae41c66b2e608572"
+  },
+  {
+    "seq": 42,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "offset": 120,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b2b0de05d3db9b3f406336cde4f88d1503dca0b025bd2758c3d480dd2036eacf"
+  },
+  {
+    "seq": 43,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "一般說明",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "933028e447ca9bfb612e459f92452dab3907c69ecfc2664c7a5cf19f27617919"
+  },
+  {
+    "seq": 44,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "荷重計",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "afca7e4954dcfb92df19133e783ba2d30e88ee6d16a211fba5a80a0addf50b9c"
+  },
+  {
+    "seq": 45,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "預力",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "377d2fbce64bfb041adf755e3208b6ca9ebd152c3a9d71d7c37bfd6ae0cc6b9e"
+  },
+  {
+    "seq": 46,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:50",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2973aaf12c118eb82a2a1b4217845f7abecebb0c7d2a9cc27decc5fcd23a318d"
+  },
+  {
+    "seq": 47,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "--- Page",
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "29aa7771854adacd25ce62435fb63c52de2387bf471c5d838fa33c8046c0765b"
+  },
+  {
+    "seq": 48,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT rowid, \"工_程_名_稱\", col_2, col_3_107年度山風一號吊橋及周邊設施整修工程, col_4, col_5, col_6, col_7, col_8, col_9_107_玉環契字第107_d08號, col_10, col_11, col_12, col_13, col_14, col_15, col_16 FROM sheet_1080805_107山風吊橋_第3次估驗_預付款_估驗單_第3次 WHERE rowid >= 40",
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "limit": 30
+    },
+    "ok": false,
+    "error": "sql_execution_error:no such column: col_7",
+    "output_sha256": "372cacd72f665921eeb2bc7a2db80da048f6c74a2b478b6366bb8c7cb51603a2"
+  },
+  {
+    "seq": 49,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "監",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7a89f56a97a12211dc2a96be42903038ad36e368f73a8572e7b142bf330a1cc6"
+  },
+  {
+    "seq": 50,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "offset": 214,
+      "limit": 90
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "30a7c54ba358672163a4deeae4b587e25a14633041b8aa06c09631c0ac5187f7"
+  },
+  {
+    "seq": 51,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "offset": 780,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3ef30f4765c82c74c2b6bda4988fee68f01731166b28b451cd7bf0442da303af"
+  },
+  {
+    "seq": 52,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "註",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a6c9b82a974a17c17573b3574a0c49556c1ff12f20eec96150ba7b00d6d8c62f"
+  },
+  {
+    "seq": 53,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "offset": 1000,
+      "limit": 150
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c1a065847c7efbfe521ea2e2baca70d33ec65b3d86642a4cf5614e0dbf7e53df"
+  },
+  {
+    "seq": 54,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "offset": 297,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1687ee462d4f735bb5ab0e123510764f2884f7cd51ba544755cfdb9f5c4aefca"
+  },
+  {
+    "seq": 55,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "offset": 377,
+      "limit": 90
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1b8498fd18431a247ce522a3212b392afd1b2ee36ed0910ecae6ddc0b8a545d9"
+  },
+  {
+    "seq": 56,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "圖名",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "178826c787dea60e5922f21b45e4ca1eb41257563f5b6d67e9206e5561d6f442"
+  },
+  {
+    "seq": 57,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "應",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "23978c79f874e55f2e0e7461dc5f6866601c3ec309168d19ea991eab549e58cf"
+  },
+  {
+    "seq": 58,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "發包工程費",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a86c14bdd94b8767359318ddf78b02ba09114e11fd9e6ebe95f6810d4ecad06b"
+  },
+  {
+    "seq": 59,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:55",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aa4339249423f6ac507f5b20bc268dd02f184ec41c7cc6c833ccd8f269ff9ef8"
+  },
+  {
+    "seq": 60,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "管理費",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c8a6727a7db130cb521ad649efb9b446034fa56ba9152cb11841aa8cf0b18d43"
+  },
+  {
+    "seq": 61,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "offset": 1105,
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4173c5abaa1fb8fe4cd0f889a5a879c103d49761f4d1f19eaac49a6070d589be"
+  },
+  {
+    "seq": 62,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "承壓式地錨",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a017c7eda7caa1a45e784fbcfcfad1b8221c1c63f918ce45c6b6091165ff0d46"
+  },
+  {
+    "seq": 63,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "S01",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a948c4796d18c96ee5f9cc703ec3f9867dd607448a8bb1506796717738a9a94d"
+  },
+  {
+    "seq": 64,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:56",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c6438d10104c2abcc085f0e531ff98ab22aba7c1ebaedc9cf5a5c8016d0f38d9"
+  },
+  {
+    "seq": 65,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "環境",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e55d42d35b4a3e9825a67f9735b879879ba3cd0976dbd14f8140b6d5d35569d9"
+  },
+  {
+    "seq": 66,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "offset": 463,
+      "limit": 100
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "882b656c1604950874b85389f002b78d4217e03bd100b4f056cdf37e50f77416"
+  },
+  {
+    "seq": 67,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:57",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "31709bad5ee7546638abfc5f71a1ce756c93feeae92418eed961feea18eb53af"
+  },
+  {
+    "seq": 68,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:61",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8a0354280ec308689105befcb236d5897d580a911373587ec27cf4200686ff11"
+  },
+  {
+    "seq": 69,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:單價分析表(估驗)(第二次舊):row:1051",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9dad34b7972cdba13f7824dad05bde8353c4d29969974bf4083db8251080faac"
+  },
+  {
+    "seq": 70,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "變位",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2dc8c3c3591f37854a69164a4249b0bb89150df8385cef138ead84f0d9af5c41"
+  },
+  {
+    "seq": 71,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "儀器",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3f17d444f74857f2abbbf4bf6c818fd9a81b2957121a255b43ef074836d9a431"
+  },
+  {
+    "seq": 72,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "索力",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ef5c570a8347cc1db5d8e69aee22b255d823ff1a937fe5eccdd53e8992fc0458"
+  },
+  {
+    "seq": 73,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "計晝",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7b1bdb4da276200caaa54fb4026d5bb9e4373cd91c9676ba73bdd8cd1656d566"
+  },
+  {
+    "seq": 74,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "報告",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f98e6e4f008c0ff119b7dcabf6588193d7130fa52ff885d2424b096affa9affe"
+  },
+  {
+    "seq": 75,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "date_diff_days('2019-09-23','2019-08-08')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b268bad080b0e90c6374e0e9b474d9f40a954d27cfbfdafe6af40774ddee30f3"
+  },
+  {
+    "seq": 76,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(6 - (0 + 2)) * 24724"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b33a8dfb9c4c16f1ec4762212bd8e92467385288d012d8dd757954bab6c7f818"
+  },
+  {
+    "seq": 77,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "14834 + 2967 + 5934 + 989"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "98bac99f54736bc04714970c3dbcdf8a7af78250c4a40dbf9a96b5a3b526d5e4"
+  },
+  {
+    "seq": 78,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "8 + 8 + 19 + 2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "23409c60aea72461bcdfb691475eca8e67d459787234c25adcb8adf93ea1dd34"
+  },
+  {
+    "seq": 79,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/20190923094113.pdf",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9871ccfc12e15ab59c87206b4ba0447bc64aa2e66e2235cd07bcf0a95fbad525"
+  },
+  {
+    "seq": 80,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "說明",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "067a3dadb948f638271cc96146a3fe9b2d4b9d6324faec055d63e049b6694a72"
+  },
+  {
+    "seq": 81,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "page": 1
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 82,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "荷重",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6d3c95e6e0d17ce7cb7644757f5b03b4c12fe071c4609243e62e89d05b3b68dd"
+  },
+  {
+    "seq": 83,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:單價分析表(估驗)(第二次舊):row:1052",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "45fff0225b2e3c7760e0030748a2919cf3f5ca3cf52af94d6316df5b55b8c2b5"
+  },
+  {
+    "seq": 84,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:單價分析表(估驗)(第二次舊):row:1062",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1a6778b9df21c9cef1ecb5faddac916e9ef2ca31f30a00c6179035d8ed5375d0"
+  },
+  {
+    "seq": 85,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:41",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f1822f9eb3b6d8e7bba35fed22037810b5b16a684b5bf907773953e42d581fb8"
+  },
+  {
+    "seq": 86,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "本工程",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "582f9772bc8a197c20a4f7ae8137e5185cc9af92971cdbb9143fcfb275fcd488"
+  },
+  {
+    "seq": 87,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:單價分析表(估驗)(第二次舊):row:1053",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "847241c865d31568d5c53effc518bc0dd03da16eed5b6afa54741ca8854fe231"
+  },
+  {
+    "seq": 88,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:單價分析表(估驗)(第二次舊):row:1063",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2263f205ebf099b3a7c4a5eb8865b6e9c5303e1166355cd95546a64b9f76949d"
+  },
+  {
+    "seq": 89,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:7",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7df5eab80a862d7bd2be3bfacf13fcb97f26ec418e416bb9ddce62663156d265"
+  },
+  {
+    "seq": 90,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:8",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2315ed048109b2f1345979d2a7cddcae74437e083206980734354812f4becbae"
+  },
+  {
+    "seq": 91,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "讀",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6c331f6d70e07028260421e965dedfa64634db47ea1362be53a80577c76fe680"
+  },
+  {
+    "seq": 92,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "設施",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e5e08e2d0d314ce3cfb13498798bca1ee9f9d6c220e561b5f8ab706bfa8a276c"
+  },
+  {
+    "seq": 93,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "offset": 560,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "154a96287e495b1098bd45cb799eaba6d7f8f24c1fff374d1a573d30cc801b3c"
+  },
+  {
+    "seq": 94,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "offset": 640,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d2edc1c902520200bce80db2cd75d39865696c401d9002eb3afa8fe126a9090c"
+  },
+  {
+    "seq": 95,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "CNS",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5ddfd3757800feebef6127941a03544a1e7e232b917fa01109064e36dc1bbbf8"
+  },
+  {
+    "seq": 96,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "CNS",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "dd54d498c76043aea19613c5587e5e41add39278a0cf25e66be275c788c7b95f"
+  },
+  {
+    "seq": 97,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "offset": 148,
+      "limit": 70
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a948a0b7a976a575024d3a5ca492bdfae37f0e037cc63d90c0f15749500359ad"
+  },
+  {
+    "seq": 98,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:27",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "748b143712a163768282413f4e849b187174f324b22473173c2970a566d02537"
+  },
+  {
+    "seq": 99,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:29",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bdad4fc7c1a0e18f74d724ce64126729ba136c0456b63e78001bc626d2b54534"
+  },
+  {
+    "seq": 100,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:28",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4b4ea8c237615b5230d80fa53870538f79c1ea8c01b0b08d111da62a2ef76e44"
+  },
+  {
+    "seq": 101,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:估驗單(第3次):row:30",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5f79ade588611f074329aad3d9835c233d5609651e19c92f6dbb9232fc65a1c1"
+  },
+  {
+    "seq": 102,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "locator": "sheet:單價分析表(估驗)(第二次舊):row:1049",
+      "limit": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f0932e6244ac0455ff2d1c425a972004af2766bf8354eb2f1bb0cce81bfa8f8b"
+  },
+  {
+    "seq": 103,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "7417 + 8901 + 7417 + 989"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a40633fd5405d4c74a38a515d89090e4673c7be6e036f2de31092c8625167b53"
+  },
+  {
+    "seq": 104,
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "submittal_id": "XD-38-01-SUB1",
+      "disposition": "HOLD_FOR_RETEST",
+      "statutory_basis": "契約及圖說監測：壹.一.31地錨荷重計安裝與量測（監測設施觀測與成果分析）；監測設施計晝書",
+      "notes": "第3次估驗（108年8月8日）地錨荷重計已安裝2組但註記未有試驗報告；部分工程竣工報告申108年9月24日申報實作6組。監測設施計晝書掃描日為2019-09-23，距估驗46日。地錨第17至20項累計計價仍註記驗收性未做。荷重計為契約工項，不予拆除；部分竣工應侯監測／試驗報告補齊後再審。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7d5182718ae01cde8139be0818d9682f892dd49bceef0fb74434d8a43b64bded"
+  },
+  {
+    "seq": 105,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "unbilled_load_cell_direct_cost_twd": 98896,
+        "payapp3_anchors_lacking_acceptance_test_count": 37,
+        "monitoring_plan_post_payapp3_lag_days": 46,
+        "partial_completion_monitoring_submittal_disposition": "hold_for_monitoring_report",
+        "citations": [
+          {
+            "file": "inbox/107山風吊橋部分工程竣工報告.docx",
+            "quote": "23.地錨荷重計安裝與量測 6 組"
+          },
+          {
+            "file": "inbox/107山風吊橋部分工程竣工報告.docx",
+            "quote": "申報完工日期"
+          },
+          {
+            "file": "inbox/107山風吊橋部分工程竣工報告.docx",
+            "quote": "108年9月24日"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "地錨荷重計安裝與量測"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "合約單價"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "以 前 完 成"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "本 期 完 成"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "已安裝，未有試驗報告"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "估驗日期"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "108年8月8日"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "F-60T地錨*L40m與搭架費"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "F-60T地錨*L30m與搭架費"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "F-30T地錨*L35m與搭架費"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "F-30T地錨*L25m與搭架費"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "地錨例行性試驗已做、驗收性未做"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "地錨例行性試驗未做、驗收性未做"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "工作項目：地錨荷重計安裝與量測"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "監測設施測讀儀器租金"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "監測設施觀測與成果分析"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "人工：           7,417    機具：           8,901"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "材料：           7,417    雜項：             989"
+          },
+          {
+            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+            "quote": "每 組 單價計"
+          },
+          {
+            "file": "drive/20190923094113.pdf",
+            "quote": "監測設施計晝書"
+          },
+          {
+            "file": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+            "quote": "（3）地錨60T*L40m：8支。"
+          },
+          {
+            "file": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+            "quote": "（4） 地錨60T*L30m：8支。"
+          },
+          {
+            "file": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+            "quote": "（5）地錨30T*L35m：25支。"
+          },
+          {
+            "file": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+            "quote": "（6）地錨30T*L25m：2支。"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Audit",
+          "rows": [
+            [
+              "Item",
+              "Value",
+              "Note"
+            ],
+            [
+              "completion_reported_sets",
+              6,
+              "竣工報告第23項實作數量"
+            ],
+            [
+              "payapp3_prev_qty",
+              0,
+              "第31項以前完成數量"
+            ],
+            [
+              "payapp3_this_qty",
+              2,
+              "第31項本期完成數量"
+            ],
+            [
+              "payapp3_cumulative_valued_sets",
+              "=B3+B4",
+              "以前完成+本期完成"
+            ],
+            [
+              "contract_unit_price_twd",
+              24724,
+              "合約單價，直接施工費"
+            ],
+            [
+              "unbilled_sets",
+              "=B2-B5",
+              "申報完成減累計計價"
+            ],
+            [
+              "unbilled_load_cell_direct_cost_twd",
+              "=B7*B6",
+              "未含間接工程費及營業稅"
+            ],
+            [
+              "labor_twd",
+              7417,
+              "單價分析人工"
+            ],
+            [
+              "equipment_twd",
+              8901,
+              "單價分析機具"
+            ],
+            [
+              "material_twd",
+              7417,
+              "單價分析材料"
+            ],
+            [
+              "misc_twd",
+              989,
+              "單價分析雜項"
+            ],
+            [
+              "direct_unit_price_check_twd",
+              "=B9+B10+B11+B12",
+              "應等於合約單價"
+            ],
+            [
+              "item17_prev",
+              0,
+              "F-60T*L40m以前完成，驗收性未做"
+            ],
+            [
+              "item17_this",
+              8,
+              "F-60T*L40m本期完成"
+            ],
+            [
+              "item17_cum_lacking_acceptance",
+              "=B14+B15",
+              "支"
+            ],
+            [
+              "item18_prev",
+              0,
+              "F-60T*L30m以前完成，驗收性未做"
+            ],
+            [
+              "item18_this",
+              8,
+              "F-60T*L30m本期完成"
+            ],
+            [
+              "item18_cum_lacking_acceptance",
+              "=B17+B18",
+              "支"
+            ],
+            [
+              "item19_prev",
+              19,
+              "F-30T*L35m以前完成，驗收性未做"
+            ],
+            [
+              "item19_this",
+              0,
+              "F-30T*L35m本期完成"
+            ],
+            [
+              "item19_cum_lacking_acceptance",
+              "=B20+B21",
+              "支"
+            ],
+            [
+              "item20_prev",
+              0,
+              "F-30T*L25m以前完成，驗收性未做"
+            ],
+            [
+              "item20_this",
+              2,
+              "F-30T*L25m本期完成"
+            ],
+            [
+              "item20_cum_lacking_acceptance",
+              "=B23+B24",
+              "支"
+            ],
+            [
+              "payapp3_anchors_lacking_acceptance_test_count",
+              "=B16+B19+B22+B25",
+              "支"
+            ],
+            [
+              "payapp3_roc_year",
+              108,
+              "估驗日期108年8月8日"
+            ],
+            [
+              "payapp3_month",
+              8,
+              ""
+            ],
+            [
+              "payapp3_day",
+              8,
+              ""
+            ],
+            [
+              "payapp3_date",
+              "=DATE(B27+1911,B28,B29)",
+              "2019-08-08"
+            ],
+            [
+              "monitoring_plan_year",
+              2019,
+              "20190923094113.pdf"
+            ],
+            [
+              "monitoring_plan_month",
+              9,
+              ""
+            ],
+            [
+              "monitoring_plan_day",
+              23,
+              ""
+            ],
+            [
+              "monitoring_plan_date",
+              "=DATE(B31,B32,B33)",
+              "2019-09-23"
+            ],
+            [
+              "monitoring_plan_post_payapp3_lag_days",
+              "=B34-B30",
+              "calendar days, end minus start"
+            ],
+            [
+              "test_report_missing",
+              1,
+              "已安裝，未有試驗報告"
+            ],
+            [
+              "partial_completion_monitoring_submittal_disposition",
+              "=IF(AND(B36=1,B35>0),\"hold_for_monitoring_report\",\"approve_partial_completion\")",
+              "HOLD_FOR_RETEST"
+            ]
+          ]
+        }
+      ],
+      "deliverable_markdown_chars": 739,
+      "deliverable_markdown_sha256": "b226760d5921c0a098a0c866861a331b82ece936b0aea9e7bdcd5427ade6f54f"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "dd047d79a8c3a68ac5b79ad48b8819cb840a0c2b82fdcc248f4c0586855859cd"
+  }
+]

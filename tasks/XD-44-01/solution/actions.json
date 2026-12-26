@@ -1,0 +1,12 @@
+[
+  {
+    "tool": "rfi_submit",
+    "arguments": {
+      "subject": "第二次變更",
+      "recipient_role": "Reference solution",
+      "ruling_code": "Reference solution",
+      "rationale": "Reference solution",
+      "rfi_id": "XD-44-01-RFI1"
+    }
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "disposition": "REJECT",
+      "statutory_basis": "A5",
+      "submittal_id": "XD-33-01-SUB1"
+    }
+  }
+]

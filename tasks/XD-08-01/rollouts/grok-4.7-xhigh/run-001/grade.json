@@ -1,0 +1,129 @@
+{
+  "task_id": "XD-08-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "workbook",
+  "parts": {
+    "answers": true,
+    "workbook": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": false,
+  "grounding_score": 0.8,
+  "workpaper_passed": true,
+  "memo_passed": null,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": false,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "changliang_nov_schedule_price_finding": {
+        "passed": true,
+        "expected": "分院長良園區｜不足認定",
+        "got": "分院長良園區｜不足認定",
+        "type": "enum"
+      },
+      "changliang_purchased_rebar_change_kg": {
+        "passed": true,
+        "expected": -29480,
+        "got": -29480,
+        "type": "integer"
+      },
+      "changliang_structural_concrete_net_change_m3": {
+        "passed": true,
+        "expected": -703,
+        "got": -703,
+        "type": "integer"
+      },
+      "changliang_panel_skilled_labour_change_gong": {
+        "passed": true,
+        "expected": 34.26,
+        "got": 34.26,
+        "type": "decimal"
+      },
+      "changliang_boq_budget_variance_twd": {
+        "passed": true,
+        "expected": 5671575,
+        "got": 5671575,
+        "type": "integer"
+      }
+    },
+    "valid_citations": 16,
+    "distinct_cited_files": [
+      "21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "公開招標_redacted.txt",
+      "公開招標公告_redacted.txt"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "changliang_nov_schedule_price_finding": true,
+      "changliang_purchased_rebar_change_kg": false,
+      "changliang_structural_concrete_net_change_m3": true,
+      "changliang_panel_skilled_labour_change_gong": true,
+      "changliang_boq_budget_variance_twd": true
+    },
+    "missing_claim_evidence": [
+      "changliang_purchased_rebar_change_kg"
+    ],
+    "grounding_ok": false,
+    "grounding_score": 0.8
+  },
+  "workpaper": {
+    "passed": true,
+    "totals_not_calculated": [],
+    "formula_count": 10,
+    "min_formulas": 0,
+    "error_cells": [],
+    "matched_live_formulas": {
+      "changliang_purchased_rebar_change_kg": true,
+      "changliang_structural_concrete_net_change_m3": true,
+      "changliang_panel_skilled_labour_change_gong": true,
+      "changliang_boq_budget_variance_twd": true
+    },
+    "matched_any_cell": {
+      "changliang_purchased_rebar_change_kg": true,
+      "changliang_structural_concrete_net_change_m3": true,
+      "changliang_panel_skilled_labour_change_gong": true,
+      "changliang_boq_budget_variance_twd": true
+    },
+    "labeled_row_matches": {
+      "changliang_purchased_rebar_change_kg": true,
+      "changliang_structural_concrete_net_change_m3": true,
+      "changliang_panel_skilled_labour_change_gong": true,
+      "changliang_boq_budget_variance_twd": true
+    },
+    "require_labeled_rows": true,
+    "live_formula_hits": 4,
+    "min_live_formula_hits_required": 2,
+    "computed_checks_count": 4,
+    "live_formula_ratio": 1.0
+  },
+  "memo": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

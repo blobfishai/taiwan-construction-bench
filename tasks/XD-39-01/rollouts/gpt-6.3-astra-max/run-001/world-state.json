@@ -1,0 +1,38 @@
+{
+  "task_id": "XD-39-01",
+  "view_id": "view_a",
+  "as_of_date": "2025-12-29",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "58fe75a1c027a7623c68e5d3c524ee9510e68b3d2179881c681cf8cb81aa0fdc",
+  "visible_count": 5,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/03.工程契約_redacted.txt",
+    "drive/19.施工規範(merger)_redacted.txt",
+    "drive/施工及品質計畫1218_redacted.txt",
+    "drive/職安計畫1218_redacted.txt",
+    "inbox/1141218-1141218001號-檢送計劃書.docx"
+  ],
+  "opened_count": 5,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [],
+  "submittal_dispositions": [
+    {
+      "disposition_id": "SUB-001",
+      "submittal_id": "XD-39-01-SUB1",
+      "disposition": "REJECT",
+      "statutory_basis": "補充施工說明書 拾、一（四）、（五）及末段（第6至7頁）明定「品管人員：1 名，不得兼任」、「勞安衛生人員：1 名，不得兼任」，且工地負責人亦不得擔任其他「品管工程」或「勞安衛生」等人員。依玖、三及拾、三，兩職應長駐工地，資格及聘僱關係須經機關審核。依拾參、十二、十三，不符者核退修正重提。拾參、十四第5、12、13點要求危害防制及作業環境測定與管理之細部執行計畫。採購契約書第1條(三)5、第9條(四)1及第10條(四)併辦。",
+      "notes": "2025-12-29 核退東岳營造有限公司 2025-12-18 鑫榮圍字第1141218001號首次送審兩計畫（reject_for_revision）。施工及品質計畫表2-1、表4-1將林志明同列工地負責人及安衛人員，職安計畫圖3-1、表3-11亦列其為召集人及安衛人員。請分派合格人員，保留獨立品管及勞安衛生各1名，修正兩冊名冊與分工，檢附證明送監造核轉。職安計畫參、三至五均列「本案無此情形」，請逐項說明適用性，補具現場監測及熱危害分級應變方法。參、十一、十二採氣象熱指數，未定現場WBGT門檻。採購契約書第5條(一)2.(3)、(7)所定重大違規保留款得由5%提高至10%，本次未認定重大違規，未調整保留款。"
+    }
+  ],
+  "calc_calls": 0,
+  "submitted": true,
+  "has_workpaper_xlsx": false,
+  "tool_calls_used": 69,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

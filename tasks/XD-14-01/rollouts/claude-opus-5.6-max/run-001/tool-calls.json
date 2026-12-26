@@ -1,0 +1,5230 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "6ba0df068af1c37553cc81e6253e3e0ed4936cbdf114224d5a6a568372efdcfa"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "67b1e4b871ed83664d9385c7a30817933ad58f77f8081677a9b1bab3643f4f9a"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "66973fe67bc90de2c36d8e5bddd8e209d074a7915f985d0aa081b9c55f29828a"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM _sheets_catalog"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f9957bd8cf2f13482a2c78bd01bc15caabdd10eb400b88527ea6c84651c8585a"
+  },
+  {
+    "seq": 6,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "土",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c188746b34eb273a9c20eecf34547b790aee18be15f62abb3d15d3d45d7dcc48"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c4e66aabd74e96d42a84a0590cb768708d254d98ad38b067a5029e7251efbeaa"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "03b4ad47b5c78697cd447ce93cc0716cf7358c986b2c0b2174bfe87172742233"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150223-115隆0223002-備查測量成果，土方費用已編列契約(0225收)_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fab0021a8686c33f7a442539751af5752e3513899b2936045b0f7ed77ed1f19d"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ba5ed2ef4417477dccde4b55c697f124185cd9f7efae461e3a6bf3196661dca2"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b74848eb9fecc909daee8c6d6d3d1087bd01a7f4706d5b8732acdd77554af413"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bd6326a7e82e9369e59cad6f8a4a33ffa7253e9482c7f20e4baf93284d55bb5d"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aa28d9a03b2e0df55f3e7e4325789b4f6f8d2670a7e16274df10a71a6c54074c"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2e2220e3476d5baf36422bf0a5721fea137612312fdf72d58ed7931901ca37d3"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bab3c9a7c437a59be3689fd4010fae31be87f1197c2acc7df87679f1d6570b7b"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6868899325e73d40d892096dc28f1506e4f26b2da974d15d3098268a8654e5fd"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1b1b15aa5644a9f136bb82041468636a78cdbdaaf1f06c4d4113fc3e33804525"
+  },
+  {
+    "seq": 18,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "sql": "SELECT * FROM \"空白標單_114年度玉里分院長良園區圍牆整建工程_標單詳細表\"",
+      "limit": 200
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "439e2e0ed80e42d74eb42dd7ae60a196324f60a74f6cc43c8ff20a7bb4b51fe7"
+  },
+  {
+    "seq": 19,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 80,
+      "offset": 0
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2d7919ecb05a135071d4d197d1c3949bb42335a3a6ecd2464d122d821b57494b"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "limit": 80,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4b99f412a031457b57e54c2175c650bc35573cc443a57710d443a1458e13a4a5"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "limit": 80,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3c5f45a51d77e8b1ac39da40e645976ed85820221f3ff061efa915654bb2d876"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "limit": 80,
+      "offset": 240
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "74090cfd49daacdb9fc85bffdfc4f6e3736a50f77d59ea5c7579585a374c7b35"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+      "limit": 80,
+      "offset": 320
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d08c05e1ff01110dd03a51d152af21843ede26c38df3b0ddae41abbe695d433d"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 2,
+      "box": [
+        0.05,
+        0.4,
+        0.95,
+        0.72
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "47d529eda299eae0d695ee5d115169aa82a155a083d6da3a5f00a38e14ec2049"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 4
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9cc77306ab12fbb2611a7b6ed81e4317ecd501864ca498e6538a9d339a9a60dc"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "73a5fcd5f295517ca1459d16c60d024f19cb48db8cd694ac8135c850d4dc8df7"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 6
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "941d87f55f39003b5b5759e805be07d49ad91264bf6138807c074f67b2c78bab"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 7
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "47c3bd8ff921cf81f7d33f83b242e452ff5aaa43310063b14a1ef1fc15114286"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a260fe75123316fc1f44d5a567c6cc01da7b9146bae44a3e9bc5a1f2586d059e"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e44b68374cfe056b879c8ca8de5902d68e4b59d04a03b4a4c7f1902918bb0f2c"
+  },
+  {
+    "seq": 31,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 80,
+      "offset": 72
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b40852bac5fbc1529b844f835c3728411ac9067fb74dc37f7a910ca14a7dd084"
+  },
+  {
+    "seq": 32,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 80,
+      "offset": 250
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fd7c849b5eecd9b12d37b1da6943d8a833864b50b5e0f680a9fccd3bb77054a1"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 6,
+      "box": [
+        0.58,
+        0.55,
+        0.72,
+        0.86
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8f697abbf44d3bdcefb4c3ab82803eba4c35f72f72e37e7b125c01b141f47e37"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 6,
+      "box": [
+        0.55,
+        0.2,
+        0.9,
+        0.56
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c0721d070266f694047c88fd3779eb758999a16a1610517e252c080b66f5657e"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 5,
+      "box": [
+        0.2,
+        0.36,
+        0.42,
+        0.62
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ae34839359c38667b17182ed1b147310b38f2cd36463e65cd0624ee0d048e6a5"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 12
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1ee8b8a8a8622f503cc91242b94126aaf6e35f964042127b100e4cb6c66ff4cc"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 13
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "75e617be92c5b1880ed8c28b5416f05063908d328339748427047b520bfff58f"
+  },
+  {
+    "seq": 38,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 14
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7e01d1ff7ea26223c5d7daaff3c5e9208da82aa562031af73300c6592c059c12"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 18
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "633b516ed403d5c1d48ad2ad80ab188cee9a1631956ea9be638858dd2b92676a"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 4
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "baad0ad5c3a7e3589dc4ff9ce27f4756338eb9b79b08b2b54ba317c0d65a5bc1"
+  },
+  {
+    "seq": 41,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "faf5ab7575b6d5065508b1b8323e05d3c71e5b485eeb24d46bb25cbc23dcc852"
+  },
+  {
+    "seq": 42,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 13,
+      "box": [
+        0.4,
+        0.25,
+        0.8,
+        0.6
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "384aca0820be12a613d113ad8d56727e03cd400653e8a18b3721b6f0b26962ee"
+  },
+  {
+    "seq": 43,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 13,
+      "box": [
+        0.42,
+        0.26,
+        0.56,
+        0.33
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0a51e36f2abf7e416a69bd761fea1d0c20bb96db7c90f557ef682222bc9f3571"
+  },
+  {
+    "seq": 44,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 8
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4bef7936007ee5b12dd0c8932cdd21a7a3424a0f08506173f2930eaae357da49"
+  },
+  {
+    "seq": 45,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 9
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8f935aeb1ac8e8b54c895ce20a231a7cffc47c6349bf77e7cbedd47f34fee13c"
+  },
+  {
+    "seq": 46,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "449df3bd1fdfa91000c6b04be8a87ab23c5070d7b1df2de5e37fe9e507afb313"
+  },
+  {
+    "seq": 47,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 11
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6c7eaa332b0c9020a17042dae76db57a04cf3b402edde0ca8ad9e3bd629b9696"
+  },
+  {
+    "seq": 48,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "875cbfa05e1159e605dd69bd257e335456efdcb39e282a2622c92749f9f0effc"
+  },
+  {
+    "seq": 49,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 16
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "040cd95b4a0ebb4ce976bbbbf5a054efd875a4fcb65e177fb3643109eba2f1cd"
+  },
+  {
+    "seq": 50,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 17
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "87fd1ebfa29f0b48a23f0a15d57b34859565c8e0805d2d0b6efea826d2de89b9"
+  },
+  {
+    "seq": 51,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 8,
+      "box": [
+        0.22,
+        0.265,
+        0.76,
+        0.315
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3e6640314bc87a33899bb367ed8a172a48eeaffb7e37579a06308e90ffe3915b"
+  },
+  {
+    "seq": 52,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 8,
+      "box": [
+        0.22,
+        0.535,
+        0.76,
+        0.585
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e42bf10090c581ec5789ab1e1640a458212f469eec78abe33aec9ef495d808be"
+  },
+  {
+    "seq": 53,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 8,
+      "box": [
+        0.22,
+        0.805,
+        0.76,
+        0.855
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0770b591f54ac59796aa002db47767e59ed4612b2e42ac28946accf45377785b"
+  },
+  {
+    "seq": 54,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 9,
+      "box": [
+        0.22,
+        0.255,
+        0.76,
+        0.305
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "edfee66c57e4b0b3b35d8c842adeadf60d76bc7916fc136ecb8bb8b892669d45"
+  },
+  {
+    "seq": 55,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 9,
+      "box": [
+        0.22,
+        0.525,
+        0.76,
+        0.575
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "90a8cb09c4339cc480986afcddc7891b4f143527668efbaaffa9f4b63c87b456"
+  },
+  {
+    "seq": 56,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 9,
+      "box": [
+        0.22,
+        0.795,
+        0.76,
+        0.845
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d07416a4ddd6e84513df652eef3f215d22532ab0a15faa0e0abfde02305a9bc3"
+  },
+  {
+    "seq": 57,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 10,
+      "box": [
+        0.2,
+        0.25,
+        0.74,
+        0.305
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d8776bd7554cc5c7b4ec6cd62ed85d54f1a80f5803b4d507d9f3fd5e9da22b9c"
+  },
+  {
+    "seq": 58,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 10,
+      "box": [
+        0.2,
+        0.52,
+        0.74,
+        0.575
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e79883add845b8cbcdfc54902089a10a9c9371d06661c0292987111c975fe1fa"
+  },
+  {
+    "seq": 59,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 10,
+      "box": [
+        0.2,
+        0.79,
+        0.74,
+        0.845
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "19722eaf5242bf08551af0e1bd56d6c820ec2ab27aa35c877bbf44985a6ff60e"
+  },
+  {
+    "seq": 60,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 11,
+      "box": [
+        0.2,
+        0.26,
+        0.74,
+        0.32
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a6528227d6cd50363c6ae6f64303d062ce140ac9ef4aabf0817b12a9bdb2e737"
+  },
+  {
+    "seq": 61,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 11,
+      "box": [
+        0.2,
+        0.53,
+        0.74,
+        0.585
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "919d2376dd7e9774701258fa10753f44028796975c0bf6422e804ce1e6fd0500"
+  },
+  {
+    "seq": 62,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 11,
+      "box": [
+        0.2,
+        0.795,
+        0.74,
+        0.845
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c1e4380485fb30d576b18425599bc8b407ce32d1ca9562a6944ee399c7052fad"
+  },
+  {
+    "seq": 63,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 12,
+      "box": [
+        0.22,
+        0.295,
+        0.76,
+        0.345
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "59c53035f962061446453bfe6cb91ed318f64ea1b88c409fe6fd357d1cae31fd"
+  },
+  {
+    "seq": 64,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 12,
+      "box": [
+        0.22,
+        0.56,
+        0.76,
+        0.61
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8b1c7c65cb746a947e26606f218413d605c1dec5574c8d9aa23aa058521e7f2d"
+  },
+  {
+    "seq": 65,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 12,
+      "box": [
+        0.22,
+        0.83,
+        0.76,
+        0.88
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "754dda02d68e54805c1837dcc258457aa865a28cd4c892fbdd69de62bf9d861c"
+  },
+  {
+    "seq": 66,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 13,
+      "box": [
+        0.22,
+        0.27,
+        0.76,
+        0.32
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5bbf94deb6104291ea910c096a69d6cd15c19f819ea9609b29e88c3a81c69da8"
+  },
+  {
+    "seq": 67,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 13,
+      "box": [
+        0.22,
+        0.54,
+        0.76,
+        0.59
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "851668838a1f911c810a8e1a009f5b73567ea6f5470118504d6aa6395d06d8df"
+  },
+  {
+    "seq": 68,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 13,
+      "box": [
+        0.22,
+        0.81,
+        0.76,
+        0.86
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d5d136cd243e9935e755196e7afe0ba9eb9086825936894db3ad1a85a04b7e6a"
+  },
+  {
+    "seq": 69,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 14,
+      "box": [
+        0.17,
+        0.25,
+        0.71,
+        0.3
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7bf39e4780f9ad4230210b28e5e9023b8020d3423da8de9f27ab5c36d395e573"
+  },
+  {
+    "seq": 70,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 14,
+      "box": [
+        0.17,
+        0.515,
+        0.71,
+        0.57
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "be4d2d37fa6801b1ab04a0a3065c5a0f2dd8098056349b944fa75aa8d6dfce7b"
+  },
+  {
+    "seq": 71,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 14,
+      "box": [
+        0.17,
+        0.785,
+        0.71,
+        0.84
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ce382db055f84f84d3a5e362a6c5a6b000f2f2c1ea682c77e2a269f14ae780c5"
+  },
+  {
+    "seq": 72,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 15,
+      "box": [
+        0.22,
+        0.27,
+        0.76,
+        0.32
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c26d5b749117b14589aa9c4dd17c0b5f516905c514049e913a36b035b7477538"
+  },
+  {
+    "seq": 73,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 15,
+      "box": [
+        0.22,
+        0.54,
+        0.76,
+        0.59
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c77c69502baf3a7f56a0235309bc5e4559975dbc338d7d84977621ce03086aed"
+  },
+  {
+    "seq": 74,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 15,
+      "box": [
+        0.22,
+        0.81,
+        0.76,
+        0.86
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "004f943c462101a883c0effb11c182e99bc9120434fd992baefd3e1114ee6d3f"
+  },
+  {
+    "seq": 75,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 16,
+      "box": [
+        0.19,
+        0.28,
+        0.73,
+        0.33
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e22be5e688777bd64eeaf810e05477186d7da83ec1af9da088bf2d675bc85cfe"
+  },
+  {
+    "seq": 76,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 16,
+      "box": [
+        0.19,
+        0.55,
+        0.73,
+        0.6
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7aab25b36d2b8dada0c0be6a9274dab412f5047d3fcc766a93ca7fc9b69c1682"
+  },
+  {
+    "seq": 77,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 16,
+      "box": [
+        0.19,
+        0.82,
+        0.73,
+        0.87
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "233d439837614f4557897d7767bc8e1e0ef344e4eb5721174eecbbdac4fdd954"
+  },
+  {
+    "seq": 78,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 17,
+      "box": [
+        0.19,
+        0.275,
+        0.73,
+        0.325
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "32a248f1f109a617e92753dd63b8c58d0855bcbab8a56bdf58444dd81c51b5b3"
+  },
+  {
+    "seq": 79,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 17,
+      "box": [
+        0.19,
+        0.545,
+        0.73,
+        0.595
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "02d711b948576f9d9103dadd8c11052f2d3a5cbc6dc9228c33dff737d5e5837d"
+  },
+  {
+    "seq": 80,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 17,
+      "box": [
+        0.19,
+        0.815,
+        0.73,
+        0.865
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a7c35ec3b0dfe8143177a7f99ebf51cc7fd024ed9c2906420b9c26a826583dce"
+  },
+  {
+    "seq": 81,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 18,
+      "box": [
+        0.22,
+        0.555,
+        0.6,
+        0.605
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "59876fa0db8cafe3eb39d75f693bff08a5b66300d861a0ec3643c706f0d7ef07"
+  },
+  {
+    "seq": 82,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 18,
+      "box": [
+        0.22,
+        0.82,
+        0.6,
+        0.87
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "53c5da0dd57d99684034aab76818f0ad67deb7ee8f11253d5cfa9f8945df6a80"
+  },
+  {
+    "seq": 83,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 18,
+      "box": [
+        0.22,
+        0.28,
+        0.6,
+        0.33
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "97401b38675af2aac84f19ffbd557ca5d762572581b829bb3bb2d0b7cbfb2b4c"
+  },
+  {
+    "seq": 84,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 3,
+      "box": [
+        0.24,
+        0.1,
+        0.84,
+        0.4
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "116584ddc853cfa6eb532c324fc65f6cc7e6b3fcbbe95bb82e9db877f958f790"
+  },
+  {
+    "seq": 85,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 3,
+      "box": [
+        0.25,
+        0.54,
+        0.73,
+        0.92
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e07aa79fe552302e87860251c47372f22ce23779dcebaec76f7d587a93a613b4"
+  },
+  {
+    "seq": 86,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[sum([Decimal(x) for x in \"14.39 7.11 6.96 7.12 24.94 4.89 31.25 1.21 26.04 35.66 12.96 16.75 34.27 17.22 4.56\".split()]), Decimal(\"566.82\")+Decimal(\"120.54\")+Decimal(\"453.29\")+Decimal(\"245.33\")-Decimal(\"643\"), Decimal(\"210.1\")-Decimal(\"198.7\"), Decimal(\"541\")-Decimal(\"258.37\")-Decimal(\"30.61\")]"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "51ba7bb3a2c6dfc0f2e8fd5ca4d0477a24f930bd9a21aec2aec9e8eae32d09a0"
+  },
+  {
+    "seq": 87,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(8.40*(0.64+1.86)/2, 8.40*(1.86+1.60)/2, 3.20*(1.60+1.54)/2, 5.20*(1.54+1.50)/2, 6.00*(1.50+1.52)/2, 8.40*(0.64+1.86)/2 + 8.40*(1.86+1.60)/2 + 3.20*(1.60+1.54)/2 + 5.20*(1.54+1.50)/2 + 6.00*(1.50+1.52)/2)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4c8290aa595f099738c77ed7e15345c50371f94f22c80aeb69a4f7d2ba1fecda"
+  },
+  {
+    "seq": 88,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([Decimal(x) for x in \"11.68 5.05 32.00 10.70 47.53 23.26 10.10 16.73 2.55 1.46 3.34 0.47 27.20 9.80 27.04 26.59 5.60 21.25 18.54 72.16 3.75 85.93 9.85 33.36 10.51 17.33 4.87 28.16\".split()])"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "f73f7bcc556d410a46e1816da08a1f858e3dedc4bfaaa3fb14467b6df3f9430b"
+  },
+  {
+    "seq": 89,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([Decimal(x) for x in \"5.98 4.77 40.52 6.11 7.62 3.58 9.07 22.03 1.59 0.20 1.90 0.38 10.91 0.45 1.15 1.04 0.21 0.80 8.66 34.64 2.01 67.45 3.98 1.78 6.19 10.50 0.32 4.52\".split()])"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "5219f038dc4a790703ad6d8e4e1412ca5b4d7d5f3224256f2d74678655ba85e4"
+  },
+  {
+    "seq": 90,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([Decimal(x) for x in \"4.53 13.12 4.42 8.99 12.43 36.08 11.86 20.28 4.03 26.75 22.30 7.27 34.44 33.89 4.01 24.41 21.98 1.91 0.26 0.71 0.18 0.15 7.64 10.34 0.33 32.59 2.53 1.18 0.23 0.77 6.96 2.31 9.25 12.74 43.64 10.54 8.03 6.94 7.82\".split()])"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "8cbb75f4278e04b67bb7ffd445afa8cd652919d2c686b2a603062fefaa49c96c"
+  },
+  {
+    "seq": 91,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([Decimal(x) for x in \"14.39 7.11 6.96 7.12 24.94 4.89 31.25 1.21 26.04 35.66 12.96 16.75 34.27 17.22 4.56 11.56 18.70 19.66 50.87 34.86 17.95 35.73 3.79 26.30 3.07 2.18 54.74 13.30 15.07 0.65 45.76 26.10 2.65 24.75 10.15 23.21 16.14 11.68\".split()])"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "a017f622c306268d722b84df55a734f58d7c8fb2c92cee2e2868a90cdfd2a094"
+  },
+  {
+    "seq": 92,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "sum([Decimal(x) for x in \"23.58 5.74 16.88 3.90 42.34 11.86 13.62 37.23 2.01 10.98 13.66\".split()])"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "41e4d34cbf53db3ec730b8e276877e510418eda4829bbcabef33a27f25a0126e"
+  },
+  {
+    "seq": 93,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(sum([14.39,7.11,6.96,7.12,24.94,4.89,31.25,1.21,26.04,35.66,12.96,16.75,34.27,17.22,4.56]),4)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a55a1d8d81f4ae06fe3f869421ae5664bcdd3a696aea1c8b16c81df802149860"
+  },
+  {
+    "seq": 94,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(Decimal(\"566.82\")+Decimal(\"120.54\")+Decimal(\"453.29\")+Decimal(\"245.33\")-Decimal(\"643\"), Decimal(\"210.1\")-Decimal(\"198.7\"), Decimal(\"541\")-Decimal(\"258.37\")-Decimal(\"30.61\"), Decimal(\"566.82\")+Decimal(\"120.54\")+Decimal(\"1349.27\"), Decimal(\"258.37\")+Decimal(\"30.61\")+Decimal(\"403.48\"))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "47fca772f07730a77a6fe10d56f9a55e40b47d6e7fa20835754c736696bb7cad"
+  },
+  {
+    "seq": 95,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(sum([11.68,5.05,32.00,10.70,47.53,23.26,10.10,16.73,2.55,1.46,3.34,0.47,27.20,9.80,27.04,26.59,5.60,21.25,18.54,72.16,3.75,85.93,9.85,33.36,10.51,17.33,4.87,28.16]),4)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f94449cdd4b0a5dc9dbc567d636b8abc70d0f2d434d20910223e4290a658bead"
+  },
+  {
+    "seq": 96,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(sum([5.98,4.77,40.52,6.11,7.62,3.58,9.07,22.03,1.59,0.20,1.90,0.38,10.91,0.45,1.15,1.04,0.21,0.80,8.66,34.64,2.01,67.45,3.98,1.78,6.19,10.50,0.32,4.52]),4)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c3bf673bb3c6469bef94f90c312d8fab62aef21978fa76839cca5ce32c55a0c5"
+  },
+  {
+    "seq": 97,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(sum([4.53,13.12,4.42,8.99,12.43,36.08,11.86,20.28,4.03,26.75,22.30,7.27,34.44,33.89,4.01,24.41,21.98,1.91,0.26,0.71,0.18,0.15,7.64,10.34,0.33,32.59,2.53,1.18,0.23,0.77,6.96,2.31,9.25,12.74,43.64,10.54,8.03,6.94,7.82]),4)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3e04f98a90ed2cda82a54193d163a17c66b4da1796bc2dcdcf82753e237ad527"
+  },
+  {
+    "seq": 98,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(sum([14.39,7.11,6.96,7.12,24.94,4.89,31.25,1.21,26.04,35.66,12.96,16.75,34.27,17.22,4.56,11.56,18.70,19.66,50.87,34.86,17.95,35.73,3.79,26.30,3.07,2.18,54.74,13.30,15.07,0.65,45.76,26.10,2.65,24.75,10.15,23.21,16.14,11.68]),4)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e30897b340ba4c60fee165bd94b99fe03c97320ed3147dfef191b26f75f4fdc2"
+  },
+  {
+    "seq": 99,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(round(sum([23.58,5.74,16.88,3.90,42.34,11.86,13.62,37.23,2.01,10.98,13.66]),4), round(sum([13.83,3.66,1.44,2.28,27.09,31.96,34.06,21.42,1.17,0.72,7.77]),4), round(sum([0.34,0.24,0.11,0.38,1.90,8.36,1.79,2.91,0.56,4.03,3.49,1.10,7.98,8.06,0.67,4.03,3.58,0.19,0.06,0.45,0.12,0.04,0.62,0.62,0.05,7.69,0.42,0.11,0.14,0.06,0.46,0.43,17.35,24.82,12.81,1.34,0.56,1.36,1.64]),4), round(sum([0.86,0.42,0.48,1.19,4.05,0.82,18.10,0.71,4.44,7.90,1.94,2.66,14.62,14.13,3.35,1.34,0.58,0.60,1.44,3.36,2.63,1.86,0.16,1.06,0.13,0.28,8.12,0.80,0.88,0.11,8.01,1.60,1.56,15.79,1.96,4.20,2.86,2.18]),4), round(sum([1.18,11.34,12.00,11.70,11.40,12.50,13.40,10.50,14.53,5.02,7.90,9.06]),4), round(sum([0.38,2.17,2.20,2.10,2.20,2.30,2.40,3.19,5.17,1.89,3.07,3.54]),4))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "726c44cd64b9c482615823a09deacc139ce2b031c5cd6d8b752e2c1181f6269b"
+  },
+  {
+    "seq": 100,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(5*(2.37+2.30)+2*(2.30+2.75)+9.8*(2.75+3.78)+3.2*(3.78+2.91)+13.6*(2.91+4.08)+6.4*(4.08+3.19)+3.7*(3.19+2.27)+4.8*(2.27+4.70)+0.6*(4.70+3.80)+0.4*(3.80+3.52)+0.8*(3.52+4.83)+0.1*(4.83+4.64)+6.8*(4.64+3.36)+2.8*(3.36+3.64)+7.2*(3.64+3.87)+6.5*(3.87+4.31)+1.3*(4.31+4.31)+5*(4.31+4.19)+4*(4.19+5.08)+16*(5.08+3.94)+0.8*(3.94+5.44)+16.8*(5.44+4.79)+2.4*(4.79+3.42)+11.1*(3.42+2.59)+3.3*(2.59+3.78)+5.6*(3.78+2.41)+2*(2.41+2.46)+8*(2.46+4.58))/2"
+    },
+    "ok": false,
+    "error": "calc_error:expression_ast_too_complex",
+    "output_sha256": "7e77d926b26c9d690ecfc2b9dd9269a7a8b739795c021ddff0c566cca3a4d260"
+  },
+  {
+    "seq": 101,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(5*(2.23+0.16)+2*(0.16+4.61)+9.8*(4.61+3.66)+3.2*(3.66+0.16)+13.6*(0.16+0.96)+6.4*(0.96+0.16)+3.7*(0.16+4.74)+4.8*(4.74+4.44)+0.6*(4.44+0.87)+0.4*(0.87+0.13)+0.8*(0.13+4.62)+0.1*(4.62+3.05)+6.8*(3.05+0.16)+2.8*(0.16+0.16)+7.2*(0.16+0.16)+6.5*(0.16+0.16)+1.3*(0.16+0.16)+5*(0.16+0.16)+4*(0.16+4.17)+16*(4.17+0.16)+0.8*(0.16+4.87)+16.8*(4.87+3.16)+2.4*(3.16+0.16)+11.1*(0.16+0.16)+3.3*(0.16+3.59)+5.6*(3.59+0.16)+2*(0.16+0.16)+8*(0.16+0.97))/2"
+    },
+    "ok": false,
+    "error": "calc_error:expression_ast_too_complex",
+    "output_sha256": "5f9b2e609217d82b7ce4bcff1a5d8ec78a0ff17114a8464e8915e194aee1eabd"
+  },
+  {
+    "seq": 102,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(8.70*(0.16+0.96)/2, 2.30*(0.96+0.16)/2, 9.00*0.16, 1.30*(0.16+0.96)/2, 12.60*0.96, 6.10*(0.96+0.16)/2, 6.50*(0.16+0.96)/2, 12.60*0.96, 0.90*(0.96+0.16)/2, 4.50*0.16, 3.41*(0.16+0.96)/2, 8.70*(0.16+0.96)/2+2.30*(0.96+0.16)/2+9.00*0.16+1.30*(0.16+0.96)/2+12.60*0.96+6.10*(0.96+0.16)/2+6.50*(0.16+0.96)/2+12.60*0.96+0.90*(0.96+0.16)/2+4.50*0.16+3.41*(0.16+0.96)/2)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f296175671cf6b570e8fb5f4866444336680b0d5c5f560f01a635909a7e6aea8"
+  },
+  {
+    "seq": 103,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(5*(2.37+2.30)+2*(2.30+2.75)+9.8*(2.75+3.78)+3.2*(3.78+2.91)+13.6*(2.91+4.08)+6.4*(4.08+3.19)+3.7*(3.19+2.27)+4.8*(2.27+4.70)+0.6*(4.70+3.80)+0.4*(3.80+3.52)+0.8*(3.52+4.83)+0.1*(4.83+4.64)+6.8*(4.64+3.36)+2.8*(3.36+3.64))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "41d6bf64d002e11bde3b3e868ed2a6edd590647f1427725f443cadcb5b0e199a"
+  },
+  {
+    "seq": 104,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(7.2*(3.64+3.87)+6.5*(3.87+4.31)+1.3*(4.31+4.31)+5*(4.31+4.19)+4*(4.19+5.08)+16*(5.08+3.94)+0.8*(3.94+5.44)+16.8*(5.44+4.79)+2.4*(4.79+3.42)+11.1*(3.42+2.59)+3.3*(2.59+3.78)+5.6*(3.78+2.41)+2*(2.41+2.46)+8*(2.46+4.58))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b4f6a2a2969fcf792bdc92da167830ab9384e967901edb07b1e53be9b96c98bc"
+  },
+  {
+    "seq": 105,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(5*(2.23+0.16)+2*(0.16+4.61)+9.8*(4.61+3.66)+3.2*(3.66+0.16)+13.6*(0.16+0.96)+6.4*(0.96+0.16)+3.7*(0.16+4.74)+4.8*(4.74+4.44)+0.6*(4.44+0.87)+0.4*(0.87+0.13)+0.8*(0.13+4.62)+0.1*(4.62+3.05)+6.8*(3.05+0.16)+2.8*(0.16+0.16))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9fe0dfd8b369bbca9a764ceb3b45c925c310e991989f90e6a6ef049d313433be"
+  },
+  {
+    "seq": 106,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(7.2*(0.16+0.16)+6.5*(0.16+0.16)+1.3*(0.16+0.16)+5*(0.16+0.16)+4*(0.16+4.17)+16*(4.17+0.16)+0.8*(0.16+4.87)+16.8*(4.87+3.16)+2.4*(3.16+0.16)+11.1*(0.16+0.16)+3.3*(0.16+3.59)+5.6*(3.59+0.16)+2*(0.16+0.16)+8*(0.16+0.97))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "59eeca5b1105f6500338919dda44b4b0d25bd549e5cc8c1ef13b9507c170f06a"
+  },
+  {
+    "seq": 107,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(0.6*(6.20+8.91)+1.5*(8.91+8.58)+0.7*(8.58+4.04)+2.4*(4.04+3.45)+3.2*(3.45+4.32)+8.4*(4.32+4.27)+3.2*(4.27+3.14)+5.2*(3.14+4.66)+1.0*(4.66+3.40)+7.4*(3.40+3.83)+6.4*(3.83+3.14)+2.0*(3.14+4.13)+8.4*(4.13+4.07))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f7eacdb69a80c88c864662d0941e16c112fe30bc4533999f78015686f9273542"
+  },
+  {
+    "seq": 108,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(8.4*(4.07+4.00)+1.2*(4.00+2.68)+7.2*(2.68+4.10)+6.4*(4.10+2.77)+0.9*(2.77+1.48)+0.3*(1.48+0.25)+0.8*(0.25+1.53)+0.2*(1.53+0.23)+0.2*(0.23+1.25)+4.0*(1.25+2.57)+3.9*(2.57+2.73)+0.1*(2.73+3.93)+8.4*(3.93+3.83))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6266e725f3684676a51b8c21a68cc0b05cfac7a17c32e919200180257fc11d28"
+  },
+  {
+    "seq": 109,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(0.8*(3.83+2.49)+0.9*(2.49+0.14)+2.4*(0.14+0.05)+0.6*(0.05+2.51)+2.9*(2.51+2.29)+0.8*(2.29+3.48)+3.7*(3.48+1.52)+4.7*(1.52+3.90)+8.4*(3.90+6.49)+2.4*(6.49+2.29)+3.5*(2.29+2.30)+2.5*(2.30+3.25)+3.0*(3.25+1.96))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4f053518ea663352f92a6904f47c420b0ae358398143819305ad99d3e2c1985c"
+  },
+  {
+    "seq": 110,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(0.6*(0.96+0.16)+1.5*(0.32)+0.7*(0.32)+2.4*(0.32)+3.2*(0.16+1.03)+8.4*(1.03+0.96)+3.2*(0.96+0.16)+5.2*(0.16+0.96)+1.0*(0.96+0.16)+7.4*(0.16+0.93)+6.4*(0.93+0.16)+2.0*(0.16+0.94)+8.4*(0.94+0.96))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "232595e67509b187dcb40476b451799d99a7b0d0c28dd07e387d3d6b633ee04b"
+  },
+  {
+    "seq": 111,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(8.4*(0.96+0.96)+1.2*(0.96+0.16)+7.2*(0.16+0.96)+6.4*(0.96+0.16)+0.9*(0.16+0.26)+0.3*(0.26+0.16)+0.8*(0.16+0.96)+0.2*(0.96+0.23)+0.2*(0.23+0.15)+4.0*(0.15+0.16)+3.9*(0.32)+0.1*(0.16+0.93)+8.4*(0.93+0.90))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aeef32eeb15a8161e5207f4066e2b4d8aaa035a599e3b91c96e496727b4eb4cd"
+  },
+  {
+    "seq": 112,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(0.8*(0.90+0.16)+0.9*(0.16+0.09)+2.4*(0.09+0.03)+0.6*(0.03+0.16)+2.9*(0.32)+0.8*(0.16+0.91)+3.7*(0.91+8.47)+4.7*(8.47+2.09)+8.4*(2.09+0.96)+2.4*(0.96+0.16)+3.5*(0.32)+2.5*(0.16+0.93)+3.0*(0.93+0.16))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "01e21b25cc3f8fc67acf9240cf072bffef9f47cef3bb925bd3bad14e96c0f7ca"
+  },
+  {
+    "seq": 113,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(5.40*(1.96+3.37)+2.60*(3.37+2.10)+3.00*(2.10+2.54)+2.20*(2.54+3.93)+7.50*(3.93+2.72)+1.50*(2.72+3.80)+8.40*(3.80+3.64)+0.40*(3.64+2.40)+8.00*(2.40+4.11)+8.40*(4.11+4.38)+3.60*(4.38+2.82)+4.80*(2.82+4.16)+8.40*(4.16+4.00)+4.20*(4.00+4.20)+1.30*(4.20+2.81))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b4647b7418de14a55517c43c8d43823c32d91aed40500ca25b8d3249f4b75e1a"
+  },
+  {
+    "seq": 114,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(2.40*(5.01+4.62)+3.60*(4.62+5.77)+3.90*(5.77+4.31)+9.30*(4.31+6.63)+6.00*(6.63+4.99)+4.70*(4.99+2.65)+11.60*(2.65+3.51)+1.00*(3.51+4.06)+6.60*(4.06+3.91)+0.80*(3.91+3.77)+0.50*(3.77+4.96)+14.50*(4.96+2.59)+5.00*(2.59+2.73))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a77f450eba353fd40d306e31e38e3204f23f10948a64e1089e678ba3d9949421"
+  },
+  {
+    "seq": 115,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(5.50*(2.73+2.75)+0.20*(2.75+3.76)+14.30*(3.76+2.64)+10.00*(2.64+2.58)+0.90*(2.58+3.31)+9.10*(3.31+2.13)+3.50*(2.13+3.67)+7.50*(3.67+2.52)+5.10*(2.52+3.81)+3.90*(3.81+2.18))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "52fce57068a17d12dc5674854f9df9cda9aecd6dd1d9ce9df402afc89fe2b920"
+  },
+  {
+    "seq": 116,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(8.70*(2.18+3.24)+2.30*(3.24+1.75)+9.00*(1.75+2.00)+1.30*(2.00+4.00)+12.60*(4.00+2.72)+6.10*(2.72+1.17)+6.50*(1.17+3.02)+12.60*(3.02+2.89)+0.90*(2.89+1.57)+4.50*(1.57+3.31)+3.41*(3.31+4.70))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "62e446669feea63e85c2cba117125b05041daf8601efa2cdb61cf0ce950e9b26"
+  },
+  {
+    "seq": 117,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(5.40*0.32+2.60*0.32+3.00*0.32+2.20*(0.16+0.92)+7.50*(0.92+0.16)+1.50*(0.16+0.93)+8.40*(0.93+3.38)+0.40*(3.38+0.15)+8.00*(0.15+0.96)+8.40*(0.96+0.92)+3.60*(0.92+0.16)+4.80*(0.16+0.95)+8.40*(0.95+2.53)+4.20*(2.53+4.20)+1.30*(4.20+0.96))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9f52c4b92e857f7bce0820823b5b2f1816e026877cc4b22a43d3749793e79193"
+  },
+  {
+    "seq": 118,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(2.40*(0.96+0.16)+3.60*0.32+3.90*(0.16+0.15)+9.30*(0.15+0.16)+6.00*(0.16+0.96)+4.70*(0.96+0.16)+11.60*0.32+1.00*0.32+6.60*0.32+0.80*0.32+0.50*(0.16+0.96)+14.50*(0.96+0.16)+5.00*0.32)/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2de2bf55a76ec176a06edbb253fd2b043e8a36550db297ce7ba47f3a502ff2fb"
+  },
+  {
+    "seq": 119,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(5.50*0.32+0.20*(0.16+0.96)+14.30*(0.96+0.16)+10.00*0.32+0.90*(0.16+3.31)+9.10*(3.31+0.16)+3.50*(0.16+0.96)+7.50*(0.96+0.16)+5.10*(0.16+0.96)+3.90*(0.96+0.16))/2"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "54657a719c7c41942c5008b0c2e19aac6e0f178e5a612192097342b9d8169dd4"
+  },
+  {
+    "seq": 120,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "((3.60+4.80)*(2.33-2.82)/2, (3.60+4.80)*(15.57-0.16)/2, (0.20+14.30)*(2.34-0.96)/2, (1.30+12.60)*(3.34-4.00)/2, (6.10+6.50)*(9.51-0.16)/2)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "074c2bcb4fd3e7d349711367e59c0ee070a47b1fc4293306e4724d5dfe72d4c1"
+  },
+  {
+    "seq": 121,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(round(1.00+0.30+1.50+5.90+1.60+1.10,2), 12.60*(0.96+0.96)/2, round(145.40-42.7096,4), round(252.02-403.48,2), round(252.02-(258.08+42.7096),4), round(457.84-453.29,2), round(566.82+120.54+457.84+245.33-643,2), round(742.98/643*100,2), round(1393.63/643*100,2), round(1393.63+4.55,2))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fc15079fe5f3b291661150c8ee1d54dc2d2a1cd7cdd0e660741752d26e87cbca"
+  },
+  {
+    "seq": 122,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 9,
+      "box": [
+        0.4,
+        0.33,
+        0.6,
+        0.57
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "50c8463cb21fbbcebf76be03476b18b03d612d23a399d7a09e31e4be84b35026"
+  },
+  {
+    "seq": 123,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 10,
+      "box": [
+        0.17,
+        0.08,
+        0.35,
+        0.58
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fd91551e548f9e041cb9594b12f9a2defda76b02f7850de4ca42f264a2415f63"
+  },
+  {
+    "seq": 124,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 14,
+      "box": [
+        0.13,
+        0.55,
+        0.55,
+        0.84
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "32a3d4ae8364b1c32bc2e3a038ce877bbe164e16d504152779dcbe0d8d8ea532"
+  },
+  {
+    "seq": 125,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 6,
+      "box": [
+        0.12,
+        0.2,
+        0.55,
+        0.52
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4497ba20abfa0240001b991a1674aa1a1a272b13a043baf78f1fb2505e45e7ae"
+  },
+  {
+    "seq": 126,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 4,
+      "box": [
+        0.6,
+        0.03,
+        0.85,
+        0.32
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d56f160f335d9102f4f6f790557a543e52b1e529acc57ab344a72c49568d3b0b"
+  },
+  {
+    "seq": 127,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "方格"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "945cc111c697f9789b6580939e8e4820362b527b3e70e2af1ce40d8c8b886201"
+  },
+  {
+    "seq": 128,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "水溝"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "01fdf9603cf01514a8701516ed732f42731921e8bea3d652a4fc499e458814ca"
+  },
+  {
+    "seq": 129,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "水溝"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a998357aab91e329804b5668c1ea01142dbb7a364bb0b241277a3afc498af0b6"
+  },
+  {
+    "seq": 130,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+      "limit": 80,
+      "offset": 205
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fc497fcf66e65f71e4f5e80014e807aa64fd4177613ba516c73351664d2fbffe"
+  },
+  {
+    "seq": 131,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 4,
+      "box": [
+        0.58,
+        0.3,
+        0.84,
+        0.88
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "02ae11d1c58817c7dab4aa19be92fc15d396083552666c46a45c858901adddc1"
+  },
+  {
+    "seq": 132,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+      "page": 5,
+      "box": [
+        0.03,
+        0.03,
+        0.53,
+        0.88
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3a0609b8c20ee7797437cb910f9577c6184f164328e67ad41ed056b96922ec33"
+  },
+  {
+    "seq": 133,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 11,
+      "box": [
+        0.62,
+        0.58,
+        0.8,
+        0.84
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a669ca850d37ff4a14ee2e3ba50f079aed74184408a87c0143b3d809a1022a0b"
+  },
+  {
+    "seq": 134,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 17,
+      "box": [
+        0.59,
+        0.13,
+        0.8,
+        0.33
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9e24a2438d4041b453537c8f218e41c97debb37393ac2e15f3948f0e6d7bc41a"
+  },
+  {
+    "seq": 135,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 13,
+      "box": [
+        0.4,
+        0.1,
+        0.8,
+        0.32
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "57c32a1f167304645145d1d7f7e0e6e134964dfac1215079e3fcbbbae84e41ca"
+  },
+  {
+    "seq": 136,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+      "page": 9,
+      "box": [
+        0.19,
+        0.08,
+        0.36,
+        0.3
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "076a0021d529300277861372afb2aa19bd7eb65db5460a7920ff60bf878d079d"
+  },
+  {
+    "seq": 137,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-14-01-RFI1",
+      "subject": "長良園區圍牆土方數量計算基準與標單項目對應釐清（北側0K+198.7～0K+210.1、東側CK+120～EP、西側0K+000～0K+150）",
+      "recipient_role": "SUPERVISOR",
+      "ruling_code": "PCC-02300",
+      "rationale": "致：隆成工程顧問有限公司\n依據：貴公司115年1月12日115隆（長良）字第1150112001號函說明二（三）、115年2月23日115隆（長良）字第1150223002號函；東岳營造有限公司西側（2026/2/2）、東側（2026/2/6）、北側（2026/1/29）土石方數量計算表及圖說；空白標單。\n\n一、數量差異\n印列挖方：西側566.82 m³、東側120.54 m³、北側BP～0K+198.7為698.62 m³，合計1,385.98 m³。標單壹.一.1「基礎挖土方」全項為643 m³，測量數量多742.98 m³，且未計北側0K+210.1～EP。\n\n二、請釐清計算基準及標單對應\n1.【計算方法】1月12日函請承商「以方格網法提供土方計算式」，惟三份計算表均以單距、斷面積、平均斷面及體積計算（斷面法），現有資料無方格網法計算式。請承商補送方格網法計算，並逐牆與斷面法成果核對、說明差異。\n2.【壹.一.1計量範圍】643 m³係僅計整地後之柱基礎及地梁開挖，或含整地完成面以上之土石？北側0K+050.4（挖深1.51 m）與0K+075.6（填高0.30 m）同為柱基礎斷面，挖方分別為4.07㎡及1.53㎡，顯示計算表挖方含整地完成面以上部分。\n3.【整地費用】2月23日函稱「相關費用皆已編列於契約內」，請指明對應項次及數量，例如壹.二.3挖土機作業200型（含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆置）24 HR、壹.一.5開挖機40型104時；並確認計算表挖方是否含既有圍牆石塊。\n4.【壹.一.2、壹.一.16】壹.一.2回填541 m³，扣除西側258.37 m³、東側30.61 m³後餘252.02 m³，北側印列填方為403.48 m³。請確認壹.一.2之計量範圍，及壹.一.16打除混凝土塊石粒料回填382 m³是否另行計量（本次未併入比較）。\n\n三、請釐清里程\n1. 北側0K+198.7～0K+210.1（11.40 m）：0K+210.1列有挖方斷面積5.01㎡，單距及挖方體積空白。縱斷面圖一於0K+201.5、0K+207.4標示側門出口，區間內0K+199.7、0K+200、0K+201.5、0K+207.4、0K+209之橫斷面均無挖填面積。請確認該段是否施作基礎及地梁、應否計量；釐清前不計任何體積。\n2. 東側CK+120～EP（CK+151.2）：依印列端點斷面積重算為47.02 m³。CK+128.4以後各斷面均標註柱基礎尺寸（1.50～1.86㎡），CK+001.1～CK+120則為0.55～0.70㎡。請確認柱基坑應逐座計量，或得按平均斷面連續計算。\n3. 東側全段：1月12日函（五）決議水溝不予施作，惟圖面仍標示「東側圍牆及排水溝」並列溝底高，請確認120.54 m³不含水溝開挖。\n4. 西側0K+000～0K+150：計算表用0K+，圖面用BK+，且與北側0K+重複，請統一編號。\n\n四、請一併更正或說明計算表\n1. 北側第1頁挖方本頁共計453.29 m³，各列合計457.84 m³，少4.55 m³，約等於首段BP～0K+000.6之4.53 m³。\n2. 北側第3頁填方145.40 m³，依印列斷面積重算為42.71 m³。\n3. 圖、表斷面積不符：0K+180挖方（圖2.33、表2.82㎡）及填方（圖15.57、表0.16㎡）；0K+285.7填方（圖2.34、表0.96㎡）；0K+361.3挖方（圖3.34、表4.00㎡）；0K+380填方（圖9.51、表0.16㎡）。\n\n五、時機\n整地後即無法複測原地盤，請於整地前會同確認原地盤高程。本RFI僅請求釐清，不變更契約數量或金額。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bcc857e855f9acc359d6d1572da2ffcdf80db58e0e64472f84c3c5499c3d1e9b"
+  },
+  {
+    "seq": 138,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "changliang_cut_to_north_1987_boq_variance_m3": 742.98,
+        "changliang_north_section_discontinuity_m": 11.4,
+        "changliang_east_ck120_ep_section_cut_m3": 47.02,
+        "changliang_north_backfill_boq_headroom_m3": 252.02,
+        "changliang_survey_boq_measurement_reconciliation": "以方格網法計算土方，與各牆斷面法成果核對",
+        "citations": [
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "土方工作，挖方，基礎挖土方 | M3 | 643"
+          },
+          {
+            "file": "drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt",
+            "quote": "本頁共計                              566.82               258.37"
+          },
+          {
+            "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+            "quote": "本頁共計\n120.54\n30.61"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "本頁共計\n453.29\n120.90"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "0K+134.4\n5.40\n3.37\n2.67\n14.39\n0.16\n0.16\n0.86\n0K+137.\n2.60\n2.10\n2.74\n7.11\n0.16\n0.16\n0.42\n0K+140.\n3.00\n2.54\n2.32\n6.96\n0.16\n0.16\n0.48\n0K+142.2\n2.20\n3.93\n3.24\n7.12\n0.92\n0.54\n1.19\n0K+149.7\n7.50\n2.72\n3.33\n24.94\n0.16\n0.54\n4.05\n0K+151.2\n1.50\n3.80\n3.26\n4.89\n0.93\n0.55\n0.82\n0K+159.6\n8.40\n3.64\n3.72\n31.25\n3.38\n2.16\n18.10\n0K+160.\n0.40\n2.40\n3.02\n1.21\n0.15\n1.77\n0.71\n0K+168.\n8.00\n4.11\n3.26\n26.04\n0.96\n0.56\n4.44\n0K+176.4\n8.40\n4.38\n4.25\n35.66\n0.92\n0.94\n7.90\n0K+180.\n3.60\n2.82\n3.60\n12.96\n0.16\n0.54\n1.94\n0K+184.8\n4.80\n4.16\n3.49\n16.75\n0.95\n0.56\n2.66\n0K+193.2\n8.40\n4.00\n4.08\n34.27\n2.53\n1.74\n14.62\n0K+197.4\n4.20\n4.20\n4.10\n17.22\n4.20\n3.37\n14.13\n0K+198.7\n1.30\n2.81\n3.51\n4.56"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "0K+198.7\n1.30\n2.81\n3.51\n4.56\n0.96\n2.58\n3.35\n0K+210.1\n5.01\n0.96\n0K+212.5"
+          },
+          {
+            "file": "drive/00-1東側圍牆平面圖及土石方數量計算表.pdf",
+            "quote": "CK+120.00\n20.00\n0.64\n0.67\n13.40\n0.12\n0.12\n2.40\nCK+128.40\n8.40\n1.86\n1.25\n10.50\n0.64\n0.38\n3.19\nCK+136.80\n8.40\n1.60\n1.73\n14.53\n0.59\n0.62\n5.17\nCK+140.00\n3.20\n1.54\n1.57\n5.02\n0.59\n0.59\n1.89\nCK+145.20\n5.20\n1.50\n1.52\n7.90\n0.59\n0.59\n3.07\nCK+151.20\nEP\n6.00\n1.52"
+          },
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "土方工作，就近回填土方及餘土回填 | M3 | 541"
+          },
+          {
+            "file": "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx",
+            "quote": "構造物回填，回填工區內打除混凝土塊石 | M3 | 382"
+          },
+          {
+            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+            "quote": "請施工廠商以方格網法提供土方計算式"
+          },
+          {
+            "file": "drive/1150223-115隆0223002-備查測量成果，土方費用已編列契約(0225收)_redacted.txt",
+            "quote": "其中對於現場土方數量差異迄今仍有疑"
+          },
+          {
+            "file": "drive/00-3北側圍牆施工圖及土石方數量計算表.pdf",
+            "quote": "斷面積平均斷面\n體積"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Key_Checks",
+          "rows": [
+            [
+              "XD-14-01 長良園區圍牆 土方數量查核: key checks"
+            ],
+            [
+              "As of 2026-02-26. Inputs are typed as printed in the source files. Results are live formulas, rounded only at the end."
+            ],
+            [
+              ""
+            ],
+            [
+              "Item",
+              "Value",
+              "Unit",
+              "Source / basis"
+            ],
+            [
+              "A. Surveyed gross excavation less 標單壹.一.1"
+            ],
+            [
+              "West wall 挖方本頁共計, 0K+000.00 to 0K+150.00 (EP)",
+              566.82,
+              "m³",
+              "00-2西側 txt, line 41 (第1頁 共1頁)"
+            ],
+            [
+              "East wall 挖方本頁共計, CK+000.00 to CK+151.20 (EP)",
+              120.54,
+              "m³",
+              "00-1東側 PDF p.1 (第1頁 共1頁)"
+            ],
+            [
+              "North wall page 1 挖方本頁共計, BP to 0K+129",
+              453.29,
+              "m³",
+              "00-3北側 PDF p.1 (第1頁 共3頁), as printed; see Exceptions E2"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+134.4",
+              14.39,
+              "m³",
+              "00-3北側 PDF p.2 (第2頁 共3頁)"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+137",
+              7.11,
+              "m³",
+              "00-3北側 PDF p.2"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+140",
+              6.96,
+              "m³",
+              "00-3北側 PDF p.2"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+142.2",
+              7.12,
+              "m³",
+              "00-3北側 PDF p.2"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+149.7",
+              24.94,
+              "m³",
+              "00-3北側 PDF p.2"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+151.2",
+              4.89,
+              "m³",
+              "00-3北側 PDF p.2"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+159.6",
+              31.25,
+              "m³",
+              "00-3北側 PDF p.2"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+160",
+              1.21,
+              "m³",
+              "00-3北側 PDF p.2"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+168",
+              26.04,
+              "m³",
+              "00-3北側 PDF p.2"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+176.4",
+              35.66,
+              "m³",
+              "00-3北側 PDF p.2"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+180",
+              12.96,
+              "m³",
+              "00-3北側 PDF p.2"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+184.8",
+              16.75,
+              "m³",
+              "00-3北側 PDF p.2"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+193.2",
+              34.27,
+              "m³",
+              "00-3北側 PDF p.2"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+197.4",
+              17.22,
+              "m³",
+              "00-3北側 PDF p.2"
+            ],
+            [
+              "North wall page 2 挖方體積, 0K+198.7",
+              4.56,
+              "m³",
+              "00-3北側 PDF p.2"
+            ],
+            [
+              "North wall page 2 subtotal, 0K+129 to 0K+198.7",
+              "=B9+B10+B11+B12+B13+B14+B15+B16+B17+B18+B19+B20+B21+B22+B23",
+              "m³",
+              "15 printed entries"
+            ],
+            [
+              "Surveyed gross excavation in scope",
+              "=B6+B7+B8+B24",
+              "m³",
+              "West + east + north BP to 0K+198.7"
+            ],
+            [
+              "標單壹.一.1 土方工作，挖方，基礎挖土方",
+              643,
+              "m³",
+              "空白標單, 標單詳細表 row 11"
+            ],
+            [
+              "changliang_cut_to_north_1987_boq_variance_m3: surveyed less BOQ",
+              "=ROUND(B25-B26,2)",
+              "m³",
+              "Positive = surveyed quantity exceeds the whole BOQ item"
+            ],
+            [
+              ""
+            ],
+            [
+              "B. North wall continuity, 0K+134.4 to 0K+280"
+            ],
+            [
+              "Last listed station before the break, 0K+198.7",
+              198.7,
+              "m",
+              "00-3北側 PDF p.2; 挖方體積 4.56 printed"
+            ],
+            [
+              "Next listed station, 0K+210.1",
+              210.1,
+              "m",
+              "00-3北側 PDF p.2; 挖方斷面積 5.01 printed, 單距 and 挖方體積 blank"
+            ],
+            [
+              "changliang_north_section_discontinuity_m: chainage needing clarification",
+              "=ROUND(B31-B30,2)",
+              "m",
+              "Only break in this range; no volume assigned. All other rows close (North_Table column E)"
+            ],
+            [
+              ""
+            ],
+            [
+              "C. East wall CK+120.00 to EP, average-end-area from printed endpoints"
+            ],
+            [
+              "挖方斷面積 at CK+120.00",
+              0.64,
+              "m²",
+              "00-1東側 PDF p.1"
+            ],
+            [
+              "挖方斷面積 at CK+128.40",
+              1.86,
+              "m²",
+              "00-1東側 PDF p.1"
+            ],
+            [
+              "挖方斷面積 at CK+136.80",
+              1.6,
+              "m²",
+              "00-1東側 PDF p.1"
+            ],
+            [
+              "挖方斷面積 at CK+140.00",
+              1.54,
+              "m²",
+              "00-1東側 PDF p.1"
+            ],
+            [
+              "挖方斷面積 at CK+145.20",
+              1.5,
+              "m²",
+              "00-1東側 PDF p.1"
+            ],
+            [
+              "挖方斷面積 at CK+151.20 (EP)",
+              1.52,
+              "m²",
+              "00-1東側 PDF p.1"
+            ],
+            [
+              "單距 CK+120.00 to CK+128.40",
+              8.4,
+              "m",
+              "00-1東側 PDF p.1"
+            ],
+            [
+              "單距 CK+128.40 to CK+136.80",
+              8.4,
+              "m",
+              "00-1東側 PDF p.1"
+            ],
+            [
+              "單距 CK+136.80 to CK+140.00",
+              3.2,
+              "m",
+              "00-1東側 PDF p.1"
+            ],
+            [
+              "單距 CK+140.00 to CK+145.20",
+              5.2,
+              "m",
+              "00-1東側 PDF p.1"
+            ],
+            [
+              "單距 CK+145.20 to CK+151.20",
+              6,
+              "m",
+              "00-1東側 PDF p.1"
+            ],
+            [
+              "Volume CK+120.00 to CK+128.40",
+              "=B41*(B35+B36)/2",
+              "m³",
+              "單距 × (A1 + A2) / 2, unrounded"
+            ],
+            [
+              "Volume CK+128.40 to CK+136.80",
+              "=B42*(B36+B37)/2",
+              "m³",
+              "unrounded"
+            ],
+            [
+              "Volume CK+136.80 to CK+140.00",
+              "=B43*(B37+B38)/2",
+              "m³",
+              "unrounded"
+            ],
+            [
+              "Volume CK+140.00 to CK+145.20",
+              "=B44*(B38+B39)/2",
+              "m³",
+              "unrounded"
+            ],
+            [
+              "Volume CK+145.20 to CK+151.20",
+              "=B45*(B39+B40)/2",
+              "m³",
+              "unrounded"
+            ],
+            [
+              "changliang_east_ck120_ep_section_cut_m3: total CK+120.00 to EP",
+              "=ROUND(B46+B47+B48+B49+B50,2)",
+              "m³",
+              "The printed rounded volumes for the same rows add to 47.01"
+            ],
+            [
+              ""
+            ],
+            [
+              "D. 標單壹.一.2 remaining after west and east fill"
+            ],
+            [
+              "標單壹.一.2 土方工作，就近回填土方及餘土回填",
+              541,
+              "m³",
+              "空白標單, 標單詳細表 row 14"
+            ],
+            [
+              "West wall 填方本頁共計",
+              258.37,
+              "m³",
+              "00-2西側 txt, line 41"
+            ],
+            [
+              "East wall 填方本頁共計",
+              30.61,
+              "m³",
+              "00-1東側 PDF p.1"
+            ],
+            [
+              "changliang_north_backfill_boq_headroom_m3: available for the north wall",
+              "=ROUND(B54-B55-B56,2)",
+              "m³",
+              "壹.一.16 concrete-rubble backfill (382 m³) kept out"
+            ],
+            [
+              ""
+            ],
+            [
+              "E. Measurement reconciliation to request"
+            ],
+            [
+              "changliang_survey_boq_measurement_reconciliation",
+              "以方格網法計算土方，與各牆斷面法成果核對",
+              "",
+              "The 115-01-12 letter asks for 方格網法; the three tables use 斷面法; see Basis_BOQ"
+            ]
+          ]
+        },
+        {
+          "name": "West_Table",
+          "rows": [
+            [
+              "West wall 西側圍牆: 土石方數量計算表 dated 2026/2/2, retyped and checked"
+            ],
+            [
+              "Source: 00-2西側圍牆施工圖及土石方數量計算表_redacted.txt, lines 8 to 42. The table prints 0K+; the drawings use BK+."
+            ],
+            [
+              ""
+            ],
+            [
+              "里程",
+              "Station (m)",
+              "單距 printed (m)",
+              "Step from stations (m)",
+              "Step less 單距 (m)",
+              "挖方斷面積 (m²)",
+              "挖方體積 printed (m³)",
+              "挖方 recomputed (m³)",
+              "Recomputed less printed (m³)",
+              "Running 挖方 printed (m³)",
+              "填方斷面積 (m²)",
+              "填方體積 printed (m³)",
+              "填方 recomputed (m³)",
+              "Recomputed less printed (m³)",
+              "Running 填方 printed (m³)"
+            ],
+            [
+              "0K+000.00 BP",
+              0,
+              "",
+              "",
+              "",
+              2.37,
+              "",
+              "",
+              "",
+              0,
+              2.23,
+              "",
+              "",
+              "",
+              0
+            ],
+            [
+              "0K+005.00",
+              5,
+              5,
+              "=ROUND(B6-B5,2)",
+              "=ROUND(D6-C6,2)",
+              2.3,
+              11.68,
+              "=C6*(F5+F6)/2",
+              "=ROUND(H6-G6,3)",
+              "=J5+G6",
+              0.16,
+              5.98,
+              "=C6*(K5+K6)/2",
+              "=ROUND(M6-L6,3)",
+              "=O5+L6"
+            ],
+            [
+              "0K+007.00",
+              7,
+              2,
+              "=ROUND(B7-B6,2)",
+              "=ROUND(D7-C7,2)",
+              2.75,
+              5.05,
+              "=C7*(F6+F7)/2",
+              "=ROUND(H7-G7,3)",
+              "=J6+G7",
+              4.61,
+              4.77,
+              "=C7*(K6+K7)/2",
+              "=ROUND(M7-L7,3)",
+              "=O6+L7"
+            ],
+            [
+              "0K+016.80",
+              16.8,
+              9.8,
+              "=ROUND(B8-B7,2)",
+              "=ROUND(D8-C8,2)",
+              3.78,
+              32,
+              "=C8*(F7+F8)/2",
+              "=ROUND(H8-G8,3)",
+              "=J7+G8",
+              3.66,
+              40.52,
+              "=C8*(K7+K8)/2",
+              "=ROUND(M8-L8,3)",
+              "=O7+L8"
+            ],
+            [
+              "0K+020.00",
+              20,
+              3.2,
+              "=ROUND(B9-B8,2)",
+              "=ROUND(D9-C9,2)",
+              2.91,
+              10.7,
+              "=C9*(F8+F9)/2",
+              "=ROUND(H9-G9,3)",
+              "=J8+G9",
+              0.16,
+              6.11,
+              "=C9*(K8+K9)/2",
+              "=ROUND(M9-L9,3)",
+              "=O8+L9"
+            ],
+            [
+              "0K+033.60",
+              33.6,
+              13.6,
+              "=ROUND(B10-B9,2)",
+              "=ROUND(D10-C10,2)",
+              4.08,
+              47.53,
+              "=C10*(F9+F10)/2",
+              "=ROUND(H10-G10,3)",
+              "=J9+G10",
+              0.96,
+              7.62,
+              "=C10*(K9+K10)/2",
+              "=ROUND(M10-L10,3)",
+              "=O9+L10"
+            ],
+            [
+              "0K+040.00",
+              40,
+              6.4,
+              "=ROUND(B11-B10,2)",
+              "=ROUND(D11-C11,2)",
+              3.19,
+              23.26,
+              "=C11*(F10+F11)/2",
+              "=ROUND(H11-G11,3)",
+              "=J10+G11",
+              0.16,
+              3.58,
+              "=C11*(K10+K11)/2",
+              "=ROUND(M11-L11,3)",
+              "=O10+L11"
+            ],
+            [
+              "0K+043.70",
+              43.7,
+              3.7,
+              "=ROUND(B12-B11,2)",
+              "=ROUND(D12-C12,2)",
+              2.27,
+              10.1,
+              "=C12*(F11+F12)/2",
+              "=ROUND(H12-G12,3)",
+              "=J11+G12",
+              4.74,
+              9.07,
+              "=C12*(K11+K12)/2",
+              "=ROUND(M12-L12,3)",
+              "=O11+L12"
+            ],
+            [
+              "0K+048.50",
+              48.5,
+              4.8,
+              "=ROUND(B13-B12,2)",
+              "=ROUND(D13-C13,2)",
+              4.7,
+              16.73,
+              "=C13*(F12+F13)/2",
+              "=ROUND(H13-G13,3)",
+              "=J12+G13",
+              4.44,
+              22.03,
+              "=C13*(K12+K13)/2",
+              "=ROUND(M13-L13,3)",
+              "=O12+L13"
+            ],
+            [
+              "0K+049.10",
+              49.1,
+              0.6,
+              "=ROUND(B14-B13,2)",
+              "=ROUND(D14-C14,2)",
+              3.8,
+              2.55,
+              "=C14*(F13+F14)/2",
+              "=ROUND(H14-G14,3)",
+              "=J13+G14",
+              0.87,
+              1.59,
+              "=C14*(K13+K14)/2",
+              "=ROUND(M14-L14,3)",
+              "=O13+L14"
+            ],
+            [
+              "0K+049.50",
+              49.5,
+              0.4,
+              "=ROUND(B15-B14,2)",
+              "=ROUND(D15-C15,2)",
+              3.52,
+              1.46,
+              "=C15*(F14+F15)/2",
+              "=ROUND(H15-G15,3)",
+              "=J14+G15",
+              0.13,
+              0.2,
+              "=C15*(K14+K15)/2",
+              "=ROUND(M15-L15,3)",
+              "=O14+L15"
+            ],
+            [
+              "0K+050.30",
+              50.3,
+              0.8,
+              "=ROUND(B16-B15,2)",
+              "=ROUND(D16-C16,2)",
+              4.83,
+              3.34,
+              "=C16*(F15+F16)/2",
+              "=ROUND(H16-G16,3)",
+              "=J15+G16",
+              4.62,
+              1.9,
+              "=C16*(K15+K16)/2",
+              "=ROUND(M16-L16,3)",
+              "=O15+L16"
+            ],
+            [
+              "0K+050.40",
+              50.4,
+              0.1,
+              "=ROUND(B17-B16,2)",
+              "=ROUND(D17-C17,2)",
+              4.64,
+              0.47,
+              "=C17*(F16+F17)/2",
+              "=ROUND(H17-G17,3)",
+              "=J16+G17",
+              3.05,
+              0.38,
+              "=C17*(K16+K17)/2",
+              "=ROUND(M17-L17,3)",
+              "=O16+L17"
+            ],
+            [
+              "0K+057.20",
+              57.2,
+              6.8,
+              "=ROUND(B18-B17,2)",
+              "=ROUND(D18-C18,2)",
+              3.36,
+              27.2,
+              "=C18*(F17+F18)/2",
+              "=ROUND(H18-G18,3)",
+              "=J17+G18",
+              0.16,
+              10.91,
+              "=C18*(K17+K18)/2",
+              "=ROUND(M18-L18,3)",
+              "=O17+L18"
+            ],
+            [
+              "0K+060.00",
+              60,
+              2.8,
+              "=ROUND(B19-B18,2)",
+              "=ROUND(D19-C19,2)",
+              3.64,
+              9.8,
+              "=C19*(F18+F19)/2",
+              "=ROUND(H19-G19,3)",
+              "=J18+G19",
+              0.16,
+              0.45,
+              "=C19*(K18+K19)/2",
+              "=ROUND(M19-L19,3)",
+              "=O18+L19"
+            ],
+            [
+              "0K+067.20",
+              67.2,
+              7.2,
+              "=ROUND(B20-B19,2)",
+              "=ROUND(D20-C20,2)",
+              3.87,
+              27.04,
+              "=C20*(F19+F20)/2",
+              "=ROUND(H20-G20,3)",
+              "=J19+G20",
+              0.16,
+              1.15,
+              "=C20*(K19+K20)/2",
+              "=ROUND(M20-L20,3)",
+              "=O19+L20"
+            ],
+            [
+              "0K+073.70",
+              73.7,
+              6.5,
+              "=ROUND(B21-B20,2)",
+              "=ROUND(D21-C21,2)",
+              4.31,
+              26.59,
+              "=C21*(F20+F21)/2",
+              "=ROUND(H21-G21,3)",
+              "=J20+G21",
+              0.16,
+              1.04,
+              "=C21*(K20+K21)/2",
+              "=ROUND(M21-L21,3)",
+              "=O20+L21"
+            ],
+            [
+              "0K+075.00",
+              75,
+              1.3,
+              "=ROUND(B22-B21,2)",
+              "=ROUND(D22-C22,2)",
+              4.31,
+              5.6,
+              "=C22*(F21+F22)/2",
+              "=ROUND(H22-G22,3)",
+              "=J21+G22",
+              0.16,
+              0.21,
+              "=C22*(K21+K22)/2",
+              "=ROUND(M22-L22,3)",
+              "=O21+L22"
+            ],
+            [
+              "0K+080.00",
+              80,
+              5,
+              "=ROUND(B23-B22,2)",
+              "=ROUND(D23-C23,2)",
+              4.19,
+              21.25,
+              "=C23*(F22+F23)/2",
+              "=ROUND(H23-G23,3)",
+              "=J22+G23",
+              0.16,
+              0.8,
+              "=C23*(K22+K23)/2",
+              "=ROUND(M23-L23,3)",
+              "=O22+L23"
+            ],
+            [
+              "0K+084.00",
+              84,
+              4,
+              "=ROUND(B24-B23,2)",
+              "=ROUND(D24-C24,2)",
+              5.08,
+              18.54,
+              "=C24*(F23+F24)/2",
+              "=ROUND(H24-G24,3)",
+              "=J23+G24",
+              4.17,
+              8.66,
+              "=C24*(K23+K24)/2",
+              "=ROUND(M24-L24,3)",
+              "=O23+L24"
+            ],
+            [
+              "0K+100.00",
+              100,
+              16,
+              "=ROUND(B25-B24,2)",
+              "=ROUND(D25-C25,2)",
+              3.94,
+              72.16,
+              "=C25*(F24+F25)/2",
+              "=ROUND(H25-G25,3)",
+              "=J24+G25",
+              0.16,
+              34.64,
+              "=C25*(K24+K25)/2",
+              "=ROUND(M25-L25,3)",
+              "=O24+L25"
+            ],
+            [
+              "0K+100.80",
+              100.8,
+              0.8,
+              "=ROUND(B26-B25,2)",
+              "=ROUND(D26-C26,2)",
+              5.44,
+              3.75,
+              "=C26*(F25+F26)/2",
+              "=ROUND(H26-G26,3)",
+              "=J25+G26",
+              4.87,
+              2.01,
+              "=C26*(K25+K26)/2",
+              "=ROUND(M26-L26,3)",
+              "=O25+L26"
+            ],
+            [
+              "0K+117.60",
+              117.6,
+              16.8,
+              "=ROUND(B27-B26,2)",
+              "=ROUND(D27-C27,2)",
+              4.79,
+              85.93,
+              "=C27*(F26+F27)/2",
+              "=ROUND(H27-G27,3)",
+              "=J26+G27",
+              3.16,
+              67.45,
+              "=C27*(K26+K27)/2",
+              "=ROUND(M27-L27,3)",
+              "=O26+L27"
+            ],
+            [
+              "0K+120.00",
+              120,
+              2.4,
+              "=ROUND(B28-B27,2)",
+              "=ROUND(D28-C28,2)",
+              3.42,
+              9.85,
+              "=C28*(F27+F28)/2",
+              "=ROUND(H28-G28,3)",
+              "=J27+G28",
+              0.16,
+              3.98,
+              "=C28*(K27+K28)/2",
+              "=ROUND(M28-L28,3)",
+              "=O27+L28"
+            ],
+            [
+              "0K+131.10",
+              131.1,
+              11.1,
+              "=ROUND(B29-B28,2)",
+              "=ROUND(D29-C29,2)",
+              2.59,
+              33.36,
+              "=C29*(F28+F29)/2",
+              "=ROUND(H29-G29,3)",
+              "=J28+G29",
+              0.16,
+              1.78,
+              "=C29*(K28+K29)/2",
+              "=ROUND(M29-L29,3)",
+              "=O28+L29"
+            ],
+            [
+              "0K+134.40",
+              134.4,
+              3.3,
+              "=ROUND(B30-B29,2)",
+              "=ROUND(D30-C30,2)",
+              3.78,
+              10.51,
+              "=C30*(F29+F30)/2",
+              "=ROUND(H30-G30,3)",
+              "=J29+G30",
+              3.59,
+              6.19,
+              "=C30*(K29+K30)/2",
+              "=ROUND(M30-L30,3)",
+              "=O29+L30"
+            ],
+            [
+              "0K+140.00",
+              140,
+              5.6,
+              "=ROUND(B31-B30,2)",
+              "=ROUND(D31-C31,2)",
+              2.41,
+              17.33,
+              "=C31*(F30+F31)/2",
+              "=ROUND(H31-G31,3)",
+              "=J30+G31",
+              0.16,
+              10.5,
+              "=C31*(K30+K31)/2",
+              "=ROUND(M31-L31,3)",
+              "=O30+L31"
+            ],
+            [
+              "0K+142.00",
+              142,
+              2,
+              "=ROUND(B32-B31,2)",
+              "=ROUND(D32-C32,2)",
+              2.46,
+              4.87,
+              "=C32*(F31+F32)/2",
+              "=ROUND(H32-G32,3)",
+              "=J31+G32",
+              0.16,
+              0.32,
+              "=C32*(K31+K32)/2",
+              "=ROUND(M32-L32,3)",
+              "=O31+L32"
+            ],
+            [
+              "0K+150.00 EP",
+              150,
+              8,
+              "=ROUND(B33-B32,2)",
+              "=ROUND(D33-C33,2)",
+              4.58,
+              28.16,
+              "=C33*(F32+F33)/2",
+              "=ROUND(H33-G33,3)",
+              "=J32+G33",
+              0.97,
+              4.52,
+              "=C33*(K32+K33)/2",
+              "=ROUND(M33-L33,3)",
+              "=O32+L33"
+            ]
+          ]
+        },
+        {
+          "name": "East_Table",
+          "rows": [
+            [
+              "East wall 東側圍牆: 土石方數量計算表 dated 2026/2/6, retyped and checked"
+            ],
+            [
+              "Source: 00-1東側圍牆平面圖及土石方數量計算表.pdf p.1. All areas also match the labels on the section drawings (p.4 and p.5)."
+            ],
+            [
+              ""
+            ],
+            [
+              "里程",
+              "Station (m)",
+              "單距 printed (m)",
+              "Step from stations (m)",
+              "Step less 單距 (m)",
+              "挖方斷面積 (m²)",
+              "挖方體積 printed (m³)",
+              "挖方 recomputed (m³)",
+              "Recomputed less printed (m³)",
+              "Running 挖方 printed (m³)",
+              "填方斷面積 (m²)",
+              "填方體積 printed (m³)",
+              "填方 recomputed (m³)",
+              "Recomputed less printed (m³)",
+              "Running 填方 printed (m³)"
+            ],
+            [
+              "CK+000.00 BP",
+              0,
+              "",
+              "",
+              "",
+              1.56,
+              "",
+              "",
+              "",
+              0,
+              0.58,
+              "",
+              "",
+              "",
+              0
+            ],
+            [
+              "CK+001.10",
+              1.1,
+              1.1,
+              "=ROUND(B6-B5,2)",
+              "=ROUND(D6-C6,2)",
+              0.58,
+              1.18,
+              "=C6*(F5+F6)/2",
+              "=ROUND(H6-G6,3)",
+              "=J5+G6",
+              0.11,
+              0.38,
+              "=C6*(K5+K6)/2",
+              "=ROUND(M6-L6,3)",
+              "=O5+L6"
+            ],
+            [
+              "CK+020.00",
+              20,
+              18.9,
+              "=ROUND(B7-B6,2)",
+              "=ROUND(D7-C7,2)",
+              0.62,
+              11.34,
+              "=C7*(F6+F7)/2",
+              "=ROUND(H7-G7,3)",
+              "=J6+G7",
+              0.12,
+              2.17,
+              "=C7*(K6+K7)/2",
+              "=ROUND(M7-L7,3)",
+              "=O6+L7"
+            ],
+            [
+              "CK+040.00",
+              40,
+              20,
+              "=ROUND(B8-B7,2)",
+              "=ROUND(D8-C8,2)",
+              0.58,
+              12,
+              "=C8*(F7+F8)/2",
+              "=ROUND(H8-G8,3)",
+              "=J7+G8",
+              0.1,
+              2.2,
+              "=C8*(K7+K8)/2",
+              "=ROUND(M8-L8,3)",
+              "=O7+L8"
+            ],
+            [
+              "CK+060.00",
+              60,
+              20,
+              "=ROUND(B9-B8,2)",
+              "=ROUND(D9-C9,2)",
+              0.59,
+              11.7,
+              "=C9*(F8+F9)/2",
+              "=ROUND(H9-G9,3)",
+              "=J8+G9",
+              0.11,
+              2.1,
+              "=C9*(K8+K9)/2",
+              "=ROUND(M9-L9,3)",
+              "=O8+L9"
+            ],
+            [
+              "CK+080.00",
+              80,
+              20,
+              "=ROUND(B10-B9,2)",
+              "=ROUND(D10-C10,2)",
+              0.55,
+              11.4,
+              "=C10*(F9+F10)/2",
+              "=ROUND(H10-G10,3)",
+              "=J9+G10",
+              0.11,
+              2.2,
+              "=C10*(K9+K10)/2",
+              "=ROUND(M10-L10,3)",
+              "=O9+L10"
+            ],
+            [
+              "CK+100.00",
+              100,
+              20,
+              "=ROUND(B11-B10,2)",
+              "=ROUND(D11-C11,2)",
+              0.7,
+              12.5,
+              "=C11*(F10+F11)/2",
+              "=ROUND(H11-G11,3)",
+              "=J10+G11",
+              0.12,
+              2.3,
+              "=C11*(K10+K11)/2",
+              "=ROUND(M11-L11,3)",
+              "=O10+L11"
+            ],
+            [
+              "CK+120.00",
+              120,
+              20,
+              "=ROUND(B12-B11,2)",
+              "=ROUND(D12-C12,2)",
+              0.64,
+              13.4,
+              "=C12*(F11+F12)/2",
+              "=ROUND(H12-G12,3)",
+              "=J11+G12",
+              0.12,
+              2.4,
+              "=C12*(K11+K12)/2",
+              "=ROUND(M12-L12,3)",
+              "=O11+L12"
+            ],
+            [
+              "CK+128.40",
+              128.4,
+              8.4,
+              "=ROUND(B13-B12,2)",
+              "=ROUND(D13-C13,2)",
+              1.86,
+              10.5,
+              "=C13*(F12+F13)/2",
+              "=ROUND(H13-G13,3)",
+              "=J12+G13",
+              0.64,
+              3.19,
+              "=C13*(K12+K13)/2",
+              "=ROUND(M13-L13,3)",
+              "=O12+L13"
+            ],
+            [
+              "CK+136.80",
+              136.8,
+              8.4,
+              "=ROUND(B14-B13,2)",
+              "=ROUND(D14-C14,2)",
+              1.6,
+              14.53,
+              "=C14*(F13+F14)/2",
+              "=ROUND(H14-G14,3)",
+              "=J13+G14",
+              0.59,
+              5.17,
+              "=C14*(K13+K14)/2",
+              "=ROUND(M14-L14,3)",
+              "=O13+L14"
+            ],
+            [
+              "CK+140.00",
+              140,
+              3.2,
+              "=ROUND(B15-B14,2)",
+              "=ROUND(D15-C15,2)",
+              1.54,
+              5.02,
+              "=C15*(F14+F15)/2",
+              "=ROUND(H15-G15,3)",
+              "=J14+G15",
+              0.59,
+              1.89,
+              "=C15*(K14+K15)/2",
+              "=ROUND(M15-L15,3)",
+              "=O14+L15"
+            ],
+            [
+              "CK+145.20",
+              145.2,
+              5.2,
+              "=ROUND(B16-B15,2)",
+              "=ROUND(D16-C16,2)",
+              1.5,
+              7.9,
+              "=C16*(F15+F16)/2",
+              "=ROUND(H16-G16,3)",
+              "=J15+G16",
+              0.59,
+              3.07,
+              "=C16*(K15+K16)/2",
+              "=ROUND(M16-L16,3)",
+              "=O15+L16"
+            ],
+            [
+              "CK+151.20 EP",
+              151.2,
+              6,
+              "=ROUND(B17-B16,2)",
+              "=ROUND(D17-C17,2)",
+              1.52,
+              9.06,
+              "=C17*(F16+F17)/2",
+              "=ROUND(H17-G17,3)",
+              "=J16+G17",
+              0.59,
+              3.54,
+              "=C17*(K16+K17)/2",
+              "=ROUND(M17-L17,3)",
+              "=O16+L17"
+            ]
+          ]
+        },
+        {
+          "name": "North_Table",
+          "rows": [
+            [
+              "North wall 北側圍牆: 土石方數量計算表 dated 2026/1/29, retyped and checked"
+            ],
+            [
+              "Source: 00-3北側圍牆施工圖及土石方數量計算表.pdf p.1 to p.3. The only break in continuity is 0K+198.7 to 0K+210.1 (row 60)."
+            ],
+            [
+              ""
+            ],
+            [
+              "里程",
+              "Station (m)",
+              "單距 printed (m)",
+              "Step from stations (m)",
+              "Step less 單距 (m)",
+              "挖方斷面積 (m²)",
+              "挖方體積 printed (m³)",
+              "挖方 recomputed (m³)",
+              "Recomputed less printed (m³)",
+              "Running 挖方 printed (m³)",
+              "填方斷面積 (m²)",
+              "填方體積 printed (m³)",
+              "填方 recomputed (m³)",
+              "Recomputed less printed (m³)",
+              "Running 填方 printed (m³)",
+              "Page"
+            ],
+            [
+              "0K+000. BP",
+              0,
+              "",
+              "",
+              "",
+              6.2,
+              "",
+              "",
+              "",
+              0,
+              0.96,
+              "",
+              "",
+              "",
+              0,
+              1
+            ],
+            [
+              "0K+000.6",
+              0.6,
+              0.6,
+              "=ROUND(B6-B5,2)",
+              "=ROUND(D6-C6,2)",
+              8.91,
+              4.53,
+              "=C6*(F5+F6)/2",
+              "=ROUND(H6-G6,3)",
+              "=J5+G6",
+              0.16,
+              0.34,
+              "=C6*(K5+K6)/2",
+              "=ROUND(M6-L6,3)",
+              "=O5+L6",
+              1
+            ],
+            [
+              "0K+002.1",
+              2.1,
+              1.5,
+              "=ROUND(B7-B6,2)",
+              "=ROUND(D7-C7,2)",
+              8.58,
+              13.12,
+              "=C7*(F6+F7)/2",
+              "=ROUND(H7-G7,3)",
+              "=J6+G7",
+              0.16,
+              0.24,
+              "=C7*(K6+K7)/2",
+              "=ROUND(M7-L7,3)",
+              "=O6+L7",
+              1
+            ],
+            [
+              "0K+002.8",
+              2.8,
+              0.7,
+              "=ROUND(B8-B7,2)",
+              "=ROUND(D8-C8,2)",
+              4.04,
+              4.42,
+              "=C8*(F7+F8)/2",
+              "=ROUND(H8-G8,3)",
+              "=J7+G8",
+              0.16,
+              0.11,
+              "=C8*(K7+K8)/2",
+              "=ROUND(M8-L8,3)",
+              "=O7+L8",
+              1
+            ],
+            [
+              "0K+005.2",
+              5.2,
+              2.4,
+              "=ROUND(B9-B8,2)",
+              "=ROUND(D9-C9,2)",
+              3.45,
+              8.99,
+              "=C9*(F8+F9)/2",
+              "=ROUND(H9-G9,3)",
+              "=J8+G9",
+              0.16,
+              0.38,
+              "=C9*(K8+K9)/2",
+              "=ROUND(M9-L9,3)",
+              "=O8+L9",
+              1
+            ],
+            [
+              "0K+008.4",
+              8.4,
+              3.2,
+              "=ROUND(B10-B9,2)",
+              "=ROUND(D10-C10,2)",
+              4.32,
+              12.43,
+              "=C10*(F9+F10)/2",
+              "=ROUND(H10-G10,3)",
+              "=J9+G10",
+              1.03,
+              1.9,
+              "=C10*(K9+K10)/2",
+              "=ROUND(M10-L10,3)",
+              "=O9+L10",
+              1
+            ],
+            [
+              "0K+016.8",
+              16.8,
+              8.4,
+              "=ROUND(B11-B10,2)",
+              "=ROUND(D11-C11,2)",
+              4.27,
+              36.08,
+              "=C11*(F10+F11)/2",
+              "=ROUND(H11-G11,3)",
+              "=J10+G11",
+              0.96,
+              8.36,
+              "=C11*(K10+K11)/2",
+              "=ROUND(M11-L11,3)",
+              "=O10+L11",
+              1
+            ],
+            [
+              "0K+020.",
+              20,
+              3.2,
+              "=ROUND(B12-B11,2)",
+              "=ROUND(D12-C12,2)",
+              3.14,
+              11.86,
+              "=C12*(F11+F12)/2",
+              "=ROUND(H12-G12,3)",
+              "=J11+G12",
+              0.16,
+              1.79,
+              "=C12*(K11+K12)/2",
+              "=ROUND(M12-L12,3)",
+              "=O11+L12",
+              1
+            ],
+            [
+              "0K+025.2",
+              25.2,
+              5.2,
+              "=ROUND(B13-B12,2)",
+              "=ROUND(D13-C13,2)",
+              4.66,
+              20.28,
+              "=C13*(F12+F13)/2",
+              "=ROUND(H13-G13,3)",
+              "=J12+G13",
+              0.96,
+              2.91,
+              "=C13*(K12+K13)/2",
+              "=ROUND(M13-L13,3)",
+              "=O12+L13",
+              1
+            ],
+            [
+              "0K+026.2",
+              26.2,
+              1,
+              "=ROUND(B14-B13,2)",
+              "=ROUND(D14-C14,2)",
+              3.4,
+              4.03,
+              "=C14*(F13+F14)/2",
+              "=ROUND(H14-G14,3)",
+              "=J13+G14",
+              0.16,
+              0.56,
+              "=C14*(K13+K14)/2",
+              "=ROUND(M14-L14,3)",
+              "=O13+L14",
+              1
+            ],
+            [
+              "0K+033.6",
+              33.6,
+              7.4,
+              "=ROUND(B15-B14,2)",
+              "=ROUND(D15-C15,2)",
+              3.83,
+              26.75,
+              "=C15*(F14+F15)/2",
+              "=ROUND(H15-G15,3)",
+              "=J14+G15",
+              0.93,
+              4.03,
+              "=C15*(K14+K15)/2",
+              "=ROUND(M15-L15,3)",
+              "=O14+L15",
+              1
+            ],
+            [
+              "0K+040.",
+              40,
+              6.4,
+              "=ROUND(B16-B15,2)",
+              "=ROUND(D16-C16,2)",
+              3.14,
+              22.3,
+              "=C16*(F15+F16)/2",
+              "=ROUND(H16-G16,3)",
+              "=J15+G16",
+              0.16,
+              3.49,
+              "=C16*(K15+K16)/2",
+              "=ROUND(M16-L16,3)",
+              "=O15+L16",
+              1
+            ],
+            [
+              "0K+042.",
+              42,
+              2,
+              "=ROUND(B17-B16,2)",
+              "=ROUND(D17-C17,2)",
+              4.13,
+              7.27,
+              "=C17*(F16+F17)/2",
+              "=ROUND(H17-G17,3)",
+              "=J16+G17",
+              0.94,
+              1.1,
+              "=C17*(K16+K17)/2",
+              "=ROUND(M17-L17,3)",
+              "=O16+L17",
+              1
+            ],
+            [
+              "0K+050.4",
+              50.4,
+              8.4,
+              "=ROUND(B18-B17,2)",
+              "=ROUND(D18-C18,2)",
+              4.07,
+              34.44,
+              "=C18*(F17+F18)/2",
+              "=ROUND(H18-G18,3)",
+              "=J17+G18",
+              0.96,
+              7.98,
+              "=C18*(K17+K18)/2",
+              "=ROUND(M18-L18,3)",
+              "=O17+L18",
+              1
+            ],
+            [
+              "0K+058.8",
+              58.8,
+              8.4,
+              "=ROUND(B19-B18,2)",
+              "=ROUND(D19-C19,2)",
+              4,
+              33.89,
+              "=C19*(F18+F19)/2",
+              "=ROUND(H19-G19,3)",
+              "=J18+G19",
+              0.96,
+              8.06,
+              "=C19*(K18+K19)/2",
+              "=ROUND(M19-L19,3)",
+              "=O18+L19",
+              1
+            ],
+            [
+              "0K+060.",
+              60,
+              1.2,
+              "=ROUND(B20-B19,2)",
+              "=ROUND(D20-C20,2)",
+              2.68,
+              4.01,
+              "=C20*(F19+F20)/2",
+              "=ROUND(H20-G20,3)",
+              "=J19+G20",
+              0.16,
+              0.67,
+              "=C20*(K19+K20)/2",
+              "=ROUND(M20-L20,3)",
+              "=O19+L20",
+              1
+            ],
+            [
+              "0K+067.2",
+              67.2,
+              7.2,
+              "=ROUND(B21-B20,2)",
+              "=ROUND(D21-C21,2)",
+              4.1,
+              24.41,
+              "=C21*(F20+F21)/2",
+              "=ROUND(H21-G21,3)",
+              "=J20+G21",
+              0.96,
+              4.03,
+              "=C21*(K20+K21)/2",
+              "=ROUND(M21-L21,3)",
+              "=O20+L21",
+              1
+            ],
+            [
+              "0K+073.6",
+              73.6,
+              6.4,
+              "=ROUND(B22-B21,2)",
+              "=ROUND(D22-C22,2)",
+              2.77,
+              21.98,
+              "=C22*(F21+F22)/2",
+              "=ROUND(H22-G22,3)",
+              "=J21+G22",
+              0.16,
+              3.58,
+              "=C22*(K21+K22)/2",
+              "=ROUND(M22-L22,3)",
+              "=O21+L22",
+              1
+            ],
+            [
+              "0K+074.5",
+              74.5,
+              0.9,
+              "=ROUND(B23-B22,2)",
+              "=ROUND(D23-C23,2)",
+              1.48,
+              1.91,
+              "=C23*(F22+F23)/2",
+              "=ROUND(H23-G23,3)",
+              "=J22+G23",
+              0.26,
+              0.19,
+              "=C23*(K22+K23)/2",
+              "=ROUND(M23-L23,3)",
+              "=O22+L23",
+              1
+            ],
+            [
+              "0K+074.8",
+              74.8,
+              0.3,
+              "=ROUND(B24-B23,2)",
+              "=ROUND(D24-C24,2)",
+              0.25,
+              0.26,
+              "=C24*(F23+F24)/2",
+              "=ROUND(H24-G24,3)",
+              "=J23+G24",
+              0.16,
+              0.06,
+              "=C24*(K23+K24)/2",
+              "=ROUND(M24-L24,3)",
+              "=O23+L24",
+              1
+            ],
+            [
+              "0K+075.6",
+              75.6,
+              0.8,
+              "=ROUND(B25-B24,2)",
+              "=ROUND(D25-C25,2)",
+              1.53,
+              0.71,
+              "=C25*(F24+F25)/2",
+              "=ROUND(H25-G25,3)",
+              "=J24+G25",
+              0.96,
+              0.45,
+              "=C25*(K24+K25)/2",
+              "=ROUND(M25-L25,3)",
+              "=O24+L25",
+              1
+            ],
+            [
+              "0K+075.8",
+              75.8,
+              0.2,
+              "=ROUND(B26-B25,2)",
+              "=ROUND(D26-C26,2)",
+              0.23,
+              0.18,
+              "=C26*(F25+F26)/2",
+              "=ROUND(H26-G26,3)",
+              "=J25+G26",
+              0.23,
+              0.12,
+              "=C26*(K25+K26)/2",
+              "=ROUND(M26-L26,3)",
+              "=O25+L26",
+              1
+            ],
+            [
+              "0K+076.",
+              76,
+              0.2,
+              "=ROUND(B27-B26,2)",
+              "=ROUND(D27-C27,2)",
+              1.25,
+              0.15,
+              "=C27*(F26+F27)/2",
+              "=ROUND(H27-G27,3)",
+              "=J26+G27",
+              0.15,
+              0.04,
+              "=C27*(K26+K27)/2",
+              "=ROUND(M27-L27,3)",
+              "=O26+L27",
+              1
+            ],
+            [
+              "0K+080.",
+              80,
+              4,
+              "=ROUND(B28-B27,2)",
+              "=ROUND(D28-C28,2)",
+              2.57,
+              7.64,
+              "=C28*(F27+F28)/2",
+              "=ROUND(H28-G28,3)",
+              "=J27+G28",
+              0.16,
+              0.62,
+              "=C28*(K27+K28)/2",
+              "=ROUND(M28-L28,3)",
+              "=O27+L28",
+              1
+            ],
+            [
+              "0K+083.9",
+              83.9,
+              3.9,
+              "=ROUND(B29-B28,2)",
+              "=ROUND(D29-C29,2)",
+              2.73,
+              10.34,
+              "=C29*(F28+F29)/2",
+              "=ROUND(H29-G29,3)",
+              "=J28+G29",
+              0.16,
+              0.62,
+              "=C29*(K28+K29)/2",
+              "=ROUND(M29-L29,3)",
+              "=O28+L29",
+              1
+            ],
+            [
+              "0K+084.",
+              84,
+              0.1,
+              "=ROUND(B30-B29,2)",
+              "=ROUND(D30-C30,2)",
+              3.93,
+              0.33,
+              "=C30*(F29+F30)/2",
+              "=ROUND(H30-G30,3)",
+              "=J29+G30",
+              0.93,
+              0.05,
+              "=C30*(K29+K30)/2",
+              "=ROUND(M30-L30,3)",
+              "=O29+L30",
+              1
+            ],
+            [
+              "0K+092.4",
+              92.4,
+              8.4,
+              "=ROUND(B31-B30,2)",
+              "=ROUND(D31-C31,2)",
+              3.83,
+              32.59,
+              "=C31*(F30+F31)/2",
+              "=ROUND(H31-G31,3)",
+              "=J30+G31",
+              0.9,
+              7.69,
+              "=C31*(K30+K31)/2",
+              "=ROUND(M31-L31,3)",
+              "=O30+L31",
+              1
+            ],
+            [
+              "0K+093.2",
+              93.2,
+              0.8,
+              "=ROUND(B32-B31,2)",
+              "=ROUND(D32-C32,2)",
+              2.49,
+              2.53,
+              "=C32*(F31+F32)/2",
+              "=ROUND(H32-G32,3)",
+              "=J31+G32",
+              0.16,
+              0.42,
+              "=C32*(K31+K32)/2",
+              "=ROUND(M32-L32,3)",
+              "=O31+L32",
+              1
+            ],
+            [
+              "0K+094.1",
+              94.1,
+              0.9,
+              "=ROUND(B33-B32,2)",
+              "=ROUND(D33-C33,2)",
+              0.14,
+              1.18,
+              "=C33*(F32+F33)/2",
+              "=ROUND(H33-G33,3)",
+              "=J32+G33",
+              0.09,
+              0.11,
+              "=C33*(K32+K33)/2",
+              "=ROUND(M33-L33,3)",
+              "=O32+L33",
+              1
+            ],
+            [
+              "0K+096.5",
+              96.5,
+              2.4,
+              "=ROUND(B34-B33,2)",
+              "=ROUND(D34-C34,2)",
+              0.05,
+              0.23,
+              "=C34*(F33+F34)/2",
+              "=ROUND(H34-G34,3)",
+              "=J33+G34",
+              0.03,
+              0.14,
+              "=C34*(K33+K34)/2",
+              "=ROUND(M34-L34,3)",
+              "=O33+L34",
+              1
+            ],
+            [
+              "0K+097.1",
+              97.1,
+              0.6,
+              "=ROUND(B35-B34,2)",
+              "=ROUND(D35-C35,2)",
+              2.51,
+              0.77,
+              "=C35*(F34+F35)/2",
+              "=ROUND(H35-G35,3)",
+              "=J34+G35",
+              0.16,
+              0.06,
+              "=C35*(K34+K35)/2",
+              "=ROUND(M35-L35,3)",
+              "=O34+L35",
+              1
+            ],
+            [
+              "0K+100.",
+              100,
+              2.9,
+              "=ROUND(B36-B35,2)",
+              "=ROUND(D36-C36,2)",
+              2.29,
+              6.96,
+              "=C36*(F35+F36)/2",
+              "=ROUND(H36-G36,3)",
+              "=J35+G36",
+              0.16,
+              0.46,
+              "=C36*(K35+K36)/2",
+              "=ROUND(M36-L36,3)",
+              "=O35+L36",
+              1
+            ],
+            [
+              "0K+100.8",
+              100.8,
+              0.8,
+              "=ROUND(B37-B36,2)",
+              "=ROUND(D37-C37,2)",
+              3.48,
+              2.31,
+              "=C37*(F36+F37)/2",
+              "=ROUND(H37-G37,3)",
+              "=J36+G37",
+              0.91,
+              0.43,
+              "=C37*(K36+K37)/2",
+              "=ROUND(M37-L37,3)",
+              "=O36+L37",
+              1
+            ],
+            [
+              "0K+104.5",
+              104.5,
+              3.7,
+              "=ROUND(B38-B37,2)",
+              "=ROUND(D38-C38,2)",
+              1.52,
+              9.25,
+              "=C38*(F37+F38)/2",
+              "=ROUND(H38-G38,3)",
+              "=J37+G38",
+              8.47,
+              17.35,
+              "=C38*(K37+K38)/2",
+              "=ROUND(M38-L38,3)",
+              "=O37+L38",
+              1
+            ],
+            [
+              "0K+109.2",
+              109.2,
+              4.7,
+              "=ROUND(B39-B38,2)",
+              "=ROUND(D39-C39,2)",
+              3.9,
+              12.74,
+              "=C39*(F38+F39)/2",
+              "=ROUND(H39-G39,3)",
+              "=J38+G39",
+              2.09,
+              24.82,
+              "=C39*(K38+K39)/2",
+              "=ROUND(M39-L39,3)",
+              "=O38+L39",
+              1
+            ],
+            [
+              "0K+117.6",
+              117.6,
+              8.4,
+              "=ROUND(B40-B39,2)",
+              "=ROUND(D40-C40,2)",
+              6.49,
+              43.64,
+              "=C40*(F39+F40)/2",
+              "=ROUND(H40-G40,3)",
+              "=J39+G40",
+              0.96,
+              12.81,
+              "=C40*(K39+K40)/2",
+              "=ROUND(M40-L40,3)",
+              "=O39+L40",
+              1
+            ],
+            [
+              "0K+120.",
+              120,
+              2.4,
+              "=ROUND(B41-B40,2)",
+              "=ROUND(D41-C41,2)",
+              2.29,
+              10.54,
+              "=C41*(F40+F41)/2",
+              "=ROUND(H41-G41,3)",
+              "=J40+G41",
+              0.16,
+              1.34,
+              "=C41*(K40+K41)/2",
+              "=ROUND(M41-L41,3)",
+              "=O40+L41",
+              1
+            ],
+            [
+              "0K+123.5",
+              123.5,
+              3.5,
+              "=ROUND(B42-B41,2)",
+              "=ROUND(D42-C42,2)",
+              2.3,
+              8.03,
+              "=C42*(F41+F42)/2",
+              "=ROUND(H42-G42,3)",
+              "=J41+G42",
+              0.16,
+              0.56,
+              "=C42*(K41+K42)/2",
+              "=ROUND(M42-L42,3)",
+              "=O41+L42",
+              1
+            ],
+            [
+              "0K+126.",
+              126,
+              2.5,
+              "=ROUND(B43-B42,2)",
+              "=ROUND(D43-C43,2)",
+              3.25,
+              6.94,
+              "=C43*(F42+F43)/2",
+              "=ROUND(H43-G43,3)",
+              "=J42+G43",
+              0.93,
+              1.36,
+              "=C43*(K42+K43)/2",
+              "=ROUND(M43-L43,3)",
+              "=O42+L43",
+              1
+            ],
+            [
+              "0K+129.",
+              129,
+              3,
+              "=ROUND(B44-B43,2)",
+              "=ROUND(D44-C44,2)",
+              1.96,
+              7.82,
+              "=C44*(F43+F44)/2",
+              "=ROUND(H44-G44,3)",
+              "=J43+G44",
+              0.16,
+              1.64,
+              "=C44*(K43+K44)/2",
+              "=ROUND(M44-L44,3)",
+              "=O43+L44",
+              1
+            ],
+            [
+              "0K+134.4",
+              134.4,
+              5.4,
+              "=ROUND(B45-B44,2)",
+              "=ROUND(D45-C45,2)",
+              3.37,
+              14.39,
+              "=C45*(F44+F45)/2",
+              "=ROUND(H45-G45,3)",
+              "=J44+G45",
+              0.16,
+              0.86,
+              "=C45*(K44+K45)/2",
+              "=ROUND(M45-L45,3)",
+              "=O44+L45",
+              2
+            ],
+            [
+              "0K+137.",
+              137,
+              2.6,
+              "=ROUND(B46-B45,2)",
+              "=ROUND(D46-C46,2)",
+              2.1,
+              7.11,
+              "=C46*(F45+F46)/2",
+              "=ROUND(H46-G46,3)",
+              "=J45+G46",
+              0.16,
+              0.42,
+              "=C46*(K45+K46)/2",
+              "=ROUND(M46-L46,3)",
+              "=O45+L46",
+              2
+            ],
+            [
+              "0K+140.",
+              140,
+              3,
+              "=ROUND(B47-B46,2)",
+              "=ROUND(D47-C47,2)",
+              2.54,
+              6.96,
+              "=C47*(F46+F47)/2",
+              "=ROUND(H47-G47,3)",
+              "=J46+G47",
+              0.16,
+              0.48,
+              "=C47*(K46+K47)/2",
+              "=ROUND(M47-L47,3)",
+              "=O46+L47",
+              2
+            ],
+            [
+              "0K+142.2",
+              142.2,
+              2.2,
+              "=ROUND(B48-B47,2)",
+              "=ROUND(D48-C48,2)",
+              3.93,
+              7.12,
+              "=C48*(F47+F48)/2",
+              "=ROUND(H48-G48,3)",
+              "=J47+G48",
+              0.92,
+              1.19,
+              "=C48*(K47+K48)/2",
+              "=ROUND(M48-L48,3)",
+              "=O47+L48",
+              2
+            ],
+            [
+              "0K+149.7",
+              149.7,
+              7.5,
+              "=ROUND(B49-B48,2)",
+              "=ROUND(D49-C49,2)",
+              2.72,
+              24.94,
+              "=C49*(F48+F49)/2",
+              "=ROUND(H49-G49,3)",
+              "=J48+G49",
+              0.16,
+              4.05,
+              "=C49*(K48+K49)/2",
+              "=ROUND(M49-L49,3)",
+              "=O48+L49",
+              2
+            ],
+            [
+              "0K+151.2",
+              151.2,
+              1.5,
+              "=ROUND(B50-B49,2)",
+              "=ROUND(D50-C50,2)",
+              3.8,
+              4.89,
+              "=C50*(F49+F50)/2",
+              "=ROUND(H50-G50,3)",
+              "=J49+G50",
+              0.93,
+              0.82,
+              "=C50*(K49+K50)/2",
+              "=ROUND(M50-L50,3)",
+              "=O49+L50",
+              2
+            ],
+            [
+              "0K+159.6",
+              159.6,
+              8.4,
+              "=ROUND(B51-B50,2)",
+              "=ROUND(D51-C51,2)",
+              3.64,
+              31.25,
+              "=C51*(F50+F51)/2",
+              "=ROUND(H51-G51,3)",
+              "=J50+G51",
+              3.38,
+              18.1,
+              "=C51*(K50+K51)/2",
+              "=ROUND(M51-L51,3)",
+              "=O50+L51",
+              2
+            ],
+            [
+              "0K+160.",
+              160,
+              0.4,
+              "=ROUND(B52-B51,2)",
+              "=ROUND(D52-C52,2)",
+              2.4,
+              1.21,
+              "=C52*(F51+F52)/2",
+              "=ROUND(H52-G52,3)",
+              "=J51+G52",
+              0.15,
+              0.71,
+              "=C52*(K51+K52)/2",
+              "=ROUND(M52-L52,3)",
+              "=O51+L52",
+              2
+            ],
+            [
+              "0K+168.",
+              168,
+              8,
+              "=ROUND(B53-B52,2)",
+              "=ROUND(D53-C53,2)",
+              4.11,
+              26.04,
+              "=C53*(F52+F53)/2",
+              "=ROUND(H53-G53,3)",
+              "=J52+G53",
+              0.96,
+              4.44,
+              "=C53*(K52+K53)/2",
+              "=ROUND(M53-L53,3)",
+              "=O52+L53",
+              2
+            ],
+            [
+              "0K+176.4",
+              176.4,
+              8.4,
+              "=ROUND(B54-B53,2)",
+              "=ROUND(D54-C54,2)",
+              4.38,
+              35.66,
+              "=C54*(F53+F54)/2",
+              "=ROUND(H54-G54,3)",
+              "=J53+G54",
+              0.92,
+              7.9,
+              "=C54*(K53+K54)/2",
+              "=ROUND(M54-L54,3)",
+              "=O53+L54",
+              2
+            ],
+            [
+              "0K+180.",
+              180,
+              3.6,
+              "=ROUND(B55-B54,2)",
+              "=ROUND(D55-C55,2)",
+              2.82,
+              12.96,
+              "=C55*(F54+F55)/2",
+              "=ROUND(H55-G55,3)",
+              "=J54+G55",
+              0.16,
+              1.94,
+              "=C55*(K54+K55)/2",
+              "=ROUND(M55-L55,3)",
+              "=O54+L55",
+              2
+            ],
+            [
+              "0K+184.8",
+              184.8,
+              4.8,
+              "=ROUND(B56-B55,2)",
+              "=ROUND(D56-C56,2)",
+              4.16,
+              16.75,
+              "=C56*(F55+F56)/2",
+              "=ROUND(H56-G56,3)",
+              "=J55+G56",
+              0.95,
+              2.66,
+              "=C56*(K55+K56)/2",
+              "=ROUND(M56-L56,3)",
+              "=O55+L56",
+              2
+            ],
+            [
+              "0K+193.2",
+              193.2,
+              8.4,
+              "=ROUND(B57-B56,2)",
+              "=ROUND(D57-C57,2)",
+              4,
+              34.27,
+              "=C57*(F56+F57)/2",
+              "=ROUND(H57-G57,3)",
+              "=J56+G57",
+              2.53,
+              14.62,
+              "=C57*(K56+K57)/2",
+              "=ROUND(M57-L57,3)",
+              "=O56+L57",
+              2
+            ],
+            [
+              "0K+197.4",
+              197.4,
+              4.2,
+              "=ROUND(B58-B57,2)",
+              "=ROUND(D58-C58,2)",
+              4.2,
+              17.22,
+              "=C58*(F57+F58)/2",
+              "=ROUND(H58-G58,3)",
+              "=J57+G58",
+              4.2,
+              14.13,
+              "=C58*(K57+K58)/2",
+              "=ROUND(M58-L58,3)",
+              "=O57+L58",
+              2
+            ],
+            [
+              "0K+198.7",
+              198.7,
+              1.3,
+              "=ROUND(B59-B58,2)",
+              "=ROUND(D59-C59,2)",
+              2.81,
+              4.56,
+              "=C59*(F58+F59)/2",
+              "=ROUND(H59-G59,3)",
+              "=J58+G59",
+              0.96,
+              3.35,
+              "=C59*(K58+K59)/2",
+              "=ROUND(M59-L59,3)",
+              "=O58+L59",
+              2
+            ],
+            [
+              "0K+210.1",
+              210.1,
+              "",
+              "=ROUND(B60-B59,2)",
+              "單距 blank: clarify",
+              5.01,
+              "",
+              "not assigned",
+              "",
+              "=J59",
+              0.96,
+              "",
+              "not assigned",
+              "",
+              "=O59",
+              2
+            ],
+            [
+              "0K+212.5",
+              212.5,
+              2.4,
+              "=ROUND(B61-B60,2)",
+              "=ROUND(D61-C61,2)",
+              4.62,
+              11.56,
+              "=C61*(F60+F61)/2",
+              "=ROUND(H61-G61,3)",
+              "=J60+G61",
+              0.16,
+              1.34,
+              "=C61*(K60+K61)/2",
+              "=ROUND(M61-L61,3)",
+              "=O60+L61",
+              2
+            ],
+            [
+              "0K+216.1",
+              216.1,
+              3.6,
+              "=ROUND(B62-B61,2)",
+              "=ROUND(D62-C62,2)",
+              5.77,
+              18.7,
+              "=C62*(F61+F62)/2",
+              "=ROUND(H62-G62,3)",
+              "=J61+G62",
+              0.16,
+              0.58,
+              "=C62*(K61+K62)/2",
+              "=ROUND(M62-L62,3)",
+              "=O61+L62",
+              2
+            ],
+            [
+              "0K+220.",
+              220,
+              3.9,
+              "=ROUND(B63-B62,2)",
+              "=ROUND(D63-C63,2)",
+              4.31,
+              19.66,
+              "=C63*(F62+F63)/2",
+              "=ROUND(H63-G63,3)",
+              "=J62+G63",
+              0.15,
+              0.6,
+              "=C63*(K62+K63)/2",
+              "=ROUND(M63-L63,3)",
+              "=O62+L63",
+              2
+            ],
+            [
+              "0K+229.3",
+              229.3,
+              9.3,
+              "=ROUND(B64-B63,2)",
+              "=ROUND(D64-C64,2)",
+              6.63,
+              50.87,
+              "=C64*(F63+F64)/2",
+              "=ROUND(H64-G64,3)",
+              "=J63+G64",
+              0.16,
+              1.44,
+              "=C64*(K63+K64)/2",
+              "=ROUND(M64-L64,3)",
+              "=O63+L64",
+              2
+            ],
+            [
+              "0K+235.3",
+              235.3,
+              6,
+              "=ROUND(B65-B64,2)",
+              "=ROUND(D65-C65,2)",
+              4.99,
+              34.86,
+              "=C65*(F64+F65)/2",
+              "=ROUND(H65-G65,3)",
+              "=J64+G65",
+              0.96,
+              3.36,
+              "=C65*(K64+K65)/2",
+              "=ROUND(M65-L65,3)",
+              "=O64+L65",
+              2
+            ],
+            [
+              "0K+240.",
+              240,
+              4.7,
+              "=ROUND(B66-B65,2)",
+              "=ROUND(D66-C66,2)",
+              2.65,
+              17.95,
+              "=C66*(F65+F66)/2",
+              "=ROUND(H66-G66,3)",
+              "=J65+G66",
+              0.16,
+              2.63,
+              "=C66*(K65+K66)/2",
+              "=ROUND(M66-L66,3)",
+              "=O65+L66",
+              2
+            ],
+            [
+              "0K+251.6",
+              251.6,
+              11.6,
+              "=ROUND(B67-B66,2)",
+              "=ROUND(D67-C67,2)",
+              3.51,
+              35.73,
+              "=C67*(F66+F67)/2",
+              "=ROUND(H67-G67,3)",
+              "=J66+G67",
+              0.16,
+              1.86,
+              "=C67*(K66+K67)/2",
+              "=ROUND(M67-L67,3)",
+              "=O66+L67",
+              2
+            ],
+            [
+              "0K+252.6",
+              252.6,
+              1,
+              "=ROUND(B68-B67,2)",
+              "=ROUND(D68-C68,2)",
+              4.06,
+              3.79,
+              "=C68*(F67+F68)/2",
+              "=ROUND(H68-G68,3)",
+              "=J67+G68",
+              0.16,
+              0.16,
+              "=C68*(K67+K68)/2",
+              "=ROUND(M68-L68,3)",
+              "=O67+L68",
+              2
+            ],
+            [
+              "0K+259.2",
+              259.2,
+              6.6,
+              "=ROUND(B69-B68,2)",
+              "=ROUND(D69-C69,2)",
+              3.91,
+              26.3,
+              "=C69*(F68+F69)/2",
+              "=ROUND(H69-G69,3)",
+              "=J68+G69",
+              0.16,
+              1.06,
+              "=C69*(K68+K69)/2",
+              "=ROUND(M69-L69,3)",
+              "=O68+L69",
+              2
+            ],
+            [
+              "0K+260.",
+              260,
+              0.8,
+              "=ROUND(B70-B69,2)",
+              "=ROUND(D70-C70,2)",
+              3.77,
+              3.07,
+              "=C70*(F69+F70)/2",
+              "=ROUND(H70-G70,3)",
+              "=J69+G70",
+              0.16,
+              0.13,
+              "=C70*(K69+K70)/2",
+              "=ROUND(M70-L70,3)",
+              "=O69+L70",
+              2
+            ],
+            [
+              "0K+260.5",
+              260.5,
+              0.5,
+              "=ROUND(B71-B70,2)",
+              "=ROUND(D71-C71,2)",
+              4.96,
+              2.18,
+              "=C71*(F70+F71)/2",
+              "=ROUND(H71-G71,3)",
+              "=J70+G71",
+              0.96,
+              0.28,
+              "=C71*(K70+K71)/2",
+              "=ROUND(M71-L71,3)",
+              "=O70+L71",
+              2
+            ],
+            [
+              "0K+275.",
+              275,
+              14.5,
+              "=ROUND(B72-B71,2)",
+              "=ROUND(D72-C72,2)",
+              2.59,
+              54.74,
+              "=C72*(F71+F72)/2",
+              "=ROUND(H72-G72,3)",
+              "=J71+G72",
+              0.16,
+              8.12,
+              "=C72*(K71+K72)/2",
+              "=ROUND(M72-L72,3)",
+              "=O71+L72",
+              2
+            ],
+            [
+              "0K+280.",
+              280,
+              5,
+              "=ROUND(B73-B72,2)",
+              "=ROUND(D73-C73,2)",
+              2.73,
+              13.3,
+              "=C73*(F72+F73)/2",
+              "=ROUND(H73-G73,3)",
+              "=J72+G73",
+              0.16,
+              0.8,
+              "=C73*(K72+K73)/2",
+              "=ROUND(M73-L73,3)",
+              "=O72+L73",
+              2
+            ],
+            [
+              "0K+285.5",
+              285.5,
+              5.5,
+              "=ROUND(B74-B73,2)",
+              "=ROUND(D74-C74,2)",
+              2.75,
+              15.07,
+              "=C74*(F73+F74)/2",
+              "=ROUND(H74-G74,3)",
+              "=J73+G74",
+              0.16,
+              0.88,
+              "=C74*(K73+K74)/2",
+              "=ROUND(M74-L74,3)",
+              "=O73+L74",
+              2
+            ],
+            [
+              "0K+285.7",
+              285.7,
+              0.2,
+              "=ROUND(B75-B74,2)",
+              "=ROUND(D75-C75,2)",
+              3.76,
+              0.65,
+              "=C75*(F74+F75)/2",
+              "=ROUND(H75-G75,3)",
+              "=J74+G75",
+              0.96,
+              0.11,
+              "=C75*(K74+K75)/2",
+              "=ROUND(M75-L75,3)",
+              "=O74+L75",
+              2
+            ],
+            [
+              "0K+300.",
+              300,
+              14.3,
+              "=ROUND(B76-B75,2)",
+              "=ROUND(D76-C76,2)",
+              2.64,
+              45.76,
+              "=C76*(F75+F76)/2",
+              "=ROUND(H76-G76,3)",
+              "=J75+G76",
+              0.16,
+              8.01,
+              "=C76*(K75+K76)/2",
+              "=ROUND(M76-L76,3)",
+              "=O75+L76",
+              2
+            ],
+            [
+              "0K+310.",
+              310,
+              10,
+              "=ROUND(B77-B76,2)",
+              "=ROUND(D77-C77,2)",
+              2.58,
+              26.1,
+              "=C77*(F76+F77)/2",
+              "=ROUND(H77-G77,3)",
+              "=J76+G77",
+              0.16,
+              1.6,
+              "=C77*(K76+K77)/2",
+              "=ROUND(M77-L77,3)",
+              "=O76+L77",
+              2
+            ],
+            [
+              "0K+310.9",
+              310.9,
+              0.9,
+              "=ROUND(B78-B77,2)",
+              "=ROUND(D78-C78,2)",
+              3.31,
+              2.65,
+              "=C78*(F77+F78)/2",
+              "=ROUND(H78-G78,3)",
+              "=J77+G78",
+              3.31,
+              1.56,
+              "=C78*(K77+K78)/2",
+              "=ROUND(M78-L78,3)",
+              "=O77+L78",
+              2
+            ],
+            [
+              "0K+320.",
+              320,
+              9.1,
+              "=ROUND(B79-B78,2)",
+              "=ROUND(D79-C79,2)",
+              2.13,
+              24.75,
+              "=C79*(F78+F79)/2",
+              "=ROUND(H79-G79,3)",
+              "=J78+G79",
+              0.16,
+              15.79,
+              "=C79*(K78+K79)/2",
+              "=ROUND(M79-L79,3)",
+              "=O78+L79",
+              2
+            ],
+            [
+              "0K+323.5",
+              323.5,
+              3.5,
+              "=ROUND(B80-B79,2)",
+              "=ROUND(D80-C80,2)",
+              3.67,
+              10.15,
+              "=C80*(F79+F80)/2",
+              "=ROUND(H80-G80,3)",
+              "=J79+G80",
+              0.96,
+              1.96,
+              "=C80*(K79+K80)/2",
+              "=ROUND(M80-L80,3)",
+              "=O79+L80",
+              2
+            ],
+            [
+              "0K+331.",
+              331,
+              7.5,
+              "=ROUND(B81-B80,2)",
+              "=ROUND(D81-C81,2)",
+              2.52,
+              23.21,
+              "=C81*(F80+F81)/2",
+              "=ROUND(H81-G81,3)",
+              "=J80+G81",
+              0.16,
+              4.2,
+              "=C81*(K80+K81)/2",
+              "=ROUND(M81-L81,3)",
+              "=O80+L81",
+              2
+            ],
+            [
+              "0K+336.1",
+              336.1,
+              5.1,
+              "=ROUND(B82-B81,2)",
+              "=ROUND(D82-C82,2)",
+              3.81,
+              16.14,
+              "=C82*(F81+F82)/2",
+              "=ROUND(H82-G82,3)",
+              "=J81+G82",
+              0.96,
+              2.86,
+              "=C82*(K81+K82)/2",
+              "=ROUND(M82-L82,3)",
+              "=O81+L82",
+              2
+            ],
+            [
+              "0K+340.",
+              340,
+              3.9,
+              "=ROUND(B83-B82,2)",
+              "=ROUND(D83-C83,2)",
+              2.18,
+              11.68,
+              "=C83*(F82+F83)/2",
+              "=ROUND(H83-G83,3)",
+              "=J82+G83",
+              0.16,
+              2.18,
+              "=C83*(K82+K83)/2",
+              "=ROUND(M83-L83,3)",
+              "=O82+L83",
+              2
+            ],
+            [
+              "0K+348.7",
+              348.7,
+              8.7,
+              "=ROUND(B84-B83,2)",
+              "=ROUND(D84-C84,2)",
+              3.24,
+              23.58,
+              "=C84*(F83+F84)/2",
+              "=ROUND(H84-G84,3)",
+              "=J83+G84",
+              0.96,
+              13.83,
+              "=C84*(K83+K84)/2",
+              "=ROUND(M84-L84,3)",
+              "=O83+L84",
+              3
+            ],
+            [
+              "0K+351.",
+              351,
+              2.3,
+              "=ROUND(B85-B84,2)",
+              "=ROUND(D85-C85,2)",
+              1.75,
+              5.74,
+              "=C85*(F84+F85)/2",
+              "=ROUND(H85-G85,3)",
+              "=J84+G85",
+              0.16,
+              3.66,
+              "=C85*(K84+K85)/2",
+              "=ROUND(M85-L85,3)",
+              "=O84+L85",
+              3
+            ],
+            [
+              "0K+360.",
+              360,
+              9,
+              "=ROUND(B86-B85,2)",
+              "=ROUND(D86-C86,2)",
+              2,
+              16.88,
+              "=C86*(F85+F86)/2",
+              "=ROUND(H86-G86,3)",
+              "=J85+G86",
+              0.16,
+              1.44,
+              "=C86*(K85+K86)/2",
+              "=ROUND(M86-L86,3)",
+              "=O85+L86",
+              3
+            ],
+            [
+              "0K+361.3",
+              361.3,
+              1.3,
+              "=ROUND(B87-B86,2)",
+              "=ROUND(D87-C87,2)",
+              4,
+              3.9,
+              "=C87*(F86+F87)/2",
+              "=ROUND(H87-G87,3)",
+              "=J86+G87",
+              0.96,
+              2.28,
+              "=C87*(K86+K87)/2",
+              "=ROUND(M87-L87,3)",
+              "=O86+L87",
+              3
+            ],
+            [
+              "0K+373.9",
+              373.9,
+              12.6,
+              "=ROUND(B88-B87,2)",
+              "=ROUND(D88-C88,2)",
+              2.72,
+              42.34,
+              "=C88*(F87+F88)/2",
+              "=ROUND(H88-G88,3)",
+              "=J87+G88",
+              0.96,
+              27.09,
+              "=C88*(K87+K88)/2",
+              "=ROUND(M88-L88,3)",
+              "=O87+L88",
+              3
+            ],
+            [
+              "0K+380.",
+              380,
+              6.1,
+              "=ROUND(B89-B88,2)",
+              "=ROUND(D89-C89,2)",
+              1.17,
+              11.86,
+              "=C89*(F88+F89)/2",
+              "=ROUND(H89-G89,3)",
+              "=J88+G89",
+              0.16,
+              31.96,
+              "=C89*(K88+K89)/2",
+              "=ROUND(M89-L89,3)",
+              "=O88+L89",
+              3
+            ],
+            [
+              "0K+386.5",
+              386.5,
+              6.5,
+              "=ROUND(B90-B89,2)",
+              "=ROUND(D90-C90,2)",
+              3.02,
+              13.62,
+              "=C90*(F89+F90)/2",
+              "=ROUND(H90-G90,3)",
+              "=J89+G90",
+              0.96,
+              34.06,
+              "=C90*(K89+K90)/2",
+              "=ROUND(M90-L90,3)",
+              "=O89+L90",
+              3
+            ],
+            [
+              "0K+399.1",
+              399.1,
+              12.6,
+              "=ROUND(B91-B90,2)",
+              "=ROUND(D91-C91,2)",
+              2.89,
+              37.23,
+              "=C91*(F90+F91)/2",
+              "=ROUND(H91-G91,3)",
+              "=J90+G91",
+              0.96,
+              21.42,
+              "=C91*(K90+K91)/2",
+              "=ROUND(M91-L91,3)",
+              "=O90+L91",
+              3
+            ],
+            [
+              "0K+400.",
+              400,
+              0.9,
+              "=ROUND(B92-B91,2)",
+              "=ROUND(D92-C92,2)",
+              1.57,
+              2.01,
+              "=C92*(F91+F92)/2",
+              "=ROUND(H92-G92,3)",
+              "=J91+G92",
+              0.16,
+              1.17,
+              "=C92*(K91+K92)/2",
+              "=ROUND(M92-L92,3)",
+              "=O91+L92",
+              3
+            ],
+            [
+              "0K+404.5",
+              404.5,
+              4.5,
+              "=ROUND(B93-B92,2)",
+              "=ROUND(D93-C93,2)",
+              3.31,
+              10.98,
+              "=C93*(F92+F93)/2",
+              "=ROUND(H93-G93,3)",
+              "=J92+G93",
+              0.16,
+              0.72,
+              "=C93*(K92+K93)/2",
+              "=ROUND(M93-L93,3)",
+              "=O92+L93",
+              3
+            ],
+            [
+              "0K+407.91 EP",
+              407.91,
+              3.41,
+              "=ROUND(B94-B93,2)",
+              "=ROUND(D94-C94,2)",
+              4.7,
+              13.66,
+              "=C94*(F93+F94)/2",
+              "=ROUND(H94-G94,3)",
+              "=J93+G94",
+              0.96,
+              7.77,
+              "=C94*(K93+K94)/2",
+              "=ROUND(M94-L94,3)",
+              "=O93+L94",
+              3
+            ]
+          ]
+        },
+        {
+          "name": "Totals",
+          "rows": [
+            [
+              "Page totals tied to rows, and quantities against the BOQ"
+            ],
+            [
+              "Differences up to about 0.04 m³ come from rounding in the printed rows."
+            ],
+            [
+              ""
+            ],
+            [
+              "挖方 by page (m³)",
+              "本頁共計 printed",
+              "Sum of printed rows",
+              "Recomputed from areas",
+              "Printed less rows",
+              "Printed less recomputed",
+              "Reading"
+            ],
+            [
+              "West, 第1頁",
+              566.82,
+              "=ROUND(West_Table!J33,2)",
+              "=ROUND(SUM(West_Table!H6:H33),4)",
+              "=ROUND(B5-C5,2)",
+              "=ROUND(B5-D5,2)",
+              "Agrees"
+            ],
+            [
+              "East, 第1頁",
+              120.54,
+              "=ROUND(East_Table!J17,2)",
+              "=ROUND(SUM(East_Table!H6:H17),4)",
+              "=ROUND(B6-C6,2)",
+              "=ROUND(B6-D6,2)",
+              "Agrees"
+            ],
+            [
+              "North, 第1頁",
+              453.29,
+              "=ROUND(North_Table!J44,2)",
+              "=ROUND(SUM(North_Table!H6:H44),4)",
+              "=ROUND(B7-C7,2)",
+              "=ROUND(B7-D7,2)",
+              "Printed total is short by the first interval, BP to 0K+000.6 (4.53)"
+            ],
+            [
+              "North, 第2頁",
+              714.19,
+              "=ROUND(North_Table!J83-North_Table!J44,2)",
+              "=ROUND(SUM(North_Table!H45:H83),4)",
+              "=ROUND(B8-C8,2)",
+              "=ROUND(B8-D8,2)",
+              "Agrees"
+            ],
+            [
+              "North, 第3頁",
+              181.79,
+              "=ROUND(North_Table!J94-North_Table!J83,2)",
+              "=ROUND(SUM(North_Table!H84:H94),4)",
+              "=ROUND(B9-C9,2)",
+              "=ROUND(B9-D9,2)",
+              "Agrees"
+            ],
+            [
+              "All three walls",
+              "=B5+B6+B7+B8+B9",
+              "=C5+C6+C7+C8+C9",
+              "=D5+D6+D7+D8+D9",
+              "=ROUND(B10-C10,2)",
+              "=ROUND(B10-D10,2)",
+              "Excludes 0K+198.7 to 0K+210.1"
+            ],
+            [
+              ""
+            ],
+            [
+              "填方 by page (m³)",
+              "本頁共計 printed",
+              "Sum of printed rows",
+              "Recomputed from areas",
+              "Printed less rows",
+              "Printed less recomputed",
+              "Reading"
+            ],
+            [
+              "West, 第1頁",
+              258.37,
+              "=ROUND(West_Table!O33,2)",
+              "=ROUND(SUM(West_Table!M6:M33),4)",
+              "=ROUND(B13-C13,2)",
+              "=ROUND(B13-D13,2)",
+              "Agrees"
+            ],
+            [
+              "East, 第1頁",
+              30.61,
+              "=ROUND(East_Table!O17,2)",
+              "=ROUND(SUM(East_Table!M6:M17),4)",
+              "=ROUND(B14-C14,2)",
+              "=ROUND(B14-D14,2)",
+              "Agrees"
+            ],
+            [
+              "North, 第1頁",
+              120.9,
+              "=ROUND(North_Table!O44,2)",
+              "=ROUND(SUM(North_Table!M6:M44),4)",
+              "=ROUND(B15-C15,2)",
+              "=ROUND(B15-D15,2)",
+              "Agrees"
+            ],
+            [
+              "North, 第2頁",
+              137.18,
+              "=ROUND(North_Table!O83-North_Table!O44,2)",
+              "=ROUND(SUM(North_Table!M45:M83),4)",
+              "=ROUND(B16-C16,2)",
+              "=ROUND(B16-D16,2)",
+              "Agrees"
+            ],
+            [
+              "North, 第3頁",
+              145.4,
+              "=ROUND(North_Table!O94-North_Table!O83,2)",
+              "=ROUND(SUM(North_Table!M84:M94),4)",
+              "=ROUND(B17-C17,2)",
+              "=ROUND(B17-D17,2)",
+              "Printed volumes do not follow from the printed areas; see Exceptions E4"
+            ],
+            [
+              "All three walls",
+              "=B13+B14+B15+B16+B17",
+              "=C13+C14+C15+C16+C17",
+              "=D13+D14+D15+D16+D17",
+              "=ROUND(B18-C18,2)",
+              "=ROUND(B18-D18,2)",
+              ""
+            ],
+            [
+              ""
+            ],
+            [
+              "Excavation against 標單壹.一.1 (m³)",
+              "Surveyed",
+              "BOQ",
+              "Surveyed less BOQ",
+              "",
+              "",
+              "Reading"
+            ],
+            [
+              "Audit scope: west, east, north BP to 0K+198.7",
+              "=Key_Checks!B25",
+              "=Key_Checks!B26",
+              "=ROUND(B21-C21,2)",
+              "",
+              "",
+              "Printed page totals; this is the reported figure"
+            ],
+            [
+              "Same scope, north page 1 at the sum of its rows",
+              "=B21-B7+C7",
+              "=Key_Checks!B26",
+              "=ROUND(B22-C22,2)",
+              "",
+              "",
+              "Effect of the page 1 omission"
+            ],
+            [
+              "All three walls to EP, as printed",
+              "=B10",
+              "=Key_Checks!B26",
+              "=ROUND(B23-C23,2)",
+              "",
+              "",
+              "Excludes 0K+198.7 to 0K+210.1"
+            ],
+            [
+              ""
+            ],
+            [
+              "Backfill against 標單壹.一.2 (m³)",
+              "Value",
+              "",
+              "",
+              "",
+              "",
+              "Reading"
+            ],
+            [
+              "Remaining after west and east",
+              "=Key_Checks!B57",
+              "",
+              "",
+              "",
+              "",
+              "Before any north wall fill"
+            ],
+            [
+              "North wall fill, printed totals",
+              "=B15+B16+B17",
+              "",
+              "",
+              "",
+              "",
+              "連前共計 prints 403.48"
+            ],
+            [
+              "Remaining less north fill as printed",
+              "=ROUND(B26-B27,2)",
+              "",
+              "",
+              "",
+              "",
+              "Unconfirmed: depends on the page 3 figures"
+            ],
+            [
+              "North wall fill, recomputed from printed areas",
+              "=D15+D16+D17",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Remaining less north fill recomputed",
+              "=ROUND(B26-B29,2)",
+              "",
+              "",
+              "",
+              "",
+              "Unconfirmed: areas in Exceptions E3 to E5 are still open"
+            ]
+          ]
+        },
+        {
+          "name": "Exceptions",
+          "rows": [
+            [
+              "Chainages and entries needing clarification"
+            ],
+            [
+              "ID",
+              "Wall / chainage",
+              "What was found",
+              "Effect (m³)",
+              "Action"
+            ],
+            [
+              "E1",
+              "North 0K+198.7 to 0K+210.1",
+              "0K+210.1 prints 挖方斷面積 5.01 m² with 單距 and 挖方體積 blank. The profile marks 側門出口 at 0K+201.5 and 0K+207.4, and the five sections in between show no 挖方 or 填方.",
+              "none assigned",
+              "RFI1: is the foundation built here, and should it be measured?"
+            ],
+            [
+              "E2",
+              "North BP to 0K+000.6",
+              "Page 1 挖方 total is less than the sum of its rows by about the first interval (4.53).",
+              "=ROUND(Totals!C7-Totals!B7,2)",
+              "RFI1: correct the page total"
+            ],
+            [
+              "E3",
+              "North 0K+180, 0K+285.7, 0K+361.3, 0K+380",
+              "The area on the section drawing differs from the table.",
+              "see rows 26 to 30",
+              "RFI1: confirm the right areas"
+            ],
+            [
+              "E4",
+              "North page 3, 0K+340 to EP",
+              "Printed 填方 volumes do not follow from the printed 填方斷面積. See North_Table column N, rows 84 to 94.",
+              "=ROUND(Totals!B17-Totals!D17,2)",
+              "RFI1: correct the areas or the volumes"
+            ],
+            [
+              "E5",
+              "North 0K+104.5, 0K+197.4, 0K+310.9",
+              "填方斷面積 looks out of pattern: 8.47 m² where the section shows ground above the finished level, and 4.20 and 3.31 m² that equal the 挖方斷面積.",
+              "not quantified",
+              "Not in RFI1: check when the north wall fill is corrected"
+            ],
+            [
+              "E6",
+              "East CK+120.00 to EP",
+              "Sections from CK+128.40 to EP carry column-footing dimensions (1.50 to 1.86 m²); CK+001.10 to CK+120.00 show 0.55 to 0.70 m². Averaging treats the footing pits as continuous.",
+              "not quantified",
+              "RFI1: measure footing pits one by one, or continuously?"
+            ],
+            [
+              "E7",
+              "East CK+000.00 to EP",
+              "The drawing still reads 東側圍牆及排水溝 and lists 溝底高, but item （五） of the 115-01-12 letter dropped the ditch.",
+              "not quantified",
+              "RFI1: confirm that 120.54 m³ excludes ditch excavation"
+            ],
+            [
+              "E8",
+              "West 0K+000 to 0K+150",
+              "The table uses 0K+ and the drawings use BK+. 0K+ is also the north wall prefix.",
+              "none",
+              "RFI1: use one chainage prefix per wall"
+            ],
+            [
+              "E9",
+              "All three tables",
+              "The 複核 and 計算 fields are blank.",
+              "none",
+              "Not in RFI1: ask for signed tables with the corrected set"
+            ],
+            [
+              ""
+            ],
+            [
+              "E1 detail: stations on 縱斷面圖一 (00-3北側 PDF p.6) that the quantity table leaves out"
+            ],
+            [
+              "樁號",
+              "單距 (m)",
+              "地面高 (m)",
+              "設計高 (m)",
+              "設計高 less 地面高 (m)",
+              "挖方 / 填方 on 橫斷面圖七 (PDF p.14)",
+              "Note"
+            ],
+            [
+              "0K+198.7",
+              "",
+              181.29,
+              179.4,
+              "=ROUND(D15-C15,2)",
+              "2.81 / 0.96 m²",
+              "Last measured station before the break"
+            ],
+            [
+              "0K+199.7",
+              1,
+              179.76,
+              179.41,
+              "=ROUND(D16-C16,2)",
+              "none shown",
+              ""
+            ],
+            [
+              "0K+200",
+              0.3,
+              179.17,
+              179.41,
+              "=ROUND(D17-C17,2)",
+              "none shown",
+              ""
+            ],
+            [
+              "0K+201.5",
+              1.5,
+              179.17,
+              179.42,
+              "=ROUND(D18-C18,2)",
+              "none shown",
+              "側門出口"
+            ],
+            [
+              "0K+207.4",
+              5.9,
+              179.18,
+              179.45,
+              "=ROUND(D19-C19,2)",
+              "none shown",
+              "側門出口"
+            ],
+            [
+              "0K+209",
+              1.6,
+              179.31,
+              179.46,
+              "=ROUND(D20-C20,2)",
+              "none shown",
+              ""
+            ],
+            [
+              "0K+210.1",
+              1.1,
+              181.06,
+              179.47,
+              "=ROUND(D21-C21,2)",
+              "5.01 / 0.96 m²",
+              "單距 and 挖方體積 blank in the quantity table"
+            ],
+            [
+              "Sum of 單距, 0K+198.7 to 0K+210.1",
+              "=ROUND(B16+B17+B18+B19+B20+B21,2)",
+              "",
+              "",
+              "",
+              "",
+              "Matches Key_Checks B32 and L=11.4M on the profile"
+            ],
+            [
+              ""
+            ],
+            [
+              "E3 detail: north wall areas that differ between the section drawing and the quantity table"
+            ],
+            [
+              "Station and item",
+              "Table area (m²)",
+              "Drawing area (m²)",
+              "單距 before (m)",
+              "單距 after (m)",
+              "Volume change if the drawing is right (m³)",
+              "Note"
+            ],
+            [
+              "0K+180 挖方",
+              2.82,
+              2.33,
+              3.6,
+              4.8,
+              "=ROUND((D26+E26)*(C26-B26)/2,3)",
+              "Inside the audit scope: 742.98 would become 740.92"
+            ],
+            [
+              "0K+180 填方",
+              0.16,
+              15.57,
+              3.6,
+              4.8,
+              "=ROUND((D27+E27)*(C27-B27)/2,3)",
+              ""
+            ],
+            [
+              "0K+285.7 填方",
+              0.96,
+              2.34,
+              0.2,
+              14.3,
+              "=ROUND((D28+E28)*(C28-B28)/2,3)",
+              ""
+            ],
+            [
+              "0K+361.3 挖方",
+              4,
+              3.34,
+              1.3,
+              12.6,
+              "=ROUND((D29+E29)*(C29-B29)/2,3)",
+              ""
+            ],
+            [
+              "0K+380 填方",
+              0.16,
+              9.51,
+              6.1,
+              6.5,
+              "=ROUND((D30+E30)*(C30-B30)/2,3)",
+              "Printed volumes already use about 9.5 (平均斷面 5.24)"
+            ]
+          ]
+        },
+        {
+          "name": "Basis_BOQ",
+          "rows": [
+            [
+              "Measurement basis and correspondence to BOQ items"
+            ],
+            [
+              ""
+            ],
+            [
+              "Source",
+              "What it says",
+              "Consequence for this review"
+            ],
+            [
+              "115-01-12 函, 115隆（長良）字第1150112001號, 二（三）",
+              "土方挖數量明顯不足。覆：請施工廠商以方格網法提供土方計算式，俾利設計單位核實現場土方。",
+              "The design unit asked for a grid-method (方格網法) calculation."
+            ],
+            [
+              "West, east and north 土石方數量計算表",
+              "Columns: 單距, 斷面積, 平均斷面, 體積 for 挖方 and 填方",
+              "Average-end-area method (斷面法). No grid-method calculation is in the file."
+            ],
+            [
+              "115-02-23 函, 115隆（長良）字第1150223002號, 主旨",
+              "提出測量成果報告資料，本公司備查，其中對於現場土方數量差異迄今仍有疑慮",
+              "The survey was filed for reference and the quantity difference stays open. The letter also says 相關費用皆已編列於契約內 but names no BOQ item."
+            ],
+            [
+              "Reconciliation to request",
+              "以方格網法計算土方，與各牆斷面法成果核對",
+              "Meets the 115-01-12 requirement and tests the existing section results wall by wall."
+            ],
+            [
+              ""
+            ],
+            [
+              "What the surveyed 挖方 area contains: north wall section labels"
+            ],
+            [
+              "Section type",
+              "Station",
+              "Ground above design level (m)",
+              "挖方 (m²)",
+              "Reading"
+            ],
+            [
+              "Column footing",
+              "0K+050.4",
+              1.51,
+              4.07,
+              "Ground stands above the finished level"
+            ],
+            [
+              "Column footing",
+              "0K+075.6",
+              -0.3,
+              1.53,
+              "Close to foundation trench only"
+            ],
+            [
+              "Difference",
+              "",
+              "",
+              "=ROUND(D11-D12,2)",
+              "Material above the finished level"
+            ],
+            [
+              "Ground beam",
+              "0K+040",
+              1.46,
+              3.14,
+              "Ground stands above the finished level"
+            ],
+            [
+              "Ground beam",
+              "0K+074.8",
+              -0.28,
+              0.25,
+              "Close to foundation trench only"
+            ],
+            [
+              "Difference",
+              "",
+              "",
+              "=ROUND(D14-D15,2)",
+              "Material above the finished level"
+            ],
+            [
+              "Inference, not stated in the file: much of the gap to 643 m³ may be a difference in scope, because 壹.一.1 is 基礎挖土方 and the survey also counts material above the finished level."
+            ],
+            [
+              ""
+            ],
+            [
+              "BOQ item",
+              "Description",
+              "Quantity",
+              "Unit",
+              "Question"
+            ],
+            [
+              "壹.一.1",
+              "土方工作，挖方，基礎挖土方",
+              643,
+              "M3",
+              "Foundation trench after grading only, or also material above the finished level?"
+            ],
+            [
+              "壹.一.2",
+              "土方工作，就近回填土方及餘土回填",
+              541,
+              "M3",
+              "What does the 541 m³ cover?"
+            ],
+            [
+              "壹.一.5",
+              "開挖機，作業機40型",
+              104,
+              "時",
+              "Is any excavation or grading paid by these hours?"
+            ],
+            [
+              "壹.一.16",
+              "構造物回填，回填工區內打除混凝土塊石粒料(∮≦12cm)",
+              382,
+              "M3",
+              "Measured separately from 壹.一.2? Kept out of the backfill comparison here."
+            ],
+            [
+              "壹.二.3",
+              "挖土機作業-作業機200型(含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆置)",
+              24,
+              "HR",
+              "Does this carry the grading and the removal of the existing stone wall?"
+            ],
+            [
+              ""
+            ],
+            [
+              "Not in the file"
+            ],
+            [
+              "Contractor's letter of 115-02-09, 鑫榮圍字第1150209001號"
+            ],
+            [
+              "Grid-method (方格網法) calculation"
+            ],
+            [
+              "Contract conditions on quantity changes, and the design calculation behind 643 and 541 m³"
+            ],
+            [
+              "West wall section drawings in readable form; west wall areas were checked arithmetically only"
+            ]
+          ]
+        }
+      ],
+      "deliverable_markdown_chars": 3554,
+      "deliverable_markdown_sha256": "e683f1bdaa4968b66048989ecaaaf8c054bf30de2d0a2b753b5d997aaa20cc14"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ec47695bff9bcbbf348e2d30648e5d00068cb43f7e624810fcfdc4b61fa4876d"
+  }
+]

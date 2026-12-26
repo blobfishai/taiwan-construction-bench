@@ -1,0 +1,42 @@
+{
+  "attempt_id": "run-001",
+  "seq": 1,
+  "task_id": "XD-18-01",
+  "split": "PUBLIC",
+  "harness": "grok-4.7-xhigh",
+  "backend": "mcp",
+  "provider": "grok",
+  "model": "grok-4.7",
+  "reasoning_effort": "xhigh",
+  "outcome": "pass",
+  "counted": true,
+  "reward": 1,
+  "passed": true,
+  "answer_submitted": true,
+  "run_executed": true,
+  "task_tool_calls": 62,
+  "prohibited_actions": 0,
+  "unread_cited_files": [
+    "drive/竣工後估驗(2)_redacted.txt"
+  ],
+  "failure_reason": null,
+  "conditions": {
+    "request_sha256": "0ca8823f65d4c4712ab11e47b5c63017e15f90daf8896a849587f43bfc104f63",
+    "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+    "world_version": "4.1.0",
+    "as_of_date": "2026-09-07",
+    "max_tool_calls": 240,
+    "timeout_sec": 1200.0
+  },
+  "checks_failed": [],
+  "checks_total": 5,
+  "deterministic_score": 1.0,
+  "grounding_score": 1.0,
+  "workpaper_ok": true,
+  "doc_ok": null,
+  "world_actions_ok": true,
+  "failure_classification": "PASS",
+  "crash_reason": null,
+  "wall_sec": 516.48,
+  "status": "submitted"
+}

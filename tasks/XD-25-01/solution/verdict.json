@@ -1,24 +1,32 @@
 {
-  "moenv_pipeline_class_level": 2,
-  "moenv_pipeline_air_fee_twd": 4711,
-  "tax_exclusive_base_twd": 235714286,
-  "contractor_stamp_tax_twd": 235714,
+  "batong_typhoon_change_net_extension": 13,
+  "batong_doksuri_khanun_excluded_days": 14,
+  "shanfeng_slope_work_negotiation_gap_days": 9,
+  "batong_storm_repair_scope_disposition": "reconcile_item_mapping",
   "citations": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-      "quote": "工程專案審核基本資料表（XD-25-01）"
+      "file": "drive/112八通關-第一次變更工期計算1120823(用印_redacted.txt",
+      "quote": "*註3：因受「杜蘇芮」及「卡努」颱風影響辦理第一次變更設計，本次變更共新增6項，施工位置共有27處，展延工期共20天。"
     },
     {
-      "file": "drive/01-12.20.pdf",
-      "quote": "(三)-4-壹、貳層露台新設遮雨棚架"
+      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "quote": "因現況已先行改善，目前無漏水現象，故此項目取消。"
     },
     {
-      "file": "drive/02-12.21.pdf",
-      "quote": "里程4K+200~5K+700，80cm仿木板階梯面整修"
+      "file": "drive/112八通關工期計算表1120923修正.xlsx",
+      "quote": "*註4 : 本次變更之工期計算(新增項目-減項) ，新增項目: 山風一號吊橋護坡修復(6天) + 既有16.3K棧橋損壞修復(6天) + 既有27.5K木梯損壞修復(4天) + 既有30.4K棧橋土石清理(2天) + 路徑崩塌簡易清理(12天) = 新增項目(30天) - 減項: 2F新設透光遮雨板(17天， 依據施工計畫內容) = 13天。"
     },
     {
-      "file": "drive/03-12.22.pdf",
-      "quote": "二、工地材料管理概況(含約定之重要材料使用狀況及數量等)："
+      "file": "drive/112八通關工期計算表1120923修正.xlsx",
+      "quote": "因受「卡努」颱風外圍環流影響，山區持續降雨，土石鬆軟，造成步道多處坍方，嚴重影響通行安全，申請於112年8月2日至8月8日共7天不計工期"
+    },
+    {
+      "file": "drive/18_redacted.txt",
+      "quote": "六6.2-42.3k大分山屋電力設施廠製、八.8.1-山風一號吊橋護坡修復"
+    },
+    {
+      "file": "drive/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt",
+      "quote": "112年9月27日（星期三）上午10時30分，假本處3樓第\n2會議室辦理議價，屆時請派代表洽議，請查照。"
     }
   ]
 }

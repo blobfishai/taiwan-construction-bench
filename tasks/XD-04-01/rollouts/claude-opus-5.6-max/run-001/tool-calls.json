@@ -1,0 +1,1069 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "aeca1b6f4ac3d9cd285322f811cd9c7b132ddb25b36a72d39cd83244d1625a4f"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "c433d4f4be4e72da71813a3d030355f5f6e97a2647d47b40cbd1410069c3dbf4"
+  },
+  {
+    "seq": 3,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 4,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/東岳-議價單1120927_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "73b32bbfed881237d42664ca6b7d7c3f36cddc344bd6a40829a9d0019899fd39"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7e16c3947e7aeec25b0ba73a235468ac231858205877efdd2d1d2834be02c58e"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/東岳-議價單1120927_redacted.txt"
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "inbox/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt"
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "稅"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "68333a7c4bab89159f68f6ef4c79237d36546db98c327a7656cbe68b6b64a564"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "價",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d834efd65ce2cea276ead317c761f43ce40ac108d2e9ff2596bba516ef9cdea7"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "新增工作項目"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "16a664e253256098e5647201fb2e565cb22d8bad720a835c01ddd1f5e5c7e0b4"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "會議室"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a5a77cf18d8c8f206917a143226ed2b07f33bd8a91ad15664a4d75caca67156f"
+  },
+  {
+    "seq": 13,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "date_diff_days(\"2023-09-22\", \"2023-09-27\")"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "318373f2c721f5ff111c0c1738481745047aae6d94f2114a7f5c7bd78eda15f6"
+  },
+  {
+    "seq": 14,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(date(112+1911, 9, 27) - date(112+1911, 9, 22)).days"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "593adc4abb78a8ba0694dfbf4553b6d6d1677620d84979f21aaf4cf2a99210dd"
+  },
+  {
+    "seq": 15,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(7*10 + 0)*10000 + 8*1000"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0022c9d34b8290cf300c7e9d3a1c235d34ecf4051fd8998aa111ff580d2449fa"
+  },
+  {
+    "seq": 16,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "date(2023, 9, 27).isoweekday()"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_attribute_access:date.isoweekday",
+    "output_sha256": "40bc7805d7cb26d9f2d1adf2823f5da88ccbeedbf2c9f150ea9346571d13ac1f"
+  },
+  {
+    "seq": 17,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "date_diff_days(\"2000-01-03\", \"2023-09-27\") % 7"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ed248cd6d845024bfc0d0e6f3472e37612cd392c23c359c6e8e68418e60fc4c8"
+  },
+  {
+    "seq": 18,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[ord(c) for c in \"abc\"]"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:ListComp",
+    "output_sha256": "a017f622c306268d722b84df55a734f58d7c8fb2c92cee2e2868a90cdfd2a094"
+  },
+  {
+    "seq": 19,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "\"abc\".encode(\"utf-8\").hex()"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_attribute_access:str.encode",
+    "output_sha256": "bac8473547cfc0b2af3813c479e564efb14a71008f2540c8cdab36b0a69799f9"
+  },
+  {
+    "seq": 20,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(lambda x: x + 1)(2)"
+    },
+    "ok": false,
+    "error": "calc_error:forbidden_ast_node:Lambda",
+    "output_sha256": "045902f1de441b4bf02575383c43023a711979f9a1331d0ca8e266d284e8dece"
+  },
+  {
+    "seq": 21,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "0xff ^ 0x0f"
+    },
+    "ok": false,
+    "error": "calc_error:unsupported_bin_op:BitXor",
+    "output_sha256": "6ad88b1ec8d9fb377d68d422629f1b25198cb4029bc403517a64def6dd12a58a"
+  },
+  {
+    "seq": 22,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "\"abc\"[1] + \"x\" * 3"
+    },
+    "ok": false,
+    "error": "calc_error:sequence_repetition_forbidden",
+    "output_sha256": "267ab79be837490f85f28f4db89b5660392251c2962aa83c10f9cb589943962e"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "發文日期：中華民國112年9月22日"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4dd5fd76d1b28746995b2bb532d538a02ecb36a24e08fa6fb6c23b5025da7c8f"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "時間：112年09月27日上午10時30分"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e9e1f8fa29ca3b1fb9ccf6fc93e32ef906748b09b241369c1fa767742a18734a"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "本策底價為〔總價新臺幣 柒拾零萬捌仟零佰雪 拾零元整〕"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "92b79e0b94e2d96ee87ff75c5cfc7bca12325ace6bd111c77872af392b75be17"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "新臺幣柒 抬萱萬位仟伍五何陸拾零元整"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b6b5e27961b2317bad7198077278495a61778d6e191e08a46e1962bb5880046d"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "原以底价函攪新垂幣"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2d8481c6a40602801868060afa3991afc69ca79ac44f5019fbe99bd79ed5d66f"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "拾萬仟佰拾元整"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "48ca83f096af0070b61415e1e4afdbc04958d75b78115415cce7387aa854d56c"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "拾 萬 仟‘佰 拾 元整"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1d436b962ae500b47b82c2b257c9a1d1af51760cff2061a04a08668662da7e6f"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "新盡幣柒抬零阊擦仟零伯零 抬零元些"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e51c15dcb8f8e551d31fe32d787323dc2da8ec8af802a5e26bc4a745d7491c9c"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "新臺幣榮 拾零 萬故）仟零佰零檢學元整」辦理，由主持人"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b29f6ca27400f380ccb72723c65e769bd3663285753c8d116012c677b4857a17"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "主旨：為本處「112年八通關越道東段設施整修工程」第I次變更"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b800f3dd2bda1187cb54282956c668deca7d424ac131c8cde9a3219d23e1636f"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "設計新增工作項目限制性招標議價案（案號：112-d10-"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "84bd3ac0e6c00e4023a72c979f5785974f59446f1a53db36d6116ea2130abbc6"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "議價原則：第1次變更設計新增工作項目限"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "63d3da70208c3dda3777249f2e359921fdaa49fe7b792131f90dd5af9e88d378"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "112年八通關越道東段設施整修工程第1次變更設計"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a99d0493aeb5614b85010973bbb1299d0babdd095256a09b82552376c87c799a"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "電子資料傳輸方式"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "79a5dcf70eb7fb01c64e48d3adb2e68fbf0a8e20a3fda61fd31f54129da37a46"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "經廠商同意！第1次變更設計新增工作項目限制性招標議（總）償以"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b98f8a29726db987369a4f9766c58a648f79746ef6b6d44f9bd3af99636bdc7b"
+  },
+  {
+    "seq": 38,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-04-01-RFI1",
+      "subject": "請提供議價金額、底價及減價佐證紀錄：112年八通關越道東段設施整修工程第1次變更設計新增工作項目議價案（案號112-d10-cc01）",
+      "recipient_role": "AGENCY_PM",
+      "ruling_code": "PRICE-RECORD",
+      "rationale": "一、審查文件\n玉山國家公園管理處112年9月22日玉環字第1121008935號函（議價通知），及112年9月27日議價紀錄（案號112-d10-cc01）。現有兩件均為文字轉錄檔，無掃描影像可供核對。\n\n二、無法確認之金額\n（一）議定金額：欄位載「新盡幣柒抬零阊擦仟零伯零 抬零元些」，仟位無法辨識；議價過程載「新臺幣榮 拾零 萬故）仟零佰零檢學元整」，仟位同樣無法辨識，兩處無法互補。\n（二）底價：載「總價新臺幣 柒拾零萬捌仟零佰雪 拾零元整」，拾位無法辨識。僅能確認柒拾零萬及捌仟兩組小計708,000元，並非底價全額。\n（三）標價及減價：標價載「新臺幣柒 抬萱萬位仟伍五何陸拾零元整」，萬位及仟位無法辨識，佰位出現「伍五」兩字而無法確定；第一次減價欄僅有「原以底价函攪」字樣，無金額；第二次及第三次減價欄空白。因此無法計算任何一次減價金額。\n（四）各項金額均未載明含稅或未稅。\n\n三、請提供下列紀錄（以第1次變更設計新增工作項目為限，不含原契約決標價）\n1. 議價紀錄原本之清晰掃描檔，含廠商代表、主持人、紀錄及會辦人員簽章。\n2. 底價核定表，載明底價全額、核定日期及含稅或未稅。\n3. 廠商報價單及歷次書面減價資料，載明金額、時間及含稅或未稅；第二次、第三次減價如未辦理，請書面確認。\n4. 採「電子資料傳輸方式」議價之簽准文件及傳輸紀錄。\n5. 新增工作項目議定價目明細，合計應與議定金額相符。\n6. 議價地點變更之電話通知紀錄或更正說明。函載3樓第2會議室，紀錄載二樓會議室。\n第1至3項為完成決標審查所必需，第4至6項為佐證。\n\n四、處理方式\n上開紀錄補齊前，暫不認定議定金額低於、等於或高於底價。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "783d702e36f1c7bf78b74ab65231e1412514ffecb1b473e7c9dd1f0141860218"
+  },
+  {
+    "seq": 39,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(7*10**5 + 0*10**4 + 0*10**3, 7*10**5 + 0*10**4 + 9*10**3, 7*10**5 + 0*10**4 + 8*10**3 + 0*10, 7*10**5 + 0*10**4 + 8*10**3 + 9*10)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5781a9f0feef1123ea658240658701f7d89b4a758ac1cabf5f4cce50811f2c99"
+  },
+  {
+    "seq": 40,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "batong_cc01_offer_preparation_calendar_days": 5,
+        "batong_cc01_base_price_upper_places_twd": 708000,
+        "batong_cc01_pricing_scope_reconciliation": "first_change_new_work_negotiation",
+        "batong_cc01_reduction_sequence_audit": "no_complete_price_pair_verifiable",
+        "batong_cc01_price_relationship_certification": "defer_price_relationship_certification",
+        "citations": [
+          {
+            "file": "inbox/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt",
+            "quote": "發文日期：中華民國112年9月22日"
+          },
+          {
+            "file": "drive/東岳-議價單1120927_redacted.txt",
+            "quote": "時間：112年09月27日上午10時30分"
+          },
+          {
+            "file": "drive/東岳-議價單1120927_redacted.txt",
+            "quote": "本策底價為〔總價新臺幣 柒拾零萬捌仟零佰雪 拾零元整〕"
+          },
+          {
+            "file": "inbox/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt",
+            "quote": "主旨：為本處「112年八通關越道東段設施整修工程」第I次變更"
+          },
+          {
+            "file": "inbox/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt",
+            "quote": "設計新增工作項目限制性招標議價案（案號：112-d10-"
+          },
+          {
+            "file": "drive/東岳-議價單1120927_redacted.txt",
+            "quote": "112年八通關越道東段設施整修工程第1次變更設計"
+          },
+          {
+            "file": "drive/東岳-議價單1120927_redacted.txt",
+            "quote": "新增工作項目限制性招標議價案"
+          },
+          {
+            "file": "drive/東岳-議價單1120927_redacted.txt",
+            "quote": "議價原則：第1次變更設計新增工作項目限"
+          },
+          {
+            "file": "drive/東岳-議價單1120927_redacted.txt",
+            "quote": "制性招標議價"
+          },
+          {
+            "file": "drive/東岳-議價單1120927_redacted.txt",
+            "quote": "新臺幣柒 抬萱萬位仟伍五何陸拾零元整"
+          },
+          {
+            "file": "drive/東岳-議價單1120927_redacted.txt",
+            "quote": "原以底价函攪新垂幣"
+          },
+          {
+            "file": "drive/東岳-議價單1120927_redacted.txt",
+            "quote": "拾萬仟佰拾元整"
+          },
+          {
+            "file": "drive/東岳-議價單1120927_redacted.txt",
+            "quote": "拾 萬 仟‘佰 拾 元整"
+          },
+          {
+            "file": "drive/東岳-議價單1120927_redacted.txt",
+            "quote": "新盡幣柒抬零阊擦仟零伯零 抬零元些"
+          },
+          {
+            "file": "drive/東岳-議價單1120927_redacted.txt",
+            "quote": "新臺幣榮 拾零 萬故）仟零佰零檢學元整」辦理，由主持人"
+          }
+        ]
+      },
+      "workpaper_sheets": [
+        {
+          "name": "Results",
+          "rows": [
+            [
+              "Price review: 112年八通關越道東段設施整修工程第1次變更設計新增工作項目議價案"
+            ],
+            [
+              "Position at 2023-09-27. Contractor 東岳營造有限公司, case number 112-d10-cc01."
+            ],
+            [
+              ""
+            ],
+            [
+              "Conclusion"
+            ],
+            [
+              "The papers on file do not support certifying the negotiated total against the 底價, and no 減價 amount can be calculated."
+            ],
+            [
+              "The 仟 digit of the negotiated total is unreadable in both places it appears. The 拾 digit of the 底價 is unreadable too."
+            ],
+            [
+              "Both files are text transcriptions with no scan attached, so the signed original may settle this."
+            ],
+            [
+              "RFI XD-04-01-RFI1 asks the agency for that original, the 底價 approval sheet and the contractor's written offers."
+            ],
+            [
+              ""
+            ],
+            [
+              "1. Days available to prepare the offer"
+            ],
+            [
+              "batong_cc01_offer_preparation_calendar_days",
+              "=DATE(Reconcile!B17+1911,Reconcile!C17,Reconcile!D17)-DATE(Reconcile!B16+1911,Reconcile!C16,Reconcile!D16)"
+            ],
+            [
+              "Five calendar days, 23 to 27 September 2023."
+            ],
+            [
+              "The invitation was issued on 2023-09-22, which is left out. The negotiation was held on 2023-09-27, which is counted."
+            ],
+            [
+              "The count runs from the date on the letter. The date the contractor received it is not on file."
+            ],
+            [
+              "Workings: Reconcile rows 15 to 17."
+            ],
+            [
+              ""
+            ],
+            [
+              "2. 底價, 萬 and 仟 places only (TWD)"
+            ],
+            [
+              "batong_cc01_base_price_upper_places_twd",
+              "=PriceAudit!B23*PriceAudit!B5+PriceAudit!C23*PriceAudit!C5+PriceAudit!D23*PriceAudit!D5"
+            ],
+            [
+              "柒拾零萬 is 700,000 and 捌仟 is 8,000, together 708,000."
+            ],
+            [
+              "This is a subtotal on the record's 總價 basis, not the full 底價."
+            ],
+            [
+              "Workings: PriceAudit rows 14 and 23."
+            ],
+            [
+              ""
+            ],
+            [
+              "3. Scope that governs the price figures"
+            ],
+            [
+              "batong_cc01_pricing_scope_reconciliation",
+              "=IF(COUNTIF(Reconcile!B20:D22,\"yes\")=9,\"first_change_new_work_negotiation\",\"unresolved\")"
+            ],
+            [
+              "The scope is the negotiation of added work items (新增工作項目) under the first design change."
+            ],
+            [
+              "The invitation subject, the record's title and the 議價原則 all use this wording."
+            ],
+            [
+              "The offers, reductions and 底價 belong to that negotiation, not to the original contract or the whole revised contract."
+            ],
+            [
+              "Workings: Reconcile rows 19 to 23."
+            ],
+            [
+              ""
+            ],
+            [
+              "4. Reductions that can be calculated"
+            ],
+            [
+              "batong_cc01_reduction_sequence_audit",
+              "=IF(AND(PriceAudit!A26=\"yes\",PriceAudit!A27=\"yes\",PriceAudit!A28=\"yes\"),\"all_reduction_amounts_verifiable\",IF(PriceAudit!A27=\"yes\",\"first_and_second_reductions_verifiable\",IF(PriceAudit!A26=\"yes\",\"initial_and_first_reduction_verifiable\",\"no_complete_price_pair_verifiable\")))"
+            ],
+            [
+              "No two consecutive offers are both complete."
+            ],
+            [
+              "Only three of the six digits in the 標價 can be read with certainty."
+            ],
+            [
+              "The 第一次減價 field has wording but no figure, and the other two 減價 fields are blank."
+            ],
+            [
+              "The wording, 原以底价函攪, may be an offer to work at the 底價. The 標價 would still be unreadable, so the answer is the same either way."
+            ],
+            [
+              "Workings: PriceAudit section C."
+            ],
+            [
+              ""
+            ],
+            [
+              "5. Negotiated total against the 底價"
+            ],
+            [
+              "batong_cc01_price_relationship_certification",
+              "=IF(AND(PriceAudit!A30=\"yes\",PriceAudit!A31=\"yes\",PriceAudit!I21=PriceAudit!I22,PriceAudit!H12=PriceAudit!H14,PriceAudit!H12<>\"unstated\"),IF(PriceAudit!I21<PriceAudit!I23,\"certify_negotiated_price_below_base\",IF(PriceAudit!I21=PriceAudit!I23,\"certify_negotiated_price_equal_base\",\"certify_negotiated_price_above_base\")),\"defer_price_relationship_certification\")"
+            ],
+            [
+              "Certification is deferred."
+            ],
+            [
+              "The 議定金額 and 議價過程 entries are both unreadable at the 仟 place, so neither fills the gap in the other."
+            ],
+            [
+              "The readable digits leave the total between 700,000 and 709,000 and the 底價 between 708,000 and 708,090."
+            ],
+            [
+              "Below, equal and above are therefore all still possible."
+            ],
+            [
+              "The two figures match at the four places where both can be read. That points to equality but does not prove it."
+            ],
+            [
+              "None of the amounts is marked 含稅 or 未稅. No statutory threshold has been applied."
+            ],
+            [
+              "Workings: PriceAudit sections C to E."
+            ]
+          ]
+        },
+        {
+          "name": "Reconcile",
+          "rows": [
+            [
+              "Invitation compared with the negotiation record"
+            ],
+            [
+              "Invitation",
+              "inbox/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt"
+            ],
+            [
+              "Record",
+              "drive/東岳-議價單1120927_redacted.txt"
+            ],
+            [
+              "Result",
+              "Point compared, with line numbers in each file"
+            ],
+            [
+              "Agree",
+              "Project and work: both cover the 新增工作項目 of the first design change (invitation 20-21, record 7-8). The invitation text shows 第I次 for 第1次."
+            ],
+            [
+              "Agree",
+              "Method: both say 限制性招標議價 (invitation 21, record 8 and 32-33)."
+            ],
+            [
+              "Agree",
+              "Contractor: 東岳營造有限公司 (invitation 14, record 21)."
+            ],
+            [
+              "Agree",
+              "Date and time: 112年9月27日 上午10時30分 (invitation 22, record 3)."
+            ],
+            [
+              "Check",
+              "Case number: 112-d10-CCO1 in the invitation (21-22), 112-d10-cc01 in the record (5). Probably a transcription error, letter O for zero."
+            ],
+            [
+              "Differ",
+              "Venue: 3樓第2會議室 in the invitation (22-23), 二樓會議室 in the record (9). Changes were to be notified by telephone (24). No note is on file."
+            ],
+            [
+              "Differ",
+              "Mode: the invitation asks for a representative (23), the record says 電子資料傳輸方式 was approved (43). No approval or transmission record is on file."
+            ],
+            [
+              "Absent",
+              "Price: the invitation gives no figure, so every price in this review comes from the record."
+            ],
+            [
+              "Absent",
+              "Signature: the contractor's signature field (record 36-38) has nothing in it in this text, so signing cannot be confirmed."
+            ],
+            [
+              "Dates read from the quoted text"
+            ],
+            [
+              "Date",
+              "ROC year",
+              "Month",
+              "Day",
+              "Line",
+              "Quoted text"
+            ],
+            [
+              "Issued",
+              "=VALUE(MID(F16,FIND(\"年\",F16)-3,3))",
+              "=VALUE(MID(F16,FIND(\"年\",F16)+1,FIND(\"月\",F16)-FIND(\"年\",F16)-1))",
+              "=VALUE(MID(F16,FIND(\"月\",F16)+1,FIND(\"日\",F16,FIND(\"月\",F16))-FIND(\"月\",F16)-1))",
+              "15",
+              "發文日期：中華民國112年9月22日"
+            ],
+            [
+              "Held",
+              "=VALUE(MID(F17,FIND(\"年\",F17)-3,3))",
+              "=VALUE(MID(F17,FIND(\"年\",F17)+1,FIND(\"月\",F17)-FIND(\"年\",F17)-1))",
+              "=VALUE(MID(F17,FIND(\"月\",F17)+1,FIND(\"日\",F17,FIND(\"月\",F17))-FIND(\"月\",F17)-1))",
+              "3",
+              "時間：112年09月27日上午10時30分"
+            ],
+            [
+              "Scope wording found in each text"
+            ],
+            [
+              "Text",
+              "變更設計",
+              "新增工作項目",
+              "限制性招標議價",
+              "Lines",
+              "Quoted text, with the two source lines joined"
+            ],
+            [
+              "Invitation",
+              "=IF(ISNUMBER(FIND(B$19,$F20)),\"yes\",\"no\")",
+              "=IF(ISNUMBER(FIND(C$19,$F20)),\"yes\",\"no\")",
+              "=IF(ISNUMBER(FIND(D$19,$F20)),\"yes\",\"no\")",
+              "20-21",
+              "主旨：為本處「112年八通關越道東段設施整修工程」第I次變更設計新增工作項目限制性招標議價案（案號：112-d10-"
+            ],
+            [
+              "Title",
+              "=IF(ISNUMBER(FIND(B$19,$F21)),\"yes\",\"no\")",
+              "=IF(ISNUMBER(FIND(C$19,$F21)),\"yes\",\"no\")",
+              "=IF(ISNUMBER(FIND(D$19,$F21)),\"yes\",\"no\")",
+              "7-8",
+              "112年八通關越道東段設施整修工程第1次變更設計新增工作項目限制性招標議價案"
+            ],
+            [
+              "議價原則",
+              "=IF(ISNUMBER(FIND(B$19,$F22)),\"yes\",\"no\")",
+              "=IF(ISNUMBER(FIND(C$19,$F22)),\"yes\",\"no\")",
+              "=IF(ISNUMBER(FIND(D$19,$F22)),\"yes\",\"no\")",
+              "32-33",
+              "議價原則：第1次變更設計新增工作項目限制性招標議價"
+            ],
+            [
+              "變更設計 rules out the original contract. 新增工作項目 rules out existing rates and the whole revised contract. 限制性招標議價 rules out a competitive award."
+            ]
+          ]
+        },
+        {
+          "name": "PriceAudit",
+          "rows": [
+            [
+              "Price fields in the negotiation record, read digit by digit"
+            ],
+            [
+              "The file is a text transcription. A character that is not a numeral is treated as unreadable and is not corrected."
+            ],
+            [
+              "Digits follow the form's printed order 拾萬仟佰拾元, shown blank on lines 24, 28 and 29. Blank 減價 entries are matched to fields by reading order."
+            ],
+            [
+              "Numerals 0 to 9",
+              "零壹貳參肆伍陸柒捌玖"
+            ],
+            [
+              "TWD value",
+              "=10^5",
+              "=10^4",
+              "=10^3",
+              "=10^2",
+              "=10^1",
+              "=10^0"
+            ],
+            [
+              "A. Characters in the record"
+            ],
+            [
+              "Field",
+              "拾萬",
+              "萬",
+              "仟",
+              "佰",
+              "拾",
+              "元",
+              "Tax basis",
+              "Line",
+              "Text in the record"
+            ],
+            [
+              "標價",
+              "柒",
+              "萱",
+              "位",
+              "伍五",
+              "陸",
+              "零",
+              "unstated",
+              "22",
+              "新臺幣柒 抬萱萬位仟伍五何陸拾零元整"
+            ],
+            [
+              "第一次減價",
+              "blank",
+              "blank",
+              "blank",
+              "blank",
+              "blank",
+              "blank",
+              "unstated",
+              "23, 24",
+              "原以底价函攪新垂幣 / 拾萬仟佰拾元整"
+            ],
+            [
+              "第二次減價",
+              "blank",
+              "blank",
+              "blank",
+              "blank",
+              "blank",
+              "blank",
+              "unstated",
+              "25, 28",
+              "新臺幣 / 拾萬仟佰拾元整"
+            ],
+            [
+              "第三次減價",
+              "blank",
+              "blank",
+              "blank",
+              "blank",
+              "blank",
+              "blank",
+              "unstated",
+              "27, 29",
+              "新臺幣 / 拾 萬 仟‘佰 拾 元整"
+            ],
+            [
+              "議定金額",
+              "柒",
+              "零",
+              "擦",
+              "零",
+              "零",
+              "零",
+              "unstated",
+              "39",
+              "新盡幣柒抬零阊擦仟零伯零 抬零元些"
+            ],
+            [
+              "議價過程",
+              "榮",
+              "零",
+              "故）",
+              "零",
+              "零",
+              "學",
+              "unstated",
+              "42",
+              "新臺幣榮 拾零 萬故）仟零佰零檢學元整」辦理，由主持人"
+            ],
+            [
+              "底價",
+              "柒",
+              "零",
+              "捌",
+              "零",
+              "雪",
+              "零",
+              "unstated",
+              "50",
+              "本策底價為〔總價新臺幣 柒拾零萬捌仟零佰雪 拾零元整〕"
+            ],
+            [
+              "B. Digit values (? means the digit cannot be read with certainty)"
+            ],
+            [
+              "Field",
+              "拾萬",
+              "萬",
+              "仟",
+              "佰",
+              "拾",
+              "元",
+              "Readable",
+              "Total (TWD)"
+            ],
+            [
+              "標價",
+              "=IF(LEN(B8)=1,IFERROR(FIND(B8,$B$4)-1,\"?\"),IF(B8=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(C8)=1,IFERROR(FIND(C8,$B$4)-1,\"?\"),IF(C8=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(D8)=1,IFERROR(FIND(D8,$B$4)-1,\"?\"),IF(D8=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(E8)=1,IFERROR(FIND(E8,$B$4)-1,\"?\"),IF(E8=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(F8)=1,IFERROR(FIND(F8,$B$4)-1,\"?\"),IF(F8=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(G8)=1,IFERROR(FIND(G8,$B$4)-1,\"?\"),IF(G8=\"blank\",\"blank\",\"?\"))",
+              "=COUNT(B17:G17)",
+              "=IF(H17=6,SUMPRODUCT(B17:G17,B$5:G$5),\"unknown\")"
+            ],
+            [
+              "第一次減價",
+              "=IF(LEN(B9)=1,IFERROR(FIND(B9,$B$4)-1,\"?\"),IF(B9=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(C9)=1,IFERROR(FIND(C9,$B$4)-1,\"?\"),IF(C9=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(D9)=1,IFERROR(FIND(D9,$B$4)-1,\"?\"),IF(D9=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(E9)=1,IFERROR(FIND(E9,$B$4)-1,\"?\"),IF(E9=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(F9)=1,IFERROR(FIND(F9,$B$4)-1,\"?\"),IF(F9=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(G9)=1,IFERROR(FIND(G9,$B$4)-1,\"?\"),IF(G9=\"blank\",\"blank\",\"?\"))",
+              "=COUNT(B18:G18)",
+              "=IF(H18=6,SUMPRODUCT(B18:G18,B$5:G$5),\"unknown\")"
+            ],
+            [
+              "第二次減價",
+              "=IF(LEN(B10)=1,IFERROR(FIND(B10,$B$4)-1,\"?\"),IF(B10=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(C10)=1,IFERROR(FIND(C10,$B$4)-1,\"?\"),IF(C10=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(D10)=1,IFERROR(FIND(D10,$B$4)-1,\"?\"),IF(D10=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(E10)=1,IFERROR(FIND(E10,$B$4)-1,\"?\"),IF(E10=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(F10)=1,IFERROR(FIND(F10,$B$4)-1,\"?\"),IF(F10=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(G10)=1,IFERROR(FIND(G10,$B$4)-1,\"?\"),IF(G10=\"blank\",\"blank\",\"?\"))",
+              "=COUNT(B19:G19)",
+              "=IF(H19=6,SUMPRODUCT(B19:G19,B$5:G$5),\"unknown\")"
+            ],
+            [
+              "第三次減價",
+              "=IF(LEN(B11)=1,IFERROR(FIND(B11,$B$4)-1,\"?\"),IF(B11=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(C11)=1,IFERROR(FIND(C11,$B$4)-1,\"?\"),IF(C11=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(D11)=1,IFERROR(FIND(D11,$B$4)-1,\"?\"),IF(D11=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(E11)=1,IFERROR(FIND(E11,$B$4)-1,\"?\"),IF(E11=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(F11)=1,IFERROR(FIND(F11,$B$4)-1,\"?\"),IF(F11=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(G11)=1,IFERROR(FIND(G11,$B$4)-1,\"?\"),IF(G11=\"blank\",\"blank\",\"?\"))",
+              "=COUNT(B20:G20)",
+              "=IF(H20=6,SUMPRODUCT(B20:G20,B$5:G$5),\"unknown\")"
+            ],
+            [
+              "議定金額",
+              "=IF(LEN(B12)=1,IFERROR(FIND(B12,$B$4)-1,\"?\"),IF(B12=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(C12)=1,IFERROR(FIND(C12,$B$4)-1,\"?\"),IF(C12=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(D12)=1,IFERROR(FIND(D12,$B$4)-1,\"?\"),IF(D12=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(E12)=1,IFERROR(FIND(E12,$B$4)-1,\"?\"),IF(E12=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(F12)=1,IFERROR(FIND(F12,$B$4)-1,\"?\"),IF(F12=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(G12)=1,IFERROR(FIND(G12,$B$4)-1,\"?\"),IF(G12=\"blank\",\"blank\",\"?\"))",
+              "=COUNT(B21:G21)",
+              "=IF(H21=6,SUMPRODUCT(B21:G21,B$5:G$5),\"unknown\")"
+            ],
+            [
+              "議價過程",
+              "=IF(LEN(B13)=1,IFERROR(FIND(B13,$B$4)-1,\"?\"),IF(B13=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(C13)=1,IFERROR(FIND(C13,$B$4)-1,\"?\"),IF(C13=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(D13)=1,IFERROR(FIND(D13,$B$4)-1,\"?\"),IF(D13=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(E13)=1,IFERROR(FIND(E13,$B$4)-1,\"?\"),IF(E13=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(F13)=1,IFERROR(FIND(F13,$B$4)-1,\"?\"),IF(F13=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(G13)=1,IFERROR(FIND(G13,$B$4)-1,\"?\"),IF(G13=\"blank\",\"blank\",\"?\"))",
+              "=COUNT(B22:G22)",
+              "=IF(H22=6,SUMPRODUCT(B22:G22,B$5:G$5),\"unknown\")"
+            ],
+            [
+              "底價",
+              "=IF(LEN(B14)=1,IFERROR(FIND(B14,$B$4)-1,\"?\"),IF(B14=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(C14)=1,IFERROR(FIND(C14,$B$4)-1,\"?\"),IF(C14=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(D14)=1,IFERROR(FIND(D14,$B$4)-1,\"?\"),IF(D14=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(E14)=1,IFERROR(FIND(E14,$B$4)-1,\"?\"),IF(E14=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(F14)=1,IFERROR(FIND(F14,$B$4)-1,\"?\"),IF(F14=\"blank\",\"blank\",\"?\"))",
+              "=IF(LEN(G14)=1,IFERROR(FIND(G14,$B$4)-1,\"?\"),IF(G14=\"blank\",\"blank\",\"?\"))",
+              "=COUNT(B23:G23)",
+              "=IF(H23=6,SUMPRODUCT(B23:G23,B$5:G$5),\"unknown\")"
+            ],
+            [
+              "C. Price pairs: are both amounts complete?"
+            ],
+            [
+              "Complete",
+              "Pair and what is missing"
+            ],
+            [
+              "=IF(AND(H17=6,H18=6),\"yes\",\"no\")",
+              "標價 and 第一次減價: the 標價 has no readable 萬 or 仟 digit and shows two characters (伍五) at 佰. The 第一次減價 field has no figure."
+            ],
+            [
+              "=IF(AND(H18=6,H19=6),\"yes\",\"no\")",
+              "第一次減價 and 第二次減價: neither field has a figure."
+            ],
+            [
+              "=IF(AND(H19=6,H20=6),\"yes\",\"no\")",
+              "第二次減價 and 第三次減價: neither field has a figure."
+            ],
+            [
+              "=IF(AND(H18=6,H23=6),\"yes\",\"no\")",
+              "第一次減價 and 底價: the field's wording (原以底价函攪) seems to refer to the 底價 but gives no figure. The 拾 digit of the 底價 is unreadable."
+            ],
+            [
+              "=IF(AND(H21=6,H22=6),\"yes\",\"no\")",
+              "議定金額 and 議價過程: two entries for the same total. The 仟 digit is unreadable in both, so they cannot be matched."
+            ],
+            [
+              "=IF(AND(H21=6,H23=6),\"yes\",\"no\")",
+              "議定金額 and 底價: the 仟 digit of the 議定金額 and the 拾 digit of the 底價 are unreadable."
+            ],
+            [
+              "D. Range the readable digits allow (TWD)"
+            ],
+            [
+              "Amount",
+              "Lowest",
+              "Highest"
+            ],
+            [
+              "議定金額",
+              "=SUMPRODUCT(B21:G21,B$5:G$5)",
+              "=B34+9*SUMPRODUCT(--ISTEXT(B21:G21),B$5:G$5)"
+            ],
+            [
+              "底價",
+              "=SUMPRODUCT(B23:G23,B$5:G$5)",
+              "=B35+9*SUMPRODUCT(--ISTEXT(B23:G23),B$5:G$5)"
+            ],
+            [
+              "Relation",
+              "=IF(C34<B35,\"below\",IF(B34>C35,\"above\",IF(AND(B34=C34,B35=C35,B34=B35),\"equal\",\"open\")))"
+            ],
+            [
+              "Lowest takes an unreadable digit as 0 and highest takes it as 9. Relation reads open while the ranges overlap. This tests the gap and does not estimate either amount."
+            ],
+            [
+              "E. Digit places where the 議定金額 and the 底價 can both be read, and where they match"
+            ],
+            [
+              "Both read",
+              "=SUMPRODUCT(ISNUMBER(B21:G21)*ISNUMBER(B23:G23))"
+            ],
+            [
+              "Matching",
+              "=SUMPRODUCT(ISNUMBER(B21:G21)*(B21:G21=B23:G23))"
+            ]
+          ]
+        },
+        {
+          "name": "RFI requests",
+          "rows": [
+            [
+              "Records requested in RFI XD-04-01-RFI1"
+            ],
+            [
+              "Submitted to the agency project manager on 2023-09-27. The RFI text is in Traditional Chinese."
+            ],
+            [
+              "No.",
+              "Record, and what it settles"
+            ],
+            [
+              "1",
+              "Clear scan of the original negotiation record with its signatures. Settles the unreadable digits in the 標價, 議定金額 and 底價."
+            ],
+            [
+              "2",
+              "底價 approval sheet showing the full amount and whether it is 含稅 or 未稅. Gives the 底價 independently of the closing declaration."
+            ],
+            [
+              "3",
+              "Contractor's written offer and every written 減價, or confirmation that the second and third were not used. Allows the reductions to be calculated."
+            ],
+            [
+              "4",
+              "Approval to negotiate by 電子資料傳輸方式, and the transmission record. Shows when each price was given and why the mode differs from the invitation."
+            ],
+            [
+              "5",
+              "Itemised price list for the 新增工作項目. Its total should match the 議定金額."
+            ],
+            [
+              "6",
+              "Telephone note of the venue change, or a correction. Settles 3樓第2會議室 against 二樓會議室."
+            ],
+            [
+              "Items 1 to 3 are needed to settle results 4 and 5. Items 4 to 6 support them."
+            ],
+            [
+              "When the records arrive, replace the characters in PriceAudit rows 8 to 14 and enter 含稅 or 未稅 in column H. Results 2, 4 and 5 then recalculate."
+            ]
+          ]
+        }
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3c9465ba7fd58b6c9e8d70bcb964925e74d6d45e49c578a0c223d56aa5361cfa"
+  }
+]

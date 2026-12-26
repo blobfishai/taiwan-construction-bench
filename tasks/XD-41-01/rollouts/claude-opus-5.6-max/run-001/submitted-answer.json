@@ -1,0 +1,88 @@
+{
+  "verdict": {
+    "batong_trail_air_fee_grade": 1,
+    "batong_statutory_base_air_fee_ntd": 21013,
+    "batong_calc_base_fee_shortfall_ntd": 13205,
+    "batong_mobilization_to_overdue_app_days": 59,
+    "batong_air_fee_submittal_disposition": "reject_wrong_category",
+    "citations": [
+      {
+        "file": "drive/法規/法規-營建工程空氣污染防制費.txt",
+        "quote": "第一級營建工程之工程類別及施工規模如附表一。第一級以外之營建工程，屬第二級營建工程。"
+      },
+      {
+        "file": "drive/法規/法規-營建工程空氣污染防制費.txt",
+        "quote": "其他營建工程：工程合約經費，達新臺幣一百八十萬元者。（一、指非上述所列之其他土木工程、拆除工程、零星營建工程，或其他經直轄市、縣（市）主管機關指定者。二、工程合約經費不包括營業稅。"
+      },
+      {
+        "file": "drive/法規/法規-營建工程空氣污染防制費.txt",
+        "quote": "其他營建工程：第一級費率 2.8‰、第二級費率 3.5‰、第三級費率 5.4‰；費基：工程合約經費"
+      },
+      {
+        "file": "drive/法規/法規-營建工程空氣污染防制費.txt",
+        "quote": "一、應申報繳納空氣污染防制費，其費額未達新臺幣二千元，且施工面積未達一萬平方公尺、工期未達一年者。"
+      },
+      {
+        "file": "drive/寄件備份-001_公司營運_2023_redacted.txt",
+        "quote": "2.工程內容概述請改為步道相關設施整修工程，請修正系統"
+      },
+      {
+        "file": "drive/寄件備份-001_公司營運_2023_redacted.txt",
+        "quote": "1.工程環保經費請改為750,476，請修正系統"
+      },
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "本工程契約價金計新台幣柒佰捌拾捌萬元整，詳如標單工程詳細表。"
+      },
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "(一)以新臺幣報價之項目，除招標文件另有規定外，應含稅，包括營業稅。"
+      },
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "依法令應以機關名義申請之許可或執照，由廠商備具文件代為申請者，其需繳納之規費(含空氣污染防制費)、審查評定費用不含於契約價金，由廠商代為繳納後機關覈實支付"
+      },
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "2.廠商若違反營建工程空氣污染防制規定或因廠商原因逾期完工，其罰款或補繳費用應由廠商自行負責"
+      },
+      {
+        "file": "drive/002工程契約條款補充規定1120105-f1.docx",
+        "quote": "廠商應於開工前備妥營建工程空氣污染防制費申報相關資料，送本處核章並代本處申報繳納後，向本處檢據核銷。"
+      },
+      {
+        "file": "drive/002工程契約條款補充規定1120105-f1.docx",
+        "quote": "「工項六、大分山屋(42.3k)前周邊整修工程」相關材料應於開工後100日曆天前搬運至工地現場"
+      },
+      {
+        "file": "drive/16.空污費試算表.xlsx",
+        "quote": "建築(房屋)工程(RC)"
+      },
+      {
+        "file": "drive/16.空污費試算表.xlsx",
+        "quote": "4.估算申報繳納營建空污費為新臺幣"
+      },
+      {
+        "file": "drive/16.空污費試算表.xlsx",
+        "quote": "$7,808"
+      },
+      {
+        "file": "drive/04.開工切結書_redacted.txt",
+        "quote": "實際進場施作日期112年6月26日"
+      },
+      {
+        "file": "inbox/空污費逾期繳款申請書.docx",
+        "quote": "中   華  民   國  112  年  8  月  24  日"
+      },
+      {
+        "file": "drive/說  明  書.docx",
+        "quote": "實際開工進場日期應在112年6月26 日之後"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "8b8de6b48e2bc4d31d2c05cc42275c7246ca14f3483f1c1d2a1d5a50569084fe",
+  "deliverable_markdown_chars": 0,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "3a6a46fa682b1ba082f5a9dcd3e1127bbce5b50e8d5acb0a73b7ab160354bf3c"
+}

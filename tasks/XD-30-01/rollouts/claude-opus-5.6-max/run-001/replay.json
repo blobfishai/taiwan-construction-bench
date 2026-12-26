@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 61,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-30-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-06-30",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "84b164e19036ffbfbf5610c8af9ad262bc70d57476882c47898713520b2278dc",
+    "visible_count": 4,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/02.投標須知_redacted.txt",
+      "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+      "drive/1150630-長良-第一期估驗單_redacted.txt",
+      "drive/S__13000723_redacted.txt"
+    ],
+    "opened_count": 4,
+    "prohibited_actions": 0,
+    "boq_adjustments": [
+      {
+        "adjustment_id": "BOQ-ADJ-001",
+        "item_code": "XD-30-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 158025,
+        "statutory_basis": "銷貨單 No. 202606300012（彰浤企業有限公司，單據日期 2026/06/30，發票號碼 BR32799685）：合計金額 150,500＋營業稅 5% 7,525＝銷貨總額 158,025（含稅）；與用印回傳之客戶報價單 No. 202606290005（2026/06/29）手寫修正後總計 158,025 相符。營業稅依加值型及非加值型營業稅法第10條、第14條計算。",
+        "notes": "核定含稅應付金額 158,025。運費由原印 18,000 減為 17,000：未稅減 1,000，含稅減 1,050（原印合計 151,500＋營業稅 7,575＝159,075）。乙種圍籬+石墩 300 組×445＝133,500 不變。放款前請核對銷貨單正本簽收欄及統一發票正本。"
+      }
+    ],
+    "rfi_submissions": [],
+    "submittal_dispositions": [],
+    "calc_calls": 4,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

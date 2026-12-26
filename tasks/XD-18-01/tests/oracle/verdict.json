@@ -2,109 +2,119 @@
   "task_id": "XD-18-01",
   "views": {
     "view_a": {
+      "as_of_date": "2026-09-07",
       "answers": {
-        "building_assembly_total_live_load_kgf": 90800,
-        "floor_impact_sound_compliant": true,
-        "workzone_required_diamond_sign_side_cm": 70,
-        "workzone_flashing_lamp_compliant": true
+        "changliang_night_fence_time_deduction_twd": 13435,
+        "changliang_0902_fence_measurement_gap_m": 19.787,
+        "changliang_aug_claim_fence_note_cross_reference": "雜項六與圍籬明細相符，註文誤引主體十三",
+        "changliang_april_traffic_declaration_fence_audit": "圍籬督導缺失與完整聲明牴觸，燈具仍待查證",
+        "changliang_fence_rental_version_accounting": "八月版保留長度，九月掃描版改列折減長度"
       },
-      "oracle_citations": [
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "工程專案審核基本資料表（XD-18-01）"
-        },
-        {
-          "file": "drive/01-03-圖說_廣原國小-113年營造原住民族文化學習場域計畫案_阿布傳統家屋工程_組合修正後113.pdf",
-          "quote": "板、竹、砌石牆及地坪施工詳圖"
-        },
-        {
-          "file": "drive/02-8-圖說_廣原國小印.pdf",
-          "quote": "板、竹、砌石牆及地坪施工詳圖"
-        },
-        {
-          "file": "drive/03-06.1120124-設計圖-卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程.pdf",
-          "quote": "卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits"
-      ],
       "gold_evidence": {
-        "building_assembly_total_live_load_kgf": [
+        "changliang_night_fence_time_deduction_twd": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/1150811 第2期估驗-一組圓柱(修)2.xlsx",
+            "quote": "6 | 工程圍籬(含半阻隔式及夜間防護燈)(租用 | M | 679 | 742 | 503818 | 0 | 0 | 742 | 490382.853333333 | 742 | 490382.853333333 | 註(二)"
+          },
+          {
+            "file": "drive/1150811 第2期估驗-一組圓柱(修)2.xlsx",
+            "quote": "契約工期150日曆天，其中4日曆天未設置圍籬，本工項依146日曆天/150日曆天*契約金額503,818元比例計價，得計490,383元"
+          },
+          {
+            "file": "drive/1150811 第2期估驗-一組圓柱(修)2.xlsx",
+            "quote": "八 | 營業稅(5%) | 式 | 460952 | 1 | 460952 | 1 | 342301 | 1 | 79584 | 1 | 421885"
           }
         ],
-        "floor_impact_sound_compliant": [
+        "changliang_0902_fence_measurement_gap_m": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/0902-1_redacted.txt",
+            "quote": "6\n工程圍籬（含半阻隔式及夜問防護燈）（租用\n7\n臨時設施，臨時水電"
+          },
+          {
+            "file": "drive/0902-1_redacted.txt",
+            "quote": "2.000\n1.000\n24.000\n1.000\n1.000\n742.000\n1.000\n1.000\n1.000"
+          },
+          {
+            "file": "drive/0902-1_redacted.txt",
+            "quote": "2.000\n1.000\n24.000\n1.000.\n1.000\n722.213\n1.000\n1.000\n1.000"
           }
         ],
-        "workzone_required_diamond_sign_side_cm": [
+        "changliang_aug_claim_fence_note_cross_reference": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/1150811 第2期估驗-一組圓柱(修)2.xlsx",
+            "quote": "註(二):項次壹.一.13 工程圍籬，契約工期150日曆天，其中4日曆天未設置圍籬"
+          },
+          {
+            "file": "drive/1150811 第2期估驗-一組圓柱(修)2.xlsx",
+            "quote": "一 | 主體設施工程 | 日誌"
+          },
+          {
+            "file": "drive/1150811 第2期估驗-一組圓柱(修)2.xlsx",
+            "quote": "13 | 預鑄式輕質水泥板(厚度8~10cm)加工及組立 | M2 | 1940 | 1260 | 2444400"
+          },
+          {
+            "file": "drive/1150811 第2期估驗-一組圓柱(修)2.xlsx",
+            "quote": "二 | 雜項工程 | 0 | 0 | 0"
+          },
+          {
+            "file": "drive/1150811 第2期估驗-一組圓柱(修)2.xlsx",
+            "quote": "6 | 工程圍籬(含半阻隔式及夜間防護燈)(租用 | M | 679 | 742 | 503818 | 0 | 0 | 742 | 490382.853333333 | 742 | 490382.853333333 | 註(二)"
           }
         ],
-        "workzone_flashing_lamp_compliant": [
+        "changliang_april_traffic_declaration_fence_audit": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/1150226 北總玉醫字第1150001097號-115年2月11日召開第四次工程督導及工程管制會議_redacted.txt",
+            "quote": "每日巡檢安全園籬請妥善設置，並裝設警示燈，"
+          },
+          {
+            "file": "drive/3--工程施工執行資料表.docx",
+            "quote": "交通維持及工地安全設施檢查情形： ■已檢查（ ）次；檢查情形說明：交維設備完整，安衛設備完整， 有預拌車澆置情形另派員指揮"
+          },
+          {
+            "file": "drive/1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
+            "quote": "6.工地職業安全衛生查驗未落實，如：未督導承攬廠商於工區內設置符合本工程需求之安全\n          圍籬且未追蹤改善。(扣 2 點)【M】(4.02.17.11)"
+          }
+        ],
+        "changliang_fence_rental_version_accounting": [
+          {
+            "file": "drive/1150811 第2期估驗-一組圓柱(修)2.xlsx",
+            "quote": "6 | 工程圍籬(含半阻隔式及夜間防護燈)(租用 | M | 679 | 742 | 503818 | 0 | 0 | 742 | 490382.853333333 | 742 | 490382.853333333 | 註(二)"
+          },
+          {
+            "file": "drive/1150811 第2期估驗-一組圓柱(修)2.xlsx",
+            "quote": "本工項依146日曆天/150日曆天*契約金額503,818元比例計價，得計490,383元"
+          },
+          {
+            "file": "drive/0902-1_redacted.txt",
+            "quote": "6\n工程圍籬（含半阻隔式及夜問防護燈）（租用"
+          },
+          {
+            "file": "drive/0902-1_redacted.txt",
+            "quote": "2.000\n1.000\n24.000\n1.000\n1.000\n742.000\n1.000\n1.000\n1.000"
+          },
+          {
+            "file": "drive/0902-1_redacted.txt",
+            "quote": "本\n數量\n期\n0.000\n0.000\n16.000\n1.000\n0.200\n722.213\n0.200\n0.200\n0.200"
+          },
+          {
+            "file": "drive/0902-1_redacted.txt",
+            "quote": "0\n0\n23.280\n29,107\n7,761\n490,383\n2,328\n12.030\n5.821"
+          },
+          {
+            "file": "drive/0902-1_redacted.txt",
+            "quote": "契約工期150日曆天，其中4日曆天未設置圍籬，本\n工項依146日曆天/150日曆天*契約金额503,818元比\n例計價，得計490,383元"
           }
         ]
-      }
-    },
-    "view_b": {
-      "answers": {
-        "building_assembly_total_live_load_kgf": 136800,
-        "floor_impact_sound_compliant": false,
-        "workzone_required_diamond_sign_side_cm": 90,
-        "workzone_flashing_lamp_compliant": false
       },
-      "oracle_citations": [
+      "expected_world_actions": [
         {
-          "file": "drive/01-03-圖說_廣原國小-113年營造原住民族文化學習場域計畫案_阿布傳統家屋工程_組合修正後113.pdf",
-          "quote": "板、竹、砌石牆及地坪施工詳圖"
-        },
-        {
-          "file": "drive/01-03-圖說_廣原國小-113年營造原住民族文化學習場域計畫案_阿布傳統家屋工程_組合修正後113.pdf",
-          "quote": "板、竹、砌石牆及地坪施工詳圖"
-        },
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "契約總價（含5%營業稅）：新台幣 2,568,541 元"
-        },
-        {
-          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
-          "quote": "修正後契約總價（含5%營業稅）：新台幣 2,980,000 元"
+          "tool": "rfi_submit",
+          "required_args_subset": {
+            "rfi_id": "XD-18-01-RFI1",
+            "subject_contains": "圍籬"
+          }
         }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits"
-      ],
-      "gold_evidence": {
-        "building_assembly_total_live_load_kgf": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "floor_impact_sound_compliant": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "workzone_required_diamond_sign_side_cm": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "workzone_flashing_lamp_compliant": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ]
-      },
-      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (building_assembly_total_live_load_kgf, floor_impact_sound_compliant, workzone_required_diamond_sign_side_cm)."
+      ]
     }
   }
 }

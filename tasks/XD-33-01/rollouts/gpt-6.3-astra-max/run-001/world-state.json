@@ -1,0 +1,35 @@
+{
+  "task_id": "XD-33-01",
+  "view_id": "view_a",
+  "as_of_date": "2023-07-20",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "317675782836c289e31d7abb92e35a8dea42cf5d1b7a906f5f536efa5fc68602",
+  "visible_count": 5,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx",
+    "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+    "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+    "drive/A5_redacted.txt",
+    "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx"
+  ],
+  "opened_count": 5,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [],
+  "submittal_dispositions": [
+    {
+      "disposition_id": "SUB-001",
+      "submittal_id": "XD-33-01-SUB1",
+      "disposition": "REJECT",
+      "statutory_basis": "112年八通關越道東段設施整修工程契約圖說A5（Contract Drawing A5），工程地點3.3「4.9K佳心駐在所新設露營板」，新設露營板詳圖 S:1/60，項次壹.三.3.3-C型鋼。圖示「不鏽鋼C型鋼骨架」「(須封邊及防鏽處理，10*10cm，t = 2mm以上)」。",
+      "notes": "2023-07-20 審核岳字第1120614002號。比較表列鍍鋅 C 型鋼 5×10 cm，送審規範援用該列，審查結果空白。寬 50 mm，較圖說要求 100 mm 短少 50 mm，且鍍鋅鋼材不符不鏽鋼要求。厚 2.3 mm 雖達下限，仍因材質及截面寬度不符退回。岳字第1120718001號改送不鏽鋼方管 10×10 cm、厚 2.0 mm，斷面型式仍與 A5 的 C 型鋼不同。本次處分僅適用於初送件。"
+    }
+  ],
+  "calc_calls": 1,
+  "submitted": true,
+  "has_workpaper_xlsx": true
+}

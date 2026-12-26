@@ -1,22 +1,60 @@
 {
-  "gpa_waiting_period_calendar_days": [
+  "batong_cc01_offer_preparation_calendar_days": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "inbox/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt",
+      "quote": "發文日期：中華民國112年9月22日"
+    },
+    {
+      "file": "drive/東岳-議價單1120927_redacted.txt",
+      "quote": "開標/議價/決標/流標/廢標紀錄\n時間：112年09月27日上午10時30分"
     }
   ],
-  "gpa58_differential_bond_twd": [
+  "batong_cc01_base_price_upper_places_twd": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/東岳-議價單1120927_redacted.txt",
+      "quote": "本策底價為〔總價新臺幣 柒拾零萬捌仟零佰雪 拾零元整〕"
     }
   ],
-  "gpa58_in_no_cure_sub70_band": [
+  "batong_cc01_pricing_scope_reconciliation": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "inbox/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt",
+      "quote": "主旨：為本處「112年八通關越道東段設施整修工程」第I次變更\n設計新增工作項目限制性招標議價案"
+    },
+    {
+      "file": "drive/東岳-議價單1120927_redacted.txt",
+      "quote": "標的名稱及數量摘要\n112年八通關越道東段設施整修工程第1次變更設計\n新增工作項目限制性招標議價案"
+    },
+    {
+      "file": "drive/東岳-議價單1120927_redacted.txt",
+      "quote": "議價原則：第1次變更設計新增工作項目限\n制性招標議價"
     }
   ],
-  "gpa_performance_bond_cap_twd": [
+  "batong_cc01_reduction_sequence_audit": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/東岳-議價單1120927_redacted.txt",
+      "quote": "標價\n第一次減價後之標價\n第二次減價後之標價\n東岳營造有限公司\n新臺幣柒 抬萱萬位仟伍五何陸拾零元整\n原以底价函攪新垂幣\n拾萬仟佰拾元整"
+    },
+    {
+      "file": "drive/東岳-議價單1120927_redacted.txt",
+      "quote": "第三次減價後之標價\n新臺幣\n拾萬仟佰拾元整\n拾 萬 仟‘佰 拾 元整"
+    },
+    {
+      "file": "drive/東岳-議價單1120927_redacted.txt",
+      "quote": "議價過程\n新臺幣榮 拾零 萬故）仟零佰零檢學元整」辦理，由主持人[REDACTED_PERSON]"
+    }
+  ],
+  "batong_cc01_price_relationship_certification": [
+    {
+      "file": "drive/東岳-議價單1120927_redacted.txt",
+      "quote": "廠商及議定金额旅定金额：\n議價廠\n代表簽\n或蓋章\n新盡幣柒抬零阊擦仟零伯零 抬零元些"
+    },
+    {
+      "file": "drive/東岳-議價單1120927_redacted.txt",
+      "quote": "經廠商同意！第1次變更設計新增工作項目限制性招標議（總）償以\n議價過程\n新臺幣榮 拾零 萬故）仟零佰零檢學元整」辦理，由主持人[REDACTED_PERSON]"
+    },
+    {
+      "file": "drive/東岳-議價單1120927_redacted.txt",
+      "quote": "本策底價為〔總價新臺幣 柒拾零萬捌仟零佰雪 拾零元整〕"
     }
   ]
 }

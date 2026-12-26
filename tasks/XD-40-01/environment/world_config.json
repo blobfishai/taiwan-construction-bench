@@ -1,74 +1,65 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.0.0",
+  "world_version": "4.1.0",
   "task_id": "XD-40-01",
   "view_id": "view_a",
-  "as_of_date": "2026-07-25",
+  "as_of_date": "2026-01-16",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
+  "item_dates": {
+    "drive/03.工程契約_redacted.txt": "2026-01-16",
+    "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt": "2026-01-16"
+  },
   "deliverables": [
     "workpaper.xlsx",
-    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
+  "min_formulas": 0,
+  "min_citations": 0,
+  "min_distinct_cited_files": 0,
   "public_contract": {
     "task_id": "XD-40-01",
     "view_id": "view_a",
-    "as_of_date": "2026-07-25",
+    "as_of_date": "2026-01-16",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "combined_insurance_premium_twd",
+        "key": "changliang_required_expiry_date",
+        "type": "date",
+        "tolerance": 0,
+        "description": "Using the project's reported construction commencement date of 2025-12-19 (民國114年12月19日) together with the contract duration, inclusive start-day rule (第7條), and post-completion insurance coverage period (第13條) extracted from the staged contract, determine the contractually required insurance expiry date (YYYY-MM-DD, calendar-date basis)."
+      },
+      {
+        "key": "changliang_endorsement_extension_days",
         "type": "integer",
-        "description": "Combined CAR + Employer Liability total insurance premium in TWD"
+        "tolerance": 0,
+        "description": "From the staged employer's liability insurance endorsement (富邦產物雇主意外責任保險批單), compute the exact number of calendar days added by the endorsement effective period (批單有效期間), measured as the calendar-date difference between the extended expiry date and the original policy expiry date (exact integer days)."
       },
       {
-        "key": "epa_actual_construction_days_inclusive",
+        "key": "changliang_continuous_coverage_days",
         "type": "integer",
-        "description": "Inclusive actual construction duration in calendar days reported on the Kuhano EPA settlement form"
+        "tolerance": 0,
+        "description": "From the staged employer's liability insurance endorsement (富邦產物雇主意外責任保險批單), compute the total continuous coverage span in calendar days from the original policy inception date through the extended expiry date (calendar-date difference, exact integer days)."
       },
       {
-        "key": "epa_mandatory_seal_party",
-        "type": "enum",
-        "options": [
-          "CONTRACTOR_SEAL_ONLY",
-          "PROJECT_OWNER_AGENCY_SEAL",
-          "SUPERVISOR_CONSULTANT_SEAL"
-        ],
-        "description": "Party whose official seal must be affixed to the printed Kaohsiung EPA online declaration"
-      },
-      {
-        "key": "kuhano_epa_class_level",
-        "type": "integer",
-        "description": "MOENV Construction Air Pollution Control tier (1, 2, or 3) for 庫哈諾辛山屋 ('其他營建工程')"
-      },
-      {
-        "key": "kuhano_epa_statutory_fee_twd",
-        "type": "integer",
-        "tolerance": 5,
-        "description": "Statutory MOENV air pollution control fee in TWD for 庫哈諾辛山屋 ('其他營建工程') on its tax-exclusive contract sum"
-      },
-      {
-        "key": "kuhano_stamp_tax_twd",
-        "type": "integer",
-        "tolerance": 1,
-        "description": "Contractor stamp tax in TWD on 庫哈諾辛山屋 (1‰ of tax-exclusive contract sum)"
-      },
-      {
-        "key": "moenv_pipeline_class2_rate_twd_m2_mo",
+        "key": "changliang_extension_daily_premium_twd",
         "type": "decimal",
         "tolerance": 0.01,
-        "description": "Statutory MOENV Class-2 air pollution control fee rate in TWD per m2-month for Pipeline Engineering (管線工程第二級費率)"
+        "description": "From the staged endorsement and premium receipt, divide the additional endorsement premium (NTD, stated face amount) by the endorsement extension duration in calendar days to obtain the daily additional premium rate in NTD/day, rounded to 2 decimal places."
       },
       {
-        "key": "osha_fulltime_unit_worker_threshold",
-        "type": "integer",
-        "description": "Minimum combined site worker headcount in construction (第一類事業) mandating a dedicated full-time Level-1 OSHA unit under 職業安全衛生管理辦法第2-1條"
+        "key": "changliang_endorsement_documentary_audit",
+        "type": "enum",
+        "tolerance": 0,
+        "options": [
+          "approve_all_endorsement_and_receipt_terms",
+          "reject_number_mismatch_and_blank_receipt",
+          "reject_coverage_expiry_short_of_contract",
+          "hold_for_retest_pending_policy_reissue"
+        ],
+        "description": "Audit submittal XD-40-01-SUB1 against the hospital's three documentary acceptance rules stated in the prompt (extended calendar expiry date vs. contract requirement, exact cross-document endorsement number reconciliation across the endorsement, premium receipt, and payment certificate, and execution of the payment certificate collector/timestamp fields) and select the single governing documentary audit finding and disposition."
       }
     ]
   },

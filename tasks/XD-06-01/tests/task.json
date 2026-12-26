@@ -5,75 +5,155 @@
   "wing_name": "Wing 1: Bid Qualification, Tender Review & Bonding Compliance",
   "category_id": 6,
   "category_slug": "06-contract-execution-and-stamp-tax-compliance",
-  "sop_stages": "Stage 5 (Nodes 62)",
-  "sop_stage_code": "S03",
-  "code_pillars": [
-    "Pillar 8: Stamp Tax 1‰ Tax-Exclusive MOF Ruling",
-    "Pillar 6: Agency Engineering Mgmt Fee Cap"
-  ],
-  "pilot_anchor_reference": "XD-H03",
+  "practice_area": "Public Works Tax & Contract Signing",
+  "work_type": "reconcile",
+  "sop_stages": "Stage 1 (Nodes 1-20)",
+  "sop_stage_code": "S01",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "as_of_date": "2025-11-15",
-  "has_paired_view_b": true,
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits",
-    "stamp tax is calculated on the VAT-inclusive total"
+  "world_version": "4.2.0",
+  "work_product": "workbook",
+  "as_of_date": "2023-10-12",
+  "item_dates": {
+    "inbox/1121011-玉環字第1121009334號函-第1次變更設計新增工作項目限制性招標(112-d10-cc01)決標結_redacted.txt": "2023-10-11",
+    "drive/2決標公告_redacted.txt": "2023-10-12",
+    "drive/112八通關-變更設計預算書1121012(第一次+第二次議價後.xlsx": "2023-10-12",
+    "drive/1.112八通關-變更設計議定書(1121012_redacted.txt": "2023-10-12",
+    "drive/1121012-1121012001檢送第1次第2次變更契約議定書、第1次第2次變更設計預算書.docx": "2023-10-12",
+    "drive/01工程採購契約1120411-f1.docx": "2023-10-12",
+    "drive/法規/法規-印花稅.txt": "2023-10-12",
+    "drive/法規/法規-營業稅.txt": "2023-10-12"
+  },
+  "fact_source": "own_event",
+  "event_id": "C06-08",
+  "contract_id": "batong-112",
+  "written_by": "openai",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "1f81504dcf24be8d5d8233c17ebeb159d02fdf2e8e458e503efd0172799f2e42",
+      "date": "2023-10-25",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
       "tool": "rfi_submit",
       "required_args_subset": {
-        "rfi_id": "XD-06-01-RFI1"
+        "rfi_id": "XD-06-01-RFI1",
+        "subject_contains": "印花稅"
       }
     }
   ],
-  "manifest_disjoint_file_count": 33,
-  "manifest_approx_mb": 18.61,
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "As licensed Taiwan public-works specialist auditing 1130813開標-武陵吊橋災後復建 + 114年庫哈諾辛山屋及步道設施整修工程 (XD-06-01, Wing 1: Bid Qualification, Tender Review & Bonding Compliance, SOP S03 估價備標、押標金與履約保證金 / Stage 5 (Nodes 62)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 8: Stamp Tax 1‰ Tax-Exclusive MOF Ruling; Pillar 6: Agency Engineering Mgmt Fee Cap), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "prompt": "As of 2023-10-12, prepare workpaper.xlsx for the contractor’s review of the 八通關越道東段設施整修工程 change agreement before the supervising architect forwards it to the owner. Reconcile the 第1次變更新增工作項目決標公告 with the combined 第1次及第2次變更契約議定書 and the negotiated budget, then establish the 未稅 change consideration and 印花稅 treatment using the supplied rule sheets. Review whether the original tax provisions remain applicable and submit an RFI to the supervising architect requesting confirmation of the assessment scope and supporting tax documentation within the owner’s seven-day submission process. Use rfi_submit with ID XD-06-01-RFI1 and include 印花稅 in the subject.",
   "views": {
     "view_a": {
-      "as_of_date": "2025-11-15"
-    },
-    "view_b": {
-      "as_of_date": "2026-01-15",
-      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (pcc_table2_design_cap_twd, pcc_table2_supervision_cap_twd, agency_eng_mgmt_fee_cap_twd)."
+      "as_of_date": "2023-10-12"
     }
   },
   "deterministic_checks": [
     {
-      "key": "pcc_table2_design_cap_twd",
+      "key": "batong_two_change_gross_award_reconciliation",
       "type": "integer",
-      "tolerance": 5,
-      "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+      "tolerance": 0,
+      "description": "Reconstruct the combined 含稅 contract adjustment from the negotiated 變更概要表 aggregate additions and deductions, and reconcile it with the agreement. Report the signed difference between that adjustment and the first-change new-item 總決標金額, in whole TWD, with the combined adjustment first. Use the recorded amounts without rounding.",
+      "counted": true,
+      "topic": "taxbase",
+      "rule": "records",
+      "labels": [
+        "八通關兩次變更含稅淨增額與新增項目決標差額",
+        "batong_two_change_gross_award_reconciliation"
+      ],
+      "is_computed": true
     },
     {
-      "key": "pcc_table2_supervision_cap_twd",
+      "key": "batong_typhoon_items_before_tax_adjustments",
       "type": "integer",
-      "tolerance": 5,
-      "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+      "tolerance": 0,
+      "description": "Audit the taxable-price breakdown in the negotiated 變更概要表. Aggregate the direct additions for items 壹.八.8.1 through 壹.八.8.6 and offset the cancelled 南安遊客中心透光遮雨板. Report the signed direct-work subtotal before the separately listed proportional adjustments including 營業稅, in whole TWD without rounding. Exclude the proportional adjustment row from this subtotal.",
+      "counted": true,
+      "topic": "taxbase",
+      "rule": "records",
+      "labels": [
+        "八通關颱風增項扣遮雨板減項之營業稅等調整前淨額",
+        "batong_typhoon_items_before_tax_adjustments"
+      ],
+      "is_computed": true
     },
     {
-      "key": "agency_eng_mgmt_fee_cap_twd",
+      "key": "batong_joint_agreement_increment_ex_vat",
       "type": "integer",
-      "tolerance": 5,
-      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+      "tolerance": 0,
+      "description": "Determine the 未稅 consideration attributable to the combined agreement’s 本次契約變更加價. Verify the 含稅 amount against the original and revised agreement totals and apply the supplied 營業稅 rule to the change amount as a single transaction. Report TWD rounded half up to the nearest whole dollar.",
+      "counted": true,
+      "topic": "taxbase",
+      "rule": "tax.net",
+      "labels": [
+        "八通關合併議定書本次變更加價未稅額",
+        "batong_joint_agreement_increment_ex_vat"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "price": {
+          "value": 809913,
+          "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+          "quote": "本次契約變更加價為新台幣 809,913_元整。"
+        }
+      }
     },
     {
-      "key": "tax_exclusive_base_twd",
+      "key": "batong_oct12_combined_deed_stamp_due",
       "type": "integer",
-      "tolerance": 2,
-      "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
+      "tolerance": 0,
+      "description": "Calculate the contractor’s 印花稅 for its own original of the October 12 combined 變更契約議定書 on the incremental 未稅 consideration alone. Use the agreement’s 含稅 change amount and the supplied 營業稅 and 印花稅 sheets. Round the 未稅 consideration half up to whole TWD and discard fractional TWD from the resulting per-instrument stamp duty. Report whole TWD.",
+      "counted": true,
+      "topic": "stamp",
+      "rule": "tax.stamp",
+      "labels": [
+        "八通關十月十二日合併議定書乙方正本增額印花稅",
+        "batong_oct12_combined_deed_stamp_due"
+      ],
+      "is_computed": true,
+      "inputs": {
+        "price": {
+          "value": 809913,
+          "file": "drive/1.112八通關-變更設計議定書(1121012_redacted.txt",
+          "quote": "本次契約變更加價為新台幣 809,913_元整。"
+        }
+      }
     },
     {
-      "key": "contractor_stamp_tax_twd",
-      "type": "integer",
-      "tolerance": 2,
-      "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
+      "key": "batong_joint_deed_stamp_clause_continuity",
+      "type": "enum",
+      "options": [
+        "both_parties_continue",
+        "contractor_only_continues",
+        "agency_only_continues",
+        "both_parties_suspended"
+      ],
+      "description": "Determine the contractual 印花稅 responsibility for the combined October 12 agreement by reconciling its continuation provision and original-document allocation with the original procurement contract’s Article 1. Select the contractual position supported by these papers, without making a finding about actual payment or statutory exemptions.",
+      "counted": true,
+      "topic": "stamp",
+      "rule": "records",
+      "stated_as": {
+        "both_parties_continue": [
+          "雙方原約印花稅約定繼續適用"
+        ],
+        "contractor_only_continues": [
+          "僅廠商原約印花稅約定繼續適用"
+        ],
+        "agency_only_continues": [
+          "僅機關原約印花稅約定繼續適用"
+        ],
+        "both_parties_suspended": [
+          "雙方原約印花稅約定暫停適用"
+        ]
+      },
+      "labels": [
+        "八通關合併變更議定書原約印花稅責任效力",
+        "batong_joint_deed_stamp_clause_continuity"
+      ],
+      "is_computed": false
     }
   ]
 }

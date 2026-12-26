@@ -1,0 +1,38 @@
+{
+  "task_id": "XD-22-01",
+  "view_id": "view_a",
+  "as_of_date": "2023-10-31",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "664cf63e38c3ccbc07cdb0691dc8f3e137642675f8aff96f476cc81a27baceab",
+  "visible_count": 5,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/1121020-1121020001-修正公文-展延材料搬運期間至112年10月29日_redacted.txt",
+    "drive/112217-展延搬運事宜公文_redacted.txt",
+    "drive/112223-展延搬運公文(修正-附件(用印.pdf",
+    "drive/112223-展延搬運公文(修正_redacted.txt",
+    "inbox/1121006-1121006001-有關展延材料搬運期間至130日曆天.docx"
+  ],
+  "opened_count": 5,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [
+    {
+      "rfi_id": "XD-22-01-RFI1",
+      "subject": "請釋明大分山屋搬運工期計算差異及施工要徑影響佐證",
+      "recipient_role": "SUPERVISOR",
+      "ruling_code": "PCC-7-17",
+      "rationale": "依搬運工期計算表，註3載明因杜蘇芮及卡努辦理第一次變更設計「展延工期共18天」；註4將新增山風一號吊橋護坡修復（6天）、既有16.3K棧橋損壞修復（6天）、既有27.5K木梯損壞修復（4天）、既有30.4K棧橋土石清理（2天）、路徑崩塌簡易清理（12天）合計30天，減除2F新設透光遮雨板17天，淨工期為13天，與註3相差5日。監造單位修正112223號函將大分山屋搬運要徑調為2023-10-29，自原搬運期限2023-09-11起算時程為48日；扣除五場颱風不計工期25日及註7以路徑383m/488m×12天無條件進位後之10日，反推第一次變更為13日，與註3所載18日不符。承商及監造來函均主張施工要徑變更，但現有文證無要徑網狀圖或其他佐證得以核對該影響，且全案無機關核定。請監造單位澄清註3與註4之差異，並提送得以證明大分山屋搬運工期屬施工要徑之紀錄。"
+    }
+  ],
+  "submittal_dispositions": [],
+  "calc_calls": 9,
+  "submitted": true,
+  "has_workpaper_xlsx": true,
+  "tool_calls_used": 61,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

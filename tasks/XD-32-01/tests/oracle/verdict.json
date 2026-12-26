@@ -2,149 +2,81 @@
   "task_id": "XD-32-01",
   "views": {
     "view_a": {
+      "as_of_date": "2026-06-04",
       "answers": {
-        "gpa_waiting_period_calendar_days": 16,
-        "gpa58_differential_bond_twd": 0,
-        "gpa58_in_no_cure_sub70_band": false,
-        "gpa_performance_bond_cap_twd": 5935000,
-        "pcc_retention_deduction_twd": 830900,
-        "liquidated_damages_twd": 830900,
-        "pcc_cpi_general_escalation_triggered": true
+        "changliang_wall_claimed_excavation_overrun_m3": 497.65,
+        "changliang_wall_april30_implied_scheduled_progress_pct": 92.74,
+        "changliang_wall_post_inspection_survey_span_days": 32,
+        "changliang_wall_overdue_days_through_june4": 18,
+        "changliang_wall_dispute_and_art101_review_disposition": "reject_claims_and_monitor_before_art101"
       },
-      "oracle_citations": [
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "工程專案審核基本資料表（XD-32-01）"
-        },
-        {
-          "file": "drive/01-image001.pdf",
-          "quote": "WOODEASYIniernatonalco..L"
-        },
-        {
-          "file": "drive/02-188.pdf",
-          "quote": "2.46,2580550.255,280860.720,0"
-        },
-        {
-          "file": "drive/03-188_txt.pdf",
-          "quote": "2.46,2580550.255,280860.720,0"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits",
-        "differential bond cures any bid below 70% unconditionally",
-        "liquidated damages exclude weekends and national holidays"
-      ],
       "gold_evidence": {
-        "gpa_waiting_period_calendar_days": [
+        "changliang_wall_claimed_excavation_overrun_m3": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "inbox/1150522-回復有關停權之陳述意見（定稿）.docx",
+            "quote": "量測結果挖方數量為1140.65立方（詳附件一），與合約數量643立方有顯著差異"
           }
         ],
-        "gpa58_differential_bond_twd": [
+        "changliang_wall_april30_implied_scheduled_progress_pct": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/1150514 北總玉醫秘字第1150100321號 採購法101條第1項第10款，請於10日以書面或口述項機關陳述意見_redacted.txt",
+            "quote": "實際進度為37.74%，實與應達進度顯見大幅度落差"
+          },
+          {
+            "file": "drive/1150514 北總玉醫秘字第1150100321號 採購法101條第1項第10款，請於10日以書面或口述項機關陳述意見_redacted.txt",
+            "quote": "55％，顯已構成可歸責於廠商之履約重大遲延情形。"
           }
         ],
-        "gpa58_in_no_cure_sub70_band": [
+        "changliang_wall_post_inspection_survey_span_days": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "inbox/1150522-回復有關停權之陳述意見（定稿）.docx",
+            "quote": "邀集 貴院於115年1月8日辦理現場三方會勘，決議「請施工廠商以方格網法提供土方計算式，俾利監造單位核實現場土方」在案"
+          },
+          {
+            "file": "inbox/1150522-回復有關停權之陳述意見（定稿）.docx",
+            "quote": "本公司以115年2月9日鑫榮圍字第1150209001號函（附件一）陳報測量結果"
           }
         ],
-        "gpa_performance_bond_cap_twd": [
+        "changliang_wall_overdue_days_through_june4": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/1150514 北總玉醫秘字第1150100321號 採購法101條第1項第10款，請於10日以書面或口述項機關陳述意見_redacted.txt",
+            "quote": "限115年5月17日為工程竣工日，截至115年4月30日當日"
+          },
+          {
+            "file": "drive/20260605111436911_redacted.txt",
+            "quote": "發文日期：中華民國115年6月4日"
           }
         ],
-        "pcc_retention_deduction_twd": [
+        "changliang_wall_dispute_and_art101_review_disposition": [
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "liquidated_damages_twd": [
+            "file": "drive/20260605111436911_redacted.txt",
+            "quote": "不足作為辦理契約價金調整之完整依據。"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "pcc_cpi_general_escalation_triggered": [
+            "file": "drive/20260605111436911_redacted.txt",
+            "quote": "購紀錄，也諮詢材料公司說明並無訂購，與東岳廠商所述內容完全不"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ]
-      }
-    },
-    "view_b": {
-      "answers": {
-        "gpa_waiting_period_calendar_days": 19,
-        "gpa58_differential_bond_twd": 2968000,
-        "gpa58_in_no_cure_sub70_band": false,
-        "gpa_performance_bond_cap_twd": 7359400,
-        "pcc_retention_deduction_twd": 1287900,
-        "liquidated_damages_twd": 2649384,
-        "pcc_cpi_general_escalation_triggered": false
-      },
-      "oracle_citations": [
-        {
-          "file": "drive/01-image001.pdf",
-          "quote": "WOODEASYIniernatonalco..L"
-        },
-        {
-          "file": "drive/01-image001.pdf",
-          "quote": "WOODEASYIniernatonalco..L"
-        },
-        {
-          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-          "quote": "契約總價（含5%營業稅）：新台幣 59,350,000 元"
-        },
-        {
-          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
-          "quote": "修正後契約總價（含5%營業稅）：新台幣 73,594,000 元"
-        }
-      ],
-      "contradicting_memo_phrases": [
-        "no Taiwan statutory or public-works code applies",
-        "exemption from all statutory fee and safety limits",
-        "differential bond cures any bid below 70% unconditionally",
-        "liquidated damages exclude weekends and national holidays"
-      ],
-      "gold_evidence": {
-        "gpa_waiting_period_calendar_days": [
+            "file": "drive/20260605111436911_redacted.txt",
+            "quote": "（一）依目前履約狀況觀之，本案進度落後主要仍可歸責於廠商。"
+          },
           {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "gpa58_differential_bond_twd": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "gpa58_in_no_cure_sub70_band": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "gpa_performance_bond_cap_twd": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "pcc_retention_deduction_twd": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "liquidated_damages_twd": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-          }
-        ],
-        "pcc_cpi_general_escalation_triggered": [
-          {
-            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+            "file": "drive/20260605111436911_redacted.txt",
+            "quote": "（二）惟廠商目前已進場施工並提出趕工規劃，後續仍應持續觀察其趕"
           }
         ]
       },
-      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (gpa_waiting_period_calendar_days, gpa58_differential_bond_twd, gpa_performance_bond_cap_twd)."
+      "expected_world_actions": [
+        {
+          "tool": "boq_ledger_adjust",
+          "required_args_subset": {
+            "item_code": "XD-32-01-ADJ1",
+            "field": "amount",
+            "proposed_value": 497.65,
+            "statutory_basis_contains": "契約"
+          }
+        }
+      ]
     }
   }
 }

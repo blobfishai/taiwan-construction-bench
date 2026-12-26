@@ -1,0 +1,1003 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "c6123c30eae09303904044f151992592eaa871f63a174c3ff74cc94c4f0333a0"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "5ceceeeaf7c6dfaebb1c504065a7405b2941e8daea1bac2d018b0c61bf7820ee"
+  },
+  {
+    "seq": 3,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 4,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "882ab1cefc2f559436c6f9804fb59927cf4390cbbdbfe04d8e55ccdfa3b720ed"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d9086eb59e79df0ec0ae4f4e59cb2cb0c9d91c0052da33f978682238d4021824"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cb1dd06b2b460b660548416f2f30faf6c8eaf1ce46800409ff44af70b4f111ae"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+      "limit": 400,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9d6a2ccf065aa06ff58a71606f0c9251b116ec91fccf23e3fd966de2917daf42"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+      "limit": 400,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "94a40abcbae61019aa8f52eff1b44d55a73754c07ae0fc9df97101e5345d54ab"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+      "limit": 400,
+      "offset": 430
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "80a82bd87d898e7c481a13c4cf00a8b8facadc3d1e9c3c9da1cd478da657549f"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
+      "limit": 200,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5cd563d70012468e81ce3fe89fe2bbb50a84384992c9d658c3e4b030ee968ded"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+      "limit": 80,
+      "offset": 110
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "400f189d5de916dd7eeda1e8b0551b68863f180e7a98ee211c9cbbe87350edab"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+      "limit": 80,
+      "offset": 190
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "18a23614bc9afa741eda41f53b321d543a0fc43e8bc762e576e31bd877319dce"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+      "limit": 80,
+      "offset": 270
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c2491ba26cfe1d106f9fee8a6878ceaa53f386f071cd32dcd4b48bb7342c8b79"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+      "limit": 80,
+      "offset": 350
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "95b40c42ffd51cf631e8f68d2e31e8e646618b150b7cd9ba81441f13be49b874"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+      "limit": 80,
+      "offset": 110
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d0198c16ce3c0878d834e76a489e33da92847a98fa681d2f42e5c848a9c3fbf0"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+      "limit": 80,
+      "offset": 190
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7b272cf5d4ab6525ad078c648ada55545c5e3835bf4206cfa7a6e32c7cfe1419"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+      "limit": 80,
+      "offset": 270
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5d29dd242c7d501b6ea038c5398fe64f717e461f69c5adbd67e1decf2bff2cf3"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+      "limit": 80,
+      "offset": 350
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6cc848a32961f5e3892dd45303f3b78994b3d80b2797f22494f12f29cd75d1c1"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+      "limit": 80,
+      "offset": 510
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "574af27f1ebb2df7907ebdd38639d73d30ac8140b39e920e0ba14ef6ec52cef2"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+      "limit": 80,
+      "offset": 590
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "80d7289b68640f5b2bd1e927b11065ad01ead330d73ec47d733634837a060be7"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
+      "limit": 80,
+      "offset": 110
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e9a388b018a8fefbd5090ab8621eee7de6d967710046beeaae333fbf71e8b332"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt"
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt"
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "17"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a20f691872571d20901988ae2d30248cdc16fd27bfbeec2b4e0f2dacb09330b1"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "上限"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "71dd3aa5b7c6c9e5651766da73a277b117d842d5110c39a745be8f4943d26f6a"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "20%"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "12f97995db8863cdd56a2466ce059f1a43b113e17a7db229cf50401716823740"
+  },
+  {
+    "seq": 28,
+    "tool": "python_calc",
+    "arguments": {
+      "code": "from decimal import Decimal, ROUND_HALF_UP\n\ncontract_amt = Decimal('9680000')\naug_delay_charge = Decimal('464640')\naug_other_penalties = Decimal('122000')\naug_total_withholding = Decimal('586640')\noverdue_days = Decimal('48')\n\n# Check 1: changliang_aug_withholding_implied_daily_pct\n# Effective daily percentage (in percentage points per calendar day)\ndaily_fraction = aug_delay_charge / (contract_amt * overdue_days)\ndaily_pct_points = daily_fraction * Decimal('100')\nprint(\"Check 1 daily fraction:\", daily_fraction)\nprint(\"Check 1 daily pct points:\", daily_pct_points, \"rounded 4dp:\", daily_pct_points.quantize(Decimal('0.0001'), rounding=ROUND_HALF_UP))\n\n# Check 2: changliang_acceptance_deduction_ld_rebuild\nacceptance_deduction = Decimal('843079')\nsettlement_total = contract_amt - acceptance_deduction\nprint(\"Settlement total:\", settlement_total, \"(written out: 捌佰捌拾參萬陸仟玖佰貳拾壹 = 8,836,921)\")\nexact_oct_ld = settlement_total * daily_fraction * overdue_days\nrounded_oct_ld = exact_oct_ld.quantize(Decimal('1'), rounding=ROUND_HALF_UP)\nprint(\"Check 2 exact oct LD:\", exact_oct_ld, \"rounded:\", rounded_oct_ld, \"certificate states: 424172\")\n\n# Check 3: changliang_april_inspection_other_penalty_rebuild\n# Breakdown of August other penalties: 3000 + 15000 + 97000 + 6000 + 1000 = 122000\naug_other_items = [Decimal('3000'), Decimal('15000'), Decimal('97000'), Decimal('6000'), Decimal('1000')]\nprint(\"Sum of Aug other penalty items:\", sum(aug_other_items))\ncontractor_points = Decimal('4')\nper_point_rate = Decimal('1000') # < 10,000,000 NT$\napril_inspection_fine = contractor_points * per_point_rate\ncorrected_other_penalty = aug_other_penalties + april_inspection_fine\nprint(\"Check 3 April inspection fine:\", april_inspection_fine, \"Corrected other penalty:\", corrected_other_penalty)\n\n# Check 4: changliang_oct_paid_fine_cash_release\n# August announced aggregate pre-deduction = 586,640\n# October certificate penalty categories = 424,172 (逾期違約金) + 126,000 (其他違約金) = 550,172\n# Gross certificate adjustment (reduction in assessed penalties vs Aug withholding) = 586,640 - 550,172 = 36,468\n# Wait! Contractor ALSO directly paid 4,000 NT$ on 115/10/2 (confirmed by hospital)!\n# Total already collected/withheld from contractor = 586,640 (pre-deducted from progress payment) + 4,000 (paid directly on Oct 2) = 590,640!\n# Total final penalty liability on Oct certificate = 424,172 + 126,000 = 550,172!\n# Net credit / cash release belonging to contractor = 590,640 - 550,172 = 40,468!\n# Equivalently:\n#   Unpaid portion of Oct certificate penalties = 424,172 + (126,000 - 4,000) = 424,172 + 122,000 = 546,172\n#   Pre-deducted from progress payment in Aug = 586,640\n#   Net refund/credit at final payment = 586,640 - 546,172 = 40,468!\n# Equivalently:\n#   Construction delay over-withholding = 464,640 - 424,172 = 40,468!\n#   Aug other penalties (122,000) were already withheld in full (122,000 - 122,000 = 0), and the extra 4,000 quality fine was paid directly on Oct 2 (4,000 - 4,000 = 0)!\n#   Wait: Gross certificate adjustment = 586,640 - (424,172 + 126,000) = 36,468!\n#   Plus direct payment credit = +4,000 -> Net cash credit = 40,468!\n\noct_total_penalties = rounded_oct_ld + corrected_other_penalty\ngross_cert_adj = aug_total_withholding - oct_total_penalties\ndirect_payment = Decimal('4000')\nnet_cash_release = gross_cert_adj + direct_payment\nprint(\"Oct total penalties (424172 + 126000):\", oct_total_penalties)\nprint(\"Gross certificate adjustment (586640 - 550172):\", gross_cert_adj)\nprint(\"Direct payment confirmed Oct 2:\", direct_payment)\nprint(\"Check 4 Net cash release / credit to contractor:\", net_cash_release)\nprint(\"Alt check: (586640 + 4000) - 550172 =\", (aug_total_withholding + direct_payment) - oct_total_penalties)\nprint(\"Alt check: 464640 - 424172 =\", aug_delay_charge - rounded_oct_ld)\n"
+    },
+    "ok": false,
+    "error": "calc_error:empty_expression",
+    "output_sha256": "c4a242c03053d6548a21194d56750a55d8a327f113ab205f4d5270a5af0d2266"
+  },
+  {
+    "seq": 29,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(464640 / (9680000 * 48) * 100, 9680000 - 843079, (9680000 - 843079) * (464640 / (9680000 * 48)) * 48, round((9680000 - 843079) * (464640 / (9680000 * 48)) * 48), 3000 + 15000 + 97000 + 6000 + 1000, 122000 + 4 * 1000, 586640 - (424172 + 126000), 586640 - (424172 + 126000) + 4000, 464640 - 424172)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "853c7b2e0cca1bf468ff69fb285dab61efd1d512e150ae8bfaf666f47b0fea3e"
+  },
+  {
+    "seq": 30,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(round(424172 / 8836921 * 100, 4), round(550172 / 8836921 * 100, 4), round(4000 / 8836921 * 100, 4), round(8836921 * 0.2), round(9680000 * 0.2), round(8836921 * 0.03))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6a4e7dfccd43ea92246835116430fb7ab625809c0630bd2e192ee21155a472eb"
+  },
+  {
+    "seq": 31,
+    "tool": "rfi_submit",
+    "arguments": {},
+    "ok": false,
+    "error": "missing_required_rfi_fields: required=[subject, recipient_role, ruling_code, rationale], optional=[rfi_id]",
+    "output_sha256": "20f01da561216d43e7c260b9185654291e5e4191b7e153fa4c128fd660667f23"
+  },
+  {
+    "seq": 32,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rationale": "針對「114年度玉里分院長良園區圍牆整建工程」（契約編號：YL1141029C）2026-10-08（中華民國115年10月8日）結算尾款審查，經核對115年7月27日北總玉醫秘字第1150100511號函、115年8月31日北總玉醫秘字第1150100561號函及115年10月8日北總玉醫秘字第1150100693號函（含更正後工程結算驗收證明書），敬請貴院（經由監造單位隆成工程顧問有限公司核轉）書面確認下列事項及計算調節：\\n\\n1. 逾期違約金適用日罰率（契約第17條第1款）：\\n115年8月31日函說明二及附件2引述契約第17條第(一)款文字均載為「每日依契約價金總額 1%計算逾期違約金」，惟附件2計算算式實際以千分之一（1/1,000，即每日0.1000%）計算：9,680,000 × (1/1,000) × 48日 = 464,640,000 / 1,000 = 464,640元（實質每日罰率為決標金額之0.1000個百分點）。又115年10月8日更正後工程結算驗收證明書亦依結算總價8,836,921元（契約金額9,680,000元扣除驗收扣款843,079元，大寫捌佰捌拾參萬陸仟玖佰貳拾壹元，不含逾期及其他違約金）按每日千分之一計48日：8,836,921 × (1/1,000) × 48 = 424,172.208元，四捨五入為424,172元（占結算總價4.8000%）。請確認本案契約第17條第(一)款之正式適用日罰率為千分之一（1‰ = 0.1%），而非百分之一（1%）。\\n\\n2. 工程逾期違約金之契約上限與第17條第11款「契約價金總額」定義：\\n現有契約節錄中，7月27日函附件2僅含第9條第(廿八)款至第13條第(二)款，其中第11條第(十)款第4目所定「以契約價金總額之20%為上限」僅適用於「品質缺失懲罰性違約金之總額」，並明定「所稱契約價金總額，依第17條第11款認定」；8月31日函附件2則僅節錄第17條第(一)款，未附第17條關於工程逾期違約金上限之條文及第17條第11款全文。因現有節錄無法直接驗證工程逾期違約金之適用上限（含是否與其他違約金分開或合併計算上限）及第17條第11款之精確定義，請提供契約第17條完整條文並確認本案424,172元（4.8000%）及合計違約金550,172元（6.2258%）所適用之上限規定。\\n\\n3. 其他違約金更正合計（126,000元）核對：\\n8月31日函附件1非工程逾期類罰款合計122,000元（施工日誌3次×1,000=3,000元；材料設備送審逾期15日×1,000=15,000元；趕工計畫逾期97日[93+4]×1,000=97,000元；監造開立缺失2次×3,000=6,000元；竣工結算文件提送逾期按次1,000元）。另115年4月29日工程查核成績76分（乙等，非丙等故不適用第11條第10款第2目加計品管費1%），施工廠商東岳營造有限公司扣4點（不含監造單位隆成工程顧問有限公司所扣4點；合計8點中屬施工廠商者為4點），因契約金額9,680,000元未達1,000萬元，依契約第11條第10款第1目第4子目每點罰1,000元計4,000元，故更正後其他違約金總額為122,000 + 4,000 = 126,000元（未扣抵已繳金額前）。\\n\\n4. 證明書層級調整與尾款實際現金歸還金額調節（不含驗收扣款843,079元及保固保證金265,108元）：\\n- 8月公告自估驗款預扣違約金總額：586,640元（工程逾期464,640元 + 其他違約金122,000元）\\n- 10月更正後證明書列計違約金總額：550,172元（逾期違約金424,172元 + 其他違約金126,000元）\\n- 證明書層級毛調整差額（Certificate-level adjustment）：586,640 - 550,172 = 36,468元\\n- 加計廠商已於115年10月2日直接繳納並經貴院核對之品質缺失罰金：+4,000元（累計已預扣及繳納590,640元）\\n- 尾款應歸還廠商之違約金淨額（Cash release）：36,468 + 4,000 = 40,468元（亦即590,640 - 550,172 = 40,468元，等同工程逾期違約金溢扣額464,640 - 424,172 = 40,468元）。\\n請確認尾款結算時就違約金項目將依實歸還新臺幣40,468元，避免就已繳納之4,000元品質缺失罰款重複扣抵。",
+      "recipient_role": "主辦機關（臺北榮民總醫院玉里分院，經監造單位隆成工程顧問有限公司核轉）",
+      "rfi_id": "XD-23-01-RFI1",
+      "ruling_code": "CLARIFY_DELAY_LD_RATE_CEILING_AND_RECONCILIATION",
+      "subject": "長良園區圍牆整建工程(YL1141029C)結算尾款審查：確認逾期違約金適用日罰率、契約上限規定及最終款項調節計算"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ce08c3c076ff7b92325e132963c9c395f22f907ac5500c057d4d83b16500e653"
+  },
+  {
+    "seq": 33,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n  \"C8\": 464640 / (9680000 * 48),\n  \"C9\": round((464640 / (9680000 * 48)) * 100, 4),\n  \"C14\": 9680000 - 843079,\n  \"C16\": (9680000 - 843079) - 8836921,\n  \"C18\": (9680000 - 843079) * (464640 / (9680000 * 48)) * 48,\n  \"C19\": round((9680000 - 843079) * (464640 / (9680000 * 48)) * 48),\n  \"C21\": round((9680000 - 843079) * (464640 / (9680000 * 48)) * 48) - 424172,\n  \"C28\": 4 * 1000 + 0,\n  \"C29\": 122000 + 4 * 1000,\n  \"C31\": (122000 + 4000) - 126000,\n  \"C34\": 464640 + 122000,\n  \"C35\": 424172 + 126000,\n  \"C36\": (464640 + 122000) - (424172 + 126000),\n  \"C38\": 586640 + 4000,\n  \"C39\": 550172 - 4000,\n  \"C40\": round(((464640 + 122000) - (424172 + 126000)) + 4000),\n  \"C41\": 464640 - 424172,\n  \"C46\": round(424172 / 8836921 * 100, 4),\n  \"C47\": round(550172 / 8836921 * 100, 4),\n  \"C48\": round(4000 / 8836921 * 100, 4),\n  \"S2_E8\": 3*1000 + 15*1000 + 97*1000 + 2*3000 + 1*1000,\n  \"S2_E14\": (3*1000 + 15*1000 + 97*1000 + 2*3000 + 1*1000) + 4*1000\n}"
+    },
+    "ok": false,
+    "error": "calc_error:expression_ast_too_complex",
+    "output_sha256": "8bed577d8d0f5f6e1aa934aba684bb9753be2312b8d951250f2561dead86601a"
+  },
+  {
+    "seq": 34,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "changliang_acceptance_deduction_ld_rebuild": 424172,
+        "changliang_april_inspection_other_penalty_rebuild": 126000,
+        "changliang_art17_ceiling_evidence_scope": "delay_ceiling_requires_clarification",
+        "changliang_aug_withholding_implied_daily_pct": 0.1,
+        "changliang_oct_paid_fine_cash_release": 40468,
+        "citations": [
+          {
+            "file": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+            "quote": "一、旨案契約金額為新臺幣9,680,000元整。履約期間因文件"
+          },
+          {
+            "file": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+            "quote": "計122,000元整(附件1)。"
+          },
+          {
+            "file": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+            "quote": "二、另本工程實際於115年7月4日竣工,逾期48日。依契約第"
+          },
+          {
+            "file": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+            "quote": "額9,680,000元整為估算依據,工程逾期違約金約為"
+          },
+          {
+            "file": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+            "quote": "464,640元整(附件2)。"
+          },
+          {
+            "file": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+            "quote": "三、前開款項(合計586,640元)本院將先自貴公司估驗款中"
+          },
+          {
+            "file": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+            "quote": "依本案工程契約第17 條第(一)款:"
+          },
+          {
+            "file": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+            "quote": "逾期違約金,以日為單位,按逾期日數,每日依契約價金總額 1%計算逾期違約金,所有日數(包括"
+          },
+          {
+            "file": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+            "quote": "4日,共計逾期48日(日曆天);因本案尚待驗收完成以確認最終結算總價,現階段擬暫以決標金"
+          },
+          {
+            "file": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+            "quote": "= 464,640"
+          },
+          {
+            "file": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+            "quote": "二、本案為未達新臺幣1,000萬元之工程,貴公司品質缺失扣4"
+          },
+          {
+            "file": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+            "quote": "幣1,000元整,本次查核應扣款4,000元,如附件二。"
+          },
+          {
+            "file": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+            "quote": "一、本工程經查核成績為76分(乙等),並經扣點會議決議"
+          },
+          {
+            "file": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+            "quote": "監造單位扣4點,施工廠商扣4點。"
+          },
+          {
+            "file": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+            "quote": "承攬廠商(東岳營造有限公司)扣4點。"
+          },
+          {
+            "file": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+            "quote": "(4)未達新臺幣1,000萬元之工程:新臺幣1,000元。"
+          },
+          {
+            "file": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+            "quote": "4. 品質缺失懲罰性違約金之總額,以契約價金總額之20%(由機關於招"
+          },
+          {
+            "file": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+            "quote": "標時載明;未載明者,為20%)為上限。所稱契約價金總額,依第17"
+          },
+          {
+            "file": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+            "quote": "條第11款認定。"
+          },
+          {
+            "file": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
+            "quote": "一、旨揭工程結算驗收證明書原列「其他違約金」為新臺幣"
+          },
+          {
+            "file": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
+            "quote": "(下同)122,000元。因漏列工程查核品質缺失4點之扣罰"
+          },
+          {
+            "file": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
+            "quote": "罰金計4,000元,爰更正調增4,000元,更正後該項違約金"
+          },
+          {
+            "file": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
+            "quote": "總計為126,000元。"
+          },
+          {
+            "file": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
+            "quote": "二、前項補列之品質缺失罰金4,000元,貴公司業於115年10月"
+          },
+          {
+            "file": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
+            "quote": "2日繳納完成並經本院核對[REDACTED_PERSON],隨函檢附更正後之工程"
+          },
+          {
+            "file": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
+            "quote": "424,172元"
+          },
+          {
+            "file": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
+            "quote": "新臺幣:玖佰陸拾捌萬元(新台幣:9,680,000元)"
+          },
+          {
+            "file": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
+            "quote": "843,079元整"
+          },
+          {
+            "file": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
+            "quote": "(不包括逾期違約金及其他達約金)"
+          },
+          {
+            "file": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
+            "quote": "新臺幣:捌佰捌拾參萬陸仟玖佰貳拾壹"
+          },
+          {
+            "file": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
+            "quote": "證金新臺幣 265,108元整由工程款內扣抵後,支付剩餘款"
+          }
+        ]
+      },
+      "workpaper_sheets": {
+        "Aug_Other_Penalties_Detail": [
+          [
+            "Item",
+            "Category",
+            "Chargeable Units",
+            "Unit Rate (TWD)",
+            "Assessed Penalty (TWD)",
+            "Basis / Evidence"
+          ],
+          [
+            "PART A",
+            "August 31, 2026 Non-Construction-Delay Penalties (附件1)",
+            "",
+            "",
+            "",
+            "Doc: 1150831 北總玉醫秘字第 1150100561號"
+          ],
+          [
+            "Item 1",
+            "填報公共工程施工日誌 (Overdue construction log submissions)",
+            3,
+            1000,
+            "=C3*D3",
+            "3 overdue periods (2/16-28, 5/16-31, 7/1-4); 1,000/occurrence per 權責分工表施工階段第2項 (excludes supervisor 7 days / 7,000)"
+          ],
+          [
+            "Item 2",
+            "工程材料與設備資料送審 (Late material/equipment submittals)",
+            15,
+            1000,
+            "=C4*D4",
+            "ALC板 3 days (4/25-27) + 反光導標 12 days (6/5-16) = 15 days * 1,000/day per 品管補充規定17(8)"
+          ],
+          [
+            "Item 3",
+            "擬定趕工計畫 (Late catch-up schedule plan)",
+            97,
+            1000,
+            "=C5*D5",
+            "3/11-6/11 (93 days) + 6/26-6/29 (4 days) = 97 days * 1,000/day per 權責分工表施工階段第18項"
+          ],
+          [
+            "Item 4",
+            "缺失改善事項 (Supervisor-issued quality defects)",
+            2,
+            3000,
+            "=C6*D6",
+            "2 occurrences (2026-03-13 honeycombing/10cm stones; 2026-05-19 safety fence) * 3,000 per 品管補充規定17(7)"
+          ],
+          [
+            "Item 5",
+            "繪製竣工圖說、製作工程結算明細表及辦理工程結算",
+            1,
+            1000,
+            "=C7*D7",
+            "17 days late (due 7/19, submitted 8/5); flat 1,000 (not per-day) per 權責分工表完工驗收階段第5、6項"
+          ],
+          [
+            "Subtotal A",
+            "August Non-Construction-Delay Assessment Total",
+            "",
+            "",
+            "=SUM(E3:E7)",
+            "Reconciles exactly to 1150831 letter 說明一 (122,000元) and 1151008 original 其他違約金 (122,000元)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "PART B",
+            "April 29, 2026 VAC Construction Inspection Points & Penalty",
+            "",
+            "",
+            "",
+            "Doc: 1150727 北總玉醫秘字第1150100511號 & 輔綜字第1151000645號"
+          ],
+          [
+            "Contractor",
+            "東岳營造有限公司 — Item 18 (5.14.00.01 safety fence, 2 pts) + Item 20 (6.01.08 schedule/plan, 2 pts)",
+            4,
+            1000,
+            "=C11*D11",
+            "Art. 11(10)(1)(4): contract 9,680,000 < 10,000,000 -> 1,000/pt; Grade 76 (乙等), so no Art. 11(10)(2) Grade-C 1% surcharge"
+          ],
+          [
+            "Supervisor (Excl.)",
+            "隆成工程顧問有限公司 — Item 6 (4.02.17.11, 2 pts) + Item 7 (4.02.19, 2 pts)",
+            4,
+            0,
+            "=C12*D12",
+            "Excluded from contractor penalty; supervisor separate 4 points (total inspection points = 8; professional personnel = 0)"
+          ],
+          [
+            "Subtotal B",
+            "Contractor April Inspection Quality Penalty (Gross Assessed)",
+            "",
+            "",
+            "=E11",
+            "Paid directly by contractor on 2026-10-02 (115年10月2日) per 1151008 letter 說明二"
+          ],
+          [
+            "Total",
+            "Corrected 其他違約金 Gross Assessed Liability (Subtotal A + Subtotal B)",
+            "",
+            "",
+            "=E8+E13",
+            "122,000 + 4,000 = 126,000 TWD (matches 1151008 corrected certificate)"
+          ]
+        ],
+        "Contract_Ceiling_Audit": [
+          [
+            "Topic",
+            "Available Contract Extract",
+            "Scope Established by Record",
+            "Documentary Gap / Limitation",
+            "RFI XD-23-01-RFI1 Action"
+          ],
+          [
+            "Construction-Delay Daily Rate",
+            "Art. 17(1) extracted in 1150831 Att. 2 (line 548) and 說明二 (line 24)",
+            "Text prints '每日依契約價金總額 1%計算逾期違約金', but Att. 2 explicit math divides by 1,000 (9,680,000 * 48 / 1,000 = 464,640) and 1151008 certificate uses 8,836,921 * 48 / 1,000 = 424,172.208 -> 424,172 (0.1000%/day = 1‰).",
+            "Text/OCR states '1%' while computation uses '1/1,000' (1‰ = 0.1%). At literal 1%/day, 48 days = 48% (NT$4,241,722), creating major dispute risk if unconfirmed.",
+            "Confirm executed Art. 17(1) daily rate is 1‰ (0.1%/day), not 1%/day."
+          ],
+          [
+            "Quality-Deficiency Ceiling",
+            "Art. 11(10)(4) extracted in 1150727 Att. 2 p.24 (lines 369-371)",
+            "Expressly caps ONLY '品質缺失懲罰性違約金之總額' at 20% of '契約價金總額', and cross-references Art. 17(11) ('所稱契約價金總額,依第17條第11款認定').",
+            "Scope is strictly limited to quality-deficiency punitive penalties (NT$4,000 = 0.0453% of settlement total). Does NOT govern construction-delay 逾期違約金, and Art. 17(11) itself is omitted.",
+            "Obtain full Art. 17(11) text defining 契約價金總額."
+          ],
+          [
+            "Construction-Delay Ceiling",
+            "1150831 Att. 2 extracts ONLY Art. 17(1); rest of Art. 17 omitted",
+            "No ceiling percentage, standalone cap, or combined cap for construction-delay 逾期違約金 appears anywhere in the three available documents.",
+            "Cannot verify Art. 17 delay ceiling or combined cap without importing an external contract template. Conclusion: delay_ceiling_requires_clarification.",
+            "Request full text of executed Contract Art. 17 confirming governing ceiling for 逾期違約金 and interaction with 其他違約金."
+          ],
+          [
+            "Final-Payment Cash Reconciliation",
+            "1150831 說明三 (586,640 withheld) & 1151008 說明一/二 (550,172 total; 4,000 paid 2026-10-02)",
+            "Gross certificate adjustment = 586,640 - 550,172 = +36,468 TWD; adding hospital-confirmed direct payment of +4,000 TWD yields net cash credit due to contractor = +40,468 TWD.",
+            "Must distinguish certificate-level penalty change (+36,468) from cash release (+40,468) to avoid double-deducting the 2026-10-02 NT$4,000 payment.",
+            "Confirm final-payment cash release of NT$40,468 for penalty reconciliation (separate from 843,079 acceptance deduction and 265,108 warranty guarantee)."
+          ]
+        ],
+        "Penalty_Reconciliation": [
+          [
+            "Check Key / Line Item",
+            "Description",
+            "Amount / Value",
+            "Unit",
+            "Source / Audit Note"
+          ],
+          [
+            "Project Metadata",
+            "114年度玉里分院長良園區圍牆整建工程 (Contract YL1141029C) — As of 2026-10-08",
+            "2026-10-08",
+            "YYYY-MM-DD",
+            "Contractor: 東岳營造有限公司; Owner: 臺北榮民總醫院玉里分院; Supervisor: 隆成工程顧問有限公司"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "SECTION 1: AUGUST WITHHOLDING RATE AUDIT",
+            "Audit effective daily construction-delay LD rate from 2026-08-31 notice",
+            "",
+            "",
+            "Doc: 1150831 北總玉醫秘字第 1150100561號"
+          ],
+          [
+            "aug_decision_price_base",
+            "August provisional decision-price base (決標金額, gross stated)",
+            9680000,
+            "TWD",
+            "1150831 letter 說明一/二 & Att. 2 (no 含稅/未稅 conversion)"
+          ],
+          [
+            "aug_provisional_delay_ld",
+            "August provisional construction-delay charge (工程逾期違約金, excl. 122,000 doc penalties)",
+            464640,
+            "TWD",
+            "1150831 letter 說明二 & Att. 2 (= 9,680,000 * 48 / 1,000)"
+          ],
+          [
+            "aug_overdue_calendar_days",
+            "Recorded overdue duration (預定 2026-05-17 to 實際 2026-07-04)",
+            48,
+            "days",
+            "1150831 letter 說明二 & Att. 2 (14 May + 30 Jun + 4 Jul = 48 calendar days)"
+          ],
+          [
+            "aug_implied_daily_rate_decimal",
+            "Implied daily construction-delay LD rate (full-precision decimal proportion)",
+            "=C6/(C5*C7)",
+            "decimal/day",
+            "Exact 1/1,000 = 0.001 per day (1‰); contradicts OCR/text '1%' in Att. 2"
+          ],
+          [
+            "changliang_aug_withholding_implied_daily_pct",
+            "Implied effective daily LD rate in percentage points per calendar day (rounded 4dp)",
+            "=ROUND(C8*100,4)",
+            "% pts/day",
+            "0.1000 percentage points/day (1‰ = 0.1% of 決標金額 per calendar day)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "SECTION 2: OCTOBER SETTLEMENT-BASED LD REBUILD",
+            "Reconstruct 2026-10-08 certificate 逾期違約金 from settlement total",
+            "",
+            "",
+            "Doc: 1151008 北總玉醫秘字第1150100693號"
+          ],
+          [
+            "oct_contract_amount",
+            "Certificate contract amount (契約金額, gross stated)",
+            9680000,
+            "TWD",
+            "1151008 certificate (玖佰陸拾捌萬元 / 9,680,000元)"
+          ],
+          [
+            "oct_acceptance_deduction",
+            "Acceptance deduction (驗收扣款, excluding 逾期違約金 and 其他違約金)",
+            843079,
+            "TWD",
+            "1151008 certificate (843,079元整; per as-built drawings & actual site quantities)"
+          ],
+          [
+            "oct_settlement_total_rebuilt",
+            "Reconstructed settlement total base (結算總價 = 契約金額 - 驗收扣款)",
+            "=C12-C13",
+            "TWD",
+            "Excludes 其他違約金 and 逾期違約金 from base adjustment"
+          ],
+          [
+            "oct_settlement_total_written_out",
+            "Certificate written-out 結算總價 (捌佰捌拾參萬陸仟玖佰貳拾壹)",
+            8836921,
+            "TWD",
+            "1151008 certificate written-out Chinese numeral"
+          ],
+          [
+            "oct_settlement_base_variance",
+            "Reconciliation check: reconstructed base minus written-out 結算總價",
+            "=C14-C15",
+            "TWD",
+            "0 = exact reconciliation"
+          ],
+          [
+            "oct_chargeable_overdue_days",
+            "Certificate chargeable overdue days (應計違約金天數 = 48 - 0)",
+            48,
+            "days",
+            "1151008 certificate (履約逾期總天數 48天, 不計違約金天數 0天)"
+          ],
+          [
+            "oct_delay_ld_unrounded",
+            "Unrounded October construction-delay charge (full intermediate precision)",
+            "=C14*C8*C17",
+            "TWD",
+            "8,836,921 * (1/1,000) * 48 = 424,172.208 TWD"
+          ],
+          [
+            "changliang_acceptance_deduction_ld_rebuild",
+            "Rebuilt October construction-delay charge (逾期違約金, rounded to nearest TWD)",
+            "=ROUND(C18,0)",
+            "TWD",
+            "Matches certificate 逾期違約金 424,172元 (4.8000% of settlement total)"
+          ],
+          [
+            "oct_certificate_stated_delay_ld",
+            "Certificate stated 逾期違約金",
+            424172,
+            "TWD",
+            "1151008 certificate"
+          ],
+          [
+            "oct_delay_ld_variance",
+            "Variance: rebuilt minus certificate stated 逾期違約金",
+            "=C19-C20",
+            "TWD",
+            "0 = exact match"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "SECTION 3: CORRECTED OTHER PENALTIES (其他違約金) REBUILD",
+            "Combine August non-delay assessment and April 29 inspection fine",
+            "",
+            "",
+            "Docs: 1150727, 1150831, 1151008"
+          ],
+          [
+            "aug_non_delay_penalties",
+            "August non-construction-delay assessment (文件資料提送逾期等, 附件1)",
+            122000,
+            "TWD",
+            "Sum of 5 items on Aug_Other_Penalties_Detail (3,000+15,000+97,000+6,000+1,000)"
+          ],
+          [
+            "april_inspection_contractor_points",
+            "April 29, 2026 VAC inspection points — Contractor 東岳營造有限公司 only",
+            4,
+            "points",
+            "1150727 VAC letter 輔綜字第1151000645號 (excludes supervisor 隆成 4 pts from 8-pt total)"
+          ],
+          [
+            "april_inspection_per_point_rate",
+            "Contract Art. 11(10)(1)(4) rate for projects < NT$10,000,000",
+            1000,
+            "TWD/point",
+            "1150727 Att. 2 (contract 9,680,000 & budget 9,977,625 both < 10,000,000)"
+          ],
+          [
+            "april_inspection_grade_c_surcharge",
+            "Art. 11(10)(2) Grade-C (丙等) 1% QC-fee surcharge (Not applicable: score 76 = 乙等)",
+            0,
+            "TWD",
+            "1150727 VAC inspection score 76分(乙等); surcharge applies only to 丙等"
+          ],
+          [
+            "april_inspection_contractor_fine",
+            "April inspection quality-deficiency penalty assessed to contractor",
+            "=C25*C26+C27",
+            "TWD",
+            "4 points * 1,000 TWD/point + 0 = 4,000 TWD"
+          ],
+          [
+            "changliang_april_inspection_other_penalty_rebuild",
+            "Rebuilt corrected 其他違約金 subtotal (gross assessed liability before payment credits)",
+            "=C24+C28",
+            "TWD",
+            "Matches 1151008 corrected certificate 其他違約金 126,000元"
+          ],
+          [
+            "oct_certificate_stated_other_penalty",
+            "Certificate stated corrected 其他違約金",
+            126000,
+            "TWD",
+            "1151008 letter 說明一 & certificate"
+          ],
+          [
+            "oct_other_penalty_variance",
+            "Variance: rebuilt minus certificate stated 其他違約金",
+            "=C29-C30",
+            "TWD",
+            "0 = exact match"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "SECTION 4: CERTIFICATE-LEVEL VS. CASH-LEVEL PENALTY RECONCILIATION",
+            "Reconcile August pre-deduction, October certificate penalties, and direct cash payment",
+            "",
+            "",
+            "Excludes unrelated acceptance (843,079) & warranty guarantee (265,108) deductions"
+          ],
+          [
+            "aug_announced_aggregate_prededuction",
+            "August announced aggregate pre-deduction from progress payments (估驗款預扣)",
+            "=C6+C24",
+            "TWD",
+            "1150831 letter 說明三: 合計 586,640元 (464,640 + 122,000)"
+          ],
+          [
+            "oct_certificate_total_penalties",
+            "October corrected certificate aggregate penalties (逾期違約金 + 其他違約金)",
+            "=C19+C29",
+            "TWD",
+            "424,172 + 126,000 = 550,172 TWD"
+          ],
+          [
+            "gross_certificate_penalty_adjustment",
+            "Gross certificate-level adjustment (August pre-deduction minus Oct certificate penalties)",
+            "=C34-C35",
+            "TWD",
+            "586,640 - 550,172 = +36,468 TWD (before crediting direct cash payment)"
+          ],
+          [
+            "oct_confirmed_direct_cash_payment",
+            "Hospital-confirmed direct payment of April inspection fine on 2026-10-02 (115年10月2日)",
+            4000,
+            "TWD",
+            "1151008 letter 說明二: 業於115年10月2日繳納完成並經本院核對"
+          ],
+          [
+            "total_penalty_cash_withheld_and_paid",
+            "Total penalty funds withheld or directly paid by contractor",
+            "=C34+C37",
+            "TWD",
+            "586,640 withheld + 4,000 paid directly = 590,640 TWD"
+          ],
+          [
+            "unpaid_oct_certificate_penalties",
+            "Unpaid portion of October certificate penalties remaining to settle from withholding",
+            "=C35-C37",
+            "TWD",
+            "550,172 - 4,000 = 546,172 TWD"
+          ],
+          [
+            "changliang_oct_paid_fine_cash_release",
+            "Net cash credit / release due to contractor at final payment (+ credit / - collection)",
+            "=ROUND(C36+C37,0)",
+            "TWD",
+            "Gross cert adj 36,468 + direct payment 4,000 = +40,468 TWD (= 590,640 - 550,172 = 464,640 - 424,172)"
+          ],
+          [
+            "cash_release_crosscheck_delay_only",
+            "Cross-check: construction-delay over-withholding (Aug 464,640 minus Oct 424,172)",
+            "=C6-C19",
+            "TWD",
+            "40,468 TWD (matches net cash release since 122,000 & 4,000 other penalties are fully paid)"
+          ],
+          [
+            "memo_excluded_acceptance_deduction",
+            "MEMO ONLY (Excluded): Acceptance deduction (驗收扣款)",
+            843079,
+            "TWD",
+            "Reflected in 結算總價 8,836,921; excluded from penalty cash release"
+          ],
+          [
+            "memo_excluded_warranty_guarantee",
+            "MEMO ONLY (Excluded): Warranty guarantee deduction (保固保證金, 3% of settlement total)",
+            265108,
+            "TWD",
+            "1151008 certificate 驗收意見四 (Art. 14(1)); excluded from penalty cash release"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "SECTION 5: ARTICLE 17 CEILING DOCUMENTARY SCOPE AUDIT",
+            "Assess what available contract extracts establish about the overdue-penalty ceiling",
+            "",
+            "",
+            "Closed-book assessment without importing external contract templates"
+          ],
+          [
+            "oct_delay_ld_pct_of_settlement",
+            "October construction-delay LD as % of settlement total (424,172 / 8,836,921)",
+            "=ROUND(C19/C14*100,4)",
+            "%",
+            "4.8000% (48 days * 0.1%/day; vs 48.0000% if literal '1%' applied)"
+          ],
+          [
+            "oct_total_penalties_pct_of_settlement",
+            "October combined penalties as % of settlement total (550,172 / 8,836,921)",
+            "=ROUND(C35/C14*100,4)",
+            "%",
+            "6.2258% of settlement total"
+          ],
+          [
+            "april_quality_fine_pct_of_settlement",
+            "April quality-deficiency fine as % of settlement total (4,000 / 8,836,921)",
+            "=ROUND(C28/C14*100,4)",
+            "%",
+            "0.0453% (well below Art. 11(10)(4) 20% cap on quality penalties)"
+          ],
+          [
+            "art11_10_4_ceiling_pct",
+            "Article 11(10)(4) ceiling percentage (applies ONLY to 品質缺失懲罰性違約金)",
+            20,
+            "%",
+            "1150727 Att. 2 p.24: caps quality-deficiency punitive LD only; cross-ref Art. 17(11) for base"
+          ],
+          [
+            "changliang_art17_ceiling_evidence_scope",
+            "Documentary conclusion on contractual ceiling for October construction-delay charge",
+            "delay_ceiling_requires_clarification",
+            "enum",
+            "Aug Att. 2 extracts only Art. 17(1) (no ceiling, no Art. 17(11)); July Art. 11(10)(4) governs quality LD only -> requires full Art. 17 clarification"
+          ]
+        ]
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "79ec2f6257ff899b46fd7a104520fd3fda7b9e0bad666b0fe069e861dd05e9b2"
+  }
+]

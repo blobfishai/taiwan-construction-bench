@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-37-01",
+  "task_sha256": "7c06b14b9203b370120f9fe6f5ab6b0bfe81c4ce96b2ed58ad013ada141d0304",
+  "reviews": [
+    {
+      "task_sha256": "7c06b14b9203b370120f9fe6f5ab6b0bfe81c4ce96b2ed58ad013ada141d0304",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        36,
+        37,
+        35
+      ],
+      "ok": true,
+      "note": "The core task is auditing a contractor's rectification reply against an agency inspection notice with a fixed deadline and deciding whether to close it out, hold it or reject it, which best fits 36. The notice-board content and construction-plan flowchart pages point to 37, and the Contract Article "
+    },
+    {
+      "task_sha256": "7c06b14b9203b370120f9fe6f5ab6b0bfe81c4ce96b2ed58ad013ada141d0304",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All 5 values and the world action were re-derived and match the key. (1) Board duration = 300: Page 5 reads 107年8月13日至108年6月8日, i.e. 2018-08-13 to 2019-06-08, which is a difference of 299 days, or 300 inclusive. The round total also supports the OCR reading. (2) Inspection to deadline = 10: 2018-12-04 to 2018-12-14. (3) Escalation span = 3: in 圖20 on Page 6 the 工務段 faxes its report within 1 hour, "
+    },
+    {
+      "task_sha256": "7c06b14b9203b370120f9fe6f5ab6b0bfe81c4ce96b2ed58ad013ada141d0304",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All 5 checks use rule='records', and the three formulas (inclusive day count, deadline minus inspection date, final minus initial hours) are stated in the prompt and applied correctly. 契約第11條工程品管 is quoted directly from 說明一 of the letter. The flowchart footnote citing 職業安全衛生法施行細則第48條 agrees with that article as I know it. The two staged rule sheets (road signs Arts. 13, 142, 144; noise control Art"
+    },
+    {
+      "task_sha256": "7c06b14b9203b370120f9fe6f5ab6b0bfe81c4ce96b2ed58ad013ada141d0304",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "Authentic supervision work that fits category 37: checking a rectification reply, a notice board and plan pages against an agency letter, then recording a disposition. Difficulty is on the low side, because the prompt gives page numbers, the inclusive convention and every formula, and the wrong enum options are easy to eliminate. It still needs ROC date conversion, noisy OCR reading, recognition o"
+    },
+    {
+      "task_sha256": "7c06b14b9203b370120f9fe6f5ab6b0bfe81c4ce96b2ed58ad013ada141d0304",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No real personal name, national ID, personal phone, home address or bank account appears in either transcript. Personal fields are [REDACTED_*], phones are 03-800-* or 0800-000-000, the e-mail is example.invalid, and 中山路一段515號 is the park headquarters' public address. This is based on text only; I did not see the pixels. Non-blocking: 秉昌營造有限公司 remains on Pages 2, 4 and 6 and as 秉發 in the filename,"
+    },
+    {
+      "task_sha256": "7c06b14b9203b370120f9fe6f5ab6b0bfe81c4ce96b2ed58ad013ada141d0304",
+      "kind": "category",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "categories": [
+        36,
+        37,
+        19
+      ],
+      "ok": true,
+      "note": "The primary task is reviewing inspection deficiencies, rectification deadlines, supporting evidence, and closeout disposition. Construction notice-board compliance and the formal contractor-to-supervisor-to-authority transmittal chain are substantial secondary concerns."
+    },
+    {
+      "task_sha256": "7c06b14b9203b370120f9fe6f5ab6b0bfe81c4ce96b2ed58ad013ada141d0304",
+      "kind": "answers",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "All five oracle answers agree with the staged records. Page 5 gives 2018-08-13 through 2019-06-08, totaling 141 + 159 = 300 inclusive calendar days. The inspection on 2018-12-04 and deadline on 2018-12-14 yield 10 days. Figure 20 gives 1-hour initial fax and 4-hour ministry reporting deadlines, yielding 3 hours. The staged attachment lacks the required formal contractor transmittal and routes repo"
+    },
+    {
+      "task_sha256": "7c06b14b9203b370120f9fe6f5ab6b0bfe81c4ce96b2ed58ad013ada141d0304",
+      "kind": "rule",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "All checks use records. The letter expressly invokes 契約第11條工程品管規定 and requires formal submission of rectification results and photographs through the supervisor. All three arithmetic formulas are correct. The supplied road-sign rules (Articles 13, 142, 144, stated effective 2007-11-01) and noise standards (Articles 2, 6, stated effective 2014-02-05) do not govern these checks. The flowchart cites "
+    },
+    {
+      "task_sha256": "7c06b14b9203b370120f9fe6f5ab6b0bfe81c4ce96b2ed58ad013ada141d0304",
+      "kind": "scope",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "Authentic supervision work requiring cross-document reconciliation, ROC date conversion, deadline calculations, agency identification and a defensible contractual disposition. The task fits construction-plan and notice-board compliance and is solvable despite OCR noise. Units and calculation conventions are explicit. No held-back answer leakage is evident. The supplied checks are discriminative an"
+    },
+    {
+      "task_sha256": "7c06b14b9203b370120f9fe6f5ab6b0bfe81c4ce96b2ed58ad013ada141d0304",
+      "kind": "images",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "No residual real personal names, National IDs, private telephone numbers, residential addresses or private bank accounts were identified in the supplied text or OCR. Synthetic contacts, redaction markers, corporate names and public agency details do not constitute personal PII under the stated criteria. The supplied privacy-gate result reports zero pixel leaks and zero unredacted seals."
+    }
+  ]
+}

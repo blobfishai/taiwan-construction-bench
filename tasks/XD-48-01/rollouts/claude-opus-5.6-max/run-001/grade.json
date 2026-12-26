@@ -1,0 +1,127 @@
+{
+  "task_id": "XD-48-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "workbook",
+  "parts": {
+    "answers": true,
+    "workbook": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": true,
+  "memo_passed": null,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "alc_panel_settlement_deduction_twd": {
+        "passed": true,
+        "expected": 114072,
+        "got": 114072,
+        "type": "integer"
+      },
+      "east_drain_omission_direct_deduction_twd": {
+        "passed": true,
+        "expected": 578406,
+        "got": 578406,
+        "type": "integer"
+      },
+      "fence_prorated_settlement_deduction_twd": {
+        "passed": true,
+        "expected": 13435,
+        "got": 13435,
+        "type": "integer"
+      },
+      "indirect_and_tax_cascaded_deduction_twd": {
+        "passed": true,
+        "expected": 140118,
+        "got": 140118,
+        "type": "integer"
+      },
+      "changliang_settlement_contract_mechanism": {
+        "passed": true,
+        "expected": "art3_actual_quantity_and_prorated_settlement",
+        "got": "art3_actual_quantity_and_prorated_settlement",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 17,
+    "distinct_cited_files": [
+      "03.工程契約_redacted.txt",
+      "1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+      "1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+      "長良-工程結算書.pdf"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "alc_panel_settlement_deduction_twd": true,
+      "east_drain_omission_direct_deduction_twd": true,
+      "fence_prorated_settlement_deduction_twd": true,
+      "indirect_and_tax_cascaded_deduction_twd": true,
+      "changliang_settlement_contract_mechanism": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": true,
+    "totals_not_calculated": [],
+    "formula_count": 333,
+    "min_formulas": 0,
+    "error_cells": [],
+    "matched_live_formulas": {
+      "alc_panel_settlement_deduction_twd": true,
+      "east_drain_omission_direct_deduction_twd": true,
+      "fence_prorated_settlement_deduction_twd": true,
+      "indirect_and_tax_cascaded_deduction_twd": true
+    },
+    "matched_any_cell": {
+      "alc_panel_settlement_deduction_twd": true,
+      "east_drain_omission_direct_deduction_twd": true,
+      "fence_prorated_settlement_deduction_twd": true,
+      "indirect_and_tax_cascaded_deduction_twd": true
+    },
+    "labeled_row_matches": {
+      "alc_panel_settlement_deduction_twd": true,
+      "east_drain_omission_direct_deduction_twd": true,
+      "fence_prorated_settlement_deduction_twd": true,
+      "indirect_and_tax_cascaded_deduction_twd": true
+    },
+    "require_labeled_rows": true,
+    "live_formula_hits": 4,
+    "min_live_formula_hits_required": 2,
+    "computed_checks_count": 4,
+    "live_formula_ratio": 1.0
+  },
+  "memo": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

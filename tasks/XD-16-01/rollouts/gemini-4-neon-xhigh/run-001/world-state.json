@@ -1,0 +1,35 @@
+{
+  "task_id": "XD-16-01",
+  "view_id": "view_a",
+  "as_of_date": "2026-01-12",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "00743926cc1e44a11dda4437e8f7f2cba6299278b4e1467f505811f57ef0bad6",
+  "visible_count": 2,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+    "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx"
+  ],
+  "opened_count": 2,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [
+    {
+      "rfi_id": "XD-16-01-RFI1",
+      "subject": "長良園區圍牆整建工程東面牆配電設備及地下管線與柱基礎地樑介面釋疑",
+      "recipient_role": "supervisor",
+      "ruling_code": "HOLD_FOR_INTERFACE_VERIFICATION",
+      "rationale": "依據東岳營造有限公司115年1月8日（2026-01-08）鑫榮圍字第1150108001號函及隆成工程顧問有限公司115年1月12日（2026-01-12）115隆（長良）字第1150112001號函（依據115年1月8日現勘決議，距114年12月19日開工歷經20日曆天；收發函間隔4日曆天）：說明二（六）雖載明「配電設備經現勘，其地下管線不為廠商施工路徑中，是謂無影響」，然屬定性路徑判斷，文件尚欠缺管線埋深、平面座標、標準GL高程及柱基礎與地樑底標高資料。另依說明二（一）、（二）、（三），本案仍須依現況測量調整GL，圍牆板材統一採用水平齊高而柱基礎深及地樑埋入將因地形而變化，且方格網法僅供核實現場土方與整地平衡，不能取代地下管線定位。為於東面牆基礎開挖前完成介面核對，特提本釋疑申請提供或確認：(1)東面牆配電設備既有地下管線竣工圖／探測平面位置與埋深標高；(2)整地後東面牆沿線基準GL現況測量成果；(3)隨地形變化之柱基礎底標高及地樑埋深剖面，俾利將管線位置與現況測量及地樑埋深套核確認水平與垂直淨距無虞後再行開挖。"
+    }
+  ],
+  "submittal_dispositions": [],
+  "calc_calls": 3,
+  "submitted": true,
+  "has_workpaper_xlsx": true,
+  "tool_calls_used": 17,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

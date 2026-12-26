@@ -1,0 +1,119 @@
+{
+  "task_id": "XD-24-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "workbook",
+  "parts": {
+    "answers": true,
+    "workbook": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": true,
+  "memo_passed": null,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "changliang_jan08_request_jan12_reply_register": {
+        "passed": true,
+        "expected": "鑫榮圍字第1150108001號 → 115隆（長良）字第1150112001號",
+        "got": "鑫榮圍字第1150108001號 → 115隆（長良）字第1150112001號",
+        "type": "enum"
+      },
+      "changliang_site_query_reply_elapsed_days": {
+        "passed": true,
+        "expected": 4,
+        "got": 4,
+        "type": "integer"
+      },
+      "changliang_southeast_staging_authorized_m2": {
+        "passed": true,
+        "expected": 450,
+        "got": 450,
+        "type": "integer"
+      },
+      "changliang_excavation_evidence_followup": {
+        "passed": true,
+        "expected": "施工廠商提方格網土方計算式，供設計單位核實",
+        "got": "施工廠商提方格網土方計算式，供設計單位核實",
+        "type": "enum"
+      },
+      "changliang_ditch_wire_joint_disposition": {
+        "passed": true,
+        "expected": "水溝不予施作，刺絲網併圍牆工程施工整理",
+        "got": "水溝不予施作，刺絲網併圍牆工程施工整理",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 21,
+    "distinct_cited_files": [
+      "1150108-1150108001號-有關工程現況問題釋疑.docx",
+      "1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "changliang_jan08_request_jan12_reply_register": true,
+      "changliang_site_query_reply_elapsed_days": true,
+      "changliang_southeast_staging_authorized_m2": true,
+      "changliang_excavation_evidence_followup": true,
+      "changliang_ditch_wire_joint_disposition": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": true,
+    "totals_not_calculated": [],
+    "formula_count": 20,
+    "min_formulas": 0,
+    "error_cells": [],
+    "matched_live_formulas": {
+      "changliang_site_query_reply_elapsed_days": true,
+      "changliang_southeast_staging_authorized_m2": true
+    },
+    "matched_any_cell": {
+      "changliang_site_query_reply_elapsed_days": true,
+      "changliang_southeast_staging_authorized_m2": true
+    },
+    "labeled_row_matches": {
+      "changliang_site_query_reply_elapsed_days": true,
+      "changliang_southeast_staging_authorized_m2": true
+    },
+    "require_labeled_rows": true,
+    "live_formula_hits": 2,
+    "min_live_formula_hits_required": 1,
+    "computed_checks_count": 2,
+    "live_formula_ratio": 1.0
+  },
+  "memo": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

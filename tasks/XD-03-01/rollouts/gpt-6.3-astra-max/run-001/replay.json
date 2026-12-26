@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 26,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-03-01",
+    "view_id": "view_a",
+    "as_of_date": "2025-12-04",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "ea7798f87b7afffc1612fac73058ba342651cc91eb520d018832bb1006ed68bc",
+    "visible_count": 3,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/02.投標須知_redacted.txt",
+      "drive/2025-12-04_決標公告_redacted.txt",
+      "drive/公開招標_redacted.txt"
+    ],
+    "opened_count": 3,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-03-01-RFI1",
+        "subject": "YL1141029C 長良園區圍牆整建工程第二次招標｜請確認押標金轉履約保證金依據及減收資格，並提供繳款憑證",
+        "recipient_role": "AGENCY_PM",
+        "ruling_code": "hold_for_reconciliation",
+        "rationale": "致臺北榮民總醫院玉里分院秘書室工程組，請會同出納書面查復。2025-12-04 決定暫緩結案（hold_for_reconciliation）。本案於 2025-11-27 決標予東岳營造有限公司。按決標公告總額新臺幣 9,680,000 元及投標須知第 39 點之 10% 計，未減收履約保證金為 968,000 元。若公開招標公告及第 32 點之定額押標金 498,880 元全額獲准轉抵，應補 469,120 元。試算無從證實實收、轉抵或逾期。\n一、請確認契約計算基礎、押標金原繳形式與實收額、是否申請及核准轉換、核准日期及實際抵充金額，附原標封繳納證明或保證文件、轉抵核簽及轉帳紀錄。若採銀行書面連帶保證或不可撤銷擔保信用狀，請附第 39 點所定審核接受紀錄及效期證明。\n二、決標公告所載中小企業身分不能證明金質獎資格。請依第 34、41 點分別確認押標金及履約保證金是否適用公共工程金質獎得獎優良廠商減收 50%，附各該時點有效名單或得獎證明及核定減收金額，若另有依據亦請列明。\n三、請核明第 43 點自決標次日起 7 個工作天之實際截止日、核定應繳額、已抵額及餘額。請附原繳及補繳之日期、金額、收據或匯款憑證與院方入帳明細，或替代擔保文件及審核接受紀錄。若尚未辦妥，請敘明待辦事項。俟核對足額及時繳納或提供擔保後再結案。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 3,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  }
+}

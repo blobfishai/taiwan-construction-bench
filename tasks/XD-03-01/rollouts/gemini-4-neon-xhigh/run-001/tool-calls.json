@@ -1,0 +1,557 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "aeba1d66382d34a78fc35fd077091b368d016e06b905bcda035dacf23e90e254"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "15c817135bc6e0b538c0fc6dfe9693a2f632c26232d042c084ed9360a84ea3da"
+  },
+  {
+    "seq": 3,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 4,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "71a55cde8026294c5b7bb86ca0988387ac174eaf69e3f4ab487e02ef7c48d5a9"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2025-12-04_決標公告_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "693d1f369513461163b328f0b19c1db10285fd73e2c082a3a1d5e0598404297c"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02.投標須知_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "21c3345c670ed9a239ac26a4c3a98fd9ebf3b3e43e2b4c11d5f5a0a25b872c2d"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標_redacted.txt",
+      "limit": 200,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e4495ba46c2b788f997e8f4320cc8016ef0969db1f095eb6f115e11894bb2b52"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2025-12-04_決標公告_redacted.txt",
+      "limit": 200,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "be403869391ee20660fbda75ae33aaacc5762297e1a25c1ac181973a73a0cbad"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02.投標須知_redacted.txt",
+      "limit": 200,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2490ab786a3edb9adb55c3c55e290ffbfe014232dde8930587624fa6e1e715a1"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/公開招標_redacted.txt",
+      "limit": 80,
+      "offset": 110
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bbfbbadaf4f784e0df3dc24cdbe004b2b056d9d1ac0961658710b05950ecd255"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/2025-12-04_決標公告_redacted.txt",
+      "limit": 80,
+      "offset": 110
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bc63afc3dde202d97a5edf5d22701cf16d11af9ae2adc9e954363fd6ef08e936"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02.投標須知_redacted.txt",
+      "limit": 80,
+      "offset": 110
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "349ce27b70d8f01215a11cce2bb45eff616187139b69f0b8f7a72e053f4e0261"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02.投標須知_redacted.txt",
+      "limit": 80,
+      "offset": 190
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3e439708275bc94795055a20fac05c26ddc5dab55438406f8d223ba756d4a646"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02.投標須知_redacted.txt",
+      "limit": 80,
+      "offset": 270
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6d6d26ade0ad13c66b999aefbc7601ff2d1a79ba2645b627b4d63fdf748ac7a3"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02.投標須知_redacted.txt",
+      "limit": 80,
+      "offset": 350
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2c4f37f1369c07c2206845f729842b58cfd1a0dfbdfa34f44bab2d0a874e5f67"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02.投標須知_redacted.txt",
+      "limit": 80,
+      "offset": 430
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "53d3a3e3803371583c1329c28f41489af6108150239b845bc41613632be92ea9"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02.投標須知_redacted.txt",
+      "limit": 80,
+      "offset": 510
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7eeab5129515cddc32a0bf4042b37b5080856d6b40c56bb27ea7102934de41d0"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02.投標須知_redacted.txt",
+      "limit": 80,
+      "offset": 590
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2fdbfc3b8a1ececb73637eee1519f5dc73aa654e64481a3de0347bef2bd03e59"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02.投標須知_redacted.txt",
+      "limit": 80,
+      "offset": 670
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3e9def8bc42f1e9a58e618b2d883f513b7e032cfa38397756ae0c4923305f1d6"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02.投標須知_redacted.txt",
+      "limit": 80,
+      "offset": 750
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "37485f9a1ea7e5a2ca47f70c1d4363f61dc9535711df4d9ceaaea6880ae17b3d"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02.投標須知_redacted.txt",
+      "limit": 80,
+      "offset": 830
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6fadea729937ef6755ae42e7c2c91923c618315516162460707b5001ccc0f13f"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02.投標須知_redacted.txt",
+      "limit": 80,
+      "offset": 910
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0ce570ca002e34972420a1d55406744b64a18b805b04a9de5a1571d5583f3805"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/02.投標須知_redacted.txt",
+      "limit": 80,
+      "offset": 990
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4426d227b3406f3c13dcccb5f58f6f16fa5073a362f6aa6cff2610984c9b0a70"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "有效"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bfb5a2e0ea2f4bd20062a382f7a71ba2bf5414354483d164d25d39e10b7e1fd3"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "押標金"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "500ff51c1355706aed175936c4f6541187b9266adb2dacac86cd2abf22e851fc"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "履約保證金"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "799590b926120be806f16626e466b4e0d7150de53afd9ec62647182da0840457"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "優良"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ebaf973810db5074299e7403981014c372f39e35219eef348f3b192df7f9e237"
+  },
+  {
+    "seq": 29,
+    "tool": "python_calc",
+    "arguments": {
+      "code": "budget = 9977625\nbase_price = 9913250\naward_price = 9680000\nbid_bond_full = 498880\nperf_bond_rate = 0.10\nperf_bond_full = award_price * 10 // 100\nbalance_full = perf_bond_full - bid_bond_full\n\n# Also check 50% preferential scenarios for discussion in memo\nperf_bond_50 = perf_bond_full // 2\nbid_bond_50 = bid_bond_full // 2\nbalance_if_full_bid_to_50_perf = perf_bond_50 - bid_bond_full\nbalance_if_50_bid_to_50_perf = perf_bond_50 - bid_bond_50\n\n# Check 80% base price threshold for 差額保證金\neighty_pct_base = base_price * 80 / 100\nratio_to_base = award_price / base_price\n\n# Check 60 + 30 days and exact dates from 2025-11-27\nfrom datetime import date, timedelta\nopening_date = date(2025, 11, 27)\nbid_valid_end = opening_date + timedelta(days=60)\nbank_guar_end = opening_date + timedelta(days=90)\n# Check 7 working days from 2025-11-27 (dec 4 is 5 working days after Nov 27: Nov 28, Dec 1, 2, 3, 4; 7 working days is Dec 8)\n# Let's print calendar days & weekdays\nprint(\"perf_bond_full:\", perf_bond_full)\nprint(\"balance_full:\", balance_full)\nprint(\"perf_bond_50:\", perf_bond_50)\nprint(\"bid_bond_50:\", bid_bond_50)\nprint(\"balance_if_full_bid_to_50_perf:\", balance_if_full_bid_to_50_perf)\nprint(\"balance_if_50_bid_to_50_perf:\", balance_if_50_bid_to_50_perf)\nprint(\"eighty_pct_base:\", eighty_pct_base, \"ratio_to_base:\", round(ratio_to_base, 6))\nprint(\"bid_valid_end:\", bid_valid_end, \"bank_guar_end:\", bank_guar_end)\nfor i in range(1, 13):\n    d = opening_date + timedelta(days=i)\n    print(f\"+{i}d: {d} ({d.strftime('%A')})\")\n"
+    },
+    "ok": false,
+    "error": "calc_error:empty_expression",
+    "output_sha256": "c4a242c03053d6548a21194d56750a55d8a327f113ab205f4d5270a5af0d2266"
+  },
+  {
+    "seq": 30,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "9680000 * 10 // 100 - 498880"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b9420ec00e961aa41ba8c49b0cf09ff76a2b0c1295077b432d7123971a3065f4"
+  },
+  {
+    "seq": 31,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "60 + 30"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "93abdf9511480e1a693d57c715ae85353eb757bdbb91f582a8c6d603bbcd7d67"
+  },
+  {
+    "seq": 32,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(9680000 * 10 // 100, 9680000 * 10 // 100 // 2, 498880 // 2, 9680000 * 10 // 100 // 2 - 498880 // 2, 9680000 * 10 // 100 // 2 - 498880, 9913250 * 80 / 100, 9680000 / 9913250)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7a8d31c5fdbbb89bc6a28e820cc27486890c79044760356603a5f572a4d1fd3b"
+  },
+  {
+    "seq": 33,
+    "tool": "rfi_submit",
+    "arguments": {
+      "body": "主旨：請確認「114年度玉里分院長良園區圍牆整建工程（案號：YL1141029C）」押標金轉作履約保證金基準、減收資格適用性及實際繳納憑證（RFI編號：XD-03-01-RFI1）\n\n截至審查基準日 2025-12-04（114/12/04，決標公告日），本案決標日為 2025-11-27（114/11/27），依投標須知第43點規定履約保證金繳納期限為決標次日起 7 個工作天內（即 2025-12-08）。因現有檔案僅含公開招標公告、投標須知及決標公告，尚無實際繳款或機關審核轉充憑證，本案保證金審查暫列「暫緩結案待對帳（hold_for_reconciliation）」，謹請採購及出納承辦單位惠予確認並提供下列事項與佐證文件：\n\n一、押標金原繳納內容及轉作履約保證金基準確認：\n1. 請確認得標廠商「東岳營造有限公司」（丙等綜合營造業，證號綜丙X字第 B90001-000號）原繳納押標金之實際金額（全額新臺幣 498,880 元或減收 50% 之 249,440 元）、繳納形式（現金、金融機構本支票、銀行書面連帶保證等）及現金繳納管道（限玉里分院出納或匯款／轉帳至土地銀行玉里分行帳號 ACCT-REDACTED；公開招標公告已載明尚未提供線上繳納且投標須知第36點規定現場不收現金）。\n2. 如廠商申請以押標金轉換為履約保證金，請確認廠商申請紀錄及機關依投標須知第39點已勾選條款辦理審核接受之核准文件；倘原押標金或履約保證金係以銀行書面連帶保證或不可撤銷擔保信用狀繳納，併請確認銀行債信與履約紀錄審核結果，以及原押標金保證期（依第24點及第35點為開標後 60＋30＝90 日曆天）是否已依第42點補足或換發至契約最後施工期限（預估 2026-05-17）後 90 日以上。\n\n二、押標金及履約保證金減收資格（公共工程金質獎）查核：\n決標公告雖載明東岳營造有限公司為中小企業（且員工總人數未超過 100 人），惟投標須知第34點及第41點僅勾選「行政院公共工程委員會公共工程金質獎之得獎廠商，減收原應繳額度之 50%」，未勾選其他獎項，且未填列全球化廠商、營造業法第51條優良營造業或第40點其他廠商連帶保證減收規定。中小企業身分本身不得作為減收依據。請提供政府電子採購網「優良廠商名單／有效名單列表」查核截圖或佐證，確認東岳營造有限公司是否具現行有效之公共工程金質獎得獎廠商資格，及本案是否適用 50% 減收。\n\n三、實際收款、差額補繳及對帳憑證：\n依決標公告總決標金額新臺幣 9,680,000 元（含稅口徑）及投標須知第39點契約金額 10% 核算，未減收前全額履約保證金為新臺幣 968,000 元；若以全額固定押標金 498,880 元全額轉充，理論應補繳差額為新臺幣 469,120 元（若經確認具金質獎減收 50% 資格，則減收後履約保證金為 484,000 元，視原實繳押標金為 498,880 元或 249,440 元而分別為溢繳應退 14,880 元或應補繳 234,560 元）。上述依招標文件核算之金額僅屬試算基準，尚非已繳納證明。請檢附原押標金繳納憑證（出納收據、銀行匯款收執聯或保證書）及履約保證金補足／轉充入帳憑證，俾憑於 2025-12-08 期限屆滿前完成審查結案。",
+      "rfi_id": "XD-03-01-RFI1",
+      "subject": "114年度玉里分院長良園區圍牆整建工程（YL1141029C）押標金轉作履約保證金基準、減收資格與繳納憑證確認"
+    },
+    "ok": false,
+    "error": "missing_required_rfi_fields: required=[subject, recipient_role, ruling_code, rationale], optional=[rfi_id]",
+    "output_sha256": "20f01da561216d43e7c260b9185654291e5e4191b7e153fa4c128fd660667f23"
+  },
+  {
+    "seq": 34,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rationale": "截至審查基準日 2025-12-04（114/12/04，決標公告日），本案「114年度玉里分院長良園區圍牆整建工程（YL1141029C）」決標日為 2025-11-27（114/11/27），依投標須知第43點規定履約保證金繳納期限為決標次日起 7 個工作天內（即 2025-12-08）。因現有招標及決標檔案尚無實際收款、押標金擔保形式、機關審核轉充核准或公共工程金質獎有效名單查核紀錄，招標文件試算金額不能等同已繳納證明，且期限尚未屆滿亦無違約事實，故本案保證金審查裁定暫緩結案待對帳（hold_for_reconciliation），並提出 RFI 請求確認以下事項：\n\n一、押標金原繳納內容及轉作履約保證金基準確認：\n1. 請確認得標廠商「東岳營造有限公司」原繳納押標金之實際金額（全額新臺幣 498,880 元或減收 50% 之 249,440 元）、擔保形式（現金、銀行本支票、銀行書面連帶保證等）及現金繳納管道（限玉里分院出納現金繳納或匯款／轉帳至土地銀行玉里分行帳號 ACCT-REDACTED；公開招標公告載明尚未提供線上繳納押標金，且投標須知第36點明定現場不收現金）。\n2. 如廠商擬將押標金轉作履約保證金，請提供廠商轉換申請文件及機關依投標須知第39點已勾選條款辦理審核接受之紀錄；倘涉及銀行書面連帶保證或不可撤銷擔保信用狀，併請確認銀行債信與履約紀錄審核結果，以及原押標金保證期（依第24點開標後 60 日加第35點延長 30 日，共 90 日曆天）是否已依第42點補足或換發至契約最後施工期限（預估 2026-05-17）後 90 日以上。\n\n二、押標金及履約保證金減收資格（公共工程金質獎）查核：\n決標公告雖揭露東岳營造有限公司為中小企業（且雇用員工總人數未超過 100 人），惟投標須知第34點及第41點僅勾選「行政院公共工程委員會公共工程金質獎之得獎廠商，減收原應繳額度之 50%」，未勾選其他獎項，亦未填列全球化廠商、營造業法第51條優良營造業或第40點其他廠商履約及賠償連帶保證之減收規定；中小企業身分本身並非減收依據。請提供於政府電子採購網「優良廠商名單／有效名單列表」查核之佐證紀錄，確認東岳營造有限公司是否具備有效公共工程金質獎得獎廠商資格及是否適用減收 50%。\n\n三、實際繳款、差額補繳與入帳憑證：\n依決標公告總決標金額新臺幣 9,680,000 元（含稅口徑，不另加減營業稅）及投標須知第39點契約金額 10% 計算，未減收前全額履約保證金為新臺幣 968,000 元；若以全額固定押標金 498,880 元全額轉作履約保證金，未減收前尚須補繳差額為新臺幣 469,120 元（若經確認具金質獎減收 50% 資格，減收後履約保證金為 484,000 元，視原實繳押標金為 498,880 元或 249,440 元分別為溢繳應退 14,880 元或應補繳 234,560 元）。請提供原押標金繳納單據（出納收據、匯款／轉帳收執聯或保證書）及履約保證金差額補繳／轉充入帳憑證，俾憑於 2025-12-08 前完成保證金對帳結案。",
+      "recipient_role": "臺北榮民總醫院玉里分院秘書室工程組（採購團隊／Hospital Procurement Team）",
+      "rfi_id": "XD-03-01-RFI1",
+      "ruling_code": "hold_for_reconciliation",
+      "subject": "114年度玉里分院長良園區圍牆整建工程（YL1141029C）押標金轉作履約保證金基準、減收資格與繳納憑證確認"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d3779f5a5af74c9982da493dc50722bfecbe2c96fb17504e36d252eb43ab8d3e"
+  },
+  {
+    "seq": 35,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[3 + 31 + 26, 3 + 31 + 31 + 25, 13 + 31 + 28 + 31 + 30 + 17, 14 + 30 + 31 + 15]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c757533ea345a49ee6f5fe4454e6c6e6ef36fa8dbe918e86ea1572826c9b455a"
+  },
+  {
+    "seq": 36,
+    "tool": "submit_final",
+    "arguments": {
+      "citations": [
+        {
+          "file": "drive/02.投標須知_redacted.txt",
+          "quote": "二十四、 投標文件有效期：自投標時起至開標後 60 日止。"
+        },
+        {
+          "file": "drive/02.投標須知_redacted.txt",
+          "quote": "標金有效期，依第 35 點辦理。"
+        },
+        {
+          "file": "drive/02.投標須知_redacted.txt",
+          "quote": "■(1)一定金額：新台幣 49 萬 8,880 元。"
+        },
+        {
+          "file": "drive/02.投標須知_redacted.txt",
+          "quote": "三十五、 押標金有效期(無押標金者免填)：廠商以銀行開發或保兌之不可撤銷\n擔保信用狀、銀行之書面連帶保證或保險公司之保證保險單繳納押標\n金者，除招標文件另有規定外，其有效期應較招標文件規定之報價有\n效期長 30 日。上開有效期，機關洽廠商延長投標文件有效期者，其\n押標金之有效期應隨辦理延長。"
+        },
+        {
+          "file": "drive/02.投標須知_redacted.txt",
+          "quote": "三十六、 押標金繳納期限：截止投標期限前繳納(繳納證明放置標封內，現場\n不收現金)。"
+        },
+        {
+          "file": "drive/02.投標須知_redacted.txt",
+          "quote": "至 玉里分 院出納 03-800-0100€00 繳 納後， 並取\n繳 納單據 置於標封 內 。"
+        },
+        {
+          "file": "drive/02.投標須知_redacted.txt",
+          "quote": "(2) 投 標 廠 商 於 規 定 投 標 截 止 期 限 前 至 各 金 融 機 構 辦\n理匯款或以金融機構轉帳繳納押標金，其繳納資\n料 如下：\n戶 名︰臺 北榮民總 醫院作 業基金玉 里分院\n金 融機構 ：土地銀 行玉里 分行\n代 號：0050197\n帳 號：ACCT-REDACTED\n(3) 匯 款 或 存 款 之 客 戶 收 執 聯 或 繳 納 憑 據 由 廠 商 投 入\n標 封內供 審標用。"
+        },
+        {
+          "file": "drive/02.投標須知_redacted.txt",
+          "quote": "三十九、 履約保證金金額([REDACTED_PERSON]填)：一定 金額：                  ；■契 約金額\n之 一定比 率： 10      %。\n■ 廠商如以銀行之書面連帶保證或開發或保兌之不可撤銷擔保信用\n狀繳納履約保證金者，機關得視該銀行之債信、過去履行連帶保證\n之紀錄等，經機關審核後始予接受。廠商以押標金轉換為履約保證\n金時，亦同。"
+        },
+        {
+          "file": "drive/02.投標須知_redacted.txt",
+          "quote": "■ 行政院 公共工程 委員會 公共工程 金質獎 之得獎廠 商，減 收原\n應 繳額度 之 50%。"
+        },
+        {
+          "file": "drive/02.投標須知_redacted.txt",
+          "quote": "四十三、 履約保證金繳納期限(無履約保證金者免填)：履約保險金之繳納期限\n於決標次日起 7 個工作天內。"
+        },
+        {
+          "file": "drive/公開招標_redacted.txt",
+          "quote": "截止投標             114/11/27 11:00\n開標時間             114/11/27 14:00"
+        },
+        {
+          "file": "drive/公開招標_redacted.txt",
+          "quote": "是否須繳納押標金         是，尚未提供廠商線上繳納押標金"
+        },
+        {
+          "file": "drive/公開招標_redacted.txt",
+          "quote": "押標金額度：新台幣49萬8,880元"
+        },
+        {
+          "file": "drive/2025-12-04_決標公告_redacted.txt",
+          "quote": "廠商名稱       東岳營造有限公司"
+        },
+        {
+          "file": "drive/2025-12-04_決標公告_redacted.txt",
+          "quote": "是否為中小企業    是"
+        },
+        {
+          "file": "drive/2025-12-04_決標公告_redacted.txt",
+          "quote": "雇用員工總人數是 否\n否超過100人"
+        },
+        {
+          "file": "drive/2025-12-04_決標公告_redacted.txt",
+          "quote": "資 決標日期              114/11/27"
+        },
+        {
+          "file": "drive/2025-12-04_決標公告_redacted.txt",
+          "quote": "決標公告日期            114/12/04"
+        },
+        {
+          "file": "drive/2025-12-04_決標公告_redacted.txt",
+          "quote": "總決標金額           9,680,000元"
+        }
+      ],
+      "verdict": {
+        "changliang_wall_bank_security_term_days": 90,
+        "changliang_wall_cash_lodgement_channel_review": "cashier_and_remittance",
+        "changliang_wall_dec04_security_closeout": "hold_for_reconciliation",
+        "changliang_wall_full_face_transfer_balance_twd": 469120,
+        "citations": [
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "二十四、 投標文件有效期：自投標時起至開標後 60 日止。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "標金有效期，依第 35 點辦理。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "■(1)一定金額：新台幣 49 萬 8,880 元。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "三十五、 押標金有效期(無押標金者免填)：廠商以銀行開發或保兌之不可撤銷\n擔保信用狀、銀行之書面連帶保證或保險公司之保證保險單繳納押標\n金者，除招標文件另有規定外，其有效期應較招標文件規定之報價有\n效期長 30 日。上開有效期，機關洽廠商延長投標文件有效期者，其\n押標金之有效期應隨辦理延長。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "三十六、 押標金繳納期限：截止投標期限前繳納(繳納證明放置標封內，現場\n不收現金)。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "至 玉里分 院出納 03-800-0100€00 繳 納後， 並取\n繳 納單據 置於標封 內 。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "(2) 投 標 廠 商 於 規 定 投 標 截 止 期 限 前 至 各 金 融 機 構 辦\n理匯款或以金融機構轉帳繳納押標金，其繳納資\n料 如下：\n戶 名︰臺 北榮民總 醫院作 業基金玉 里分院\n金 融機構 ：土地銀 行玉里 分行\n代 號：0050197\n帳 號：ACCT-REDACTED\n(3) 匯 款 或 存 款 之 客 戶 收 執 聯 或 繳 納 憑 據 由 廠 商 投 入\n標 封內供 審標用。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "三十九、 履約保證金金額([REDACTED_PERSON]填)：一定 金額：                  ；■契 約金額\n之 一定比 率： 10      %。\n■ 廠商如以銀行之書面連帶保證或開發或保兌之不可撤銷擔保信用\n狀繳納履約保證金者，機關得視該銀行之債信、過去履行連帶保證\n之紀錄等，經機關審核後始予接受。廠商以押標金轉換為履約保證\n金時，亦同。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "■ 行政院 公共工程 委員會 公共工程 金質獎 之得獎廠 商，減 收原\n應 繳額度 之 50%。"
+          },
+          {
+            "file": "drive/02.投標須知_redacted.txt",
+            "quote": "四十三、 履約保證金繳納期限(無履約保證金者免填)：履約保險金之繳納期限\n於決標次日起 7 個工作天內。"
+          },
+          {
+            "file": "drive/公開招標_redacted.txt",
+            "quote": "截止投標             114/11/27 11:00\n開標時間             114/11/27 14:00"
+          },
+          {
+            "file": "drive/公開招標_redacted.txt",
+            "quote": "是否須繳納押標金         是，尚未提供廠商線上繳納押標金"
+          },
+          {
+            "file": "drive/公開招標_redacted.txt",
+            "quote": "押標金額度：新台幣49萬8,880元"
+          },
+          {
+            "file": "drive/2025-12-04_決標公告_redacted.txt",
+            "quote": "廠商名稱       東岳營造有限公司"
+          },
+          {
+            "file": "drive/2025-12-04_決標公告_redacted.txt",
+            "quote": "是否為中小企業    是"
+          },
+          {
+            "file": "drive/2025-12-04_決標公告_redacted.txt",
+            "quote": "雇用員工總人數是 否\n否超過100人"
+          },
+          {
+            "file": "drive/2025-12-04_決標公告_redacted.txt",
+            "quote": "資 決標日期              114/11/27"
+          },
+          {
+            "file": "drive/2025-12-04_決標公告_redacted.txt",
+            "quote": "決標公告日期            114/12/04"
+          },
+          {
+            "file": "drive/2025-12-04_決標公告_redacted.txt",
+            "quote": "總決標金額           9,680,000元"
+          }
+        ]
+      },
+      "deliverable_markdown_chars": 7040,
+      "deliverable_markdown_sha256": "f41af0bbd8979fa61b9d83012457b95f3797e1c685080f11e2611cb6c899f019"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "33d5052622fdacf2b44741696edf48c348cc16a7949fcaf7c5d29eea202ea8aa"
+  }
+]

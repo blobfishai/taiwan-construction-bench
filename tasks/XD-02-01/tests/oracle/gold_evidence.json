@@ -1,12 +1,112 @@
 {
-  "site_superintendent_mandatory": [
+  "shanfeng_july_supplier_qualification_substitution": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+      "quote": "廠商名稱      東岳營造有限公司"
+    },
+    {
+      "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+      "quote": "不含施工"
+    },
+    {
+      "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+      "quote": "廠商名稱      東岳營造有限公司"
+    },
+    {
+      "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+      "quote": "正盛工業股份有限公司"
+    },
+    {
+      "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "quote": "五、除招標文件另有允許投標廠商應符合之資格之一部分,得以分包廠商就其分包部分具有代替外,投標廠商之全部或部分資格不得以分包廠商就其分包部分代替。"
+    },
+    {
+      "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "quote": "六、招標文件中若允許投標廠商應符合之資格之一部分,得以分包廠商就其分包部分代替,則投標廠商於得標後不得變更分包廠商,但有特殊情形必須變更者,以不低於原分包廠商就其分包之資格,並經本機關同意者為限。"
     }
   ],
-  "qc_staffing_min_fulltime_engineers": [
+  "shanfeng_builder_credentials_opening_treatment": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "quote": "投標廠商資格詳招標公告及投標時各行業應繳驗之證件(如附件1)影印本須與原件相符。"
+    },
+    {
+      "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "quote": "三、除機關於招標文件規定可補正者外,本採購不允許廠商於投標後補正任何文件。"
+    },
+    {
+      "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "quote": "三、參加投標廠商之投標文件於開標時發現有下列情形之一者,視為無效:\n(一)未依第二節規定檢附資格文件或經審查不合格者。"
+    }
+  ],
+  "shanfeng_prechange_cap_screen_basis_gap": [
+    {
+      "file": "drive/3.預算彙整總表.pdf",
+      "quote": "原契約金額                                    19,946,561.00"
+    },
+    {
+      "file": "drive/3.預算彙整總表.pdf",
+      "quote": "(1)契約簽訂後預算(發包)金額                         19,701,000.00"
+    },
+    {
+      "file": "drive/3.預算彙整總表.pdf",
+      "quote": "(10 )本次變更後契約總金額(元)【(1)+(9)】              20,407,785.00"
+    }
+  ],
+  "shanfeng_cap_review_transaction_basis": [
+    {
+      "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "quote": "九、投標廠商屬營造業,可為決標對象,但決標金額高於營造業法所規定之承攬造價限額時,不決標予該廠商。"
+    },
+    {
+      "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+      "quote": "總計                  NT$8,223,390"
+    },
+    {
+      "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+      "quote": "不含施工"
+    },
+    {
+      "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+      "quote": "總計                 NT$4,746,000"
+    },
+    {
+      "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+      "quote": "不含施工"
+    },
+    {
+      "file": "drive/3.預算彙整總表.pdf",
+      "quote": "(10 )本次變更後契約總金額(元)【(1)+(9)】              20,407,785.00"
+    }
+  ],
+  "shanfeng_dongyue_nonaward_cause_disposition": [
+    {
+      "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+      "quote": "廠商名稱      東岳營造有限公司"
+    },
+    {
+      "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+      "quote": "(2)確定訂貨購買,以買賣合約為憑。"
+    },
+    {
+      "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+      "quote": "廠商名稱      東岳營造有限公司"
+    },
+    {
+      "file": "drive/山風一號吊橋-報價0718_redacted.txt",
+      "quote": "(2)確定訂貨購買,以買賣合約為憑。"
+    },
+    {
+      "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "quote": "投標廠商資格詳招標公告及投標時各行業應繳驗之證件(如附件1)影印本須與原件相符。"
+    },
+    {
+      "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "quote": "九、投標廠商屬營造業,可為決標對象,但決標金額高於營造業法所規定之承攬造價限額時,不決標予該廠商。"
+    },
+    {
+      "file": "drive/3.預算彙整總表.pdf",
+      "quote": "編製:監造單位                承攬廠商:"
     }
   ]
 }

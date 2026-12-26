@@ -1,42 +1,67 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.0.0",
+  "world_version": "4.1.0",
   "task_id": "XD-44-01",
   "view_id": "view_a",
-  "as_of_date": "2025-11-15",
+  "as_of_date": "2023-09-18",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
+  "item_dates": {
+    "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt": "2023-08-21",
+    "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt": "2023-08-23",
+    "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt": "2023-08-31",
+    "inbox/112八通關-第二次變更(1120918(用印_redacted.txt": "2023-09-18",
+    "drive/2023-09-15_營玉園字第1121008856號公告-開放八通關入園_redacted.txt": "2023-09-15"
+  },
   "deliverables": [
-    "workpaper.xlsx",
     "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 1,
+  "min_formulas": 0,
+  "min_citations": 0,
+  "min_distinct_cited_files": 0,
   "public_contract": {
     "task_id": "XD-44-01",
     "view_id": "view_a",
-    "as_of_date": "2025-11-15",
+    "as_of_date": "2023-09-18",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "moenv_bridge_class_level",
+        "key": "collapse_clearing_unit_rate_revision_increase_twd",
         "type": "integer",
-        "description": "Statutory MOENV Class level (1 or 2) for bridge under 營建工程空氣污染防制設施管理辦法§4"
+        "tolerance": 0,
+        "description": "Using the clearing length recorded in the 2023-08-23 First Change Order detail table for item 壹.八.8.6 路徑崩塌簡易清理 and the revised direct-work amount in the 2023-08-31 First Change Order summary, what is the implied increase in the tax-exclusive (未稅) unit clearing rate per linear meter from 2023-08-23 to 2023-08-31 (in TWD/m, rounded to the nearest integer)?"
       },
       {
-        "key": "moenv_bridge_air_fee_twd",
+        "key": "typhoon_direct_restoration_net_shift_0821_to_0831_twd",
         "type": "integer",
-        "tolerance": 5,
-        "description": "Statutory MOENV bridge air pollution fee in TWD (area × duration_days/30 × class rate)"
+        "tolerance": 0,
+        "description": "What is the net increase in total tax-exclusive (未稅) direct post-typhoon restoration works (颱風災損整修小計 / 壹.八.8.1–8.6 累計新增項目金額) from the 2023-08-21 First Change Order draft to the 2023-08-31 revised First Change Order (in integer TWD)?"
       },
       {
-        "key": "swcb_statutory_bond_twd",
+        "key": "co1_revised_budget_delta_0823_to_0831_incl_tax_twd",
         "type": "integer",
-        "description": "Statutory SWCB bond in TWD under 水土保持保證金辦法§2 on the tax-exclusive SWC engineering cost, truncated down to whole NT$10,000"
+        "tolerance": 0,
+        "description": "By how much did the tax-inclusive (含稅) revised total contract budget (本次變更後總預算金額) increase between the 2023-08-23 First Change Order submittal and the 2023-08-31 revised First Change Order submittal (in integer TWD)?"
+      },
+      {
+        "key": "collapse_clearing_share_of_0831_typhoon_direct_pct",
+        "type": "decimal",
+        "tolerance": 0.01,
+        "description": "In the 2023-08-31 revised First Change Order, what percentage of the total tax-exclusive (未稅) post-typhoon direct restoration works (壹.八.8.1–8.6) is represented by item 壹.八.8.6 路徑崩塌簡易清理 (expressed as a percentage rounded to 2 decimal places, e.g., 25.00)?"
+      },
+      {
+        "key": "batongguan_co2_0918_submittal_disposition",
+        "type": "enum",
+        "options": [
+          "approve_co2_submittal_as_filed",
+          "approve_co2_pending_final_audit",
+          "return_for_boq_and_field_survey",
+          "reject_co2_and_close_out_scope"
+        ],
+        "description": "Based on the 2023-09-18 Second Change Order submittal, the 2023-08-21/08-23/08-31 First Change Order cost revisions, and the 2023-09-15 Yushan National Park trail-reopening and hazard notice (營玉園字第1121008856號), what is the appropriate engineering review disposition as of 2023-09-18?"
       }
     ]
   },

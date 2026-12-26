@@ -1,55 +1,67 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.0.0",
+  "world_version": "4.1.0",
   "task_id": "XD-07-01",
   "view_id": "view_a",
-  "as_of_date": "2025-11-15",
+  "as_of_date": "2024-06-21",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
+  "item_dates": {
+    "drive/公開招標資訊_redacted.txt": "2024-04-22"
+  },
   "deliverables": [
-    "workpaper.xlsx",
     "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
+  "min_formulas": 0,
+  "min_citations": 0,
+  "min_distinct_cited_files": 0,
   "public_contract": {
     "task_id": "XD-07-01",
     "view_id": "view_a",
-    "as_of_date": "2025-11-15",
+    "as_of_date": "2024-06-21",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "moenv_other_class_level",
-        "type": "integer",
-        "description": "Statutory MOENV construction tier (1 if tax-exclusive contract >= NT$1.8M, else 2) for 其他營建工程"
+        "key": "batong113_cumulative_order_authority",
+        "type": "enum",
+        "options": [
+          "procurement_amount",
+          "published_budget",
+          "signed_terms",
+          "combined_amount"
+        ],
+        "description": "For the 113年度東段工程 cumulative dispatch register, reconcile 採購金額, 預算金額, 後續擴充 and the announced award arrangement. Which basis is defensible for authorizing the contractual monetary ceiling from the available evidence?"
       },
       {
-        "key": "moenv_other_epa_fee_twd",
+        "key": "batong113_june_review_remaining_calendar",
         "type": "integer",
-        "tolerance": 5,
-        "description": "Statutory MOENV 其他營建工程 air pollution fee in TWD on the tax-exclusive contract sum"
+        "tolerance": 0,
+        "description": "Calculate the remaining calendar window under the published 履約期限 for planning dispatches after the close of the 2024-06-21 review. Exclude the review date, include the announced terminal date, and count all intervening calendar days. Report exact whole 日曆天 without rounding or deductions for holidays."
       },
       {
-        "key": "pcc_table2_design_cap_twd",
-        "type": "integer",
-        "tolerance": 5,
-        "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+        "key": "batong113_framework_start_evidence",
+        "type": "enum",
+        "options": [
+          "公告日起算並以開標日覆核",
+          "開標日起算並以簽約日備查",
+          "簽約日起算且實際日期待查",
+          "審查日起算並以簽約日追認"
+        ],
+        "description": "Reconcile the announcement date, opening schedule and contractual commencement wording for the 東段 framework. Select the register treatment that correctly identifies the operative commencement event and whether its actual date can be established from the tender record."
       },
       {
-        "key": "pcc_table2_supervision_cap_twd",
-        "type": "integer",
-        "tolerance": 5,
-        "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
-      },
-      {
-        "key": "agency_eng_mgmt_fee_cap_twd",
-        "type": "integer",
-        "tolerance": 5,
-        "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+        "key": "batong113_order_rate_lock_support",
+        "type": "enum",
+        "options": [
+          "最低標即足以鎖定派工單價",
+          "物調幅度即為派工加價標準",
+          "範本採用即足以確認單價表",
+          "派工單價及物調適用條件待核"
+        ],
+        "description": "For valuation of dispatches under the 113年度東段 framework, reconcile 決標方式, the declaration concerning the latest contract template and the published 物價指數調整價金 provision. Determine which pricing instruction the available records substantiate for the dispatch register, distinguishing contractual item rates from adjustment conditions."
       }
     ]
   },

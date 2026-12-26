@@ -1,0 +1,35 @@
+{
+  "task_id": "XD-37-01",
+  "view_id": "view_a",
+  "as_of_date": "2018-12-13",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "92ce0530e81383c1515a6724a757cb24cf008872191f8944145bfda43458eef0",
+  "visible_count": 2,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
+    "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt"
+  ],
+  "opened_count": 2,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [],
+  "submittal_dispositions": [
+    {
+      "disposition_id": "SUB-001",
+      "submittal_id": "XD-37-01-SUB1",
+      "disposition": "HOLD_FOR_RETEST",
+      "statutory_basis": "契約第11條工程品管規定",
+      "notes": "As of 2018-12-13, rectification submittal XD-37-01-SUB1 is not accepted for closeout. Official letter 營玉環字第1071003522號, issued under 契約第11條工程品管規定, requires both defects (formwork clutter at the old-bridge approach and the erroneous technician telephone field on the 水土保持設施施工告示牌) to be corrected by 2018-12-14 and transmitted by 正式公文, with results and photographs, to 監造單位勇霖工程顧問有限公司 for 核轉 to 玉山國家公園管理處. The staged file is an attachment only (秉發107832附件): it contains no formal letter, and it inserts 秉昌營造有限公司 excerpts whose 圖20 accident flow reports major occupational accidents to 交通部重大工程督導會報 rather than through this contract’s supervising engineer to the contracting authority. Deadline 2018-12-14 has not yet fallen, so default penalty is not assessed. Hold for a complete formal package and recheck."
+    }
+  ],
+  "calc_calls": 3,
+  "submitted": true,
+  "has_workpaper_xlsx": false,
+  "tool_calls_used": 20,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

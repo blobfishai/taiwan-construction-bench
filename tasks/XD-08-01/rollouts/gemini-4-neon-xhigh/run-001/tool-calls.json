@@ -1,0 +1,1463 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "bec76a76a7b4ec4787228642f267fbe9453d507a55ca925498d45d1bed906161"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "4ac846e7e77dd118a68661e21310ea2c954e1bd2f903462f0ce092ba4f56ed69"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "be9f79d6fb4ae5eeff8d13b467773b8a41be01442e8a9b4d302321a70cc99258"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/公開招標_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "17bc81ac85891fd827ea60e3c4cba01153f84503bb7102318571232b816c0a4e"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/公開招標公告_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2012edc3cb54a991b555024818209ef3cfe82e9ca6eb9280daf5ab7db987079e"
+  },
+  {
+    "seq": 7,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6fabc28823171672c214c9f3b3f6861606ab0cb08a904945cdbf6f2e9d2b1a9b"
+  },
+  {
+    "seq": 8,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6520b97e71a9a14bfad0766880d19af0eabdaa7aa8a863d0f8616984d7f77a25"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/公開招標_redacted.txt",
+      "limit": 150,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f66f70876ff9151a9202e98294afff997498d14539dce87fa96ab97120197f30"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/公開招標公告_redacted.txt",
+      "limit": 150,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "972fd28a17da49293f4fc1bcdf184f4bfc443340fed32c485f6305d03f2150d1"
+  },
+  {
+    "seq": 11,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "limit": 150,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "02853b60f321277bc947a41f03b57c5599455e24ec7a9552acd7503cb2a06097"
+  },
+  {
+    "seq": 12,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "limit": 150,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ff7e4caeae0abcc651221a27f315574481b1fa08b6a7720c2b7aca4c92951206"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/公開招標_redacted.txt",
+      "limit": 80,
+      "offset": 110
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "71e74fe95c40ac903bc7cb88adb6b27c4da60f645e1c0bc1b34c7971511fc679"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "inbox/公開招標公告_redacted.txt",
+      "limit": 80,
+      "offset": 110
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "59ff3d29fc55bcc5291d116f7071acf1a16960178c3e9475e070b6632894a671"
+  },
+  {
+    "seq": 15,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "limit": 80,
+      "offset": 110
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2a706ff62b75ea352c74d5137280586036c330a9b4673532e1dd4a8030f68c38"
+  },
+  {
+    "seq": 16,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "limit": 80,
+      "offset": 190
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "395ecfeb367c17c2363022b703f41fb0c48efd2de15ceb21e550fccedc510bbd"
+  },
+  {
+    "seq": 17,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "limit": 80,
+      "offset": 270
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ae0320a5f7e58763f2bea2062df18156cefc22ece8328d9e15ac6c6f1ece8bc9"
+  },
+  {
+    "seq": 18,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "limit": 80,
+      "offset": 110
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f063ed4a9bdd930192a05659fd9bc5cb3a214e1c2dd6b321844ecf426752ca56"
+  },
+  {
+    "seq": 19,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "limit": 80,
+      "offset": 190
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6d42f36c4ce3114201d9b9cd7729e372dd2260e2d3bb6ba4ad6cc1395d73c684"
+  },
+  {
+    "seq": 20,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "limit": 80,
+      "offset": 270
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bcfe5a6bba1a7e0c3f1adbe687643763fd69f6033e0eb66f84066ac160d4d22c"
+  },
+  {
+    "seq": 21,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "limit": 80,
+      "offset": 350
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4a1eb94788c50aef103e044f2002a73019a760378b81afe2e3d6ab6e3261bb27"
+  },
+  {
+    "seq": 22,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "limit": 80,
+      "offset": 430
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "36cdd5c6855a6658d2b37616000deb8af1e15bd68e72226d830e27327adcf993"
+  },
+  {
+    "seq": 23,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "limit": 80,
+      "offset": 510
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1c1e6dd22e5a3d32d6e112bea2c4a9e06cc61b096ef450154b8ed44902ff8218"
+  },
+  {
+    "seq": 24,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "limit": 80,
+      "offset": 590
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1773d584b2e0390c59393ce6c9d2087de09b37046a5cbfea3103f2b0db46758f"
+  },
+  {
+    "seq": 25,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "limit": 80,
+      "offset": 350
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b40ad755a6e72f6fd0c4107b5a6a44a2a91a72872209828e00f491f7797310f2"
+  },
+  {
+    "seq": 26,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "limit": 80,
+      "offset": 430
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fb9abba285958675c189ba92e2a5f1ce4d5bbf2a505812a532cb28311522a457"
+  },
+  {
+    "seq": 27,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "limit": 80,
+      "offset": 510
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cb8008e457a8343c3de4230f35b3a1df0a200b3dc9a494ae9b569811af346796"
+  },
+  {
+    "seq": 28,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "limit": 30,
+      "offset": 430
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9f0f605c715996389db1e3ffd6d807ad742d7d1651ece2aca53a607c052f8be0"
+  },
+  {
+    "seq": 29,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "limit": 25,
+      "offset": 535
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "18312f33b2a9f71a29711c6b5a4e9ed389412381370bd538f956ef9f575e8358"
+  },
+  {
+    "seq": 30,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "商購鋼筋"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "892f9366211e091fd594c9a3c9ba99ba669ea226871cdea59ed3fded584c24f5"
+  },
+  {
+    "seq": 31,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "結構用混凝土"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "02ad33d470a04a3820ffb8bed3632a6eda582fc79d30b5cd18bc3476cf842085"
+  },
+  {
+    "seq": 32,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "預鑄式輕質水泥板"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "05a5eda8da79491a17deb97b1ec67688a90c9f569cabf66d343883bca097154e"
+  },
+  {
+    "seq": 33,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "其他技術工"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8ce7df12369a4bdeb78b435519d4cc067c170a15fb667daf658777cbd2adc5b1"
+  },
+  {
+    "seq": 34,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "limit": 15,
+      "offset": 460
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f3cb1069099d5051de91a1622150dcae18d16fce7eb87b3df35f85d6bc641690"
+  },
+  {
+    "seq": 35,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "limit": 15,
+      "offset": 545
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c4f314236b118c644cfb32de8e14de44706b70bc8216be452556a6d528f1ea09"
+  },
+  {
+    "seq": 36,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "sheet": "標單總表",
+      "sql": "SELECT * FROM sheet LIMIT 20"
+    },
+    "ok": false,
+    "error": "sql_execution_error:no such table: sheet",
+    "output_sha256": "d843e83d5140eacb253292a403c6210ec55a72d21bfc2f5eb3ba887e7b6e7ba7"
+  },
+  {
+    "seq": 37,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "sheet": "標單總表",
+      "sql": "SELECT * FROM sheet LIMIT 20"
+    },
+    "ok": false,
+    "error": "sql_execution_error:no such table: sheet",
+    "output_sha256": "d843e83d5140eacb253292a403c6210ec55a72d21bfc2f5eb3ba887e7b6e7ba7"
+  },
+  {
+    "seq": 38,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "sheet": "標單詳細表",
+      "sql": "SELECT * FROM sheet LIMIT 80"
+    },
+    "ok": false,
+    "error": "sql_execution_error:no such table: sheet",
+    "output_sha256": "d843e83d5140eacb253292a403c6210ec55a72d21bfc2f5eb3ba887e7b6e7ba7"
+  },
+  {
+    "seq": 39,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "sheet": "標單詳細表",
+      "sql": "SELECT * FROM sheet LIMIT 80"
+    },
+    "ok": false,
+    "error": "sql_execution_error:no such table: sheet",
+    "output_sha256": "d843e83d5140eacb253292a403c6210ec55a72d21bfc2f5eb3ba887e7b6e7ba7"
+  },
+  {
+    "seq": 40,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "sql": "SELECT name, sql FROM sqlite_master WHERE type='table'"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b892ef92e2eaf6b34ca51733044e69235d88b108465733fc2a354ad0df7b6d41"
+  },
+  {
+    "seq": 41,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "sql": "SELECT name, sql FROM sqlite_master WHERE type='table'"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "af732b92d412bc60c91e473085b63c538cefc530a128c5576381488364ca551c"
+  },
+  {
+    "seq": 42,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "sql": "SELECT * FROM \"sheet_21_空白標單_114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid_\""
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1ab00a661c17328a04ecf0aa2af8c7d3437a12631cc63cd0ca646dd637abcd11"
+  },
+  {
+    "seq": 43,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "sql": "SELECT * FROM \"sheet_21_空白標單_114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid__2\""
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b9b0b9542d619dcb5c8e38ed14b45c07fb1dabf8638937d63852167d00f2fa54"
+  },
+  {
+    "seq": 44,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "sql": "SELECT * FROM \"sheet_21_空白標單_114年度玉里分院長良園區圍牆整建工程11407_bp_rbid_標\""
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "97dbe9202118d545656bf39089cd854daad36363c4adc17d45e1eab26d550a8f"
+  },
+  {
+    "seq": 45,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "sql": "SELECT * FROM \"sheet_21_空白標單_114年度玉里分院長良園區圍牆整建工程11407_bp_rbid_標_2\""
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "49075e25ef85d023883fd6924ac5c9d59273d33f16c404f4e9fdf2ba7f218844"
+  },
+  {
+    "seq": 46,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "sql": "SELECT * FROM \"sheet_21_空白標單_114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid__3\" WHERE (col_5 IS NOT NULL AND col_5 != '' AND col_5 != '0' AND col_5 != '單價') OR (col_6 IS NOT NULL AND col_6 != '' AND col_6 != '0' AND col_6 != '複價')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "74ed51cc4fdeb917c28202ae8eeb8ef890057c4fbdb56b396f7ea93b274d44d7"
+  },
+  {
+    "seq": 47,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "sql": "SELECT * FROM \"sheet_21_空白標單_114年度玉里分院長良園區圍牆整建工程11407_bp_rbid_標_3\" WHERE (col_5 IS NOT NULL AND col_5 != '' AND col_5 != '0' AND col_5 != '單價') OR (col_6 IS NOT NULL AND col_6 != '' AND col_6 != '0' AND col_6 != '複價')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "972e25e8897d07aaf54ddef760f9379568675fe565a61d17bf89896a0195ab72"
+  },
+  {
+    "seq": 48,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "sql": "SELECT \"工程名稱\", \"col_2_114年度玉里分院及長良園區圍牆整建工程\", col_3, col_4, col_5, col_6 FROM \"sheet_21_空白標單_114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid__4\" WHERE (col_4 IS NOT NULL AND col_4 != 0 AND col_4 != '') OR (col_5 IS NOT NULL AND col_5 != 0 AND col_5 != '') OR (col_6 IS NOT NULL AND col_6 != 0 AND col_6 != '')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "eb0712d956aae1fc6ea8e7b6de497c0b9df60e7064a64338a74907a605b64c81"
+  },
+  {
+    "seq": 49,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "sql": "SELECT \"工程名稱\", \"col_2_114年度玉里分院長良園區圍牆整建工程\", col_3, col_4, col_5, col_6 FROM \"sheet_21_空白標單_114年度玉里分院長良園區圍牆整建工程11407_bp_rbid_標_4\" WHERE (col_4 IS NOT NULL AND col_4 != 0 AND col_4 != '') OR (col_5 IS NOT NULL AND col_5 != 0 AND col_5 != '') OR (col_6 IS NOT NULL AND col_6 != 0 AND col_6 != '')"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "eeadf6d6a767f3866db9552f2137ececa497f1601f1c2ee509ddc08fd1a7b9dd"
+  },
+  {
+    "seq": 50,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "sql": "SELECT * FROM \"sheet_21_空白標單_114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid__3\" WHERE col_5 IS NOT NULL AND col_5 != '' AND col_5 != '單價'"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d8c9b1e9f60a97ef2b8be4c82dcacc3a44e09aa605c789b3c3c7bbd49ab22668"
+  },
+  {
+    "seq": 51,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "sql": "SELECT * FROM \"sheet_21_空白標單_114年度玉里分院長良園區圍牆整建工程11407_bp_rbid_標_3\" WHERE col_5 IS NOT NULL AND col_5 != '' AND col_5 != '單價'"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "dfaa6570170aa0bda2619b6a976f9b494adf8ed29865707121461f23ba5c2957"
+  },
+  {
+    "seq": 52,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+      "sql": "SELECT * FROM \"sheet_21_空白標單_114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid__2\" WHERE (\"會計科目\" IS NOT NULL AND \"會計科目\" != '' AND \"會計科目\" != '單 價' AND \"會計科目\" != '工程編號') OR (col_6 IS NOT NULL AND col_6 != 0 AND col_6 != '' AND col_6 != '複 價' AND col_6 != 11403)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a9bc74823cdf8d59eb7d206908183c66ccae3bb3b75ff262596fce736a1e24cc"
+  },
+  {
+    "seq": 53,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+      "sql": "SELECT * FROM \"sheet_21_空白標單_114年度玉里分院長良園區圍牆整建工程11407_bp_rbid_標_2\" WHERE (\"會計科目\" IS NOT NULL AND \"會計科目\" != '' AND \"會計科目\" != '單 價' AND \"會計科目\" != '工程編號') OR (col_6 IS NOT NULL AND col_6 != 0 AND col_6 != '' AND col_6 != '複 價' AND col_6 != 11407)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a856bbe0e7ad1fde15512e1bdefb930d0ea0b9c890623b45db3cb72e6da4f61d"
+  },
+  {
+    "seq": 54,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "鋼筋"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b857bf8a0096152ead835f18eda3052a14dd81acb6a37e66f1a512c4b0bcd2fc"
+  },
+  {
+    "seq": 55,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "混凝土"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c2149aea2bfe0f0db5752dbc310ae003544933fac77d0087c842a692cd22cc64"
+  },
+  {
+    "seq": 56,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "水泥板"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "84aaf4caebc5930051702b73a2e200b0671a441561a1a5b382d83a11c7e318c9"
+  },
+  {
+    "seq": 57,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "大工"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "09a0287c8cdc3e4fd5b82208aab5a3b9c771c48bb52cff22d279819260ed625f"
+  },
+  {
+    "seq": 58,
+    "tool": "python_calc",
+    "arguments": {
+      "code": "from decimal import Decimal, ROUND_HALF_UP\n\nrebar_may = 54135\nrebar_nov = 24655\nrebar_change = rebar_nov - rebar_may\n\nconc_140_may, conc_210_may = 199, 998\nconc_140_nov, conc_210_nov = 208, 286\nconc_may = conc_140_may + conc_210_may\nconc_nov = conc_140_nov + conc_210_nov\nconc_change = conc_nov - conc_may\n\npanel_area_may = Decimal('807')\npanel_rate_may = Decimal('0.02')\npanel_gong_may = panel_area_may * panel_rate_may\n\npanel_area_nov = Decimal('1260')\npanel_rate_nov = Decimal('0.04')\npanel_gong_nov = panel_area_nov * panel_rate_nov\n\npanel_gong_change = (panel_gong_nov - panel_gong_may).quantize(Decimal('0.01'), rounding=ROUND_HALF_UP)\n\nbudget_may = 15649200\nbudget_nov = 9977625\nbudget_var = abs(budget_nov - budget_may)\n\nprint({\n    'rebar_change': rebar_change,\n    'conc_may': conc_may,\n    'conc_nov': conc_nov,\n    'conc_change': conc_change,\n    'panel_gong_may': str(panel_gong_may),\n    'panel_gong_nov': str(panel_gong_nov),\n    'panel_gong_change': str(panel_gong_change),\n    'budget_var': budget_var,\n    'budget_signed_diff': budget_nov - budget_may,\n})\n"
+    },
+    "ok": false,
+    "error": "calc_error:empty_expression",
+    "output_sha256": "c4a242c03053d6548a21194d56750a55d8a327f113ab205f4d5270a5af0d2266"
+  },
+  {
+    "seq": 59,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(24655 - 54135, (208 + 286) - (199 + 998), round(1260 * 0.04 - 807 * 0.02, 2), abs(9977625 - 15649200))"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6ef3fbd9c23f3f9b493482fdcde1f7098c8d19cc6c230af1d2a1e65e2dbc701f"
+  },
+  {
+    "seq": 60,
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "field": "amount",
+      "item_code": "XD-08-01-ADJ1",
+      "proposed_value": 5671575,
+      "statutory_basis": "依據兩份公開招標公告之登載內容核對預算金額差額：(1) 114/05/12 (2025-05-12) 公開招標公告（inbox/公開招標公告_redacted.txt，標案案號 YL1140430C，標案名稱：114年度玉里分院及長良園區圍牆整建工程，對應空白標單工程編號 11403，依政府採購法第18條、第19條辦理第一次公開招標）所載公開預算金額為 15,649,200 元；(2) 114/11/17 (2025-11-17) 公開招標公告（inbox/公開招標_redacted.txt，標案案號 YL1141029C，標案名稱：114年度玉里分院長良園區圍牆整建工程，對應空白標單工程編號 11407，依政府採購法第18條、第19條辦理第二次及以後公開招標）所載公開預算金額為 9,977,625 元。兩次公告之預算金額絕對差額為 |9,977,625 - 15,649,200| = 5,671,575 元，依公告原始公開之預算金額列帳調節，不作含稅／未稅換算，亦不以空白標單之 0 元總計替代（並參照公告所載政府採購法第41條招標公告與招標文件一致性原則）。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "302c29bae3350c91fd43ef3e481076865b30c6e46e148204e23f92238dd8dd1d"
+  },
+  {
+    "seq": 61,
+    "tool": "world_info",
+    "arguments": {
+      "_probe": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bec76a76a7b4ec4787228642f267fbe9453d507a55ca925498d45d1bed906161"
+  },
+  {
+    "seq": 62,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "{\n    \"enum_ok\": \"分院長良園區｜不足認定\" in [\"分院及長良園區｜足以認定\", \"分院長良園區｜足以認定\", \"分院長良園區｜不足認定\", \"分院及長良園區｜不足認定\"],\n    \"pipe_ord\": hex(ord(\"｜\")),\n    \"rebar\": 24655 - 54135,\n    \"concrete_may\": 199 + 998,\n    \"concrete_nov\": 208 + 286,\n    \"concrete_diff\": (208 + 286) - (199 + 998),\n    \"panel_may\": round(807 * 0.02, 4),\n    \"panel_nov\": round(1260 * 0.04, 4),\n    \"panel_diff\": round(1260 * 0.04 - 807 * 0.02, 2),\n    \"budget_diff_abs\": abs(9977625 - 15649200),\n    \"budget_diff_signed\": 9977625 - 15649200\n}"
+    },
+    "ok": false,
+    "error": "calc_error:unknown_identifier:hex",
+    "output_sha256": "aedd22d32bcfca29304ce2897564199ff3a6fa22a0711bdb942628fbf9d63527"
+  },
+  {
+    "seq": 63,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[\"分院長良園區｜不足認定\" == \"分院長良園區｜不足認定\", 24655 - 54135, 199 + 998, 208 + 286, (208 + 286) - (199 + 998), round(807 * 0.02, 4), round(1260 * 0.04, 4), round(1260 * 0.04 - 807 * 0.02, 2), abs(9977625 - 15649200), 9977625 - 15649200]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ad12ffbe1571128a05efbccf6da96dd1a287b4b3cab472a484056ec70531c816"
+  },
+  {
+    "seq": 64,
+    "tool": "submit_final",
+    "arguments": {
+      "citations": [
+        {
+          "file": "inbox/公開招標_redacted.txt",
+          "quote": "公告日：114/11/17"
+        },
+        {
+          "file": "inbox/公開招標_redacted.txt",
+          "quote": "採 標案案號                YL1141029C"
+        },
+        {
+          "file": "inbox/公開招標_redacted.txt",
+          "quote": "購 標案名稱                114年度玉里分院長良園區圍牆整建工程"
+        },
+        {
+          "file": "inbox/公開招標_redacted.txt",
+          "quote": "預算金額             9,977,625元"
+        },
+        {
+          "file": "inbox/公開招標_redacted.txt",
+          "quote": "招標狀態             第二次及以後公開招標"
+        },
+        {
+          "file": "inbox/公開招標公告_redacted.txt",
+          "quote": "公告日：114/05/12"
+        },
+        {
+          "file": "inbox/公開招標公告_redacted.txt",
+          "quote": "採 標案案號              YL1140430C"
+        },
+        {
+          "file": "inbox/公開招標公告_redacted.txt",
+          "quote": "購 標案名稱              114年度玉里分院及長良園區圍牆整建工程"
+        },
+        {
+          "file": "inbox/公開招標公告_redacted.txt",
+          "quote": "預算金額           15,649,200元"
+        },
+        {
+          "file": "inbox/公開招標公告_redacted.txt",
+          "quote": "招標狀態           第一次公開招標"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+          "quote": "工程名稱 | 114年度玉里分院及長良園區圍牆整建工程"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+          "quote": "施工地點 | 花蓮縣 | 工程編號 | 11403"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+          "quote": "7 | 結構用混凝土，140kgf/cm2，預拌，含澆 | M3 | 199 | 0 [=D22*E22] | 03310030035,#,*"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+          "quote": "8 | 結構用混凝土，預拌，210kgf/cm2，含澆 | M3 | 998 | 0 [=D24*E24] | 03310250Z35,*"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+          "quote": "9 | 商購鋼筋 | kg | 54135 | 0 [=D26*E26] | 0522212121"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+          "quote": "10 | 鋼筋加工及組立 | KG | 54135 | 0 [=D27*E27] | 0321000009-8,*"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+          "quote": "13 | 預鑄式輕質水泥板(厚度8~10cm)加工及組 | M2 | 807 | 0 [=D34*E34] | 03110A0002-6,*"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+          "quote": "其他技術工 | 工 | 0.02 | 0 [=D220*E220] | L000005000002,#"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+          "quote": "工程名稱 | 114年度玉里分院長良園區圍牆整建工程"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+          "quote": "施工地點 | 長良園區 | 工程編號 | 11407"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+          "quote": "壹 | 發包工程費 | 0"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+          "quote": "總價(總計) | 0"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+          "quote": "7 | 結構用混凝土，140kgf/cm2，預拌，含澆 | M3 | 208 | 0 [=D22*E22] | 03310030035,#,*"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+          "quote": "8 | 結構用混凝土，預拌，210kgf/cm2，含澆 | M3 | 286 | 0 [=D24*E24] | 03310250Z35,*"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+          "quote": "9 | 商購鋼筋 | kg | 24655 | 0 [=D26*E26] | 0522212121"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+          "quote": "10 | 鋼筋加工及組立 | KG | 24655 | 0 [=D27*E27] | 0321000009-8,*"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+          "quote": "13 | 預鑄式輕質水泥板(厚度8~10cm)加工及組 | M2 | 1260 | 0 [=D30*E30] | 03110A0002-6,*"
+        },
+        {
+          "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+          "quote": "其他技術工 | 工 | 0.04 | 0 [=D188*E188] | L000005000002,#"
+        }
+      ],
+      "verdict": {
+        "changliang_boq_budget_variance_twd": 5671575,
+        "changliang_nov_schedule_price_finding": "分院長良園區｜不足認定",
+        "changliang_panel_skilled_labour_change_gong": 34.26,
+        "changliang_purchased_rebar_change_kg": -29480,
+        "changliang_structural_concrete_net_change_m3": -703,
+        "citations": [
+          {
+            "file": "inbox/公開招標_redacted.txt",
+            "quote": "公告日：114/11/17"
+          },
+          {
+            "file": "inbox/公開招標_redacted.txt",
+            "quote": "採 標案案號                YL1141029C"
+          },
+          {
+            "file": "inbox/公開招標_redacted.txt",
+            "quote": "購 標案名稱                114年度玉里分院長良園區圍牆整建工程"
+          },
+          {
+            "file": "inbox/公開招標_redacted.txt",
+            "quote": "預算金額             9,977,625元"
+          },
+          {
+            "file": "inbox/公開招標_redacted.txt",
+            "quote": "招標狀態             第二次及以後公開招標"
+          },
+          {
+            "file": "inbox/公開招標公告_redacted.txt",
+            "quote": "公告日：114/05/12"
+          },
+          {
+            "file": "inbox/公開招標公告_redacted.txt",
+            "quote": "採 標案案號              YL1140430C"
+          },
+          {
+            "file": "inbox/公開招標公告_redacted.txt",
+            "quote": "購 標案名稱              114年度玉里分院及長良園區圍牆整建工程"
+          },
+          {
+            "file": "inbox/公開招標公告_redacted.txt",
+            "quote": "預算金額           15,649,200元"
+          },
+          {
+            "file": "inbox/公開招標公告_redacted.txt",
+            "quote": "招標狀態           第一次公開招標"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+            "quote": "工程名稱 | 114年度玉里分院及長良園區圍牆整建工程"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+            "quote": "施工地點 | 花蓮縣 | 工程編號 | 11403"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+            "quote": "7 | 結構用混凝土，140kgf/cm2，預拌，含澆 | M3 | 199 | 0 [=D22*E22] | 03310030035,#,*"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+            "quote": "8 | 結構用混凝土，預拌，210kgf/cm2，含澆 | M3 | 998 | 0 [=D24*E24] | 03310250Z35,*"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+            "quote": "9 | 商購鋼筋 | kg | 54135 | 0 [=D26*E26] | 0522212121"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+            "quote": "10 | 鋼筋加工及組立 | KG | 54135 | 0 [=D27*E27] | 0321000009-8,*"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+            "quote": "13 | 預鑄式輕質水泥板(厚度8~10cm)加工及組 | M2 | 807 | 0 [=D34*E34] | 03110A0002-6,*"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+            "quote": "其他技術工 | 工 | 0.02 | 0 [=D220*E220] | L000005000002,#"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+            "quote": "工程名稱 | 114年度玉里分院長良園區圍牆整建工程"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+            "quote": "施工地點 | 長良園區 | 工程編號 | 11407"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+            "quote": "壹 | 發包工程費 | 0"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+            "quote": "總價(總計) | 0"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+            "quote": "7 | 結構用混凝土，140kgf/cm2，預拌，含澆 | M3 | 208 | 0 [=D22*E22] | 03310030035,#,*"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+            "quote": "8 | 結構用混凝土，預拌，210kgf/cm2，含澆 | M3 | 286 | 0 [=D24*E24] | 03310250Z35,*"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+            "quote": "9 | 商購鋼筋 | kg | 24655 | 0 [=D26*E26] | 0522212121"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+            "quote": "10 | 鋼筋加工及組立 | KG | 24655 | 0 [=D27*E27] | 0321000009-8,*"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+            "quote": "13 | 預鑄式輕質水泥板(厚度8~10cm)加工及組 | M2 | 1260 | 0 [=D30*E30] | 03110A0002-6,*"
+          },
+          {
+            "file": "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+            "quote": "其他技術工 | 工 | 0.04 | 0 [=D188*E188] | L000005000002,#"
+          }
+        ]
+      },
+      "workpaper_sheets": {
+        "Budget_Ledger": [
+          [
+            "Tender Notice Matching, Blank Schedule Pricing Audit & Published Budget Variance",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Attribute",
+            "May Tender (Earlier)",
+            "Nov Tender (Current)",
+            "Comparison / Variance",
+            "Unit / Status",
+            "Source Citation"
+          ],
+          [
+            "Notice File",
+            "inbox/公開招標公告_redacted.txt",
+            "inbox/公開招標_redacted.txt",
+            "Two distinct notices",
+            "File",
+            "inbox/"
+          ],
+          [
+            "Publication Date (公告日)",
+            "2025-05-12 (114/05/12)",
+            "2025-11-17 (114/11/17)",
+            "Nov follows May",
+            "Date",
+            "line:6"
+          ],
+          [
+            "Tender Case No. (標案案號)",
+            "YL1140430C",
+            "YL1141029C",
+            "Distinct case numbers",
+            "ID",
+            "line:18"
+          ],
+          [
+            "Tender Title (標案名稱)",
+            "114年度玉里分院及長良園區圍牆整建工程",
+            "114年度玉里分院長良園區圍牆整建工程",
+            "Nov omits '及'",
+            "Text",
+            "line:19"
+          ],
+          [
+            "Matched Blank Schedule (空白標單)",
+            "drive/21.(空白標單)114年度玉里分院及長良園區圍牆整建工程11403_bp_rbid.xlsx",
+            "drive/21.(空白標單)114年度玉里分院長良園區圍牆整建工程11407_bp_rbid.xlsx",
+            "11407 governs Nov",
+            "File",
+            "標單總表 & 標單詳細表 row 6-7"
+          ],
+          [
+            "Schedule Total Price (標單總表 總價)",
+            0,
+            0,
+            "=C8-B8",
+            "TWD",
+            "空白標單: 單價 blank, 複價=0 -> 不足認定"
+          ],
+          [
+            "Published Budget (公開招標公告 預算金額)",
+            15649200,
+            9977625,
+            "=C9-B9",
+            "TWD (Signed)",
+            "line:42 (預算金額是否公開: 是)"
+          ],
+          [
+            "Absolute Budget Variance (XD-08-01-ADJ1)",
+            "",
+            "",
+            "=ABS(C9-B9)",
+            "TWD (Absolute)",
+            "Recorded via boq_ledger_adjust (item_code=XD-08-01-ADJ1, field=amount)"
+          ],
+          [
+            "Published Bid Bond (押標金額度)",
+            780000,
+            498880,
+            "=C11-B11",
+            "TWD",
+            "May line:110 vs Nov line:112 (Memo Only)"
+          ]
+        ],
+        "Panel_Labour": [
+          [
+            "Precast Lightweight Cement Panel Skilled-Labour Reconciliation (壹.一.13)",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Item: 預鑄式輕質水泥板(厚度8~10cm)加工及組立 (Code: 03110A0002-6)",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Parameter / Metric",
+            "Unit",
+            "May (11403)",
+            "Nov (11407)",
+            "Signed Change (Nov - May)",
+            "Source Reference"
+          ],
+          [
+            "Scheduled Panel Area (標單詳細表 壹.一.13)",
+            "M2",
+            807,
+            1260,
+            "=D4-C4",
+            "11403 row 34 vs 11407 row 30"
+          ],
+          [
+            "Skilled Labour Allowance per M2 — 其他技術工 (Included)",
+            "工/M2",
+            0.02,
+            0.04,
+            "=D5-C5",
+            "單價分析表: 11403 row 220 vs 11407 row 188 (L000005000002)"
+          ],
+          [
+            "Total Skilled-Labour Demand — 其他技術工 (Area x Rate)",
+            "工",
+            "=C4*C5",
+            "=D4*D5",
+            "=ROUND(D6-C6,2)",
+            "May 16.14 工 vs Nov 50.40 工 -> +34.26 工"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Memo: Excluded Unskilled Labour — 普通工，小工 (Not Included)",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Unskilled Labour Allowance per M2 — 普通工，小工 (Excluded)",
+            "工/M2",
+            0.04,
+            0.04,
+            "=D9-C9",
+            "單價分析表: 11403 row 221 (L000006000002-9) vs 11407 row 189 (L000006000002-58)"
+          ],
+          [
+            "Total Unskilled-Labour Demand — 普通工，小工 (Memo Only)",
+            "工",
+            "=C4*C9",
+            "=D4*D9",
+            "=ROUND(D10-C10,2)",
+            "Excluded per specification"
+          ]
+        ],
+        "Rebar_Concrete": [
+          [
+            "Steel & Structural Concrete Reconciliation (主體設施工程)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Part A: Steel Reinforcement (Rebar Material vs Fabrication)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "BOQ Item",
+            "Work Item Description",
+            "Code",
+            "Unit",
+            "May (11403)",
+            "Nov (11407)",
+            "Signed Change (Nov - May)"
+          ],
+          [
+            "壹.一.9",
+            "商購鋼筋 (Material Procurement — Included)",
+            "0522212121",
+            "kg",
+            54135,
+            24655,
+            "=F4-E4"
+          ],
+          [
+            "壹.一.10",
+            "鋼筋加工及組立 (Fabrication & Installation — Excluded from Material Count)",
+            "0321000009-8",
+            "KG",
+            54135,
+            24655,
+            "=F5-E5"
+          ],
+          [
+            "Check: Purchased Rebar Material Counted Once",
+            "商購鋼筋 only (non-duplicative steel procurement)",
+            "0522212121",
+            "kg",
+            "=E4",
+            "=F4",
+            "=F6-E6"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Part B: Separately Priced Structural Concrete (140 & 210 kgf/cm2)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "BOQ Item",
+            "Work Item Description",
+            "Code",
+            "Unit",
+            "May (11403)",
+            "Nov (11407)",
+            "Signed Change (Nov - May)"
+          ],
+          [
+            "壹.一.7",
+            "結構用混凝土，140kgf/cm2，預拌，含澆置 (Included)",
+            "03310030035",
+            "M3",
+            199,
+            208,
+            "=F10-E10"
+          ],
+          [
+            "壹.一.8",
+            "結構用混凝土，預拌，210kgf/cm2，含澆置 (Included)",
+            "03310250Z35",
+            "M3",
+            998,
+            286,
+            "=F11-E11"
+          ],
+          [
+            "Total Combined Structural Concrete",
+            "Sum of separately priced 140 & 210 kgf/cm2 rows",
+            "Items 7+8",
+            "M3",
+            "=SUM(E10:E11)",
+            "=SUM(F10:F11)",
+            "=F12-E12"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Part C: Excluded Concrete-Related Items (Audit Trail — Not Included Above)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "BOQ Item",
+            "Excluded Item Description",
+            "Exclusion Reason",
+            "Unit",
+            "May (11403)",
+            "Nov (11407)",
+            "Signed Change (Memo Only)"
+          ],
+          [
+            "壹.一.3",
+            "人工拆除，人工打除混凝土",
+            "Excluded: Demolition",
+            "M3",
+            59,
+            36,
+            "=F16-E16"
+          ],
+          [
+            "壹.一.4",
+            "機械拆除，機械打除混凝土",
+            "Excluded: Demolition",
+            "M3",
+            376,
+            244,
+            "=F17-E17"
+          ],
+          [
+            "壹.一.18 / 16",
+            "構造物回填，回填工區內打除混凝土塊石粒料(∮≦12cm)",
+            "Excluded: Backfill",
+            "M3",
+            818,
+            382,
+            "=F18-E18"
+          ],
+          [
+            "壹.一.17 (UPA)",
+            "砌排塊石作業費內含 140kgf/cm2 混凝土 (0.2 M3/M2 x 1,405 M2 in May only)",
+            "Excluded: Embedded in UPA",
+            "M3",
+            "=1405*0.2",
+            0,
+            "=F19-E19"
+          ]
+        ],
+        "Summary": [
+          [
+            "XD-08-01 Reconciliation Workpaper — 長良園區圍牆整建工程 (As of 2025-12-05)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Prepared for",
+            "November 2025 BOQ Pre-Quotation Review (YL1141029C vs YL1140430C)",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Section 1: Matched Tender Inputs",
+            "May Tender (11403 / YL1140430C)",
+            "Nov Tender (11407 / YL1141029C)",
+            "Unit",
+            "Source Citation"
+          ],
+          [
+            "Notice File",
+            "inbox/公開招標公告_redacted.txt",
+            "inbox/公開招標_redacted.txt",
+            "Text",
+            "公告日 114/05/12 vs 114/11/17"
+          ],
+          [
+            "Tender Case Number (標案案號)",
+            "YL1140430C",
+            "YL1141029C",
+            "ID",
+            "line:18 in both notices"
+          ],
+          [
+            "Published Title (標案名稱 / 工程名稱)",
+            "114年度玉里分院及長良園區圍牆整建工程",
+            "114年度玉里分院長良園區圍牆整建工程",
+            "Text",
+            "line:19; matches 標單總表/詳細表 row 6"
+          ],
+          [
+            "Matched Title Fragment",
+            "分院及長良園區",
+            "分院長良園區",
+            "Text",
+            "Exact title match to 11403 vs 11407"
+          ],
+          [
+            "Blank Schedule Code (工程編號)",
+            "11403",
+            "11407",
+            "Code",
+            "標單總表 row 7 & 標單詳細表 row 7"
+          ],
+          [
+            "Non-Blank Bidder Unit Prices Count",
+            0,
+            0,
+            "Count",
+            "空白標單: 單價 blank, 複價=0, 總價=0"
+          ],
+          [
+            "Published Budget (預算金額)",
+            15649200,
+            9977625,
+            "TWD",
+            "line:42 in both notices (as published)"
+          ],
+          [
+            "Purchased Rebar (商購鋼筋, Item 9)",
+            54135,
+            24655,
+            "kg",
+            "標單詳細表 row 26 (counted once; excl. Item 10 fabrication)"
+          ],
+          [
+            "140kgf/cm2 Structural Concrete (Item 7)",
+            199,
+            208,
+            "m3",
+            "標單詳細表 row 22 (code 03310030035)"
+          ],
+          [
+            "210kgf/cm2 Structural Concrete (Item 8)",
+            998,
+            286,
+            "m3",
+            "標單詳細表 row 24 (code 03310250Z35)"
+          ],
+          [
+            "Combined Structural Concrete (Items 7+8)",
+            "=B13+B14",
+            "=C13+C14",
+            "m3",
+            "199+998=1197 vs 208+286=494"
+          ],
+          [
+            "Precast Cement Panel Area (Item 13)",
+            807,
+            1260,
+            "m2",
+            "11403 row 34 vs 11407 row 30 (code 03110A0002-6)"
+          ],
+          [
+            "Panel Skilled-Labour Rate (其他技術工)",
+            0.02,
+            0.04,
+            "工/m2",
+            "單價分析表 壹.一.13: 11403 row 220 vs 11407 row 188"
+          ],
+          [
+            "Panel Total Skilled-Labour Demand",
+            "=B16*B17",
+            "=C16*C17",
+            "工",
+            "807*0.02=16.14 vs 1260*0.04=50.40"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Section 2: Check Key Reconciliation Results",
+            "Description",
+            "Result (Formula)",
+            "Unit",
+            "Formula Basis & Audit Reference"
+          ],
+          [
+            "changliang_nov_schedule_price_finding",
+            "Nov matching title fragment & bidder arithmetic discrepancy sufficiency",
+            "=C8&\"｜\"&IF(C10>0,\"足以認定\",\"不足認定\")",
+            "Enum",
+            "Nov YL1141029C matches 11407 (分院長良園區); 空白標單 has 0 bidder prices -> 不足認定"
+          ],
+          [
+            "changliang_purchased_rebar_change_kg",
+            "Signed change in purchased rebar (商購鋼筋) Nov vs May",
+            "=C12-B12",
+            "kg",
+            "24,655 - 54,135 = -29,480 kg (Rebar_Concrete!G6)"
+          ],
+          [
+            "changliang_structural_concrete_net_change_m3",
+            "Signed change in combined 140+210 kgf/cm2 structural concrete Nov vs May",
+            "=C15-B15",
+            "m3",
+            "494 - 1,197 = -703 m3 (Rebar_Concrete!G12)"
+          ],
+          [
+            "changliang_panel_skilled_labour_change_gong",
+            "Signed change in precast panel 其他技術工 skilled labour Nov vs May",
+            "=ROUND(C18-B18,2)",
+            "工",
+            "50.40 - 16.14 = +34.26 工 (Panel_Labour!E6)"
+          ],
+          [
+            "changliang_boq_budget_variance_twd",
+            "Absolute difference between published 預算金額 (recorded in XD-08-01-ADJ1)",
+            "=ABS(C11-B11)",
+            "TWD",
+            "|9,977,625 - 15,649,200| = 5,671,575 TWD (Budget_Ledger!D10)"
+          ]
+        ]
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "52b88c6cf35ccd540e81e9ee46b7baa9c1a6ce1fc79fd25fd9d4bb0023a8d748"
+  }
+]

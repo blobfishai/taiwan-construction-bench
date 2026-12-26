@@ -1,0 +1,116 @@
+{
+  "verdict": {
+    "changhong_fence_freight_reduction_pretax_twd": 1000,
+    "changhong_fence_incl_tax_saving_twd": 1050,
+    "changhong_fence_verified_payable_incl_tax_twd": 158025,
+    "changliang_prime_fence_boq_headroom_pretax_twd": 353318,
+    "changhong_fence_pay_voucher_disposition": "approve_at_revised_sales_slip_total",
+    "citations": [
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "彰浤企業有限公司"
+      },
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "客戶名稱：東岳營造"
+      },
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "1 乙種圍籬+石墩\n2\n運費\n數量\n單位\n300.0組\n1.0式"
+      },
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "客戶報價單\n第1頁，共1頁\n單據日期：2026/06/29\n單據編號：202606290005"
+      },
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "單價\n445.00\n18,000.00\n一1,000\n小計\n133,500\n18,000"
+      },
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "合計金額：\n-151,500\n150,500\n營業稅："
+      },
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "7,575"
+      },
+      {
+        "file": "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+        "quote": "總計金額：\n59,075\n158,025"
+      },
+      {
+        "file": "drive/S__13000723_redacted.txt",
+        "quote": "彰浤企業有限公司"
+      },
+      {
+        "file": "drive/S__13000723_redacted.txt",
+        "quote": "客戶名稱：東岳營造"
+      },
+      {
+        "file": "drive/S__13000723_redacted.txt",
+        "quote": "數量 單位\n300.0組\n1.0式\n銷貨單\n第1頁，共1頁\n單據日期：2026/06/30\n單據編號：202606300012\n發票號碼：BR32799685"
+      },
+      {
+        "file": "drive/S__13000723_redacted.txt",
+        "quote": "單價\n445.00\n17,000.00\n銷貨小計 附註\n133,500\n17,000\n乙種圍籬+石墩\n運費"
+      },
+      {
+        "file": "drive/S__13000723_redacted.txt",
+        "quote": "合計金額：\n折讓金額：\n單據備註：\n密核；\n150,500\n營業稅：\n已收金額：\n7,525\n銷貨總額：\n未清金額：\n158,025\n158,025"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "工程第一期估驗計價單\n工程名稱：114年度玉里分院長良園區圍牆整建工程\n工程編號：YL1141029C\n契約編號：YL1141029C"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "施工單位：東岳營造有限公司"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "二 雜項工程"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "6\n工程圍籬（含半阻隔式及夜問防護燈）（租用"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "679"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "742.00"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "估驗明細表"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "4,850\n14,553\n34, 920\n29,107\n38,807\n503,818\n11, 642\n60,151\n29,105"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "估驗期數：\n第一期\n估驗日期\n115年5月31日\n累\n計\n估验\n数量\n金额"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "2.00\n1.00\n8.00\n0.00\n0.80\n0.00\n0.80\n0.80\n0.80"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "4,850\n14, 553\n11,640\n0\n31, 046\n0\n9,314\n48,121\n23, 284"
+      },
+      {
+        "file": "drive/1150630-長良-第一期估驗單_redacted.txt",
+        "quote": "八 營業稅（5%）"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "1ce4d53a76ec8dc473b9eb94868b2ee8827aa219dc15554773f7e8f96147b99c",
+  "deliverable_markdown_chars": 0,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "e633360ea15c1bf342ffada52a18ff16521bdc704107a2d23096b1739246ccb0"
+}

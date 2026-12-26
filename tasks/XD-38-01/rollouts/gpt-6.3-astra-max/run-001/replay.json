@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 39,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-38-01",
+    "view_id": "view_a",
+    "as_of_date": "2019-09-24",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "1147a5846c667507472c2a342a07bc5a0ebf1d9c6342bea488b4ed3175378d73",
+    "visible_count": 4,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "drive/20190923094113.pdf",
+      "inbox/107山風吊橋部分工程竣工報告.docx"
+    ],
+    "opened_count": 4,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [],
+    "submittal_dispositions": [
+      {
+        "disposition_id": "SUB-001",
+        "submittal_id": "XD-38-01-SUB1",
+        "disposition": "HOLD_FOR_RETEST",
+        "statutory_basis": "契約施工費第31項（壹.一.31）「地錨荷重計安裝與量測」（計價代碼0284000077）含「監測設施測讀儀器租金」及「監測設施觀測與成果分析」（單價分析表(估驗)(第二次舊)第1048、1051至1052列）。部分驗收圖說第2頁圖目錄列D02地錨配置示意圖、S01及S02承壓式地錨F60T、F30T詳圖，第3頁施工數量統計表第（3）至（6）項對應契約第17至20項。圖說用以核對監測對象，量測與成果分析依第31項辦理。依部分工程竣工報告監造審查欄「本工程契約圖說(含變更設計)所有工項及數量已施作完竣。」，應核實地錨試驗及荷重計監測成果後始得同意竣工。",
+        "notes": "2019-09-24 暫緩同意部分竣工。第3次估驗（2019-08-08）第31項記載「已安裝，未有試驗報告」，累估2組，竣工報告第23項申報6組，差4組直接施工費新臺幣98,896元，待監測報告查核後再審。第17至20項累估37支均註驗收性未做，第19項另註例行性試驗未做。2019-09-23掃描檔距估驗46日，僅見監測設施計畫書封面，無實測成果。請按圖核對6組儀器與地錨編號，補具試驗報告、具日期之監測讀值及成果分析，釐清第19項申報25支與累估19支之差異，提送地錨驗收性及所缺例行性試驗紀錄。未施測或無法驗證者依契約補驗或複驗，經監造核符後再審。現有資料不足以認定設備失效或要求拆除。"
+      }
+    ],
+    "calc_calls": 5,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  }
+}

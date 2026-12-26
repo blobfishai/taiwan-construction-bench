@@ -1,12 +1,48 @@
 {
-  "pcc03310_required_concrete_test_sets": [
+  "changliang_mill_cert_total_tonnage": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "quote": "WEIGHT(TON)\n12\n28.720"
+    },
+    {
+      "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "quote": "TOTAL\nWEIGHT(TON)\n28.980"
+    },
+    {
+      "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "quote": "TOTAL\nWEIGHTCTON)\n28.460"
     }
   ],
-  "pcc03310_min_single_set_strength_kgf_cm2": [
+  "d16_sd280w_yield_upper_margin_n_mm2": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+      "quote": "338\n494\n280~380\n420以上"
+    }
+  ],
+  "d10_sd280_tensile_excess_n_mm2": [
+    {
+      "file": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
+      "quote": "0. 553\n329\n481\n33\nB區\n無裂痕\n0.526-0.594 280以上420以上"
+    }
+  ],
+  "d16_sd280w_elongation_surplus_pct": [
+    {
+      "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+      "quote": "31\n1.46\n18以上\n1.25以上"
+    }
+  ],
+  "changliang_rebar_test_submittal_disposition": [
+    {
+      "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
+      "quote": "審查符合契約約定,本院同意核定。"
+    },
+    {
+      "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
+      "quote": "(3).本實驗室為公共工程材料實驗室認證服務計畫認可實驗室。"
+    },
+    {
+      "file": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
+      "quote": "附註:(1).本實驗室報告不具符合性罄明;若有捉供規範值時,該規範值僅供我考:拿挣之判定必發託單但實際要求為主。"
     }
   ]
 }

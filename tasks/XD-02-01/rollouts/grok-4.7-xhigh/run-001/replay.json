@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 41,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-02-01",
+    "view_id": "view_a",
+    "as_of_date": "2019-01-28",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "a42bb00d2b713de8a90488debe17b82e2ff6fec9650d34de42a6eaa20112f1e7",
+    "visible_count": 5,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+      "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+      "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+      "drive/3.預算彙整總表.pdf",
+      "drive/山風一號吊橋-報價0718_redacted.txt"
+    ],
+    "opened_count": 5,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-02-01-RFI1",
+        "subject": "請提供107年度山風一號吊橋及周邊設施整修工程承攬造價限額之同時期投標資格審查與決標紀錄",
+        "recipient_role": "AGENCY_PM",
+        "ruling_code": "投標須知第二節第九款",
+        "rationale": "截至2019-01-28，卷內僅有投標須知、正盛工業股份有限公司2018-07-12及2018-07-18致東岳營造有限公司之吊橋材料報價（不含施工、以買賣合約為憑）、東岳營造業登記資料，以及第一次契約變更修正預算彙整總表。投標須知第二節第九款規定，營造業得為決標對象，但決標金額高於營造業法所定承攬造價限額時不決標予該廠商。預算彙整總表承攬廠商欄空白，且未附決標金額。現有文書不能認定東岳未承攬本案係因等級不符剔除、超出承攬造價限額剔除或自行退出。請檢送開標當時之投標廠商資格審查紀錄、無效標紀錄，以及載有決標金額並對照承攬造價限額之決標審查紀錄，以供查證。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 2,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

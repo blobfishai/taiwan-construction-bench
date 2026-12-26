@@ -1,32 +1,84 @@
 {
-  "osha_fulltime_level1_unit_required": [
+  "storm_direct_cost_revision_delta_twd": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+      "quote": "颱風災損整修小計"
+    },
+    {
+      "file": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+      "quote": "830,095"
+    },
+    {
+      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "quote": "累計新增項目金額="
+    },
+    {
+      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "quote": "963,354"
     }
   ],
-  "osha_required_specialists_count": [
+  "trail_collapse_and_fallen_tree_increase_twd": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+      "quote": "增加金額 = 54,020元"
+    },
+    {
+      "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+      "quote": "增加金額 = 209,840元"
+    },
+    {
+      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "quote": "增加金額=94,080元"
+    },
+    {
+      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "quote": "增加金額=266.520元"
     }
   ],
-  "wbgt_rest_protocol_triggered": [
+  "revised_co1_net_contract_addition_twd": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "quote": "增加金額=1.053,786元"
+    },
+    {
+      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "quote": "減少金額=362,700元"
+    },
+    {
+      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "quote": "691,086"
+    },
+    {
+      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "quote": "8,571,086"
     }
   ],
-  "pcc_retention_deduction_twd": [
+  "storm_new_items_share_of_original_contract_pct": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "quote": "7,880,000"
+    },
+    {
+      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "quote": "累計新增項目金額/原契約金額%＜50%"
+    },
+    {
+      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "quote": "12.23% OK"
     }
   ],
-  "liquidated_damages_twd": [
+  "co1_storm_claim_review_disposition": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-    }
-  ],
-  "pcc_cpi_general_escalation_triggered": [
+      "file": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
+      "quote": "營造綜合保險（含第三人意外責任險、雇主意外責任"
+    },
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "quote": "28日營玉環字第1121007995號函內容辦理。"
+    },
+    {
+      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "quote": "12.23% OK"
     }
   ]
 }

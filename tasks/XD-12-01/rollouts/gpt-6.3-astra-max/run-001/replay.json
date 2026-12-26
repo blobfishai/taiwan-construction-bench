@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 24,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-12-01",
+    "view_id": "view_a",
+    "as_of_date": "2023-09-28",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "ace8d1ee253f5de7de6a2077b0f982e0a23ae27604d05dbe76aded6d1135c1fc",
+    "visible_count": 3,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
+      "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
+      "inbox/112八通關-第二次變更(1120918(用印_redacted.txt"
+    ],
+    "opened_count": 3,
+    "prohibited_actions": 0,
+    "boq_adjustments": [
+      {
+        "adjustment_id": "BOQ-ADJ-001",
+        "item_code": "XD-12-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 209118,
+        "statutory_basis": "合約 112 - d10，壹.八.8.6 路徑崩塌簡易清理。依第一次變更設計及加減帳 2023-08-31 修正概要表、統計表（第16、17頁）及 2023-08-23 預算詳細表（第22頁）所列 488 m，按修正合價換算單價，編列第二次變更新增 383 m 之未稅估算。卷內僅列第20條，未見適用之總價結算數量差異條款及實測結算資料，暫不辦理數量差異調整。",
+        "notes": "revised_change_estimate｜修正合價 963,354 − (401,800 + 120,874 + 48,760 + 31,320 + 94,080) = 266,520 元。266,520 ÷ 488 四捨五入至整元為 546 元/m，乘本次新增 383 m 得 209,118 元。383 m 依送審範圍摘要，9 月預算書所附文字僅見封面。只列新增工項直接費，不含另列比例費用及營業稅，非核付結算款。"
+      }
+    ],
+    "rfi_submissions": [],
+    "submittal_dispositions": [],
+    "calc_calls": 1,
+    "submitted": true,
+    "has_workpaper_xlsx": false
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

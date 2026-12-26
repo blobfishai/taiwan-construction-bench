@@ -1,0 +1,64 @@
+{
+  "verdict": {
+    "batong112_original_price_bond_guideline_twd": 788000,
+    "batong112_oct27_receipt_original_price_pct": 5,
+    "batong112_oct15_log_release_margin_pp": 27.2,
+    "batong112_oct27_approved_vs_log_gap_pp": 7.46,
+    "batong112_oct27_release_evidence_decision": "valuation_supports_log_distinct",
+    "citations": [
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "本工程契約價金計新台幣柒佰捌拾捌萬元整，詳如標單工程詳細表。"
+      },
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "以新臺幣報價之項目，除招標文件另有規定外，應含稅，包括營業稅。"
+      },
+      {
+        "file": "drive/法規/法規-履約保證金.txt",
+        "quote": "一定比率，以不逾契約金額之百分之十為原則。"
+      },
+      {
+        "file": "inbox/1121027-1121027001-退還履約保證金50_(含附件)_redacted.txt",
+        "quote": "履約保證金計新台幣参拾玖萬肆仟元整。"
+      },
+      {
+        "file": "inbox/1121027-1121027001-退還履約保證金50_(含附件)_redacted.txt",
+        "quote": "合約第14條第一項規定退還50%履約保證金，請查照。"
+      },
+      {
+        "file": "inbox/1121027-1121027001-退還履約保證金50_(含附件)_redacted.txt",
+        "quote": "施整修工程」112年10月15日止工程進度已逾77%，請依照"
+      },
+      {
+        "file": "drive/退還50_1121101_redacted.txt",
+        "quote": "填報日期：112年10月15日"
+      },
+      {
+        "file": "drive/退還50_1121101_redacted.txt",
+        "quote": "實際進度（%）"
+      },
+      {
+        "file": "drive/退還50_1121101_redacted.txt",
+        "quote": "77.2%"
+      },
+      {
+        "file": "drive/1120814-營玉環字第1121007290-所送第一次估驗計價核定完成_redacted.txt",
+        "quote": "三、旨揭案本處依約核定[REDACTED_PERSON]分比為35.90%，同意估驗金額"
+      },
+      {
+        "file": "drive/1121026-玉環字第1121010310-第2次估驗計價，本處核定完成_redacted.txt",
+        "quote": "三、旨揭案本處依約核定[REDACTED_PERSON]分比為33.84%，同意估驗金額"
+      },
+      {
+        "file": "drive/01工程採購契約1120411-f1.docx",
+        "quote": "工程累積計價進度達25％、50％、75％時，廠商得向機關申請發還相同比例之履約保證金"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "81c34876a256d55bcaf638f87cec09449e02b899af327c67272a4b794652bf71",
+  "deliverable_markdown_chars": 1713,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

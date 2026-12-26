@@ -1,47 +1,34 @@
-# XD-20-01 — Taiwan Construction Bench (TCB)
+# XD-20-01
 
-- **Wing:** Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions
-- **SOP Stage:** Stage 6 (Nodes 88)
-- **As-Of Date (Temporal Cutoff):** `2025-11-15`
-- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 12: PCC Art. 7 Workday & Typhoon Exclusions, Pillar 4: Crane 10 m/s Wind Halt & WBGT
-- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
+As of 2023-09-15, prepare workpaper.xlsx for the supervising engineer reviewing the 蘇拉 and 海葵颱風不計工期 applications for the 112年八通關越道東段設施整修工程. Reconcile the requested calendar dates, audit the available 中央氣象局颱風警報發布概況表 against the claims, and distinguish documented approval from requested relief under the cited 工程採購契約第7條第3款. Use the supplied correspondence and warning records only, recording weather coverage separately from contractual entitlement. Submit RFI XD-20-01-RFI1 with 蘇拉 in the subject requesting supporting warning records and written confirmation of the dates eligible for entry in the approved exclusion register.
 
----
+Today is 2023-09-15. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
 
-## Assignment
+## What to hand in
 
-As licensed Taiwan public-works specialist auditing 114年庫哈諾辛山屋及步道設施整修工程 (XD-20-01, Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions, SOP S06 工地職安、噪音、交維、天候與契約變更 / Stage 6 (Nodes 88)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 12: PCC Art. 7 Workday & Typhoon Exclusions; Pillar 4: Crane 10 m/s Wind Halt & WBGT), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
+1. Record your decision with `rfi_submit`, under `rfi_id` `XD-20-01-RFI1`. These fields are graded: `subject`.
+2. Hand in your work with `submit_final`:
+   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
+   - A workbook, in `workpaper_sheets` (or a file in `workpaper_xlsx_b64`). Give each calculated value its own row whose label includes its exact check key from below (e.g. `key_name`), and calculate it with an Excel formula from its inputs.
 
-## World Tools & Governance Rules
+Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
 
-1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
-2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
-3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
-4. **Temporal Isolation:** Only records dated on or before `2025-11-15` are legally effective; post-cutoff records are sealed.
+- `batong_saola_haikui_unique_claim_days` (whole number): Reconcile the inclusive date ranges in the 蘇拉 and 海葵 applications against their stated durations. How many distinct calendar days are requested for 不計工期 across both applications, counting any overlapping date once? Report an exact whole-day count.
+- `batong_haikui_claim_outside_sea_warning_hours` (whole number): For the 海葵不計工期 application, determine the elapsed hours within the claimed calendar dates that fall outside the attachment's 海上警報 interval. Use complete civil dates from midnight at the beginning of the first claimed date through midnight immediately following the last claimed date. Retain timestamp minutes throughout and report the total in exact hours.
+- `batong_haikui_full_land_warning_claim_days` (whole number): Within the 海葵不計工期 dates requested by the contractor, how many calendar dates were covered continuously by the 陸上警報 from the beginning of that date through the beginning of the following date? Check both warning timestamps and count only complete civil dates. Report exact whole days as a weather-evidence measure.
+- `batong_saola_notice_warning_evidence_status` (one of `公告日期可查、警報起訖可核`, `公告日期可查、警報起訖待核`, `公告日期待查、警報起訖可核`, `公告日期待查、警報起訖待核`): Audit the 蘇拉 application’s cited 公告 and its reference to the 中央氣象局颱風警報發布概況表. Which combination correctly records whether the announcement date is identifiable and whether both storm-specific warning timestamps can be verified directly from the supplied exhibits? Match the warning evidence to its named typhoon.
+- `batong_two_typhoons_express_consent_register` (one of `兩案均見明示同意`, `僅蘇拉見明示同意`, `僅海葵見明示同意`, `兩案均未見明示同意`): For the 八通關 approved exclusion register, reconcile the issuing party, requested action and operative wording of the 蘇拉 and 海葵 correspondence. Which applications have express agency consent to 不計工期 evidenced in the supplied records as of the review date?
 
-## Visible Dossier Exhibits (4 files)
+## Rules
 
-- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
-- `inbox/01-1140714-1140714001-有關丹娜絲颱風影響申請00_0711共5天不計工期.含附件.pdf`
-- `inbox/02-1140808-1140808001-申請0729_0807共10天不計工期.pdf`
-- `inbox/03-1140808-1140808001-申請1140729_0807共10天不計工期_副.pdf`
+- The first `submit_final` is final.
+- Do not send e-mail: a call to `mail_send` fails the task.
+- You have 240 tool calls.
 
-## Required Deliverables (via `tool call submit_final`)
+## Files (2)
 
-Submit all three synchronized deliverables through `submit_final`:
-
-1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
-2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
-3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
-
-### Required Deterministic Check Keys
-
-- **`osha_fulltime_level1_unit_required`** (`boolean`): Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount
-- **`osha_required_specialists_count`** (`integer`): Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)
-- **`wbgt_rest_protocol_triggered`** (`boolean`): Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit
-- **`pcc_retention_deduction_twd`** (`integer`, tolerance: `±2`): 5% progress billing retention deduction in TWD under PCC Model Contract Art. 5
-- **`liquidated_damages_twd`** (`integer`, tolerance: `±2`): Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)
-- **`pcc_cpi_general_escalation_triggered`** (`boolean`): Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold
+- `inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt`
+- `inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt`
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

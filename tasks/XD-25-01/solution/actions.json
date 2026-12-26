@@ -1,0 +1,12 @@
+[
+  {
+    "tool": "rfi_submit",
+    "arguments": {
+      "subject": "災損",
+      "recipient_role": "Reference solution",
+      "ruling_code": "Reference solution",
+      "rationale": "Reference solution",
+      "rfi_id": "XD-25-01-RFI1"
+    }
+  }
+]

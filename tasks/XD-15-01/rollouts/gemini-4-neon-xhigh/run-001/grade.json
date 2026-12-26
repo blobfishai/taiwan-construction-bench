@@ -1,0 +1,103 @@
+{
+  "task_id": "XD-15-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "letter",
+  "parts": {
+    "answers": true,
+    "letter": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": null,
+  "memo_passed": true,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "shanfeng_east_wall_d03_total_shortfall_cm": {
+        "passed": true,
+        "expected": 13,
+        "got": 13,
+        "type": "integer"
+      },
+      "shanfeng_east_wall_d06_max_deficit_cm": {
+        "passed": true,
+        "expected": 14,
+        "got": 14,
+        "type": "integer"
+      },
+      "shanfeng_grid_wall_inspection_gaps": {
+        "passed": true,
+        "expected": "監造缺計畫及查驗，承商缺自檢及申驗",
+        "got": "監造缺計畫及查驗，承商缺自檢及申驗",
+        "type": "enum"
+      },
+      "shanfeng_adhesive_pullout_evidence_status": {
+        "passed": true,
+        "expected": "會議列待送審，查核建議辦理拉拔",
+        "got": "會議列待送審，查核建議辦理拉拔",
+        "type": "enum"
+      },
+      "shanfeng_d03_d06_wall_bar_disposition": {
+        "passed": true,
+        "expected": "共通不足列改善，分歧點待監造釋疑",
+        "got": "共通不足列改善，分歧點待監造釋疑",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 12,
+    "distinct_cited_files": [
+      "1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt",
+      "44工程設計圖說_redacted.txt",
+      "參考-20181222-工程施工查核改善對策及結果表-4--.docx"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "shanfeng_east_wall_d03_total_shortfall_cm": true,
+      "shanfeng_east_wall_d06_max_deficit_cm": true,
+      "shanfeng_grid_wall_inspection_gaps": true,
+      "shanfeng_adhesive_pullout_evidence_status": true,
+      "shanfeng_d03_d06_wall_bar_disposition": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "memo": {
+    "passed": true,
+    "reason": "",
+    "lines": 91,
+    "not_stated": [],
+    "contradicted": []
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

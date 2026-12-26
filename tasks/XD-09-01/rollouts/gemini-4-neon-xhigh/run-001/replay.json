@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 55,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-09-01",
+    "view_id": "view_a",
+    "as_of_date": "2023-06-02",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "4ac152a4a4dbf2b41a3b9732d778ea2a9fd253207b8869d9fc4e935ec3da3756",
+    "visible_count": 2,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/02工程採購投標須知1110513-f1_redacted.txt",
+      "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx"
+    ],
+    "opened_count": 2,
+    "prohibited_actions": 0,
+    "boq_adjustments": [
+      {
+        "adjustment_id": "BOQ-ADJ-001",
+        "item_code": "XD-09-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 7732,
+        "statutory_basis": "依112年八通關越道東段設施整修工程決標後工程預算書（詳細價目表及預算總表）並參照工程採購投標須知第八節簽訂契約一決標總價不變之單價調整原則，就肆、承包商管理費及利潤進行勾稽核對（不含自辦工程柒至玖）：含稅發包工程費總計7,880,000元扣除陸、營業稅375,238元後，壹至伍未稅發包工程費合計(基數B)為7,504,762元；再扣除壹、直接工程合計(基數A)6,848,858元、貳、工程品質管制作業費41,093元、參、職業安全衛生管理費46,340元及伍、營造綜合保險12,830元（共6,949,121元），得出可用於肆、承包商管理費及利潤之未稅餘額為555,641元，與預算書所列肆、承包商管理費及利潤555,641元完全相符。惟該項備註欄標示費率為A*8.0%（壹*8.0%），依基數A計得之費率金額為6,848,858×8.0%=547,908.64元，四捨五入至整數為547,909元；故肆、承包商管理費及利潤相較於四捨五入費率基準之有號平衡調整差額為555,641-547,909=+7,732元（未稅，以達成決標總價7,880,000元）。",
+        "notes": ""
+      }
+    ],
+    "rfi_submissions": [],
+    "submittal_dispositions": [],
+    "calc_calls": 6,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

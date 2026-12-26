@@ -1,0 +1,119 @@
+{
+  "verdict": {
+    "changliang_wall_bank_security_term_days": 90,
+    "changliang_wall_cash_lodgement_channel_review": "cashier_and_remittance",
+    "changliang_wall_full_face_transfer_balance_twd": 469120,
+    "changliang_wall_dec04_security_closeout": "hold_for_reconciliation",
+    "citations": [
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "投標文件有效期：自投標時起至開標後 60 日止。"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "擔保信用狀、銀行之書面連帶保證或保險公司之保證保險單繳納押標"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "金者，除招標文件另有規定外，其有效期應較招標文件規定之報價有"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "效期長 30 日。上開有效期，機關洽廠商延長投標文件有效期者，其"
+      },
+      {
+        "file": "drive/公開招標_redacted.txt",
+        "quote": "是，尚未提供廠商線上繳納押標金"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "押標金繳納期限：截止投標期限前繳納(繳納證明放置標封內，現場"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "不收現金)。"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "至 玉里分 院出納"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "繳 納單據 置於標封 內 。"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "理匯款或以金融機構轉帳繳納押標金，其繳納資"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "(3) 匯 款 或 存 款 之 客 戶 收 執 聯 或 繳 納 憑 據 由 廠 商 投 入"
+      },
+      {
+        "file": "drive/公開招標_redacted.txt",
+        "quote": "押標金額度：新台幣49萬8,880元"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "■(1)一定金額：新台幣 49 萬 8,880 元。"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "；■契 約金額"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "之 一定比 率： 10      %。"
+      },
+      {
+        "file": "drive/2025-12-04_決標公告_redacted.txt",
+        "quote": "總決標金額           9,680,000元"
+      },
+      {
+        "file": "drive/2025-12-04_決標公告_redacted.txt",
+        "quote": "是否為中小企業    是"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "詢/優良廠商名單/有效名單列表)，履約保證金予以減收金額："
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "■ 行政院 公共工程 委員會 公共工程 金質獎 之得獎廠 商，減 收原"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "應 繳額度 之 50%。"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "之紀錄等，經機關審核後始予接受。廠商以押標金轉換為履約保證"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "金時，亦同。"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "於決標次日起 7 個工作天內。"
+      },
+      {
+        "file": "drive/02.投標須知_redacted.txt",
+        "quote": "(五)得標後未於規定期限內，繳足履約保證金或提供擔保。"
+      },
+      {
+        "file": "drive/2025-12-04_決標公告_redacted.txt",
+        "quote": "決標日期              114/11/27"
+      },
+      {
+        "file": "drive/2025-12-04_決標公告_redacted.txt",
+        "quote": "決標公告日期            114/12/04"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "f7a89e5e9c02129db1ea4ba78472546532fba628716c154a76e5537324cfb512",
+  "deliverable_markdown_chars": 2219,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

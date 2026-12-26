@@ -1,0 +1,11 @@
+[
+  {
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "field": "amount",
+      "proposed_value": 16005,
+      "statutory_basis": "200型",
+      "item_code": "XD-13-01-ADJ1"
+    }
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "task_id": "XD-42-01",
+  "task_sha256": "c9ddc5501be0450f70339466def188598d032262f5d4e3c573dc797b6f6961b1",
+  "reviews": [
+    {
+      "task_sha256": "c9ddc5501be0450f70339466def188598d032262f5d4e3c573dc797b6f6961b1",
+      "kind": "category",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "categories": [
+        42,
+        27,
+        15
+      ],
+      "ok": true,
+      "note": "The letter turns on simplified soil-and-water conservation review additions and the statutory SWCB bond (Art. 2 ratios vs. the Art. 5 government-agency exemption), which best fits category 42. The evidence is a first contract change order with additions, deductions, new items and threshold ratios (2"
+    },
+    {
+      "task_sha256": "c9ddc5501be0450f70339466def188598d032262f5d4e3c573dc797b6f6961b1",
+      "kind": "answers",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "All five keys re-derived and match. (1) Opinion (16) covers items 7, 8 and 10: 203,954 + 133,534 + 82,008 = 419,496. Item 6 is Opinion (15) and is correctly excluded. (2) Design unit covers items 2, 4 and 9 (item 3 has no amount): 42,525 + 73,700 + 53,530 = 169,755, or 0.86% of 19,701,000, matching Note 3. The 84,705 in Note 3 is the net figure. (3) Itemized net = 507,496 + 84,705 = 592,201, and 7"
+    },
+    {
+      "task_sha256": "c9ddc5501be0450f70339466def188598d032262f5d4e3c573dc797b6f6961b1",
+      "kind": "rule",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "soil.bond: the sheet gives 水土保持保證金繳納及保管運用辦法 Articles 2 and 5, effective 2014-12-19, which precedes the 2019-02-21 as-of date. 玉山國家公園管理處 is a government agency, so Article 5 exempts it and the bond is 0. The result is also 0 if the simplified filing does not count as a plan under Article 2, because there is then no bond base. I checked against the supplied sheet only and could not check the live la"
+    },
+    {
+      "task_sha256": "c9ddc5501be0450f70339466def188598d032262f5d4e3c573dc797b6f6961b1",
+      "kind": "scope",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "Authentic change-order review using real project records. It fits the bond-audit part of category 42, with no spoil-bank content. Difficulty is moderate: the arithmetic is simple, but there are real traps (net 84,705 vs absolute 169,755; all SWCB items 507,496 vs the Opinion (16) subset; row 壹 706,785 vs total 777,970; Article 2 rate vs Article 5 exemption). All files belong to the same project, a"
+    },
+    {
+      "task_sha256": "c9ddc5501be0450f70339466def188598d032262f5d4e3c573dc797b6f6961b1",
+      "kind": "images",
+      "family": "anthropic",
+      "model": "claude-opus-5-6",
+      "ok": true,
+      "note": "No real personal names, National IDs, phone numbers, home addresses or bank accounts appear in the supplied text; personal names are shown as [REDACTED_PERSON]. The 138,489-byte drawing transcript was truncated in what I received, so the unseen part rests on the reported tcb_privacy_gate result. Non-blocking: the design firm's name (勇霖工程顧問有限公司 / YOUNGLIN ENGINEERING CONSULTANTS) remains on the dra"
+    },
+    {
+      "task_sha256": "c9ddc5501be0450f70339466def188598d032262f5d4e3c573dc797b6f6961b1",
+      "kind": "category",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "categories": [
+        42,
+        27,
+        24
+      ],
+      "ok": true,
+      "note": "The primary task concerns simplified soil and water conservation review requirements and the statutory government-owner bond exemption. It also requires contract-change cost reconciliation, threshold verification, and tracing individual additions to specific on-site review meeting opinions."
+    },
+    {
+      "task_sha256": "c9ddc5501be0450f70339466def188598d032262f5d4e3c573dc797b6f6961b1",
+      "kind": "answers",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "All five oracle values verified. Opinion (16) items 7, 8 and 10 total 203954+133534+82008=419496. Design-unit items 2, 3, 4 and 9 have absolute magnitude 42525+0+73700+53530=169755 and net 84705. SWCB items total 507496, yielding itemized net 592201 and contract gap 706785-592201=114584. Article 5 exempts the government owner, yielding 0 payable. The documented ratios and responsibility split supp"
+    },
+    {
+      "task_sha256": "c9ddc5501be0450f70339466def188598d032262f5d4e3c573dc797b6f6961b1",
+      "kind": "rule",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "The supplied Articles 2 and 5 are dated effective 2014-12-19, preceding 2019-02-21. Article 2 uses approved SWCB plan construction cost and truncates below TWD 10000. Article 5 exempts government-sponsored projects, making the contract price and hypothetical rate immaterial. Note 4 design magnitude is 169755/19701000=0.86%, below 5%. Contract absolute change is 749310+42525=791835, or 4.02%, below"
+    },
+    {
+      "task_sha256": "c9ddc5501be0450f70339466def188598d032262f5d4e3c573dc797b6f6961b1",
+      "kind": "scope",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "Authentic, nontrivial engineering review requiring cross-document reconciliation, attribution, signed versus absolute amounts, contract thresholds and government-owner exemption. The simplified SWCB review and bond determination fit category 42. Units and requested accounting bases are sufficiently specified. No held-back leakage or cross-contamination identified. The supplied checks discriminate "
+    },
+    {
+      "task_sha256": "c9ddc5501be0450f70339466def188598d032262f5d4e3c573dc797b6f6961b1",
+      "kind": "images",
+      "family": "openai",
+      "model": "gpt-6.3-astra",
+      "ok": true,
+      "note": "No residual real personal names, National IDs, personal telephone numbers, home addresses or private bank accounts found in the supplied text/OCR. Redaction placeholders, government identifiers and corporate names are not personal PII. The reported automated image and seal checks found zero leaks."
+    }
+  ]
+}

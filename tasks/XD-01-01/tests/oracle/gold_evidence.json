@@ -1,32 +1,108 @@
 {
-  "site_superintendent_mandatory": [
+  "changliang_wall_scope_budget_contraction_twd": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/公開招標公告_redacted.txt",
+      "quote": "預算金額           15,649,200元"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "預算金額             9,977,625元"
     }
   ],
-  "qc_staffing_min_fulltime_engineers": [
+  "changliang_wall_retender_identity_matrix": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/公開招標公告_redacted.txt",
+      "quote": "標案案號              YL1140430C"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "標案案號                YL1141029C"
+    },
+    {
+      "file": "drive/公開招標公告_redacted.txt",
+      "quote": "114年度玉里分院及長良園區圍牆整建工程"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "114年度玉里分院長良園區圍牆整建工程"
+    },
+    {
+      "file": "drive/公開招標公告_redacted.txt",
+      "quote": "本採購案是否屬於建 是，本案不含水管、電氣工程，或係已與水管、電氣工程分開招標之建築工"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "本採購案是否屬於建 否，本案非屬建築工程"
     }
   ],
-  "gpa_waiting_period_calendar_days": [
+  "changliang_november_advertised_submission_days": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "公告日：114/11/17"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "截止投標             114/11/27 11:00"
     }
   ],
-  "gpa58_differential_bond_twd": [
+  "changliang_november_documented_wait_minimum_days": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "採購金額級距           公告金額以上未達查核金額"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "預算金額             9,977,625元"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "是否適用WTO政府採購協定(GPA)： 否"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "是否已辦理公開閱覽 否"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "是否提供電子領標            是"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "是否提供電子投標         否"
     }
   ],
-  "gpa58_in_no_cure_sub70_band": [
+  "changliang_wall_predecessor_linkage_disposition": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
-    }
-  ],
-  "gpa_performance_bond_cap_twd": [
+      "file": "drive/公開招標公告_redacted.txt",
+      "quote": "標案案號              YL1140430C"
+    },
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+      "file": "drive/公開招標公告_redacted.txt",
+      "quote": "114年度玉里分院及長良園區圍牆整建工程"
+    },
+    {
+      "file": "drive/公開招標公告_redacted.txt",
+      "quote": "新增公告傳輸次數       01\n      招標狀態           第一次公開招標"
+    },
+    {
+      "file": "drive/公開招標公告_redacted.txt",
+      "quote": "預算金額           15,649,200元"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "標案案號                YL1141029C"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "114年度玉里分院長良園區圍牆整建工程"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "新增公告傳輸次數         02\n      招標狀態             第二次及以後公開招標"
+    },
+    {
+      "file": "drive/2025-11-17_公開招標_redacted.txt",
+      "quote": "預算金額             9,977,625元"
     }
   ]
 }

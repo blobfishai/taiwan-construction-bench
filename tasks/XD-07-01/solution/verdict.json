@@ -1,25 +1,32 @@
 {
-  "moenv_other_class_level": 1,
-  "moenv_other_epa_fee_twd": 64000,
-  "pcc_table2_design_cap_twd": 1217857,
-  "pcc_table2_supervision_cap_twd": 951429,
-  "agency_eng_mgmt_fee_cap_twd": 435000,
+  "batong113_cumulative_order_authority": "signed_terms",
+  "batong113_june_review_remaining_calendar": 193,
+  "batong113_framework_start_evidence": "簽約日起算且實際日期待查",
+  "batong113_order_rate_lock_support": "派工單價及物調適用條件待核",
   "citations": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-      "quote": "工程專案審核基本資料表（XD-07-01）"
+      "file": "drive/公開招標資訊_redacted.txt",
+      "quote": "113年八通關越道東段設施整修工程(開口契約)"
     },
     {
-      "file": "drive/01-2.00工程契約條款補充規定1131225-114八通關..pdf",
-      "quote": "內政部國家公園署玉山國家公園管理處"
+      "file": "drive/公開招標資訊_redacted.txt",
+      "quote": "採購金額          4,440,841元\n  採購金額級距        公告金額以上未達查核金額"
     },
     {
-      "file": "drive/02-01工程採購契約_1131226工程會-114八通關.docx",
-      "quote": "招標機關（以下簡稱機關）及得標廠商（以下簡稱廠商）雙方同意依政府採購法（以下簡稱採購法）及其主管機關訂定之規定訂定本契約，共同遵守，其條款如下："
+      "file": "drive/公開招標資訊_redacted.txt",
+      "quote": "預算金額          4,440,841元\n  預算金額是否公開      是\n  後續擴充          否"
     },
     {
-      "file": "drive/03-01工程採購契約_1131226工程會-114八通關.docx",
-      "quote": "招標機關（以下簡稱機關）及得標廠商（以下簡稱廠商）雙方同意依政府採購法（以下簡稱採購法）及其主管機關訂定之規定訂定本契約，共同遵守，其條款如下："
+      "file": "drive/公開招標資訊_redacted.txt",
+      "quote": "機關自定公告日     113/04/22\n 是否複數決標      否\n 是否訂有底價      是"
+    },
+    {
+      "file": "drive/公開招標資訊_redacted.txt",
+      "quote": "履約期限        自機關簽約日起至113年12月31日止。"
+    },
+    {
+      "file": "drive/公開招標資訊_redacted.txt",
+      "quote": "契約是否訂有依物價 是\n指數調整價金規定    依總指數漲跌幅調整幅度: 2.5%"
     }
   ]
 }

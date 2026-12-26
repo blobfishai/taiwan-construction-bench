@@ -1,27 +1,20 @@
 {
-  "combined_contractor_settlement_twd": 9962577,
-  "net_contractor_payable_after_ld_twd": 9704849,
-  "dispatch2_jan06_completion_status": "REJECTED_UNDER_GPA_RULE_92",
-  "batongguan_epa_class1_fee_twd": 26567,
-  "batongguan_stamp_tax_twd": 9488,
-  "batongguan_pcc_table2_design_cap_twd": 546337,
-  "batongguan_agency_mgmt_fee_cap_twd": 224439,
+  "batong113_open_end_daily_budget_ceiling_twd": 18126,
+  "batong113_bid_bond_to_budget_pct": 4.999,
+  "batong113_ex_tax_escalation_threshold_twd": 105734,
+  "batong113_open_end_extension_ceiling_status": "reject_expansion_enforce_hard_ceiling",
   "citations": [
     {
-      "file": "archive/參考-工程採購發包十大原則.pdf",
-      "quote": "專業•誠信 流程•控風險•創價值"
+      "file": "drive/公開招標資訊_redacted.txt",
+      "quote": "113年八通關越道東段設施整修工程(開口契約)"
     },
     {
-      "file": "archive/型錄-TYD100-12-1規格書.pdf",
-      "quote": "TY DYNAMIC CO., LTD."
+      "file": "drive/公開招標資訊_redacted.txt",
+      "quote": "自機關簽約日起至113年12月31日止。"
     },
     {
-      "file": "archive/工地管理-工具分類標語.docx",
-      "quote": "15.假設工程【設備B(架.板)具】"
-    },
-    {
-      "file": "drive/他案契約價目-石平部落文化廊道.xlsx",
-      "quote": "花蓮縣政府 4.3.1000.218"
+      "file": "drive/公開招標資訊_redacted.txt",
+      "quote": "是，尚未提供廠商線上繳納押標金"
     }
   ]
 }

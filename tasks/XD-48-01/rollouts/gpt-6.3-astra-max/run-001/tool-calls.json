@@ -1,0 +1,654 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "70d97089cdbb8ee3cf5033742cc068141f4e854a9b0253674d49db1820643ba1"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "9380411d240da4fb7146b10caf5fa419cceed6811fe2dde4f92ff2245ba331d0"
+  },
+  {
+    "seq": 3,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3d73acf5c1cb48414b62306d1e8849c2f9491ffa45cb62592c539f2cc606f8aa"
+  },
+  {
+    "seq": 4,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "17b386c15c1dda052f6d395951c2a712d71038a3d1b5671f0ccf2ff6837535b7"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/長良-工程結算書.pdf",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1f64d5fb19150a85a0c73097f9d33b14001caf6811da8b40fe59a8692d18bbb0"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c8b408e989a01f319c592a1feabffee5cc259bc0c1dd4e815e88d627a111a25f"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 80,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2d02d1cb6a34ef98c5408861d25e209027d757648d0357549724cf6cafaf1ef6"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 160,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8e9a7686a16ac9d1f0079aa80256f824556ee7c485211d11f62295b92c65b52c"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 240,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e8f47845febc965971904a7bf5d00d2f269553845c6b4a288df6e71804bb4fcc"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/長良-工程結算書.pdf",
+      "page": 2
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1cf287cd444a5d2fa0c4535098f809aa673b1f6fb65fe1cb1269969ed9de852d"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/長良-工程結算書.pdf",
+      "page": 5
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1ef5c56bced56b69edb243a1ff5e29c9ec2eac4b0db929bd129a0aa3a77f4da0"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/長良-工程結算書.pdf",
+      "page": 3
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e79ce73bbbc9f1deb4a5af725b35e61a4d58df37db911888d3384cc9088ada67"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/長良-工程結算書.pdf",
+      "page": 4
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "473f380ad1034ada839685222d06fb92be4ad414dd5a5c47eb804d95a10ba545"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "圍籬",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b559ca101701e43ae61f6ed5216587282156b10d5aa4338af71eca6a7ea7a392"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "150",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "00aa89024fd9aa8a1d40d8987811a561290fe5de1bece076497357bd01f7025c"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "材料試驗",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "be13810defbc994a09094f38ec61c705a8facc02ffd7f50ce9f54f521dff2f2a"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "減價收受",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "60abb249d68a4e852b19c4dc91059cd49654a670aff7ff625614165bc7210de7"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "結算明細表",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5c8b16bb2f42703ce369e3164f352b3e686b03a256a0a8631aa6973b8e510e06"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "職業安全衛生管理費",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "75784420cb4d4ddae901abaf81a17cf25cbc2d4e9ef8027af67c24572f73a2e3"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 504,
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9a9130f0ae15c05f58c4b15c813f138cf2e9fab21c0afef62cb21c1634d1ddd0"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "第15條",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cfef015f43fb43c032895fa772b232a2d794e4b655fa0947549ee2fee7607d95"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "第20條 契約",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "dd8bb95bfb3f5c44ed00969daca41d4627cff13fdbf54e45d70ac1e2fbc31939"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "一式",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8dd702f6d32828735dc825b2ee27d3491a6ad6dfbf8f677a3ae6442b92cc0d26"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "計價方式",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "905ec061ed70523974f64495d5105697ee8c536cfd03071ce06f1419a37204d9"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保險費",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "64a1f52ce51b6ff821fee1a43c0b3a2cc2991d35f0543cbf46ca26a7f4784cff"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "日曆天",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d7cca08e833662873f87026c63df409a84caaaba8d82cd1fb201204c89b57567"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 1180,
+      "limit": 48
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "eedb1f8dad19dbbccf0c49b470c00d1e71a8a2b0cccfde095f17fb687f5a862c"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 1552,
+      "limit": 46
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "77ec461e1af3ad5c66a312f6a6091cb8402a69a15814793443fa8d00b8a29c3a"
+  },
+  {
+    "seq": 29,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[2444400-2330328, (7424091-6731613)-(2444400-2330328), (25077-23088)+(14607-13781)+(94672-71392)+(110968-98164)+(1354896-1271088)+(409552-369384)+(776776-545916)+(714995-594703)+(197240-164056)+(148216-117021), 742*679,503818*146/150,503818*4/150,8151044-7445131,9680000-8833969,(9680000-8833969)-(8151044-7445131),17683+9915+12687+0+59546+0+40287,17683+9915+12687+59546,114480*7445131/8151044,146496*7445131/8151044,677544*7744406/8490604,33956*0.560, 9219048*0.05,8413304*0.05,9219048-8413304, 7445131+16273+104565+133809+44628,7744406+617998+50900]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "95252140ee41ee84d8f48dbc526686b8369392d8281ca3615ee132ef4f362008"
+  },
+  {
+    "seq": 30,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "[25077+14607+25488+94672+110968+1354896+409552+776776+714995+197240+371880+28800+2444400+452020+186984+148216+46568+20952,23088+13781+25488+71392+98164+1271088+369384+545916+594703+164056+371880+28800+2330328+452020+186984+117021+46568+20952,4850+14553+34920+29107+38807+503818+11642+60151+29105,4850+14553+34920+29107+38807+490383+11642+60151+29105,1969*187.6,388*301.6, 33956*19455/35000, 114480*1379591/8151044,146496*1379591/8151044,677544*1451453/8490604, 58.8/1260*100, 4/150*100, 85/286*100]"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "36fae621ee453fa0102cc4b61bb8e4bf13d821f38de5d8fdf18cebd7874b0011"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 320,
+      "limit": 18
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0c6a2d214205803d32afae5cd6c9ed9518370da6b94eb63b8d7f4850a95008b9"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "檢驗費",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2c79552e57993c4e8cea0fd6c6ca22b5254801fc01cdf1ab55de3b08af5de395"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "按比例",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "59240d90781a92e9eb2ccfd34d7a84c885e3fbe9d033dd87d53286b0b5a19047"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "排水溝",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2ca3aac6cac9377499b8a1b4a77cc16cbbbbdbf714b9e1e7b9d9bddcb41af1d7"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "職安",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ef228dc3d619ef0bcb88ec72bba5d598e38dd6aadaca0848e9ee0a1a7830a3ec"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "比例計",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "670315b9d442bc69080727543b13d11204b12bbd814083c016b7b264ec91f6a2"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "四捨五入",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c6ea28e44ace45ff8cdc549d7d1688bef8d828bf3d500e82300aadae0e678f8b"
+  },
+  {
+    "seq": 38,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "竣工結算",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e72c1711bec8575bb4a1d8b97bde038ef3bd92cacbd3214abbbb5d7384100c2c"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "結算書",
+      "limit": 60
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "acb91a57690ddd14aeec179bed30dcb6a3dd2d8957b95003427bb2de460f0885"
+  },
+  {
+    "seq": 40,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-48-01-RFI1",
+      "recipient_role": "AGENCY_PM",
+      "ruling_code": "ART3-1-ACTUAL-QUANTITY-PRORATION",
+      "subject": "長良園區圍牆整建工程（YL1141029C）驗收前結算審查，壹.一.13預鑄式輕質水泥板實作實算及壹.二.6工程圍籬按日比例扣減，依契約第3條辦理，非第4條減價收受，請核示",
+      "rationale": "臺北榮民總醫院玉里分院工程組　114年度玉里分院長良園區圍牆整建工程　2026-09-07\n一、建請確認板材及圍籬依契約第3條第(一)款勾選之實作實算及院方核定紀錄計價。第3條第(二)款之3%門檻限總價結算。兩項均未達第(三)款第2目之減少逾30%且原單價顯不合理要件。卷內未見驗收不符並經機關檢討符合第4條第(一)款減價收受條件之認定，兩項均不按該款減價或另計違約金。\n二、2026-08-10會議（2026-08-11北總玉醫秘字第1150003438號函核定）決議第4、5點及結算書第3頁，因銜接與柱位調整，板材由1,260降至1,201.2平方公尺，按原單價1,940元，複價由2,444,400降至2,330,328元，未稅扣114,072元。第3至4頁壹.一.1、2、4至10及16所註東側排水溝減做另扣578,406元，合計主體追減692,478元。\n三、2026-08-06會議（2026-08-07北總玉醫秘字第1150003419號函核定）、契約第7條及結算書第4頁，圍籬742公尺×679元為503,818元。2026-04-26至2026-04-29共4日未設，按146/150核付，四捨五入為490,383元，未稅扣13,435元。請核對末期估驗與結算，避免重扣。\n四、依第2、4、5頁複價，直接費追減705,913元。壹.三至七之一分別追減試驗17,683、品管9,915、職安12,687、環保0、利潤管理59,546、保險0元，壹.八營業稅追減40,287元，間接費及稅共140,118元。含稅契約9,680,000元，帳列結算8,833,969元。\n五、請依契約第5條第(一)款第4目一次通知補正。請監造會同廠商提出東側排水溝減做核准紀錄及數量計算，說明第5頁壹.三數量0.560與複價16,273元不符、壹.四、五、七備註基數與當版小計差額不符及品管費取整差1元，並確認環保及保險費維持原額之依據。請核對兩函說明二之會期、結算書2026-07-04表頭與後續決議之版次，依核定紀錄更新估驗資料、竣工圖及結算書送審，供驗收前複核。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7ec3c3f11ac83000d41e1e134ad8534e435e8a41342184020950abd85c9a9dfe"
+  },
+  {
+    "seq": 41,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "alc_panel_settlement_deduction_twd": 114072,
+        "east_drain_omission_direct_deduction_twd": 578406,
+        "fence_prorated_settlement_deduction_twd": 13435,
+        "indirect_and_tax_cascaded_deduction_twd": 140118,
+        "changliang_settlement_contract_mechanism": "art3_actual_quantity_and_prorated_settlement",
+        "citations": [
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "13\n預鑄式輕質水泥板(厚度8~10cm)加工及組立\nM2\n1,260.000\n1,940\n2,444,400\n1,201.200\n2,330,328\n-58.80  依據115.8.10會議紀錄，實際施作數量結算"
+          },
+          {
+            "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+            "quote": "一、時間:115年8月10日(星期一)下午14時00分"
+          },
+          {
+            "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+            "quote": "1201.2m2,較原契約數量 1260m2 減少58.8 m2"
+          },
+          {
+            "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+            "quote": "本案本項工程結算,確認依契約第3條第(一)款(實作實算)"
+          },
+          {
+            "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+            "quote": "按實際施作數量1201.2m2及原契約單價辦理結算給付。"
+          },
+          {
+            "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+            "quote": "本院予以核定,請依紀錄內容"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "小計一\n7,424,091\n6,731,613"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "1\n土方工作，挖方，基礎挖土方\nM3\n643.000\n39\n25,077\n592.000\n23,088\n-51.00 依據會議記錄減做東側排水溝，扣除該工項數\n量:170*(0.3+0.2)*1.2*0.5=51m3\n2\n土方工作，就近回填土方及餘土回填\nM3\n541.000\n27\n14,607\n510.400\n13,781\n-30.60 依據會議記錄減做東側排水溝，扣除該工項數\n量:(170*(0.3+0.2)*1.2*0.5)*60%=30.6m3"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "4\n機械拆除，機械打除混凝土\nM3\n244.000\n388\n94,672\n184.000\n71,392\n-60.00 依據會議記錄減做東側排水溝，扣除該工項數\n量:150*0.4=60m3\n5\n開挖機，作業機40型\n時\n104.000\n1,067\n110,968\n92.000\n98,164\n-12.00\n依據會議記錄減做東側排水溝，扣除該工項數量\n6\n普通模板，製作及裝拆\nM2\n1,746.000\n776\n1,354,896\n1,638.000\n1,271,088\n-108.00 依據會議記錄減做東側排水溝，扣除該工項數\n量:150*1.2*1.2*0.5=108m2"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "7\n結構用混凝土，140kgf/cm2，預拌，含澆置\nM3\n208.000\n1,969\n409,552\n187.600\n369,384\n-20.40 依據會議記錄減做東側排水溝，扣除該工項數\n量:170*1.2*0.1=20.4m3\n8\n結構用混凝土，預拌，210kgf/cm2，含澆置\nM3\n286.000\n2,716\n776,776\n201.000\n545,916\n-85.00 依據會議記錄減做東側排水溝，扣除該工項數\n量:170*0.5=85m3"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "9\n商購鋼筋\nkg\n24,655.000\n29\n714,995\n20,507.000\n594,703\n-4,148.00 依據會議記錄減做東側排水溝，扣除該工項數\n量:170*24.4=4,148kg\n10\n鋼筋加工及組立\nKG\n24,655.000\n8\n197,240\n20,507.000\n164,056\n-4,148.00 依據會議記錄減做東側排水溝，扣除該工項數\n量:170*24.4=4,148kg"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "16\n構造物回填，回填工區內打除混凝土塊石粒料\n(∮≦12cm)\nM3\n382.000\n388\n148,216\n301.600\n117,021\n-80.40\n依據會議記錄減做東側排水溝，扣除該工項數量"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "6\n工程圍籬(含半阻隔式及夜間防護燈)(租用\nM\n742.000\n679\n503,818\n742.000\n490,383\n契約工期150日曆天，其中4日曆天未設置圍籬，本工項依146日\n曆天/150日曆天*契約金額503,818元比例計價，得計490,383元"
+          },
+          {
+            "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+            "quote": "一、時間:115年8月6日(星期四)上午10時30分"
+          },
+          {
+            "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+            "quote": "本院予以核定,請依紀錄內容辦理後續事宜。"
+          },
+          {
+            "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+            "quote": "鑑於廠商實質未設置圍籬天數共計 4 日曆天(115年4月26"
+          },
+          {
+            "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+            "quote": "日至29日),雙方同意按「實際依規定設置天數比例」辦理"
+          },
+          {
+            "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+            "quote": "實際計價天數:150天-4天=146天"
+          },
+          {
+            "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+            "quote": "新臺幣 490,383 元(四捨五入)"
+          },
+          {
+            "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+            "quote": "13,435 元整於本期估驗款與竣工結算中予以扣減。"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "小計二\n726,953\n713,518\n(一至二)小計\n8,151,044\n7,445,131"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "一\n主體設施工程\n式\n1\n7,424,091\n7,424,091\n1\n7,424,091\n6,731,613\n(692,478)\n二\n雜項工程\n式\n1\n726,953\n726,953\n1\n726,953\n713,518\n(13,435)"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "三\n品質管理，材料試驗費\n式\n1\n33,956\n33,956\n1\n33,956\n16,273\n(17,683)\n四\n品質管理，品質管制作業費(約1.4%)\n式\n1\n114,480\n114,480\n1\n114,480\n104,565\n(9,915)\n五\n職業安全衛生管理費(約1.8%)\n式\n1\n146,496\n146,496\n1\n146,496\n133,809\n(12,687)"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "六\n環境保護措施費(含洗車設施租用)\n式\n1\n44,628\n44,628\n1\n44,628\n44,628\n0\n七\n包商利潤管理費(約8.6%)\n式\n1\n677,544\n677,544\n1\n677,544\n617,998\n(59,546)\n七-一營造綜合保險費(一~六約0.6%)\n式\n1\n50,900\n50,900\n50,900\n50,900\n0"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "八\n營業稅(5%)\n式\n1\n460,952\n460,952\n1\n460,952\n420,665\n(40,287)\n總價(總計)\n9,680,000\n8,833,969\n(846,031)"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "(一至七)小計\n9,219,048\n8,413,304\n八\n營業稅(5%)\n式\n1.000\n460,952\n460,952\n1.000\n420,665\n總價(總計)\n9,680,000\n8,833,969"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "■依實際施作或供應之項目及數量結算,以契約中所列履約標的項目"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "及單價,依完成履約實際供應之項目及數量給付。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "稅捐、利潤或管理費等另列一式計價者,該一式計價項目之金額應"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "隨與該一式有關項目之結算金額與契約金額之比率增減之。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "已訂明不適用比率增減條件,或其性質與比率增減無關者"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "(二)採契約價金總額結算給付之部分:"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "工程之個別項目實作數量較契約所定數量增減逾3%時"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "(三)採實際施作或供應之項目及數量結算給付之部分:"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "2.工程之個別項目實作數量較契約所定數量減少逾30%時,依原契約單"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "價計算契約價金顯不合理者,應就顯不合理之部分以契約變更合理"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "(一)驗收結果與規定不符,而不妨礙安全及使用需求,亦無減少通常效用"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "或契約預定效用,經機關檢討不必拆換、更換或拆換、更換確有困難"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "者,得於必要時減價收受。"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "並於開工提報開工日為之日起150日曆天內竣工。"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "三\n品質管理，材料試驗費\n式\n1.000\n33,956\n33,956\n0.560\n16,273\n-0.44\n圓柱抗壓2,500元(1組)*6組=15,000元+鋼筋抗拉彎1,500元(1\n組)*2組=3,000元+運費2000元/11趟*8趟≒1,455元-工密5,000元\n(1組)*3組=15,000元，已做材料試驗費15,000+3,000+1,455/總\n材料試驗費35,000≒0.56%"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "四\n品質管理，品質管制作業費(約1.4%)\n式\n1.000\n114,480\n114,480\n1.000\n104,565\n1,379,591/8,151,044*114,480=19,376\n五\n職業安全衛生管理費(約1.8%)\n式\n1.000\n146,496\n146,496\n1.000\n133,809\n1,379,591/8,151,044*146,496=24,795"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "(一至六)小計\n8,490,604\n7,744,406\n七\n包商利潤管理費(約8.6%)\n式\n1.000\n677,544\n677,544\n1.000\n617,998\n1,451,453/8,490,604*677,544=115,825"
+          },
+          {
+            "file": "drive/長良-工程結算書.pdf",
+            "quote": "編製日期\n115.7.4"
+          },
+          {
+            "file": "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+            "quote": "二、旨揭會議已於115年8月7日召開,會中針對竣工後估驗與"
+          },
+          {
+            "file": "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+            "quote": "二、旨揭會議已於115年8月7日召開,會中針對預鑄式輕質水"
+          }
+        ]
+      },
+      "deliverable_markdown_chars": 5718,
+      "deliverable_markdown_sha256": "e5c4350a5858704e0b3894ca02c1b2aaa46c77e47f04bbabf60977d099ccd186",
+      "workpaper_xlsx_b64_chars": 111356,
+      "workpaper_xlsx_sha256": "1f5ca2ae68464adab84466e65a3c575166cb5f53bd83a8a5720127883515db73"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c2eff7d3b59506c54d1b0515af59d2394a8f41a3bdbb9914b3eb61c5c2470634"
+  }
+]

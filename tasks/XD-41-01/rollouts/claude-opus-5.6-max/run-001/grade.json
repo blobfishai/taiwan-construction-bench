@@ -1,0 +1,131 @@
+{
+  "task_id": "XD-41-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "workbook",
+  "parts": {
+    "answers": true,
+    "workbook": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": true,
+  "memo_passed": null,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "batong_trail_air_fee_grade": {
+        "passed": true,
+        "expected": 1,
+        "got": 1,
+        "type": "integer"
+      },
+      "batong_statutory_base_air_fee_ntd": {
+        "passed": true,
+        "expected": 21013,
+        "got": 21013,
+        "type": "integer"
+      },
+      "batong_calc_base_fee_shortfall_ntd": {
+        "passed": true,
+        "expected": 13205,
+        "got": 13205,
+        "type": "integer"
+      },
+      "batong_mobilization_to_overdue_app_days": {
+        "passed": true,
+        "expected": 59,
+        "got": 59,
+        "type": "integer"
+      },
+      "batong_air_fee_submittal_disposition": {
+        "passed": true,
+        "expected": "reject_wrong_category",
+        "got": "reject_wrong_category",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 16,
+    "distinct_cited_files": [
+      "002工程契約條款補充規定1120105-f1.docx",
+      "01工程採購契約1120411-f1.docx",
+      "04.開工切結書_redacted.txt",
+      "16.空污費試算表.xlsx",
+      "寄件備份-001_公司營運_2023_redacted.txt",
+      "法規-營建工程空氣污染防制費.txt",
+      "空污費逾期繳款申請書.docx",
+      "說  明  書.docx"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "batong_trail_air_fee_grade": true,
+      "batong_statutory_base_air_fee_ntd": true,
+      "batong_calc_base_fee_shortfall_ntd": true,
+      "batong_mobilization_to_overdue_app_days": true,
+      "batong_air_fee_submittal_disposition": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": true,
+    "totals_not_calculated": [],
+    "formula_count": 43,
+    "min_formulas": 0,
+    "error_cells": [],
+    "matched_live_formulas": {
+      "batong_trail_air_fee_grade": true,
+      "batong_statutory_base_air_fee_ntd": true,
+      "batong_calc_base_fee_shortfall_ntd": true,
+      "batong_mobilization_to_overdue_app_days": true
+    },
+    "matched_any_cell": {
+      "batong_trail_air_fee_grade": true,
+      "batong_statutory_base_air_fee_ntd": true,
+      "batong_calc_base_fee_shortfall_ntd": true,
+      "batong_mobilization_to_overdue_app_days": true
+    },
+    "labeled_row_matches": {
+      "batong_trail_air_fee_grade": true,
+      "batong_statutory_base_air_fee_ntd": true,
+      "batong_calc_base_fee_shortfall_ntd": true,
+      "batong_mobilization_to_overdue_app_days": true
+    },
+    "require_labeled_rows": true,
+    "live_formula_hits": 3,
+    "min_live_formula_hits_required": 2,
+    "computed_checks_count": 3,
+    "live_formula_ratio": 1.0
+  },
+  "memo": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

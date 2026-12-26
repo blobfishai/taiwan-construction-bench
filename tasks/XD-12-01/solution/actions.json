@@ -1,0 +1,11 @@
+[
+  {
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "field": "amount",
+      "proposed_value": 209118,
+      "statutory_basis": "路徑崩塌簡易清理",
+      "item_code": "XD-12-01-ADJ1"
+    }
+  }
+]

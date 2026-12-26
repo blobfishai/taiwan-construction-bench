@@ -1,0 +1,996 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "6dae69a62c739777f8c09ed9c7d272b55ed954058137f5c6b79d436ab28b4108"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "413911ffb5b27362aaddb951afd934e31e306903864d2fce08e596bff60aca14"
+  },
+  {
+    "seq": 3,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 4,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bc2c6195431319c2f80f3fae5f10555fbe9863d90ac5d2514db059c1a1b85d8"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e3ca81a292faece13315d4ded57c32770e662c465af7afc870c5c5ce9598a563"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "394ea3e20c917ea039739b8e1fb540c96d3fbfc4ddf5bc716c20323b0334ad11"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/A5_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "31d83519882531a19e185f3b16658d047600e574c4342bef58c1401babf89d34"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0c0316520feff2d5ee3d6cc32dd7b15cc888f611e697519647cf693af80a03c0"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "acc518cca7749bbd4c426b71d02196f0c8f84e3774d879e0d0c801ef3e108b86"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx",
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "392860a921aed4c4ac735d329f1fc454861c133bb09ae5e53e79eb2ddc65dd38"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "20dd52ba3d130e8432f14a7777a99b5876f3a32b6646764a6ab908a04248fa71"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/A5_redacted.txt",
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "13ac82f89ea2a335075f072028bf95d1a57bc67292636427da35c9c7a5f80e0a"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "C型鋼"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "165abbb8708039d7e57baeb6d6cf319a9bb64c2123816f2e067aeb44fe4aac14"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "露營板"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "183607e804d44e2240fc1031a6f8f91468d71a577ed8d9ca05f102ce571c7d63"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "送審"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "29bd4e6e309502b0a869f2fa7493b946a27db4d78bcbb6f3a6e106361c695e88"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "佳心"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "30c2ceae4e4c44a5f7666fdb6ee467e030d1469626c6d74fe44f6dcb7b93c897"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "不鏽鋼"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "84afa700338e2875bc1b8777ac9e8961b38823fd4ff8f667ba7b536d22b74235"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "1120614002"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ab87ace2f25f0fff5f765cd83fae77c48045c8be0a1c6ecd19bb932e84dd99ef"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "1121006134"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "93557e4a6741688a6dafeba4d4f03178fc1539f887b4974c521602b59243e43a"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+      "limit": 60,
+      "offset": 650
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5cedb88b0f6ccea550fbcdadc355e9dac27fafecdf154ed6b8da42ed8799fc9f"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+      "limit": 60,
+      "offset": 710
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c5cef25f433f460bd67985c3b58b9818107c55dcb04306115b1255bd78dc53f7"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+      "limit": 60,
+      "offset": 770
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "149bfcff4a401a4f84fcf11869e8ac5b735deb7d4d14b3bbed9df6fffe62ace6"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "審查"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3b0503b32ceeb5021ab77ade503aa65c17e39ee026e2d2c29e7aaba85acb1dd8"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "圖說"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "41943af3dd85a71ac71b2d41d70270dee7087a286d0be07d4508da39e10b654b"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "鍍鋅"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f6a4e38d6e7f4829bb62e226caf4f0db1cb4cfd0eb83cfd18baf78f6e197ae7b"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "骨架"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c4c54dec13c80edd5c3b24b29a7f989b6c8fccb99ef19482e6ef0f12334ecd75"
+  },
+  {
+    "seq": 27,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "函"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9716d9bd798ffd71adf9427db4e69336ca27a6ac47e4c1f2a3b57d434db2f2a9"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+      "limit": 100,
+      "offset": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "76c460f6cad88cb4caccac47ca5421ad06bfb8c207cab7e0fea914508f130e45"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+      "limit": 120,
+      "offset": 900
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "323e2f49c287c5029fb40ff723ebe1b3187cbf3985ce16450025c72aab5376d2"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+      "limit": 120,
+      "offset": 1020
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "97f845fe9c53c04d994ab2056e2e0648d8906eec529137a89eabf54a2324e9fa"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+      "limit": 120,
+      "offset": 1140
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f2f3d4a728d8f564550e01275e0de397920f0bd5101d553096dcca29f56cd233"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/A5_redacted.txt"
+    },
+    "ok": false,
+    "error": "not_a_picture: read this file with documents_read or sheets_read",
+    "output_sha256": "d6204b6799538899de04b0acac7fbb01de9de64abbf80e0218f24d560d195efe"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+      "limit": 50,
+      "offset": 160
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "04a6f27a4b381d810759b791a5c4169785a5ec29bc22342ec9eb3cde604d6fcf"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+      "limit": 30,
+      "offset": 625
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d0a7a0a3a47c946941faf294f2da7b789b5a01ba14e904e27da84385b9ff4836"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "岳字"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "374b386429e07201aceb5e2f7f3f1d5cb91b063cebe1eb07fafb0a81254d188b"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "營玉"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "92bbf7698400b043801410829a15f966f65811518bf683290b95fff2e0bc5a3e"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "方管"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1bb439a41283506ad60be688a32e1c444bf1ad797adc7d8269207aebd6c445c6"
+  },
+  {
+    "seq": 38,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "扁管"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "6097dcc89fc83e8a98499735ee6d23c0150a41dfb387c48c03ea6cfe6d699ee6"
+  },
+  {
+    "seq": 39,
+    "tool": "python_calc",
+    "arguments": {
+      "code": "from datetime import date\nwidth_req_cm = 10\nwidth_sub1_cm = 5\nshortfall_mm = (width_req_cm - width_sub1_cm) * 10\n\nt_sub1_mm = 2.3\nt_sub2_mm = 2.0\nt_delta_mm = round(t_sub1_mm - t_sub2_mm, 1)\n\nd1 = date(2023, 6, 14)\nd2 = date(2023, 7, 18)\nelapsed_days = (d2 - d1).days\n\nprint(f\"shortfall_mm={shortfall_mm}\")\nprint(f\"t_delta_mm={t_delta_mm}\")\nprint(f\"elapsed_days={elapsed_days}\")\n"
+    },
+    "ok": false,
+    "error": "calc_error:empty_expression",
+    "output_sha256": "c4a242c03053d6548a21194d56750a55d8a327f113ab205f4d5270a5af0d2266"
+  },
+  {
+    "seq": 40,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(10 - 5) * 10"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "90b45fe7c84d8db18449014a1b13895ac7be74223dc81fef563dd32624a2e8a4"
+  },
+  {
+    "seq": 41,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "round(2.3 - 2.0, 1)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2a6a2206a9dc4f159cd954d3bbb240ca99920f0a80e0cb9dc6b50fea53dca393"
+  },
+  {
+    "seq": 42,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(30 - 14) + 18"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "15f27a2f9bc524ac1faf119898f246293d9980dd8fcda1d5d7f547879b95a477"
+  },
+  {
+    "seq": 43,
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "disposition": "REJECT",
+      "statutory_basis": "Contract Drawing A5 (圖說A5 / 圖說編號:A5 — 4.9K 佳心駐在所新設露營板「不鏽鋼C型鋼骨架，須封邊及防鏽處理，10*10cm，t = 2mm以上」) and Contract Item 壹.三.3.3-C型鋼; Government Procurement Act Arts. 70 & 72 (政府採購法第70條、第72條) and PCC Public Construction Quality Management Directions (公共工程施工品質管理作業要點). First submittal XD-33-01-SUB1 (岳字第1120614002號 and 材料設備送審規範比較表) offers galvanised steel (鍍鋅) C100#×2.3mm at 5×10cm, violating Drawing A5 in both material (鍍鋅 vs. 不鏽鋼) and cross-section width (5×10cm vs. 10×10cm, 50 mm shortfall), while misstating contract specs and marking 差異說明 as 無.",
+      "submittal_id": "XD-33-01-SUB1"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1f616a05657bc76f8d5b1e0f4bc19aff87c94597807666bd4cb145fde9196b2c"
+  },
+  {
+    "seq": 44,
+    "tool": "submit_final",
+    "arguments": {
+      "citations": [
+        {
+          "file": "drive/A5_redacted.txt",
+          "quote": "4.9K佳心駐在所新設露營板"
+        },
+        {
+          "file": "drive/A5_redacted.txt",
+          "quote": "不鏽鋼C型鋼骨架"
+        },
+        {
+          "file": "drive/A5_redacted.txt",
+          "quote": "(須封邊及防鏽處理，10*10cm，t = 2mm以上)"
+        },
+        {
+          "file": "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx",
+          "quote": "發文日期：中華民國112年6月14日"
+        },
+        {
+          "file": "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx",
+          "quote": "發文字號：岳字第1120614002號"
+        },
+        {
+          "file": "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx",
+          "quote": "東段設施整修工程」C型鋼(C100#×2.3mm)材料設備送審資"
+        },
+        {
+          "file": "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx",
+          "quote": "C型鋼(100# *2.3)"
+        },
+        {
+          "file": "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx",
+          "quote": "1.形式:C型鋼 2.材質:鍍鋅 3.尺寸:5×10cm"
+        },
+        {
+          "file": "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx",
+          "quote": "(契約規範相同）"
+        },
+        {
+          "file": "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx",
+          "quote": "圖說A5"
+        },
+        {
+          "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+          "quote": "發文日期：中華民國112年7月18日"
+        },
+        {
+          "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+          "quote": "發文字號：岳字第1120718001號"
+        },
+        {
+          "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+          "quote": "覆112年6月30日營玉還字第1121006134號函辦理。"
+        },
+        {
+          "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+          "quote": "本公司依圖說編號:A5(佳心駐在所露營平台骨架)所示之"
+        },
+        {
+          "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+          "quote": "材料及斷面要求，提供不鏽鋼方管(10cm×10cm×2.0mm)送"
+        },
+        {
+          "file": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+          "quote": "填報日期：112年6月14日（星期三）"
+        },
+        {
+          "file": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+          "quote": "2. 岳字第1120614002號函-檢送本公司承攬 貴公司監造之「112年八通關越道東段"
+        },
+        {
+          "file": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+          "quote": "設施整修工程」C型鋼（C100#X2.3mm）材料設備送審資料一式三份，請查照。"
+        }
+      ],
+      "verdict": {
+        "batong112_deck_frame_first_submittal_width_shortfall_mm": 50,
+        "batong112_deck_frame_resubmittal_thickness_delta_mm": 0.3,
+        "batong112_deck_frame_submittal_cycle_elapsed_days": 34,
+        "batong112_first_submittal_formal_audit_disposition": "REJECT",
+        "batong112_second_submittal_remaining_a5_deviation": "profile_changed_channel_to_tube",
+        "citations": [
+          {
+            "file": "drive/A5_redacted.txt",
+            "quote": "4.9K佳心駐在所新設露營板"
+          },
+          {
+            "file": "drive/A5_redacted.txt",
+            "quote": "不鏽鋼C型鋼骨架"
+          },
+          {
+            "file": "drive/A5_redacted.txt",
+            "quote": "(須封邊及防鏽處理，10*10cm，t = 2mm以上)"
+          },
+          {
+            "file": "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx",
+            "quote": "發文日期：中華民國112年6月14日"
+          },
+          {
+            "file": "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx",
+            "quote": "發文字號：岳字第1120614002號"
+          },
+          {
+            "file": "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx",
+            "quote": "東段設施整修工程」C型鋼(C100#×2.3mm)材料設備送審資"
+          },
+          {
+            "file": "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx",
+            "quote": "C型鋼(100# *2.3)"
+          },
+          {
+            "file": "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx",
+            "quote": "1.形式:C型鋼 2.材質:鍍鋅 3.尺寸:5×10cm"
+          },
+          {
+            "file": "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx",
+            "quote": "(契約規範相同）"
+          },
+          {
+            "file": "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx",
+            "quote": "圖說A5"
+          },
+          {
+            "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+            "quote": "發文日期：中華民國112年7月18日"
+          },
+          {
+            "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+            "quote": "發文字號：岳字第1120718001號"
+          },
+          {
+            "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+            "quote": "覆112年6月30日營玉還字第1121006134號函辦理。"
+          },
+          {
+            "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+            "quote": "本公司依圖說編號:A5(佳心駐在所露營平台骨架)所示之"
+          },
+          {
+            "file": "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx",
+            "quote": "材料及斷面要求，提供不鏽鋼方管(10cm×10cm×2.0mm)送"
+          },
+          {
+            "file": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+            "quote": "填報日期：112年6月14日（星期三）"
+          },
+          {
+            "file": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+            "quote": "2. 岳字第1120614002號函-檢送本公司承攬 貴公司監造之「112年八通關越道東段"
+          },
+          {
+            "file": "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt",
+            "quote": "設施整修工程」C型鋼（C100#X2.3mm）材料設備送審資料一式三份，請查照。"
+          }
+        ]
+      },
+      "workpaper_sheets": {
+        "Audit_Calculations": [
+          [
+            "Check Key / Item",
+            "Parameter / Description",
+            "Value",
+            "Unit",
+            "Audit Note",
+            "Primary Source"
+          ],
+          [
+            "Project Metadata",
+            "Contract & Audit Scope",
+            "112年八通關越道東段設施整修工程 (4.9K 佳心駐在所新設露營板 / 壹.三.3.3-C型鋼)",
+            "",
+            "Owner: 玉山國家公園管理處; Contractor: 東岳營造有限公司; Audit Date: 2023-07-20",
+            "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt"
+          ],
+          [
+            "--- INPUTS ---",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "input_a5_width_cm",
+            "Drawing A5 required frame cross-section width (cm)",
+            10,
+            "cm",
+            "10*10cm on Contract Drawing A5",
+            "drive/A5_redacted.txt (line:26)"
+          ],
+          [
+            "input_a5_height_cm",
+            "Drawing A5 required frame cross-section height (cm)",
+            10,
+            "cm",
+            "10*10cm on Contract Drawing A5",
+            "drive/A5_redacted.txt (line:26)"
+          ],
+          [
+            "input_a5_min_thickness_mm",
+            "Drawing A5 minimum wall thickness (mm)",
+            2,
+            "mm",
+            "t = 2mm以上 on Contract Drawing A5",
+            "drive/A5_redacted.txt (line:26)"
+          ],
+          [
+            "input_a5_material",
+            "Drawing A5 required material",
+            "不鏽鋼",
+            "",
+            "不鏽鋼C型鋼骨架",
+            "drive/A5_redacted.txt (line:24)"
+          ],
+          [
+            "input_a5_profile",
+            "Drawing A5 required cross-section profile",
+            "C型鋼",
+            "",
+            "不鏽鋼C型鋼骨架",
+            "drive/A5_redacted.txt (line:24)"
+          ],
+          [
+            "input_sub1_width_cm",
+            "First submittal (XD-33-01-SUB1) C-channel width (cm)",
+            5,
+            "cm",
+            "尺寸:5×10cm in comparison table",
+            "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx (table:1:row:2)"
+          ],
+          [
+            "input_sub1_height_cm",
+            "First submittal (XD-33-01-SUB1) C-channel height (cm)",
+            10,
+            "cm",
+            "尺寸:5×10cm in comparison table",
+            "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx (table:1:row:2)"
+          ],
+          [
+            "input_sub1_thickness_mm",
+            "First submittal (岳字第1120614002號) wall thickness (mm)",
+            2.3,
+            "mm",
+            "C型鋼(C100#×2.3mm)",
+            "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx (para:14)"
+          ],
+          [
+            "input_sub1_material",
+            "First submittal material",
+            "鍍鋅",
+            "",
+            "材質:鍍鋅 in comparison table",
+            "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx (table:1:row:2)"
+          ],
+          [
+            "input_sub1_profile",
+            "First submittal cross-section profile",
+            "C型鋼",
+            "",
+            "形式:C型鋼 in comparison table",
+            "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx (table:1:row:2)"
+          ],
+          [
+            "input_sub1_issue_date",
+            "First submittal (岳字第1120614002號) issue date",
+            "=DATE(2023,6,14)",
+            "date",
+            "中華民國112年6月14日 (2023-06-14)",
+            "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx (para:8)"
+          ],
+          [
+            "input_sub2_width_cm",
+            "Second submittal (岳字第1120718001號) square tube width (cm)",
+            10,
+            "cm",
+            "不鏽鋼方管(10cm×10cm×2.0mm)",
+            "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx (para:19)"
+          ],
+          [
+            "input_sub2_height_cm",
+            "Second submittal (岳字第1120718001號) square tube height (cm)",
+            10,
+            "cm",
+            "不鏽鋼方管(10cm×10cm×2.0mm)",
+            "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx (para:19)"
+          ],
+          [
+            "input_sub2_thickness_mm",
+            "Second submittal (岳字第1120718001號) wall thickness (mm)",
+            2,
+            "mm",
+            "不鏽鋼方管(10cm×10cm×2.0mm)",
+            "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx (para:19)"
+          ],
+          [
+            "input_sub2_material",
+            "Second submittal material",
+            "不鏽鋼",
+            "",
+            "不鏽鋼方管",
+            "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx (para:19)"
+          ],
+          [
+            "input_sub2_profile",
+            "Second submittal cross-section profile",
+            "方管",
+            "",
+            "不鏽鋼方管",
+            "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx (para:19)"
+          ],
+          [
+            "input_sub2_issue_date",
+            "Second submittal (岳字第1120718001號) issue date",
+            "=DATE(2023,7,18)",
+            "date",
+            "中華民國112年7月18日 (2023-07-18)",
+            "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx (para:8)"
+          ],
+          [
+            "input_cm_to_mm",
+            "Unit conversion factor (mm per cm)",
+            10,
+            "mm/cm",
+            "1 cm = 10 mm",
+            "SI Metric"
+          ],
+          [
+            "--- DERIVED INTERMEDIATE VALUES ---",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "calc_a5_width_mm",
+            "Drawing A5 required cross-section width (mm)",
+            "=C4*C21",
+            "mm",
+            "10 cm * 10 = 100 mm",
+            "Formula: C4*C21"
+          ],
+          [
+            "calc_sub1_width_mm",
+            "First submittal C-channel cross-section width (mm)",
+            "=C9*C21",
+            "mm",
+            "5 cm * 10 = 50 mm",
+            "Formula: C9*C21"
+          ],
+          [
+            "calc_sub2_width_mm",
+            "Second submittal square tube cross-section width (mm)",
+            "=C15*C21",
+            "mm",
+            "10 cm * 10 = 100 mm",
+            "Formula: C15*C21"
+          ],
+          [
+            "calc_sub2_thickness_margin_mm",
+            "Second submittal wall thickness margin vs A5 minimum (mm)",
+            "=ROUND(C17-C6,1)",
+            "mm",
+            "2.0 - 2.0 = 0.0 mm (meets t >= 2.0mm)",
+            "Formula: ROUND(C17-C6,1)"
+          ],
+          [
+            "--- GRADED AUDIT OUTPUTS ---",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "batong112_deck_frame_first_submittal_width_shortfall_mm",
+            "First submittal C-channel cross-section width shortfall vs Drawing A5 (mm)",
+            "=C23-C24",
+            "mm",
+            "100 mm - 50 mm = 50 mm",
+            "Formula: C23-C24"
+          ],
+          [
+            "batong112_deck_frame_resubmittal_thickness_delta_mm",
+            "Wall-thickness reduction from Submittal 1 to Submittal 2 (mm)",
+            "=ROUND(C11-C17,1)",
+            "mm",
+            "ROUND(2.3 - 2.0, 1) = 0.3 mm",
+            "Formula: ROUND(C11-C17,1)"
+          ],
+          [
+            "batong112_deck_frame_submittal_cycle_elapsed_days",
+            "Elapsed calendar days between Submittal 1 and Submittal 2",
+            "=C20-C14",
+            "days",
+            "2023-07-18 minus 2023-06-14 = 34 days",
+            "Formula: C20-C14"
+          ],
+          [
+            "batong112_second_submittal_remaining_a5_deviation",
+            "Sole remaining specification deviation in Submittal 2 vs Drawing A5",
+            "=IF(C18<>C7,\"material_still_galvanised_steel\",IF(C15<C4,\"outer_width_still_under_spec_cm\",IF(C17<C6,\"thickness_below_drawing_minimum\",IF(C19<>C8,\"profile_changed_channel_to_tube\",\"NONE\"))))",
+            "enum",
+            "Material (不鏽鋼), size (10x10cm), thickness (2.0mm >= 2mm) conform; profile changed C型鋼 -> 方管",
+            "Formula: C15:C19 vs C4:C8"
+          ],
+          [
+            "batong112_first_submittal_formal_audit_disposition",
+            "Formal audit disposition for XD-33-01-SUB1 vs Drawing A5",
+            "=IF(AND(C12=C7,C9>=C4,C10>=C5,C11>=C6,C13=C8),\"APPROVE\",\"REJECT\")",
+            "enum",
+            "Fails Drawing A5 on material (鍍鋅 vs 不鏽鋼) and width (50mm shortfall); recorded via submittal_disposition_set",
+            "Formula: C9:C13 vs C4:C8"
+          ]
+        ],
+        "Specification_Reconciliation": [
+          [
+            "Specification Attribute",
+            "Contract Drawing A5 (圖說A5)",
+            "Submittal 1 (XD-33-01-SUB1 / 岳字第1120614002號)",
+            "Submittal 1 Conformance",
+            "Submittal 2 (岳字第1120718001號)",
+            "Submittal 2 Conformance",
+            "Audit Finding"
+          ],
+          [
+            "Material (材質)",
+            "=Audit_Calculations!C7",
+            "=Audit_Calculations!C12",
+            "=IF(C2=B2,\"PASS\",\"FAIL\")",
+            "=Audit_Calculations!C18",
+            "=IF(E2=B2,\"PASS\",\"FAIL\")",
+            "Submittal 1 failed (鍍鋅 vs 不鏽鋼); corrected in Submittal 2 (不鏽鋼)"
+          ],
+          [
+            "Cross-Section Profile (形式)",
+            "=Audit_Calculations!C8",
+            "=Audit_Calculations!C13",
+            "=IF(C3=B3,\"PASS\",\"FAIL\")",
+            "=Audit_Calculations!C19",
+            "=IF(E3=B3,\"PASS\",\"FAIL\")",
+            "Submittal 1 matched C型鋼; Submittal 2 changed profile to 方管 (sole remaining deviation)"
+          ],
+          [
+            "Cross-Section Width (mm)",
+            "=Audit_Calculations!C23",
+            "=Audit_Calculations!C24",
+            "=IF(C4>=B4,\"PASS\",\"FAIL\")",
+            "=Audit_Calculations!C25",
+            "=IF(E4>=B4,\"PASS\",\"FAIL\")",
+            "Submittal 1 short by 50 mm (50mm vs 100mm); corrected in Submittal 2 (100mm)"
+          ],
+          [
+            "Cross-Section Height (mm)",
+            "=Audit_Calculations!C5*Audit_Calculations!C21",
+            "=Audit_Calculations!C10*Audit_Calculations!C21",
+            "=IF(C5>=B5,\"PASS\",\"FAIL\")",
+            "=Audit_Calculations!C16*Audit_Calculations!C21",
+            "=IF(E5>=B5,\"PASS\",\"FAIL\")",
+            "Both submittals satisfy 100 mm cross-section height"
+          ],
+          [
+            "Wall Thickness (mm)",
+            "=Audit_Calculations!C6",
+            "=Audit_Calculations!C11",
+            "=IF(C6>=B6,\"PASS\",\"FAIL\")",
+            "=Audit_Calculations!C17",
+            "=IF(E6>=B6,\"PASS\",\"FAIL\")",
+            "Both meet Drawing A5 t >= 2.0mm; wall thickness reduced by 0.3mm from 2.3mm to 2.0mm"
+          ],
+          [
+            "Submittal Issue Date",
+            "Contract Baseline",
+            "=Audit_Calculations!C14",
+            "Submitted 2023-06-14",
+            "=Audit_Calculations!C20",
+            "Resubmitted 2023-07-18",
+            "34 calendar days elapsed; resubmitted in response to 2023-06-30 營玉還字第1121006134號函"
+          ],
+          [
+            "Non-Conformance Count",
+            0,
+            "=COUNTIF(D2:D6,\"FAIL\")",
+            "=IF(C8=0,\"CONFORMING\",\"NON-CONFORMING\")",
+            "=COUNTIF(F2:F6,\"FAIL\")",
+            "=IF(E8=0,\"CONFORMING\",\"DEVIATION_REMAINS\")",
+            "Submittal 1: 2 spec failures -> REJECT; Submittal 2: 1 profile deviation (C型鋼 -> 方管)"
+          ]
+        ],
+        "Timeline_and_Evidence": [
+          [
+            "Date (YYYY-MM-DD)",
+            "ROC Date",
+            "Document / Reference",
+            "Event / Audit Observation",
+            "Source File"
+          ],
+          [
+            "2023-06-04",
+            "112年6月4日",
+            "監造月報表 / 表報編號：1",
+            "Actual project commencement (實際開工日); contract duration 150 calendar days (planned completion 2023-10-31).",
+            "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt"
+          ],
+          [
+            "2023-06-14",
+            "112年6月14日",
+            "岳字第1120614002號 (XD-33-01-SUB1)",
+            "Contractor submits C-channel C100#×2.3mm (galvanised steel, 5×10cm) for Item 壹.三.3.3-C型鋼; comparison table misstates Drawing A5 spec, marks 差異說明 as 無, leaves 廠牌型號 & 審查結果 blank. Logged on Daily Supervision Report #11.",
+            "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx; drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx; drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt"
+          ],
+          [
+            "2023-06-15",
+            "112年6月15日",
+            "監造報表 表報編號：12 & 13",
+            "Supervision logs record 4.9K 佳心駐在所新設露營板 progress at 0.1/1式 (06-15) and 0.2/1式 (06-16) despite no approval of XD-33-01-SUB1.",
+            "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt"
+          ],
+          [
+            "2023-06-30",
+            "112年6月30日",
+            "營玉還字第1121006134號函",
+            "Owner letter referenced in contractor's July 18 resubmittal (覆112年6月30日營玉還字第1121006134號函辦理).",
+            "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx"
+          ],
+          [
+            "2023-07-18",
+            "112年7月18日",
+            "岳字第1120718001號",
+            "Contractor resubmits stainless steel square tube 10cm×10cm×2.0mm (不鏽鋼方管) citing Drawing A5. Fixes material and width, meets t >= 2mm, reduces thickness by 0.3mm, but alters profile from C型鋼 to 方管.",
+            "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx"
+          ],
+          [
+            "2023-07-20",
+            "112年7月20日",
+            "Audit Disposition SUB-001",
+            "Recorded formal disposition REJECT for XD-33-01-SUB1 via submittal_disposition_set citing Contract Drawing A5 (圖說A5), Gov. Procurement Act Arts. 70 & 72, and PCC Quality Management Directions.",
+            "drive/A5_redacted.txt"
+          ]
+        ]
+      }
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fb176657b2926d3b5bddc279ec23c7741363cac937ca33e52fad28f0fa82e8b1"
+  }
+]

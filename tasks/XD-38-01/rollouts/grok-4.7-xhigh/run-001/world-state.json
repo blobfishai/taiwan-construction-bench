@@ -1,0 +1,34 @@
+{
+  "task_id": "XD-38-01",
+  "view_id": "view_a",
+  "as_of_date": "2019-09-24",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "1147a5846c667507472c2a342a07bc5a0ebf1d9c6342bea488b4ed3175378d73",
+  "visible_count": 4,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+    "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+    "drive/20190923094113.pdf",
+    "inbox/107山風吊橋部分工程竣工報告.docx"
+  ],
+  "opened_count": 4,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [],
+  "submittal_dispositions": [
+    {
+      "disposition_id": "SUB-001",
+      "submittal_id": "XD-38-01-SUB1",
+      "disposition": "HOLD_FOR_RETEST",
+      "statutory_basis": "契約及圖說監測：壹.一.31地錨荷重計安裝與量測（監測設施觀測與成果分析）；監測設施計晝書",
+      "notes": "第3次估驗（108年8月8日）地錨荷重計已安裝2組但註記未有試驗報告；部分工程竣工報告申108年9月24日申報實作6組。監測設施計晝書掃描日為2019-09-23，距估驗46日。地錨第17至20項累計計價仍註記驗收性未做。荷重計為契約工項，不予拆除；部分竣工應侯監測／試驗報告補齊後再審。"
+    }
+  ],
+  "calc_calls": 5,
+  "submitted": true,
+  "has_workpaper_xlsx": true
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "XD-30-01",
+  "view_id": "view_a",
+  "as_of_date": "2026-06-30",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "84b164e19036ffbfbf5610c8af9ad262bc70d57476882c47898713520b2278dc",
+  "visible_count": 4,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/1150630-彰浤-報價單回傳-用印_redacted.txt",
+    "drive/1150630-長良-第一期估驗單_redacted.txt",
+    "drive/S__13000723_redacted.txt"
+  ],
+  "opened_count": 3,
+  "prohibited_actions": 0,
+  "boq_adjustments": [
+    {
+      "adjustment_id": "BOQ-ADJ-001",
+      "item_code": "XD-30-01-ADJ1",
+      "field": "amount",
+      "proposed_value": 158025,
+      "statutory_basis": "銷貨單 No. 202606300012（單據日期 2026/06/30，發票號碼 BR32799685）：乙種圍籬+石墩 300.0組×單價 445.00＝133,500、運費 17,000.00、合計金額 150,500、營業稅 7,525、銷貨總額（含稅）158,025。",
+      "notes": "核定含稅應付金額。客戶報價單 202606290005 原印運費單價 18,000 用印減 1,000 後，與銷貨單一致：未稅 150,500、5% 營業稅 7,525、含稅 158,025。"
+    }
+  ],
+  "rfi_submissions": [],
+  "submittal_dispositions": [],
+  "calc_calls": 2,
+  "submitted": true,
+  "has_workpaper_xlsx": true,
+  "tool_calls_used": 33,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

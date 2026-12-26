@@ -1,23 +1,33 @@
 {
-  "moenv_pipeline_class_level": 2,
-  "moenv_pipeline_air_fee_twd": 24873,
-  "swcb_statutory_bond_twd": 940000,
+  "shanfeng_co1_swcb_opinion16_access_road_subtotal_twd": 419496,
+  "shanfeng_co1_design_unit_absolute_change_twd": 169755,
+  "shanfeng_co1_summary_vs_itemized_net_gap_twd": 114584,
+  "shanfeng_owner_swcb_payable_bond_twd": 0,
+  "shanfeng_co1_swcb_package_disposition": "approve_co1_with_design_split",
   "citations": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-      "quote": "工程專案審核基本資料表（XD-42-01）"
+      "file": "drive/44工程設計圖說_redacted.txt",
+      "quote": "承包商基於便利施工所設置之施工便道或施工平台,除契約另有計列外,均已內含在施工總價中,不另計給,又施工便道或施工平台之設置應依水土保持法規定辦理。"
     },
     {
-      "file": "drive/01-安通段293水保.pdf",
-      "quote": "玉里電謄字第012320號"
+      "file": "drive/5.概要表_redacted.txt",
+      "quote": "項目(1)(5)(6)(7)(8)(10)為簡易水土保持申報案現勘審查會議意見,金額合計 507,496元,比重(絕對值) +2.58%。"
     },
     {
-      "file": "drive/02-111.docx",
-      "quote": "花蓮縣營建工程空氣污染防制設施設置期程計畫書"
+      "file": "drive/5.概要表_redacted.txt",
+      "quote": "項目(2)(3)(4)(9)為設計單位追加施作項目,金額合計 84,705元,比重(絕對值) +0.86%。"
     },
     {
-      "file": "drive/03-台灣中油空污申報通知書.docx",
-      "quote": "「DAC0461001花蓮零售玉里加油站簡易商店裝修工程」預計105年2月22日正式進場動工在案，惠請登錄空氣污染防制申報。"
+      "file": "drive/4.統計表_redacted.txt",
+      "quote": "壹.發包工作費 19,946,561      19,701,000   19,701,000   1   749,310   - 42,525   706,785   20,407,785"
+    },
+    {
+      "file": "drive/4.統計表_redacted.txt",
+      "quote": "契約變更百分比=(累計增帳金額+—累計減帳—+累計新增項目金額)/原契約金額 = 791,835 元 / 19,701,000 元 = 4.02% < 5%"
+    },
+    {
+      "file": "drive/法規/法規-水土保持保證金.txt",
+      "quote": "水土保持計畫由各級政府機關、國營事業機構或公立學校興辦者,免繳納保證金。"
     }
   ]
 }

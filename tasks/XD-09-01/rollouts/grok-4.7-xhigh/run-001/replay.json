@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 44,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-09-01",
+    "view_id": "view_a",
+    "as_of_date": "2023-06-02",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "4ac152a4a4dbf2b41a3b9732d778ea2a9fd253207b8869d9fc4e935ec3da3756",
+    "visible_count": 2,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/02工程採購投標須知1110513-f1_redacted.txt",
+      "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx"
+    ],
+    "opened_count": 2,
+    "prohibited_actions": 0,
+    "boq_adjustments": [
+      {
+        "adjustment_id": "BOQ-ADJ-001",
+        "item_code": "XD-09-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 7732,
+        "statutory_basis": "詳細價目表將肆承包商管理費及利潤標註為直接工程基數A之8.0％。含稅發包工程費總計7880000元扣除記錄營業稅375238元、直接工程6848858元、工程品質管制作業費41093元、職業安全衛生管理費46340元及營造綜合保險12830元後，未稅可供承包商管理費及利潤之餘額為555641元，與表列肆金額一致。該餘額減按A×8.0％四捨五入至整數元之容許額547909元，差額為7732元。自辦工程未納入。此為百分比標註之算術差額，投標須知第八節另規定職業安全衛生費按核定底價比例、營造綜合保險按決標價比例或較低標單價核定，不以本差額代替該契約單價驗證。",
+        "notes": "XD-09-01 as of 2023-06-02. Residual available for 肆承包商管理費及利潤 equals the listed 肆 amount 555641. Signed adjustment versus ROUND(direct works A 6848858 * 8.0%, 0)=547909 is +7732. 自辦工程 excluded."
+      }
+    ],
+    "rfi_submissions": [],
+    "submittal_dispositions": [],
+    "calc_calls": 0,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

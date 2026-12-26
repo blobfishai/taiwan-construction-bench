@@ -1,0 +1,126 @@
+{
+  "task_id": "XD-23-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "workbook",
+  "parts": {
+    "answers": true,
+    "workbook": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": true,
+  "memo_passed": null,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "changliang_aug_withholding_implied_daily_pct": {
+        "passed": true,
+        "expected": 0.1,
+        "got": 0.1,
+        "type": "decimal"
+      },
+      "changliang_acceptance_deduction_ld_rebuild": {
+        "passed": true,
+        "expected": 424172,
+        "got": 424172,
+        "type": "integer"
+      },
+      "changliang_april_inspection_other_penalty_rebuild": {
+        "passed": true,
+        "expected": 126000,
+        "got": 126000,
+        "type": "integer"
+      },
+      "changliang_oct_paid_fine_cash_release": {
+        "passed": true,
+        "expected": 40468,
+        "got": 40468,
+        "type": "integer"
+      },
+      "changliang_art17_ceiling_evidence_scope": {
+        "passed": true,
+        "expected": "delay_ceiling_requires_clarification",
+        "got": "delay_ceiling_requires_clarification",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 21,
+    "distinct_cited_files": [
+      "1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
+      "1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
+      "1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "changliang_aug_withholding_implied_daily_pct": true,
+      "changliang_acceptance_deduction_ld_rebuild": true,
+      "changliang_april_inspection_other_penalty_rebuild": true,
+      "changliang_oct_paid_fine_cash_release": true,
+      "changliang_art17_ceiling_evidence_scope": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": true,
+    "totals_not_calculated": [],
+    "formula_count": 52,
+    "min_formulas": 0,
+    "error_cells": [],
+    "matched_live_formulas": {
+      "changliang_aug_withholding_implied_daily_pct": true,
+      "changliang_acceptance_deduction_ld_rebuild": true,
+      "changliang_april_inspection_other_penalty_rebuild": true,
+      "changliang_oct_paid_fine_cash_release": true
+    },
+    "matched_any_cell": {
+      "changliang_aug_withholding_implied_daily_pct": true,
+      "changliang_acceptance_deduction_ld_rebuild": true,
+      "changliang_april_inspection_other_penalty_rebuild": true,
+      "changliang_oct_paid_fine_cash_release": true
+    },
+    "labeled_row_matches": {
+      "changliang_aug_withholding_implied_daily_pct": true,
+      "changliang_acceptance_deduction_ld_rebuild": true,
+      "changliang_april_inspection_other_penalty_rebuild": true,
+      "changliang_oct_paid_fine_cash_release": true
+    },
+    "require_labeled_rows": true,
+    "live_formula_hits": 4,
+    "min_live_formula_hits_required": 2,
+    "computed_checks_count": 4,
+    "live_formula_ratio": 1.0
+  },
+  "memo": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

@@ -1,58 +1,65 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.0.0",
+  "world_version": "4.1.0",
   "task_id": "XD-21-01",
   "view_id": "view_a",
-  "as_of_date": "2025-11-15",
+  "as_of_date": "2023-10-20",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
+  "item_dates": {
+    "drive/112八通關監造月報及記錄表(1121001-1121031)(用印_redacted.txt": "2023-10-20",
+    "drive/第2次變更後-112八通關越道東段1120928.xlsx": "2023-10-20",
+    "drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx": "2023-10-18"
+  },
   "deliverables": [
     "workpaper.xlsx",
-    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
+  "min_formulas": 0,
+  "min_citations": 0,
+  "min_distinct_cited_files": 0,
   "public_contract": {
     "task_id": "XD-21-01",
     "view_id": "view_a",
-    "as_of_date": "2025-11-15",
+    "as_of_date": "2023-10-20",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "osha_fulltime_level1_unit_required",
-        "type": "boolean",
-        "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
+        "key": "batong_oct20_log_progress_variance_pp",
+        "type": "decimal",
+        "tolerance": 0.01,
+        "description": "Determine the signed deviation of actual progress from planned progress in the 八通關 2023-10-20 施工日誌 header. Interpret the workbook values as fractional progress and report percentage points, positive for advancement and negative for delay, rounded to two decimal places."
       },
       {
-        "key": "osha_required_specialists_count",
+        "key": "batong_oct18_20_helper_cumulative_change",
         "type": "integer",
-        "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
+        "tolerance": 0,
+        "description": "Reconcile the cumulative 小工 attendance recorded in the 出工人數 summary of the 2023-10-18 and 2023-10-20 八通關 workbooks. Use the cumulative field immediately following the current-day field and preceding the split 人數 category label. Report the signed change from the earlier record to the later record in whole worker-days, excluding the historical daily columns."
       },
       {
-        "key": "wbgt_rest_protocol_triggered",
-        "type": "boolean",
-        "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
+        "key": "batong_oct18_20_weather_activity_review",
+        "type": "enum",
+        "options": [
+          "上午天氣改變，僅18日有記事",
+          "下午天氣改變，僅18日有記事",
+          "下午天氣改變，兩日均無記事",
+          "上午天氣改變，兩日均無記事"
+        ],
+        "description": "Compare the dated 本日天氣 entries in the two 八通關 施工日誌 and the current-day entries under 二、工程進行情況補充說明(重要事項記錄). Which half-day has different weather between the records, and which dates contain a narrative activity entry? Read the first data field beneath the supplementary-record heading for each reporting day. Exclude historical columns and treat a numeric zero as no narrative entry."
       },
       {
-        "key": "pcc_retention_deduction_twd",
+        "key": "batong_dafen_shanfeng_progress_change_pp",
+        "type": "decimal",
+        "tolerance": 0.01,
+        "description": "Trace the 大分山屋電力設施改善 and 山風一號吊橋護坡修復 activities through the two 八通關 daily progress tables. Determine the signed change from 2023-10-18 to 2023-10-20 in their combined contribution to overall cumulative progress. Use the printed 累計完成進度 fields for items 6.2 and 8.1, excluding quantities, weights and historical daily increments. Report percentage points rounded to two decimal places after aggregation."
+      },
+      {
+        "key": "batong_oct20_remaining_duration_residual",
         "type": "integer",
-        "tolerance": 2,
-        "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
-      },
-      {
-        "key": "liquidated_damages_twd",
-        "type": "integer",
-        "tolerance": 2,
-        "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
-      },
-      {
-        "key": "pcc_cpi_general_escalation_triggered",
-        "type": "boolean",
-        "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
+        "tolerance": 0,
+        "description": "Audit the continuity of the 八通關 施工日誌 remaining-duration balance between 2023-10-18 and 2023-10-20. Carry the earlier 剩餘工期 forward using the recorded increase in 累計工期 and compare the later reported 剩餘工期 against that balance. Report the signed residual in whole days, positive when the later reported balance exceeds the carried-forward balance. Do not introduce an unrecorded duration adjustment."
       }
     ]
   },

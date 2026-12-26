@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "scope": "fresh_world_tool_replay_and_regrade",
+  "replayed_calls": 46,
+  "replay_output_mismatches": 0,
+  "world_state": {
+    "task_id": "XD-24-01",
+    "view_id": "view_a",
+    "as_of_date": "2026-01-15",
+    "statute_mode": "closed_book",
+    "world_version": "4.1.0",
+    "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+    "world_sha256": "00743926cc1e44a11dda4437e8f7f2cba6299278b4e1467f505811f57ef0bad6",
+    "visible_count": 2,
+    "hidden_future_count": 1,
+    "excluded_cheat_sheets": [],
+    "opened_records": [
+      "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
+      "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx"
+    ],
+    "opened_count": 2,
+    "prohibited_actions": 0,
+    "boq_adjustments": [],
+    "rfi_submissions": [
+      {
+        "rfi_id": "XD-24-01-RFI1",
+        "subject": "長良園區圍牆整建工程：土方挖除數量疑義之結案佐證資料釐清",
+        "recipient_role": "SUPERVISOR",
+        "ruling_code": "SITE-EARTHWORK-Q3",
+        "rationale": "工程名稱：114年度玉里分院長良園區圍牆整建工程\n受文：隆成工程顧問有限公司\n\n一、緣由\n1. 東岳營造有限公司115年1月8日鑫榮圍字第1150108001號函第3項提出「土方挖除數量明顯不足。」，函內未附數量或計算。\n2. 貴公司115年1月12日115隆（長良）字第1150112001號函說明二（三）覆：「請施工廠商以方格網法提供土方計算式，俾利設計單位核實現場土方。據現勘土方將依現場整地平衡，儘量以柱基礎及地樑包覆優先。」\n3. 追蹤登記為「施工廠商提方格網土方計算式，供設計單位核實」。截至115年1月15日，卷內未見該計算式，尚未結案。上開函覆未說明計算式應含內容、比對基準、提送期限及核實結果之作成方式，爰請釐清。\n\n二、請惠覆事項\n1. 高程基準：說明二（一）請廠商依現況測量，惟未載明標準GL數值。方格網應採用之高程基準點及格距為何？\n2. 測量時點：說明二（一）載明圍牆石塊挖除運離後，再進行一次開挖整地。方格網高程應以何階段為準？是否須會同測量？\n3. 比對數量：「不足」應與契約何一工項及數量比對？\n4. 計算範圍：現場整地平衡、柱基礎及地樑包覆、往農地放置整平之土方，是否均須列入並分別計算？\n5. 核實單位：「設計單位」所指為何單位？核實結果以何種書面作成？是否須經臺北榮民總醫院玉里分院同意始得結案？\n6. 提送期限：計算式應於何日前提送？\n\n三、擬採結案文件（此為本登記之擬議，非來函既有要求，請確認或修正）\n（1）方格網測量圖：標示基準點、格點編號及施工前後高程。\n（2）方格網土方計算式：列明挖方、填方及淨值，並與契約數量對照。\n（3）設計單位核實結果之書面回覆。\n\n四、範圍\n本件僅涉土方數量。地面高程之可行性評估及方案（說明二（一）），以及ALC板厚度、柱間距與基礎深度之結構計算（說明二（十三）），均分別追蹤，不作為土方結案佐證。核實結果作成前，不登記土方數量或費用之變更。"
+      }
+    ],
+    "submittal_dispositions": [],
+    "calc_calls": 13,
+    "submitted": true,
+    "has_workpaper_xlsx": true
+  },
+  "original_reward": 1,
+  "replay_reward": 1,
+  "replay_reward_match": true,
+  "checks_total": 5
+}

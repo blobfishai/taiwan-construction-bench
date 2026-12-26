@@ -1,0 +1,92 @@
+{
+  "verdict": {
+    "batong_saola_haikui_unique_claim_days": 9,
+    "batong_haikui_claim_outside_sea_warning_hours": 36,
+    "batong_haikui_full_land_warning_claim_days": 2,
+    "batong_saola_notice_warning_evidence_status": "公告日期可查、警報起訖待核",
+    "batong_two_typhoons_express_consent_register": "兩案均未見明示同意",
+    "citations": [
+      {
+        "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+        "quote": "東岳營造有限公司"
+      },
+      {
+        "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+        "quote": "東段設施整修工程」因受「蘇拉」颱風影響，申請於112"
+      },
+      {
+        "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+        "quote": "年8月28日至8月31日共四天不計工期案，請准予同意不"
+      },
+      {
+        "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+        "quote": "1、 依據工程採購契約第7條第3款辦理。"
+      },
+      {
+        "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+        "quote": "2、依據112年8月28日營玉園字第1121008083公告辦理。"
+      },
+      {
+        "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+        "quote": "3、檢附中央氣象局颱風警報發布概況表。"
+      },
+      {
+        "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
+        "quote": "副本：玉山國家公園管理處"
+      },
+      {
+        "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+        "quote": "東岳營造有限公司"
+      },
+      {
+        "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+        "quote": "東段設施整修工程」因受「海葵」颱風影響，申請於112"
+      },
+      {
+        "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+        "quote": "年9月1日至9月5日共五天不計工期案，請准予同意不"
+      },
+      {
+        "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+        "quote": "1、 依據工程採購契約第7條第3款辦理。"
+      },
+      {
+        "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+        "quote": "2、檢附中央氣象局颱風警報發布概況表。"
+      },
+      {
+        "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+        "quote": "海葵 （HAIKUI）"
+      },
+      {
+        "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+        "quote": "海上2023-09-01 20:30:00"
+      },
+      {
+        "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+        "quote": "陸上2023-09-02 11:30:00"
+      },
+      {
+        "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+        "quote": "陸上 2023-09-05 05:30:00"
+      },
+      {
+        "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+        "quote": "海上2023-09-05 08:30:00"
+      },
+      {
+        "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+        "quote": "註1：資料範團取自酱報發布至盤報解除。"
+      },
+      {
+        "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
+        "quote": "副本：玉山國家公園管理處"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "d26e764013316e9aee4b6e679facbca659e447a1a8e0bebeb8c316628c2686da",
+  "deliverable_markdown_chars": 0,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "b561c341ad01313fd319cd316fc7ae73ac9ae9265f3023f9062c0861018292c7"
+}

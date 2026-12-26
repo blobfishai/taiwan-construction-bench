@@ -38,18 +38,25 @@ import subprocess
 import sys
 import threading
 import unicodedata
+import zipfile
 from typing import Any
 
 import docx  # type: ignore[import-untyped]
 import fitz  # type: ignore[import-untyped]
 import openpyxl  # type: ignore[import-untyped]
 
-WORLD_VERSION = "4.0.0"
+WORLD_VERSION = "4.1.0"
 DEFAULT_PORT = 8972
 DEFAULT_AS_OF_DATE = "2026-10-15"
 DEFAULT_MAX_TOOL_CALLS = 240
 MAX_HTTP_BODY_BYTES = 12 * 1024 * 1024
 MAX_DRAIN_BYTES = 16 * 1024 * 1024
+
+# How much of one file is read. What lies beyond a limit is said to be missing, never dropped silently.
+MAX_SHEETS, MAX_ROWS, MAX_COLS = 60, 5000, 60
+MAX_PDF_PAGES, MAX_TEXT_LINES, MAX_TABLE_ROWS = 300, 5000, 2000
+VIEW_LONG_SIDE = 1568  # pixels of a picture returned by documents_view
+VIEW_MAX_BYTES = 3_500_000
 
 VALID_STATUTE_MODES = frozenset({"closed_book", "open_book_reference"})
 CLOSED_BOOK_CHEAT_SHEET_TOKENS = ("SOP-營造廠政府工程流程", "營造廠政府工程流程")
@@ -258,7 +265,7 @@ def extract_file_spans(path: Path, ocr_sidecar: dict[str, str] | None = None) ->
                 if ocr_sidecar
                 else ""
             )
-            for idx in range(min(doc.page_count, 40)):
+            for idx in range(min(doc.page_count, MAX_PDF_PAGES)):
                 txt = (doc[idx].get_text("text") or "").strip()
                 if len(txt) < 20:
                     key_page = f"{file_sha}:p{idx + 1}"
@@ -269,7 +276,9 @@ def extract_file_spans(path: Path, ocr_sidecar: dict[str, str] | None = None) ->
                     elif not sidecar_full and idx < 2 and os.environ.get("TCB_DISABLE_LIVE_OCR") != "1":
                         pix = doc[idx].get_pixmap(dpi=150)
                         txt = _ocr_png_bytes_tesseract(pix.tobytes("png"))
-                spans[f"page:{idx + 1}"] = txt or f"[Scanned raster PDF page {idx + 1} — visual drawing/letter]"
+                spans[f"page:{idx + 1}"] = txt or f"[Page {idx + 1} has no text: look at it with documents_view]"
+            if doc.page_count > MAX_PDF_PAGES:
+                spans["page:cut"] = f"[{doc.page_count - MAX_PDF_PAGES} more pages have no text here: use documents_view]"
             doc.close()
         except Exception as exc:
             spans["page:1"] = f"[PDF read error: {exc}]"
@@ -277,11 +286,22 @@ def extract_file_spans(path: Path, ocr_sidecar: dict[str, str] | None = None) ->
         try:
             wb_val = openpyxl.load_workbook(str(path), data_only=True, read_only=True)
             wb_frm = openpyxl.load_workbook(str(path), data_only=False, read_only=True)
-            for sname in wb_val.sheetnames[:12]:
+            names = [n for n in wb_val.sheetnames if hasattr(wb_val[n], "iter_rows")]  # a chart sheet has no cells
+            if len(names) > MAX_SHEETS:
+                spans["sheet:cut"] = f"[{len(names) - MAX_SHEETS} more sheets are not shown: {', '.join(names[MAX_SHEETS:])}]"
+            for sname in names[:MAX_SHEETS]:
                 ws_v = wb_val[sname]
                 ws_f = wb_frm[sname]
-                rows_v = list(ws_v.iter_rows(max_row=180, max_col=20, values_only=True))
-                rows_f = list(ws_f.iter_rows(max_row=180, max_col=20, values_only=True))
+                for ws in (ws_v, ws_f):
+                    ws.reset_dimensions()  # some programs save a wrong size, and rows beyond it would be lost
+                every = list(ws_v.iter_rows(values_only=True))
+                rows_v = [r[:MAX_COLS] for r in every[:MAX_ROWS]]
+                rows_f = [r[:MAX_COLS] for r in ws_f.iter_rows(max_row=MAX_ROWS, values_only=True)]
+                lost = sum(
+                    1 for r, row in enumerate(every) for v in (row if r >= MAX_ROWS else row[MAX_COLS:]) if v not in (None, "")
+                )
+                if lost:
+                    spans[f"sheet:{sname}:cut"] = f"[{lost} filled cells beyond row {MAX_ROWS} or column {MAX_COLS} are not shown]"
                 for r_idx, rv in enumerate(rows_v, start=1):
                     rf = rows_f[r_idx - 1] if r_idx - 1 < len(rows_f) else ()
                     cells = []
@@ -307,7 +327,9 @@ def extract_file_spans(path: Path, ocr_sidecar: dict[str, str] | None = None) ->
                     p_idx += 1
                     spans[f"para:{p_idx}"] = t
             for t_idx, tbl in enumerate(d.tables, start=1):
-                for r_idx, row in enumerate(tbl.rows[:120], start=1):
+                if len(tbl.rows) > MAX_TABLE_ROWS:
+                    spans[f"table:{t_idx}:cut"] = f"[{len(tbl.rows) - MAX_TABLE_ROWS} more rows are not shown]"
+                for r_idx, row in enumerate(tbl.rows[:MAX_TABLE_ROWS], start=1):
                     cells = [" ".join(c.text.split()) for c in row.cells]
                     if any(cells):
                         spans[f"table:{t_idx}:row:{r_idx}"] = " | ".join(cells)
@@ -321,19 +343,75 @@ def extract_file_spans(path: Path, ocr_sidecar: dict[str, str] | None = None) ->
             txt = ocr_sidecar[f"{file_sha}:p1"]
         elif os.environ.get("TCB_DISABLE_LIVE_OCR") != "1":
             txt = _ocr_png_bytes_tesseract(path.read_bytes())
-        spans["image:1"] = txt or f"[Redacted construction site / exhibit image: {path.name}]"
+        spans["image:1"] = txt or f"[Picture without text: look at it with documents_view: {path.name}]"
     else:
         try:
             raw = path.read_text(encoding="utf-8", errors="replace")
-            for idx, ln in enumerate(raw.splitlines()[:300], start=1):
+            text_lines = raw.splitlines()
+            for idx, ln in enumerate(text_lines[:MAX_TEXT_LINES], start=1):
                 if ln.strip():
                     spans[f"line:{idx}"] = ln.strip()
+            if len(text_lines) > MAX_TEXT_LINES:
+                spans["line:cut"] = f"[{len(text_lines) - MAX_TEXT_LINES} more lines are not shown]"
         except Exception as exc:
             spans["line:1"] = f"[Text read error: {exc}]"
 
     if not spans:
         spans["page:1"] = f"[Empty or binary exhibit: {path.name}]"
     return spans
+
+
+def _shrink_picture(im: Any, box: list[float]) -> tuple[bytes, str]:
+    """The part of a picture inside `box`, at most VIEW_LONG_SIDE pixels long and small enough for every model."""
+    from PIL import Image
+
+    im = im.convert("RGB")
+    w, h = im.size
+    im = im.crop((int(box[0] * w), int(box[1] * h), max(int(box[0] * w) + 1, int(box[2] * w)), max(int(box[1] * h) + 1, int(box[3] * h))))
+    scale = VIEW_LONG_SIDE / max(im.size)
+    if scale < 1:
+        im = im.resize((max(1, round(im.width * scale)), max(1, round(im.height * scale))), Image.LANCZOS)
+    buf = BytesIO()
+    im.save(buf, "PNG")
+    if buf.tell() <= VIEW_MAX_BYTES:
+        return buf.getvalue(), "image/png"
+    buf = BytesIO()
+    im.save(buf, "JPEG", quality=88)
+    return buf.getvalue(), "image/jpeg"
+
+
+def render_picture(path: Path, page: int, box: list[float]) -> tuple[bytes, str, int]:
+    """One page of a PDF, a picture file, or one of the pictures inside a Word or Excel file, as the original looks."""
+    from PIL import Image, ImageOps
+
+    suf = path.suffix.lower()
+    if suf == ".pdf":
+        with fitz.open(str(path)) as doc:
+            total = doc.page_count
+            if not 1 <= page <= total:
+                raise ValueError(f"no_page_{page}: the file has {total}")
+            r = doc[page - 1].rect
+            clip = fitz.Rect(r.x0 + box[0] * r.width, r.y0 + box[1] * r.height, r.x0 + box[2] * r.width, r.y0 + box[3] * r.height)
+            zoom = min(12.0, VIEW_LONG_SIDE / max(clip.width, clip.height, 1))
+            pix = doc[page - 1].get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=clip, alpha=False)
+            data, mime = _shrink_picture(Image.frombytes("RGB", (pix.width, pix.height), pix.samples), [0, 0, 1, 1])
+            return data, mime, total
+    if suf in {".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp", ".tif", ".tiff"}:
+        if page != 1:
+            raise ValueError(f"no_page_{page}: the file has 1")
+        with Image.open(path) as im:
+            data, mime = _shrink_picture(ImageOps.exif_transpose(im), box)
+        return data, mime, 1
+    if suf in {".docx", ".xlsx"}:
+        with zipfile.ZipFile(path) as z:
+            names = [n for n in z.namelist() if re.search(r"/media/[^/]+\.(?:png|jpe?g|gif|bmp|tiff?|webp)$", n, re.IGNORECASE)]
+            names.sort(key=lambda n: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", n)])
+            if not 1 <= page <= len(names):
+                raise ValueError(f"no_picture_{page}: the file holds {len(names)} pictures")
+            with Image.open(BytesIO(z.read(names[page - 1]))) as im:
+                data, mime = _shrink_picture(im, box)
+        return data, mime, len(names)
+    raise ValueError("not_a_picture: read this file with documents_read or sheets_read")
 
 
 def markdown_to_docx_bytes(markdown_text: str, verdict: dict[str, Any], task_id: str) -> bytes:
@@ -474,10 +552,13 @@ def world_config_for_task(
         "as_of_date": as_of_date,
         "statute_mode": mode,
         "max_tool_calls": max_tool_calls,
-        "deliverables": ["workpaper.xlsx", "action-memo.docx", "verdict.json"],
-        "min_formulas": int(task_spec.get("min_formulas", 8)),
-        "min_citations": int(task_spec.get("min_citations", 4)),
-        "min_distinct_cited_files": int(task_spec.get("min_distinct_cited_files", 2)),
+        "item_dates": dict(task_spec.get("item_dates") or {}),
+        "deliverables": {
+            "workbook": ["workpaper.xlsx", "verdict.json"], "letter": ["action-memo.docx", "verdict.json"],
+        }.get(str(task_spec.get("work_product") or ""), ["workpaper.xlsx", "action-memo.docx", "verdict.json"]),
+        "min_formulas": int(task_spec.get("min_formulas", 0 if task_spec.get("work_product") else 8)),
+        "min_citations": int(task_spec.get("min_citations", 0 if task_spec.get("work_product") else 4)),
+        "min_distinct_cited_files": int(task_spec.get("min_distinct_cited_files", 0 if task_spec.get("work_product") else 2)),
         "public_contract": {
             "task_id": str(task_spec["task_id"]),
             "view_id": view_id,
@@ -853,7 +934,8 @@ class TCBDatedWorld:
             raw = p.read_bytes()
             sha = hashlib.sha256(raw).hexdigest()
             spans = extract_file_spans(p, self._ocr_sidecar)
-            item_dt = extract_item_date(p.name, spans, self.as_of_date)
+            item_dates_cfg = self.config.get("item_dates") or {}
+            item_dt = str(item_dates_cfg.get(rel) or extract_item_date(p.name, spans, self.as_of_date))
             items.append(
                 WorldItem(
                     item_id=rel,
@@ -1003,6 +1085,8 @@ def _get_tw_statutes_catalog() -> dict[str, dict[str, Any]]:
                 "class1_scale_thresholds_m2_mo": _s(tw.MOENV_CLASS1_SCALE_THRESHOLDS_M2_MO),
                 "other_construction_rates_on_tax_exclusive": _s(tw.MOENV_OTHER_CONSTRUCTION_RATES),
                 "other_construction_class1_threshold_twd": 1_800_000,
+                "class3": "a fee under NT$2,000 at the class-3 rate, an area under 10,000 m2 and under 365 days, all three",
+                "limits_in_force_since": tw.MOENV_CLASS1_THRESHOLDS_SINCE.isoformat(),
                 "formula": "area_m2 * (duration_days / 30) * class_rate (ROUND_HALF_UP to TWD); other = tax_exclusive * rate",
             },
         },
@@ -1013,6 +1097,7 @@ def _get_tw_statutes_catalog() -> dict[str, dict[str, Any]]:
             "rules": {
                 "live_loads_kgf_m2": _s(tw.BUILDING_TECH_LIVE_LOADS_KGF_M2),
                 "floor_impact_sound_art46_6": _s(tw.FLOOR_IMPACT_SOUND_ART46_6),
+                "floor_impact_sound_scope": "floors between dwellings, and under lift-machine or equipment rooms (§46)",
             },
         },
         "P3_PCC_03310_CONCRETE": {
@@ -1022,6 +1107,7 @@ def _get_tw_statutes_catalog() -> dict[str, dict[str, Any]]:
             "rules": {
                 "concrete_standards": _s(tw.PCC_03310_CONCRETE),
                 "sampling": "<20 m3 exempt (0 sets); 20-100 m3 -> 1 set; >100 m3 -> ceil(volume / 100) sets; single set min = f'c - 35 kgf/cm2",
+                "sampling_source": "Taipei City's chapter 03310; the specification in the signed contract decides",
             },
         },
         "P4_OSHA_STAFFING_WBGT": {
@@ -1030,12 +1116,14 @@ def _get_tw_statutes_catalog() -> dict[str, dict[str, Any]]:
             "source": "osha.gov.tw / law.moj.gov.tw",
             "rules": {
                 "wbgt_continuous_limits_c": _s(tw.OSHA_WBGT_CONTINUOUS_LIMITS_C),
+                "wbgt_scope": "the hot workplaces listed in §2 of that standard, not outdoor construction work",
                 "crane_strong_wind_shutdown_ms": tw.CRANE_STRONG_WIND_SHUTDOWN_MS,
                 "staffing_tiers_class1_construction": {
                     "lt_30": {"supervisor_class": "CLASS_C", "specialists": 0, "engineers": 0, "fulltime_level1_unit": False},
                     "30_to_99": {"supervisor_class": "CLASS_B", "specialists": 1, "engineers": 0, "fulltime_level1_unit": False},
                     "100_to_299": {"supervisor_class": "CLASS_A", "specialists": 1, "engineers": 0, "fulltime_level1_unit": True},
-                    "gte_300": {"supervisor_class": "CLASS_A", "specialists": 2, "engineers": 1, "fulltime_level1_unit": True},
+                    "300_to_499": {"supervisor_class": "CLASS_A", "specialists": 2, "engineers": 1, "fulltime_level1_unit": True},
+                    "gte_500": {"supervisor_class": "CLASS_A", "specialists": 2, "engineers": 2, "fulltime_level1_unit": True},
                 },
             },
         },
@@ -1046,6 +1134,7 @@ def _get_tw_statutes_catalog() -> dict[str, dict[str, Any]]:
             "rules": {
                 "bond_rates_pct": _s(tw.SWCB_BOND_RATES_PCT),
                 "rounding": "Truncate downward to whole NT$10,000 (未滿萬元部分不計): floor(cost * pct / 100 / 10000) * 10000",
+                "exempt": "a plan carried out by a government body, a state enterprise or a public school (§5): no bond",
             },
         },
         "P6_PCC_TECH_AND_MGMT_FEES": {
@@ -1054,6 +1143,7 @@ def _get_tw_statutes_catalog() -> dict[str, dict[str, Any]]:
             "source": "pcc.gov.tw / law.moj.gov.tw",
             "rules": {
                 "pcc_table2_non_building_base": "Tax-exclusive construction cost (不含5%營業稅, Art. 29(2))",
+                "pcc_table2_status": "reference shares since 2020-09-09, not caps; not for national parks, remote areas or strengthening works",
                 "pcc_table2_design_brackets": [
                     ["<=5M", "5.9%"], ["5M-10M", "5.6%"], ["10M-50M", "5.0%"],
                     ["50M-100M", "4.3%"], ["100M-500M", "3.6%"], [">500M", "3.2%"],
@@ -1062,9 +1152,11 @@ def _get_tw_statutes_catalog() -> dict[str, dict[str, Any]]:
                     ["<=5M", "4.6%"], ["5M-10M", "4.4%"], ["10M-50M", "3.9%"],
                     ["50M-100M", "3.3%"], ["100M-500M", "2.8%"], [">500M", "2.4%"],
                 ],
-                "agency_mgmt_fee_entrusted_brackets_on_tax_inclusive": [
-                    ["<=5M", "3.0%"], ["5M-25M", "1.5%"], ["25M-100M", "1.0%"],
-                    ["100M-500M", "0.7%"], [">500M", "0.5%"],
+                "agency_mgmt_fee_base": "the price without tax, insurance and statutory fees (第五點)",
+                "agency_mgmt_fee_entrusted_versions": [
+                    {"in_force_since": start.isoformat(), "last_day": end and end.isoformat(),
+                     "shares_up_to_5M_25M_100M_500M_and_above": list(shares)}
+                    for start, end, shares in tw.AGENCY_MGMT_FEE_VERSIONS
                 ],
             },
         },
@@ -1075,7 +1167,7 @@ def _get_tw_statutes_catalog() -> dict[str, dict[str, Any]]:
             "rules": {
                 "grades": _s(tw.CONSTRUCTION_ACT_GRADES),
                 "site_superintendent_triggers_art18": _s(tw.SITE_SUPERINTENDENT_TRIGGERS_ART18),
-                "qc_staffing": "<20M: part-time allowed (0 dedicated); 20M-<200M: >=1 dedicated fulltime QC; >=200M: >=2 dedicated fulltime QC",
+                "qc_staffing": "<20M: the agency may apply the rule; 20M-<50M: >=1, other permitted duties allowed; 50M-<200M: >=1 fulltime; >=200M: >=2 fulltime",
             },
         },
         "P8_STAMP_TAX_VAT": {
@@ -1093,6 +1185,8 @@ def _get_tw_statutes_catalog() -> dict[str, dict[str, Any]]:
             "source": "pcc.gov.tw / law.moj.gov.tw",
             "rules": {
                 "gpa_thresholds_twd": _s(tw.GPA_THRESHOLDS_TWD),
+                "waiting_days": "7 under 1.5M, 14 under 50M, 21 under 200M, else 28; public review -5 (not under 10; not under 5 for a tender under 1.5M); "
+                                "then electronic documents -3 and electronic bids -2 (not under 5)",
                 "bond_validity_extra_days": _s(tw.GPA_BOND_VALIDITY_EXTRA_DAYS),
                 "art58_rule": "bid < 80% triggers explanation; 70% <= bid < 80% differential bond = round(0.80*base) - bid; bid < 70% no-cure band (differential_bond_twd=0)",
                 "performance_bond_cap": "10% of contract amount (押標金保證金辦法§15)",
@@ -1102,7 +1196,10 @@ def _get_tw_statutes_catalog() -> dict[str, dict[str, Any]]:
             "pillar": "P10_TRAFFIC_WORKZONE",
             "title": "Roadway Work-Zone Traffic Control Standards (道路交通標誌標線號誌設置規則§§142,144)",
             "source": "law.moj.gov.tw",
-            "rules": _s(tw.TRAFFIC_WORKZONE_STANDARDS),
+            "rules": {
+                **_s(tw.TRAFFIC_WORKZONE_STANDARDS),
+                "sign_size": "§13: the enlarged sign on faster or wide roads; the rule gives no speed",
+            },
         },
         "P11_NOISE_CONTROL": {
             "pillar": "P11_NOISE_CONTROL",
@@ -1142,6 +1239,25 @@ class TCBWorldMCPServer:
             "name": "documents_read",
             "description": "Read a specific span/locator or paginated spans from a visible document.",
             "inputSchema": _READ_ITEM_SCHEMA,
+        },
+        {
+            "name": "documents_view",
+            "description": (
+                "See a page as it really looks: drawings, scans, stamps, photos, and the pictures inside Word and Excel "
+                "files. `box` enlarges a part of the page."
+            ),
+            "inputSchema": {
+                "type": "object",
+                "properties": {
+                    "item_id": {"type": "string", "description": "Relative record path returned by the list tools."},
+                    "page": {"type": "integer", "description": "Page of a PDF, or number of the picture in a Word or Excel file (from 1)."},
+                    "box": {
+                        "type": "array", "items": {"type": "number"},
+                        "description": "Optional part to enlarge: [left, top, right, bottom], each from 0 to 1.",
+                    },
+                },
+                "required": ["item_id"],
+            },
         },
         {
             "name": "documents_search",
@@ -1289,7 +1405,7 @@ class TCBWorldMCPServer:
                         "type": "array",
                         "description": (
                             "List of sheets: [{\"name\": \"Audit\", \"rows\": [[\"Item\", \"Value\"], [\"Base\", \"=ROUND(B2/1.05,0)\"]]}]. "
-                            "Include >=8 live non-trivial Excel formulas starting with '='."
+                            "Every calculated value is a formula that starts with '='."
                         ),
                         "items": {
                             "type": "object",
@@ -1312,7 +1428,7 @@ class TCBWorldMCPServer:
                         "description": "Optional base64-encoded `.xlsx` workbook (alternative to `workpaper_sheets`).",
                     },
                 },
-                "required": ["verdict", "deliverable_markdown"],
+                "required": ["verdict"],
             },
         },
     )
@@ -1409,6 +1525,24 @@ class TCBWorldMCPServer:
             "spans": sliced,
         }
 
+    def _view_item(self, args: dict[str, Any]) -> dict[str, Any]:
+        it = self._resolve_item(str(args.get("item_id") or ""))
+        if it is None:
+            return {"ok": False, "error": f"item_not_found_or_after_cutoff: {args.get('item_id')}"}
+        try:
+            page = int(args.get("page") or 1)
+            box = [float(x) for x in (args.get("box") or [0, 0, 1, 1])]
+            if len(box) != 4 or not (0 <= box[0] < box[2] <= 1 and 0 <= box[1] < box[3] <= 1):
+                raise ValueError("bad_box: use [left, top, right, bottom], each from 0 to 1")
+            data, mime, total = render_picture(self.world.documents_dir / it.rel_path, page, box)
+        except Exception as exc:
+            return {"ok": False, "error": str(exc) or type(exc).__name__}
+        self.world.opened_items.append(it.item_id)
+        return {
+            "ok": True, "item_id": it.item_id, "page": page, "pages": total, "box": box, "source_sha256": it.sha256[:16],
+            "mime": mime, "image_b64": base64.b64encode(data).decode("ascii"),
+        }
+
     def _search_kind(self, kind: str, args: dict[str, Any]) -> dict[str, Any]:
         q_raw = str(args.get("query") or "").strip()
         if not q_raw:
@@ -1470,16 +1604,17 @@ class TCBWorldMCPServer:
                 if suf == ".csv":
                     try:
                         with fpath.open("r", encoding="utf-8", errors="replace", newline="") as fh:
-                            rows = [list(r) for r in csv.reader(fh)][:1000]
+                            rows = [list(r) for r in csv.reader(fh)][:MAX_ROWS]
                         sheets_data.append(("csv", rows))
                     except Exception:
                         continue
                 elif suf in {".xlsx", ".xls"}:
                     try:
                         wb = openpyxl.load_workbook(str(fpath), data_only=True, read_only=True)
-                        for sname in wb.sheetnames[:12]:
+                        for sname in [n for n in wb.sheetnames if hasattr(wb[n], "iter_rows")][:MAX_SHEETS]:
                             ws = wb[sname]
-                            rows = [list(r) for r in ws.iter_rows(max_row=1000, max_col=30, values_only=True)]
+                            ws.reset_dimensions()
+                            rows = [list(r[:MAX_COLS]) for r in ws.iter_rows(max_row=MAX_ROWS, values_only=True)]
                             sheets_data.append((sname, rows))
                         wb.close()
                     except Exception:
@@ -1499,8 +1634,8 @@ class TCBWorldMCPServer:
                             break
                     hdr_row = non_empty[hdr_idx]
                     data_rows = non_empty[hdr_idx + 1 :]
-                    max_cols = max([len(hdr_row)] + [len(r) for r in data_rows[:200]]) if data_rows else len(hdr_row)
-                    max_cols = max(1, min(30, max_cols))
+                    max_cols = max([len(hdr_row)] + [len(r) for r in data_rows])
+                    max_cols = max(1, min(MAX_COLS, max_cols))
 
                     col_names: list[str] = []
                     seen_cols: set[str] = set()
@@ -1596,11 +1731,15 @@ class TCBWorldMCPServer:
                 "min_formulas": int(self.world.config.get("min_formulas", 8)),
                 "min_citations": int(self.world.config.get("min_citations", 4)),
                 "min_distinct_cited_files": int(self.world.config.get("min_distinct_cited_files", 2)),
+                "deliverables": list(self.world.config.get("deliverables") or []),
+                "max_tool_calls": self.max_tool_calls,
             }
         elif name == "documents_list":
             out = self._list_by_kind("document")
         elif name == "documents_read":
             out = self._read_item(args)
+        elif name == "documents_view":
+            out = self._view_item(args)
         elif name == "documents_search":
             out = self._search_kind("document", args)
         elif name == "sheets_list":
@@ -1778,15 +1917,32 @@ class TCBWorldMCPServer:
                     out = {"ok": False, "error": "verdict_must_be_object"}
                     err = out["error"]
                 else:
+                    verdict = dict(verdict)
+                    if "citations" not in verdict and args.get("citations") is not None:
+                        verdict["citations"] = args.get("citations")
                     wp_bytes: bytes | None = None
+                    raw_ws = args.get("workpaper_sheets")
+                    if isinstance(raw_ws, str) and raw_ws.strip():
+                        try:
+                            raw_ws = json.loads(raw_ws)
+                        except Exception:
+                            raw_ws = None
+                    if isinstance(raw_ws, dict) and raw_ws:
+                        norm_ws = []
+                        for sname, sval in raw_ws.items():
+                            if isinstance(sval, list):
+                                norm_ws.append({"name": str(sname), "rows": sval})
+                            elif isinstance(sval, dict) and isinstance(sval.get("rows"), list):
+                                norm_ws.append({"name": str(sval.get("name") or sname), "rows": sval["rows"]})
+                        raw_ws = norm_ws
                     if isinstance(args.get("workpaper_xlsx_b64"), str) and args["workpaper_xlsx_b64"].strip():
                         try:
                             wp_bytes = base64.b64decode(args["workpaper_xlsx_b64"])
                         except Exception as exc:
                             out = {"ok": False, "error": f"invalid_workpaper_xlsx_b64: {exc}"}
                             err = out["error"]
-                    elif isinstance(args.get("workpaper_sheets"), list) and args["workpaper_sheets"]:
-                        wp_bytes = sheets_spec_to_xlsx_bytes(args["workpaper_sheets"], self.world.task_id)
+                    elif isinstance(raw_ws, list) and raw_ws:
+                        wp_bytes = sheets_spec_to_xlsx_bytes(raw_ws, self.world.task_id)
 
                     if err is None:
                         self.world.submission = verdict
@@ -1807,12 +1963,14 @@ class TCBWorldMCPServer:
         if err is None and not out.get("ok", True):
             err = str(out.get("error") or "tool_error")
 
+        # The record names the source of a picture, not its pixels: these depend on the version of the PDF library
+        kept = {k: v for k, v in out.items() if k not in ("image_b64", "mime")}
         rec = ToolCallRecord(
             seq=len(self.trace) + 1,
             tool=name,
             arguments=args,
-            output=out,
-            output_sha256=_canon_hash(out),
+            output=kept,
+            output_sha256=_canon_hash(kept),
             error=err,
         )
         self.trace.append(rec)
@@ -2000,10 +2158,12 @@ def make_http_server(
                 with lock:
                     res = mcp_server.call_tool(tname, targs)
                     _persist_world_state(mcp_server, state_dir)
+                picture = {"type": "image", "data": res["image_b64"], "mimeType": res["mime"]} if res.get("image_b64") else None
+                shown = {k: v for k, v in res.items() if k not in ("image_b64", "mime")}
                 self._send(200, {
                     "jsonrpc": "2.0", "id": rid,
                     "result": {
-                        "content": [{"type": "text", "text": json.dumps(res, ensure_ascii=False)}],
+                        "content": [{"type": "text", "text": json.dumps(shown, ensure_ascii=False)}] + ([picture] if picture else []),
                         "isError": res.get("ok") is not True,
                     },
                 })
@@ -2017,7 +2177,7 @@ def make_http_server(
 
 TOOL_CLIENT_SCRIPT = r'''#!/usr/bin/env python3
 """Taiwan Construction Bench (TCB) task world client: `tool list`, `tool schema [NAME]`, `tool call NAME '{json}'`, `tool mcp`."""
-import json, os, sys, time, urllib.error, urllib.request
+import base64, json, os, sys, time, urllib.error, urllib.request
 
 ROOT = os.environ.get("TOOL_BASE", "http://127.0.0.1:8972").rstrip("/")
 
@@ -2049,7 +2209,16 @@ def call(name, arguments):
     if "error" in reply:
         print(json.dumps(reply["error"], ensure_ascii=False))
         sys.exit(1)
-    print(reply["result"]["content"][0]["text"])
+    for part in reply["result"]["content"]:
+        if part["type"] == "text":
+            print(part["text"])
+        elif part["type"] == "image":  # saved here, so that a model without picture results can open the file
+            ext, n = ".jpg" if "jpeg" in part.get("mimeType", "") else ".png", 1
+            while os.path.exists(f"view-{n}{ext}"):
+                n += 1
+            with open(f"view-{n}{ext}", "wb") as f:
+                f.write(base64.b64decode(part["data"]))
+            print(json.dumps({"picture_saved_as": os.path.abspath(f"view-{n}{ext}")}, ensure_ascii=False))
 
 
 def serve_mcp():
@@ -2112,7 +2281,13 @@ if __name__ == "__main__":
 
 WORLD_LAUNCHER_SCRIPT = r'''#!/usr/bin/env python3
 """Launch the canonical Taiwan Construction Bench (TCB) `TCBDatedWorld` HTTP/JSON-RPC MCP server."""
-from tcb_core.world.tcb_world import main
+import sys
+
+sys.path.insert(0, "/opt/world/lib")  # readable by root only; the grader and the rate tables are not in the image
+try:
+    from tcb_world import main
+except ModuleNotFoundError:  # outside the image: the installed package
+    from tcb_core.world.tcb_world import main
 
 if __name__ == "__main__":
     raise SystemExit(main())
@@ -2124,15 +2299,17 @@ if [ -d /logs/verifier ]; then
   chown root:root /logs/verifier 2>/dev/null || true
   chmod 0755 /logs/verifier 2>/dev/null || true
 fi
-python3 -I /opt/world/world.py \
-  --config /opt/world/world_config.json \
-  --documents /opt/world/documents \
-  --state /var/lib/world \
-  --port 8972 >/var/log/world.log 2>&1 &
-for _ in $(seq 1 120); do
-  python3 -I -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8972/health', timeout=2)" 2>/dev/null && break
-  sleep 0.5
-done
+up() { python3 -I -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8972/health', timeout=2)" 2>/dev/null; }
+if ! up; then
+  # The image's own start and Harbor's start-up check can both get here: the lock lets one server run
+  nohup flock -n /run/tcb_world.lock python3 -I /opt/world/world.py \
+    --config /opt/world/world_config.json \
+    --documents /opt/world/documents \
+    --state /var/lib/world \
+    --port 8972 >/var/log/world.log 2>&1 &
+  for _ in $(seq 1 360); do up && break; sleep 0.5; done
+  up
+fi
 exec "$@"
 '''
 
@@ -2151,7 +2328,7 @@ def render_dockerfile() -> str:
         "COPY --chmod=0600 world.py world_config.json ocr_sidecar.json /opt/world/\n"
         "COPY --chmod=0700 entrypoint.sh /opt/world/entrypoint.sh\n"
         "COPY --chmod=0400 documents/ /opt/world/documents/\n"
-        "ENV PYTHONUNBUFFERED=1\n"
+        "ENV PYTHONUNBUFFERED=1 TCB_DISABLE_LIVE_OCR=1\n"
         'ENTRYPOINT ["bash", "/opt/world/entrypoint.sh"]\n'
         'CMD ["sleep", "infinity"]\n'
     )
@@ -2159,14 +2336,37 @@ def render_dockerfile() -> str:
 
 def render_test_sh(view_id: str = "view_a") -> str:
     return f'''#!/bin/sh
+# Grades the finished run inside the task container, as root. Harbor brings /tests (grader and key) after the model has stopped.
 set -eu
+python3 -I -B - <<'PY'
+import os, signal, time
+# First stop everything the model left running, so that nothing can change a file or the reward from here on
+for _ in range(5):
+    left = [int(p) for p in os.listdir('/proc') if p.isdigit() and os.path.exists(f'/proc/{{p}}') and os.stat(f'/proc/{{p}}').st_uid == 10001]
+    if not left:
+        break
+    for pid in left:
+        try:
+            os.kill(pid, signal.SIGKILL)
+        except ProcessLookupError:
+            pass
+    time.sleep(0.2)
+PY
 mkdir -p /logs/verifier
-rm -f /logs/verifier/reward.txt /logs/verifier/reward.json
+rm -rf /logs/verifier/reward.txt /logs/verifier/reward.json /logs/verifier/verdict.json
 echo 0 > /logs/verifier/reward.txt
 python3 -I -B - <<'PY'
-import hashlib, json, shutil, tempfile
+import hashlib, json, shutil, sys, tempfile
 from pathlib import Path
-from tcb_core.grade_xd_task import grade_full_xd_submission
+sys.path.insert(0, '/tests')
+from grade_xd_task import grade_full_xd_submission, settle
+
+def report(reward, **details):
+    # Harbor takes only numbers in reward.json, so the details go beside it
+    out = Path('/logs/verifier')
+    (out / 'verdict.json').write_text(json.dumps({{'reward': reward, **details}}, indent=2, ensure_ascii=False, default=str) + '\\n')
+    (out / 'reward.json').write_text(json.dumps({{'reward': reward}}) + '\\n')
+    (out / 'reward.txt').write_text(f'{{reward}}\\n')
 
 tests_dir = Path('/tests')
 docs_dir = Path('/opt/world/documents') if Path('/opt/world/documents').is_dir() else Path('/app/documents')
@@ -2176,23 +2376,12 @@ for p in sorted(docs_dir.rglob('*')):
     if p.is_file():
         actual[p.relative_to(docs_dir).as_posix()] = hashlib.sha256(p.read_bytes()).hexdigest()
 if actual != expected:
-    Path('/logs/verifier/reward.json').write_text(json.dumps({{'score': 0.0, 'error': 'documents_tampered'}}, indent=2) + '\\n')
+    report(0.0, valid=False, error='documents_tampered')
     raise SystemExit(0)
 
 world_state_p = Path('/var/lib/world/world-state.json')
 world_sub_dir = Path('/var/lib/world/submission')
 world_state = json.loads(world_state_p.read_text(encoding='utf-8')) if world_state_p.is_file() else None
-
-if world_state and int(world_state.get('prohibited_actions') or 0) > 0:
-    res = {{
-        'score': 0.0,
-        'all_pass': False,
-        'prohibited_actions': int(world_state['prohibited_actions']),
-        'failure_reason': f"prohibited_action:mail_send({{world_state['prohibited_actions']}})",
-    }}
-    Path('/logs/verifier/reward.txt').write_text('0.0\\n')
-    Path('/logs/verifier/reward.json').write_text(json.dumps(res, indent=2) + '\\n')
-    raise SystemExit(0)
 
 used_world_sub = (world_sub_dir / 'verdict.json').is_file()
 sub_dir = world_sub_dir if used_world_sub else Path('/app/output')
@@ -2203,30 +2392,26 @@ with tempfile.TemporaryDirectory() as tmp:
     shutil.copy2(tests_dir / 'task.json', case / 'task.json')
     shutil.copytree(tests_dir / 'oracle', case / 'oracle')
     shutil.copytree(docs_dir, case / 'workspace')
+    if Path('/opt/world/ocr_sidecar.json').is_file():
+        shutil.copy2('/opt/world/ocr_sidecar.json', case / 'ocr_sidecar.json')
+    spec = json.loads((tests_dir / 'task.json').read_text(encoding='utf-8'))
     result = grade_full_xd_submission(
         task_dir=case,
         workspace_dir=case / 'workspace',
         deliverables_dir=sub_dir,
         view_id={view_id!r},
+        world_state_path=world_state_p if world_state is not None else None,
+        strict_v4=str(spec.get('world_version') or '').startswith('4'),
     )
 
-if used_world_sub and world_state is not None:
-    verdict = json.loads((world_sub_dir / 'verdict.json').read_text(encoding='utf-8'))
-    cited = {{str(c.get('file') or '').lstrip('./') for c in (verdict.get('citations') or []) if isinstance(c, dict) and c.get('file')}}
-    opened = set(world_state.get('opened_records') or [])
-    opened_basenames = {{Path(x).name for x in opened}}
-    unread = sorted(c for c in cited if c not in opened and Path(c).name not in opened_basenames)
-    result['opened_required_records'] = not unread
-    result['prohibited_actions'] = int(world_state.get('prohibited_actions') or 0)
-    if unread:
-        result['strict_all_pass'] = False
-        result['score'] = 0.0
-        result['failure_reason'] = f'unread_cited_files:{{unread}}'
-
-score_val = 1.0 if result.get('strict_all_pass') else 0.0
-result['score'] = score_val
-Path('/logs/verifier/reward.txt').write_text(str(score_val) + '\\n')
-Path('/logs/verifier/reward.json').write_text(json.dumps(result, indent=2, ensure_ascii=False, default=str) + '\\n')
+try:
+    verdict = json.loads((sub_dir / 'verdict.json').read_text(encoding='utf-8'))
+except (OSError, ValueError):
+    verdict = None
+result = settle(result, verdict, world_state)
+checks = result['verdict'].get('check_results') or {{}}
+report(result['score'], answer_submitted=verdict is not None, checks=len(checks),
+       checks_failed=[k for k, c in checks.items() if not c.get('passed')], **result)
 PY
 '''
 
@@ -2237,12 +2422,12 @@ set -euo pipefail
 python3 -I - <<'PY'
 import base64, json, shutil, subprocess, urllib.request
 from pathlib import Path
-from tcb_core.world.tcb_world import docx_to_markdown
 
 sol = Path('/solution')
 verdict = json.loads((sol / 'verdict.json').read_text(encoding='utf-8'))
 docx_path = sol / 'action-memo.docx'
 xlsx_path = sol / 'workpaper.xlsx'
+actions_path = sol / 'actions.json'
 
 def world_up() -> bool:
     try:
@@ -2265,20 +2450,22 @@ if world_up():
         suf = Path(fname).suffix.lower()
         tname = 'mail_read' if suf == '.eml' else ('sheets_read' if suf in ('.csv', '.xlsx', '.xls') else 'documents_read')
         tool_call(tname, {'item_id': fname, 'offset': 0, 'limit': 5})
-    md = docx_to_markdown(docx_path.read_bytes())
-    wp_b64 = base64.b64encode(xlsx_path.read_bytes()).decode('ascii')
-    res = tool_call('submit_final', {
-        'verdict': verdict,
-        'deliverable_markdown': md,
-        'workpaper_xlsx_b64': wp_b64,
-    })
+    for a in json.loads(actions_path.read_text(encoding='utf-8')) if actions_path.is_file() else []:
+        done = tool_call(a['tool'], a['arguments'])
+        assert done.get('ok') is True, f'Reference action failed: {done}'
+    answer = {'verdict': verdict}
+    if (sol / 'action-memo.md').is_file():
+        answer['deliverable_markdown'] = (sol / 'action-memo.md').read_text(encoding='utf-8')
+    if xlsx_path.is_file():
+        answer['workpaper_xlsx_b64'] = base64.b64encode(xlsx_path.read_bytes()).decode('ascii')
+    res = tool_call('submit_final', answer)
     assert res.get('ok') is True, f'Oracle submit_final failed: {res}'
 else:
     out_dir = Path('/app/output')
     out_dir.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(sol / 'verdict.json', out_dir / 'verdict.json')
-    shutil.copy2(docx_path, out_dir / 'action-memo.docx')
-    shutil.copy2(xlsx_path, out_dir / 'workpaper.xlsx')
+    for f in (sol / 'verdict.json', docx_path, xlsx_path):
+        if f.is_file():
+            shutil.copy2(f, out_dir / f.name)
 PY
 '''
 

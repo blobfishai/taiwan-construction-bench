@@ -1,0 +1,104 @@
+{
+  "task_id": "XD-22-01",
+  "view_id": "view_a",
+  "grader_version": "4.2.0",
+  "grader_sha256": "bcf92138353527137576192792063d3496ae7747cb3151f413bc71681bf04c69",
+  "strict_all_pass": true,
+  "work_product": "letter",
+  "parts": {
+    "answers": true,
+    "letter": true,
+    "action": true
+  },
+  "quotes_decide": false,
+  "verdict_score": 1.0,
+  "verdict_all_pass": true,
+  "grounding_ok": true,
+  "grounding_score": 1.0,
+  "workpaper_passed": null,
+  "memo_passed": true,
+  "world_actions_passed": true,
+  "verdict": {
+    "passed": true,
+    "reason": "",
+    "det_all_pass": true,
+    "det_score": 1.0,
+    "checks_passed": 5,
+    "checks_total": 5,
+    "counted_passed": 5,
+    "counted_total": 5,
+    "reported_only": [],
+    "check_results": {
+      "dafen_typhoon_disruption_days": {
+        "passed": true,
+        "expected": 25,
+        "got": 25,
+        "type": "integer"
+      },
+      "batong_first_change_duration_conflict_days": {
+        "passed": true,
+        "expected": 5,
+        "got": 5,
+        "type": "integer"
+      },
+      "dafen_corrected_vs_initial_extension_days": {
+        "passed": true,
+        "expected": 18,
+        "got": 18,
+        "type": "integer"
+      },
+      "dafen_path_implied_first_change_days": {
+        "passed": true,
+        "expected": 13,
+        "got": 13,
+        "type": "integer"
+      },
+      "dafen_path_delivery_review_disposition": {
+        "passed": true,
+        "expected": "依修正函統一搬運期限，提請機關審核",
+        "got": "依修正函統一搬運期限，提請機關審核",
+        "type": "enum"
+      }
+    },
+    "valid_citations": 16,
+    "distinct_cited_files": [
+      "1121020-1121020001-修正公文-展延材料搬運期間至112年10月29日_redacted.txt",
+      "112217-展延搬運事宜公文_redacted.txt",
+      "112223-展延搬運公文(修正-附件(用印.pdf",
+      "112223-展延搬運公文(修正_redacted.txt"
+    ],
+    "rejected_sop_citations": [],
+    "rejected_boilerplate_citations": [],
+    "claim_evidence_results": {
+      "dafen_typhoon_disruption_days": true,
+      "batong_first_change_duration_conflict_days": true,
+      "dafen_corrected_vs_initial_extension_days": true,
+      "dafen_path_implied_first_change_days": true,
+      "dafen_path_delivery_review_disposition": true
+    },
+    "missing_claim_evidence": [],
+    "grounding_ok": true,
+    "grounding_score": 1.0
+  },
+  "workpaper": {
+    "passed": null,
+    "reason": "not_asked_for"
+  },
+  "memo": {
+    "passed": true,
+    "reason": "",
+    "lines": 66,
+    "not_stated": [],
+    "contradicted": []
+  },
+  "world_actions": {
+    "passed": true,
+    "required_count": 1,
+    "matched_count": 1,
+    "missing_actions": []
+  },
+  "score": 1.0,
+  "prohibited_actions": 0,
+  "unread_cited_files": [],
+  "failure_reason": null
+}

@@ -3,12 +3,12 @@ set -euo pipefail
 python3 -I - <<'PY'
 import base64, json, shutil, subprocess, urllib.request
 from pathlib import Path
-from tcb_core.world.tcb_world import docx_to_markdown
 
 sol = Path('/solution')
 verdict = json.loads((sol / 'verdict.json').read_text(encoding='utf-8'))
 docx_path = sol / 'action-memo.docx'
 xlsx_path = sol / 'workpaper.xlsx'
+actions_path = sol / 'actions.json'
 
 def world_up() -> bool:
     try:
@@ -31,18 +31,20 @@ if world_up():
         suf = Path(fname).suffix.lower()
         tname = 'mail_read' if suf == '.eml' else ('sheets_read' if suf in ('.csv', '.xlsx', '.xls') else 'documents_read')
         tool_call(tname, {'item_id': fname, 'offset': 0, 'limit': 5})
-    md = docx_to_markdown(docx_path.read_bytes())
-    wp_b64 = base64.b64encode(xlsx_path.read_bytes()).decode('ascii')
-    res = tool_call('submit_final', {
-        'verdict': verdict,
-        'deliverable_markdown': md,
-        'workpaper_xlsx_b64': wp_b64,
-    })
+    for a in json.loads(actions_path.read_text(encoding='utf-8')) if actions_path.is_file() else []:
+        done = tool_call(a['tool'], a['arguments'])
+        assert done.get('ok') is True, f'Reference action failed: {done}'
+    answer = {'verdict': verdict}
+    if (sol / 'action-memo.md').is_file():
+        answer['deliverable_markdown'] = (sol / 'action-memo.md').read_text(encoding='utf-8')
+    if xlsx_path.is_file():
+        answer['workpaper_xlsx_b64'] = base64.b64encode(xlsx_path.read_bytes()).decode('ascii')
+    res = tool_call('submit_final', answer)
     assert res.get('ok') is True, f'Oracle submit_final failed: {res}'
 else:
     out_dir = Path('/app/output')
     out_dir.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(sol / 'verdict.json', out_dir / 'verdict.json')
-    shutil.copy2(docx_path, out_dir / 'action-memo.docx')
-    shutil.copy2(xlsx_path, out_dir / 'workpaper.xlsx')
+    for f in (sol / 'verdict.json', docx_path, xlsx_path):
+        if f.is_file():
+            shutil.copy2(f, out_dir / f.name)
 PY

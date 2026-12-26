@@ -1,0 +1,632 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "7e067c7ce801378572e1fd5b04117f19a49b045e2d37e90e83f5dd696602c11a"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "ae6d83de375e3fc03f2e06f46b21b26f482aa111317a00c2a1e88a71e2cd7434"
+  },
+  {
+    "seq": 3,
+    "tool": "sheets_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "2b4ea225e9a4424a316a6626f9adccdc0d7a06f5e4e4f3e6ccb84b38f9cd861a"
+  },
+  {
+    "seq": 4,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/掃描部分-長良契約書-第1-7條_redacted.txt"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "48f4ed3081294973f787b4566e9663365a303c4acb6b9e1baf8b33e60670d8da"
+  },
+  {
+    "seq": 6,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/外包工項-長良.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bb0eeb9161748fd488a1edf275a2103f072c8f52a9365d050696d87b23262378"
+  },
+  {
+    "seq": 7,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d63837000c4acf06815979145e4c49e35bb656ca8e792bbe21820e927c4b6f41"
+  },
+  {
+    "seq": 8,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/長良-3月各工項.xlsx"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b03bfb736844a266c8c8f5f0366b25c506f6675ca384fee3571544a05de36bad"
+  },
+  {
+    "seq": 9,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/長良-3月各工項.xlsx",
+      "limit": 100,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "83c36de9fcac29b596ebcd0341e61af58858dd426d2275bcbeaac106f58b01fa"
+  },
+  {
+    "seq": 10,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "limit": 100,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7cacfb5a4e14466de0cf8a26c4e55a950f3846871cb4665cf3d83e5ff40dab12"
+  },
+  {
+    "seq": 11,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "limit": 100,
+      "offset": 130
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8c96b89fcd801e275e01a8f2fbb698d22c8499f28f734826ae831c715461aeda"
+  },
+  {
+    "seq": 12,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "limit": 100,
+      "offset": 230
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ad69dc8eede4f19e707f8d7586df5ccfee321cb4db177df7a3cb05741572227e"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+      "limit": 150,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4e964e426b66472fc8328364ed26275d7af09bdab19b5672f91141bb955a532d"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+      "limit": 150,
+      "offset": 180
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f782e3a6bafb02a1c9840a11302fd2d1b56ea17bebbc1cc54dc27a9207f2175e"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+      "limit": 150,
+      "offset": 330
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7a07375c657151f5f260a863fa11261d51db01f1c655ebcb44ceca3d53b2dda5"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+      "limit": 150,
+      "offset": 480
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ab881aab7d9451682882290045fbe3ee5c66783d9573fddad6161ca8e28d7dcf"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+      "limit": 150,
+      "offset": 630
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "72f6fa3107e712b0b1faf4e742cd7c8645bc0a1d97e6dae5dbf2a96a2d11c1f0"
+  },
+  {
+    "seq": 18,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "limit": 40,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "023ec8026adeda3ddb3f6ebbd0c9eaa12d3e2241a617293b946475f37c9503bd"
+  },
+  {
+    "seq": 19,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "limit": 40,
+      "offset": 70
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5998ff7ff081eb53f33b60d543eb0f5854d63643b286f7a935c3205638d3c3b5"
+  },
+  {
+    "seq": 20,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "limit": 40,
+      "offset": 110
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "58ac0f513765ab4ef502d8bc9a79a416623a34b444cdec4b20ceb1d730de8f42"
+  },
+  {
+    "seq": 21,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "limit": 40,
+      "offset": 150
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fea0a1384b0cdf0ac41e025a1572f5fc71470364347c04b19d695fe0b8653b95"
+  },
+  {
+    "seq": 22,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "limit": 40,
+      "offset": 190
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "f62b67a6b9fdf50aeebf346754f6f0531cef5e68a6178330cd8d05e8c6efc6ef"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+      "limit": 80,
+      "offset": 110
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e41edabfc25846d1f464a24cac8634b1f78623f7eb8c2446eb74798d4374f6f5"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+      "limit": 80,
+      "offset": 260
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "affe63dda927e737049c606969cabd40394e3812c7527c057b1a93ec4c0f8457"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+      "limit": 80,
+      "offset": 410
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2af5849d7ebcae658f168ccfdf600808cef812b68d39c9e31a7be4576734161b"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+      "limit": 80,
+      "offset": 560
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "54a2ed9853edf7f92e0d688444e1825e26c05f872b8244f245392a90332588b5"
+  },
+  {
+    "seq": 27,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "limit": 20,
+      "offset": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "df1672a791c2fc18c392398ff86aba37f334e239af2fc2470e5aebb35710ce53"
+  },
+  {
+    "seq": 28,
+    "tool": "sheets_read",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "limit": 20,
+      "offset": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a29c5fee2b1facdd643e9cfd5bb021b447f2929a97c4d50d86a78c88c542fd3b"
+  },
+  {
+    "seq": 29,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/長良-3月各工項.xlsx",
+      "sql": "SELECT * FROM sqlite_master WHERE type='table'"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0e4bca170cc6ed99f8fd98dd357c1f48360faaea5f8e3d758bee6533b66bdccd"
+  },
+  {
+    "seq": 30,
+    "tool": "python_calc",
+    "arguments": {
+      "code": "print(1+1)"
+    },
+    "ok": false,
+    "error": "calc_error:empty_expression",
+    "output_sha256": "c4a242c03053d6548a21194d56750a55d8a327f113ab205f4d5270a5af0d2266"
+  },
+  {
+    "seq": 31,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/長良-3月各工項.xlsx",
+      "sql": "SELECT * FROM \"長良_3月各工項_工作表1\""
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9fde1f0debf00f3223cc8b8dcb6c56e0f816cd077d75ff5afad74e5e93fd5adf"
+  },
+  {
+    "seq": 32,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/外包工項-長良.xlsx",
+      "sql": "SELECT * FROM _sheets_catalog"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "bce87990eba438d327d09c34d8ed9e0c9daa64bafc18fb3b540f81a9ddcbbd80"
+  },
+  {
+    "seq": 33,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "sql": "SELECT * FROM _sheets_catalog"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ac379710533b9e2c87fd7159f5e193882144b3908bb4347639828e1f90c68426"
+  },
+  {
+    "seq": 34,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/外包工項-長良.xlsx",
+      "sql": "SELECT * FROM \"外包工項_長良_工作表1\""
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c9240821552f8a44b9946ebe7b35c56afd120f87e9eec737e0d94c18a8980530"
+  },
+  {
+    "seq": 35,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "sql": "SELECT * FROM \"第一期估驗_修_估驗明細表\" LIMIT 45"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "af4f63abe79829fb538d1cc32a10f24dbbc82111de24daee00ffa53114826b5c"
+  },
+  {
+    "seq": 36,
+    "tool": "sheets_query_sql",
+    "arguments": {
+      "item_id": "drive/第一期估驗-修.xlsx",
+      "sql": "SELECT * FROM \"第一期估驗_修_估驗數量計算表\" LIMIT 45"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7f35a93b4ddb1d611d9b21598b03950effd73b51cc623595bf767ec0ca0de5ab"
+  },
+  {
+    "seq": 37,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(5+4+4+4+7) + (8+4+2+8)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a2f431ff90cd102fd89f3eed632c51e5ab08ad26dbc22ef90d736823257c9c27"
+  },
+  {
+    "seq": 38,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(7+7+8) + (8+4)"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "cae164125ccec66e51824b5f98db6f4966f22aca056e26c89605b1cefd8de68f"
+  },
+  {
+    "seq": 39,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "4 + 4"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c5020d3c16ff11afc1d95e6c2764d120a75598e1c852ba890c85bcd952656e2d"
+  },
+  {
+    "seq": 40,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "((7+8+4) - 8) * 1455"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "49b03f2dce7c670a02c288aa9b69d943d479c10f659f0aeb9da1956029229836"
+  },
+  {
+    "seq": 41,
+    "tool": "python_calc",
+    "arguments": {
+      "expression": "(7+8+4)*1455 - 8*1455"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "46dafe8491da0f402d818122cb8a005d8983c5a50770ef4cfe774ec61868f6ba"
+  },
+  {
+    "seq": 42,
+    "tool": "boq_ledger_adjust",
+    "arguments": {
+      "field": "amount",
+      "item_code": "XD-13-01-ADJ1",
+      "proposed_value": 16005,
+      "statutory_basis": "採購契約第1條（二）8（分包定義）、第3條（一）（依實際施作或供應之項目及數量結算）、第5條（一）2及4（估驗計價審核疑義一次通知澄清補正）與政府採購法第65條、第67條。對應工項為第一期估驗明細表「二、雜項工程」項次3「挖土機作業-作業機200型(含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆置)」（單位HR，契約數量24小時，未稅契約單價NT$1,455元/HR）。佐證紀錄核對：1.「長良-3月各工項.xlsx」3月工程日誌登載「怪手200」計3筆（115年3月19日7小時、115年3月19日8小時、115年3月20日4小時），合計19小時（按主契約未稅單價折算NT$27,645元）；2.「第一期估驗-修.xlsx」估驗明細表本期估驗數量為8小時（連結估驗數量計算表!J33），本期未稅金額NT$11,640元，惟估驗數量計算表第33列數量計算式載「=8*3=24時」，與同列數量合計8小時及估驗明細表8小時顯有內部矛盾。本案就3月怪手200型登載19小時與本期估驗8小時之差異11小時，按主契約未稅單價NT$1,455元核算無正負號未稅對帳金額NT$16,005元，僅作200型差異複核登錄，不作為分包價金認定或估驗給付依據。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e1524ebd4e16552633992c9c0eb7fd2a07723a8476d6fd26216cf16112891deb"
+  },
+  {
+    "seq": 43,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "分包"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3ee4ecb42460d604782c4ffee3085d590c010e17535c58bb7ab9fa2f01962619"
+  },
+  {
+    "seq": 44,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "轉包"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aa0690e484045513a76a36b42f5afff2f814d340b9dce8b8b7dbdad4415935bc"
+  },
+  {
+    "seq": 45,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "200"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9f82d51609f8c24d2374ea76787186f9209a0549162e4f901b25f681b7802adb"
+  },
+  {
+    "seq": 46,
+    "tool": "sheets_search",
+    "arguments": {
+      "query": "圍籬"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "eeee0bb0d1b31e70ab95e44f8d4d93f7bbe222895f807000915f7b283b74c66f"
+  },
+  {
+    "seq": 47,
+    "tool": "submit_final",
+    "arguments": {
+      "citations": [
+        {
+          "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+          "quote": "8. 分包，謂非轉包而將契約之部分由其他廠商代為履行。"
+        },
+        {
+          "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+          "quote": "（五）分包契約依採購法第67條第2項報備於機關，並經廠商就分包部分設定"
+        },
+        {
+          "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+          "quote": "而需補正或澄清者，機關應一次通知澄清或補正，不得分次辦理。"
+        },
+        {
+          "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+          "quote": "圖依實際施作或供應之項目及數量結算，以契約中所列履約標的項目"
+        },
+        {
+          "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
+          "quote": "（一）契約所需工程材料、機具、設備、工作場地設備等，除契約另有規定"
+        },
+        {
+          "file": "drive/第一期估驗-修.xlsx",
+          "quote": "5 [=契約明細表!A15] | 開挖機，作業機40型 [=契約明細表!B15] | 時 [=契約明細表!C15] | 1067 [=契約明細表!E15] | 104 [=契約明細表!D15] | 110968 [=契約明細表!F15] | 0 | 0 [=H13*E13] | 92 [=估驗數量計算表!J15] | 98164 [=ROUND(J13*E13,0)] | 92 [=J13] | 98164 [=K13]"
+        },
+        {
+          "file": "drive/第一期估驗-修.xlsx",
+          "quote": "3 [=契約明細表!A33] | 挖土機作業-作業機200型(含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆置) [=契約明細表!B33] | HR [=契約明細表!C33] | 1455 [=契約明細表!E33] | 24 [=契約明細表!D33] | 34920 [=契約明細表!F33] | 0 | 0 [=H31*E31] | 8 [=估驗數量計算表!J33] | 11640 [=ROUND(J31*E31,0)] | 8 [=J31] | 11640 [=K31]"
+        },
+        {
+          "file": "drive/第一期估驗-修.xlsx",
+          "quote": "3 [=估驗明細表!A31] | 挖土機作業-作業機200型(含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆置) [=估驗明細表!B31] | HR [=估驗明細表!D31] | =8*3=24時 [=8*3=24時] | 8 | 8"
+        },
+        {
+          "file": "drive/第一期估驗-修.xlsx",
+          "quote": "3 | 挖土機作業-作業機200型(含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆置) | HR | 24 | 1455 | 34920 | E12792120049-5,"
+        },
+        {
+          "file": "drive/長良-3月各工項.xlsx",
+          "quote": "115年3月06日 | 怪手135 | 5 | 小時 | 115年3月20日 | 怪手120 | 8 | 小時 | 115年3月8日 | 十輪車 | 4 | 小時 | 115年3月6日 | 點工 | 4 | 人"
+        },
+        {
+          "file": "drive/長良-3月各工項.xlsx",
+          "quote": "115年3月08日 | 怪手135 | 4 | 小時 | 115年3月23日 | 怪手120 | 4 | 小時 | 115年3月27日 | 十輪車 | 4 | 小時 | 115年3月11日 | 點工 | 7 | 人"
+        },
+        {
+          "file": "drive/長良-3月各工項.xlsx",
+          "quote": "115年3月13日 | 怪手135 | 4 | 小時 | 115年3月26日 | 怪手120 | 2 | 小時 | 115年3月12日 | 點工 | 7 | 人"
+        },
+        {
+          "file": "drive/長良-3月各工項.xlsx",
+          "quote": "115年3月14日 | 怪手135 | 4 | 小時 | 115年3月27日 | 怪手120 | 8 | 小時 | 115年3月13日 | 點工 | 3 | 人"
+        },
+        {
+          "file": "drive/長良-3月各工項.xlsx",
+          "quote": "115年3月19日 | 怪手135 | 7 | 小時 | 115年3月14日 | 點工 | 4 | 人"
+        },
+        {
+          "file": "drive/長良-3月各工項.xlsx",
+          "quote": "115年3月19日 | 點工 | 5 | 人"
+        },
+        {
+          "file": "drive/長良-3月各工項.xlsx",
+          "quote": "115年3月19日 | 點工 | 4 | 人"
+        },
+        {
+          "file": "drive/長良-3月各工項.xlsx",
+          "quote": "115年3月20日 | 點工 | 5 | 人"
+        },
+        {
+          "file": "drive/長良-3月各工項.xlsx",
+          "quote": "115年3月19日 | 怪手200 | 7 | 小時 | 115年3月6日 | 卡車 | 4 | 小時 | 115年3月19日 | 鐵工漏斗(車棚) | 1 | 台 | 5000"
+        },
+        {
+          "file": "drive/長良-3月各工項.xlsx",
+          "quote": "115年3月19日 | 怪手200 | 8 | 小時"
+        },
+        {
+          "file": "drive/長良-3月各工項.xlsx",
+          "quote": "115年3月20日 | 怪手200 | 4 | 小時"
+        },
+        {
+          "file": "drive/外包工項-長良.xlsx",
+          "quote": "2026-02-25 00:00:00 | 怪手 | 半天 | [REDACTED_PERSON]"
+        },
+        {
+          "file": "drive/外包工項-長良.xlsx",
+          "quote": "2026-02-26 00:00:00 | 圍籬載運(瑞美-長良) | 2趟 | [REDACTED_PERSON]"
+        },
+        {
+          "file": "drive/外包工項-長良.xlsx",
+          "quote": "2026-02-26 00:00:00 | 點工 | 4小時 | [REDACTED_PERSON]"
+        },
+        {
+          "file": "drive/外包工項-長良.xlsx",
+          "quote": "2026-02-26 00:00:00 | 怪手 | 1天 | [REDACTED_PERSON]"
+        },
+        {
+          "file": "drive/外包工項-長良.xlsx",
+          "quote": "2026-03-02 00:00:00 | 圍籬載運(瑞美-長良) | 2趟 | [REDACTED_PERSON]"
+        },
+        {
+          "file": "drive/外包工項-長良.xlsx",
+          "quote": "2026-03-02 00:00:00 | 點工 | 4小時 | [REDACTED_PERSON]"
+        },
+        {
+          "file": "drive/外包工項-長良.xlsx",
+          "quote": "2026-03-02 00:00:00 | 怪手 | 1天 | [REDACTED_PERSON]"
+        }
+      ],
+      "verdict": {
+        "changliang_200_logged_valuation_review_twd": 16005,
+        "changliang_fence_haul_linked_labour_hours": 8,
+        "changliang_hired_resources_performance_finding": "保留履約定性並補查分工事證",
+        "changliang_mixed_fleet_labour_dates_hours": 34,
+        "changliang_unmatched_excavator_class_hours": 46
+      },
+      "deliverable_markdown_chars": 9746,
+      "deliverable_markdown_sha256": "760e2e84dafdc59fc3f2bb23c947ac8c26568dd92486bd58c0a2c0e7a71e1149"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "db9f7a6dea6613532a40d13a2e1c2a169ba0cd8323fbfaed4d5679f40e04847b"
+  }
+]

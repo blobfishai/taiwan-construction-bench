@@ -1,0 +1,76 @@
+{
+  "verdict": {
+    "settled_price_discrepancy_twd": 2952,
+    "warranty_bond_corrected_twd": 265108,
+    "warranty_bond_adjustment_delta_twd": 89,
+    "non_structural_warranty_period_gap_years": 1,
+    "warranty_package_review_disposition": "conditional_hold_for_reissue",
+    "citations": [
+      {
+        "file": "drive/1150910001-修正保固金額_redacted.txt",
+        "quote": "計新臺幣 265，108元整（結算金額8,836,921 元*3%=265,108元）。"
+      },
+      {
+        "file": "drive/長良-保固切結書.pdf",
+        "quote": "新台幣：捌佰捌拾參萬參仟玖佰陸拾玖元整"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "(一)以新臺幣報價之項目，除招標文件另有規定外，應含稅，包括營業"
+      },
+      {
+        "file": "drive/19.施工規範(merger)_redacted.txt",
+        "quote": "（二）保固金繳納：工程發包結算金額之3%。"
+      },
+      {
+        "file": "drive/長良-保固切結書.pdf",
+        "quote": "非結構物驗收合格起2年"
+      },
+      {
+        "file": "drive/19.施工規範(merger)_redacted.txt",
+        "quote": "（一）保固責任期：工程竣工經正式驗收合格之翌日起算 1 年內。。"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "(1)非結構物由廠商保固2年（由機關於招標時載明；未載明者，為1"
+      },
+      {
+        "file": "drive/長良-保固切結書.pdf",
+        "quote": "115年9月7日"
+      },
+      {
+        "file": "drive/1150910001-修正保固金額_redacted.txt",
+        "quote": "一、本工程已於115年9月7日完成驗收程序，依約應繳納保固保證金"
+      },
+      {
+        "file": "drive/1150910001-修正保固金額.docx",
+        "quote": "一、本工程已於115年9月10日完成驗收程序，依約應繳納保固保證金計新臺幣265,108元整(結算金額8,836,921元*3%=265,108元)。"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "1.招標文件內之投標須知及契約條款優於招標文件內之其他文件所附"
+      },
+      {
+        "file": "drive/19.施工規範(merger)_redacted.txt",
+        "quote": "四、本工程契約文件之一切規定得互為補充，如仍有不明確或互為衝突之處，概以甲方解"
+      },
+      {
+        "file": "drive/1150910001-修正保固金額_redacted.txt",
+        "quote": "三、扣留後之保固責任及保固期限，本公司承諾完全依照原契約條款"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "■廠商於履約標的完成驗收付款前應繳納保固保證金。"
+      },
+      {
+        "file": "drive/03.工程契約_redacted.txt",
+        "quote": "而需補正或澄清者，機關應一次通知澄清或補正，不得分次辦理。"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "09787643541c4e051effc824a1d712ef146830eebd81b5771a36e8b0126020a2",
+  "deliverable_markdown_chars": 3553,
+  "workpaper_xlsx": null,
+  "workpaper_xlsx_sha256": null
+}

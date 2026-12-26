@@ -1,0 +1,37 @@
+{
+  "task_id": "XD-48-01",
+  "view_id": "view_a",
+  "as_of_date": "2026-09-07",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "537639987f5b3aeebe4f78e7917a08bdb60a284efd84a26c6e642522f573d4d0",
+  "visible_count": 4,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/03.工程契約_redacted.txt",
+    "drive/1150807 北總玉醫秘字第1150003419號 115年8月6日召開之工程圍籬，會議紀錄_redacted.txt",
+    "drive/1150811 北總玉醫秘字第1150003438號 115年8月10日召開，預鑄式輕質水泥板實際施作數量差異，會議紀錄_redacted.txt",
+    "drive/長良-工程結算書.pdf"
+  ],
+  "opened_count": 4,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [
+    {
+      "rfi_id": "XD-48-01-RFI1",
+      "subject": "YL1141029C結算：壹.一.13預鑄輕質水泥板與壹.二.6工程圍籬依契約第3條實作實算及按日比例計價，不適用第4條減價收受",
+      "recipient_role": "AGENCY_PM",
+      "ruling_code": "ART3-ACTUAL-QTY-PRORATA",
+      "rationale": "截至2026-09-07，契約YL1141029C第3條第(一)款已勾選「依實際施作或供應之項目及數量結算」，未勾選總價結算。壹.一.13預鑄式輕質水泥板實作1,201.2m2，較契約數量1,260m2減少58.8m2（約4.67%，未逾30%）。115年8月10日會議決議依第3條第(一)款按實作數量及原契約單價1,940元結算，契約複價2,444,400元減結算複價2,330,328元，直接費扣減114,072元（未稅）。不適用第3條第(二)款3%死區（僅總價結算）、第3條第(三)款減少逾30%之單價重議，亦不適用第4條減價收受及違約金。壹.一主體設施工程追減692,478元中，扣除上述板材後，減做東側排水溝直接費扣減578,406元（未稅）。壹.二.6工程圍籬契約金額503,818元，115年8月6日會議核定履約期限150日曆天中4日未設置，按146/150比例計價得490,383元（四捨五入），直接費扣減13,435元，無另計第4條違約金。結算總表含稅總扣減846,031元減一至二小計未稅直接工程扣減705,913元，壹.三至壹.八間接費及營業稅5%連動扣減140,118元。"
+    }
+  ],
+  "submittal_dispositions": [],
+  "calc_calls": 10,
+  "submitted": true,
+  "has_workpaper_xlsx": true,
+  "tool_calls_used": 37,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

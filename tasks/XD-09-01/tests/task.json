@@ -5,77 +5,129 @@
   "wing_name": "Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement",
   "category_id": 9,
   "category_slug": "09-unit-price-analysis-and-overhead-proration",
-  "sop_stages": "Stage 3 (Nodes 37-38)",
+  "practice_area": "Quantity Surveying & Cost Engineering",
+  "work_type": "reconcile",
+  "sop_stages": "Stage 2 (Nodes 21-38)",
   "sop_stage_code": "S02",
-  "code_pillars": [
-    "Pillar 6: Agency Mgmt Fee & Tech Service Brackets",
-    "Pillar 4: Mandatory Safety/QC Overhead Floors"
-  ],
-  "pilot_anchor_reference": "XD-H02",
   "statute_mode": "closed_book",
-  "world_version": "4.0.0",
-  "as_of_date": "2025-11-15",
-  "has_paired_view_b": true,
-  "contradicting_memo_phrases": [
-    "no Taiwan statutory or public-works code applies",
-    "exemption from all statutory fee and safety limits"
+  "world_version": "4.2.0",
+  "work_product": "workbook",
+  "as_of_date": "2023-06-02",
+  "item_dates": {
+    "drive/02工程採購投標須知1110513-f1_redacted.txt": "2022-05-13",
+    "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx": "2023-06-02"
+  },
+  "fact_source": "own_event",
+  "event_id": "C09-04",
+  "contract_id": "batong-112",
+  "written_by": "openai",
+  "authored_files": [],
+  "held_back": [
+    {
+      "sha256": "dc3e8eff430cc7e5d2eb92d8bd2b611b5134c28e89ef00203819760b54ba9855",
+      "date": "2023-05-30",
+      "figures": []
+    },
+    {
+      "sha256": "430fb23991510d10a27744b0631d31590baa5266c968c599da9a17d9f8c16292",
+      "date": "2023-06-12",
+      "figures": []
+    }
   ],
+  "has_paired_view_b": false,
   "expected_world_actions": [
     {
       "tool": "boq_ledger_adjust",
       "required_args_subset": {
-        "item_code": "XD-09-01-CO1"
+        "item_code": "XD-09-01-ADJ1",
+        "field": "amount",
+        "proposed_value": 7732,
+        "statutory_basis_contains": "承包商管理費及利潤"
       }
     }
   ],
-  "manifest_disjoint_file_count": 4,
-  "manifest_approx_mb": 1.28,
-  "min_formulas": 8,
-  "min_citations": 4,
-  "min_distinct_cited_files": 2,
-  "prompt": "As licensed Taiwan public-works specialist auditing 114年庫哈諾辛山屋及步道設施整修工程 + 114玉管處八通關開口 (XD-09-01, Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement, SOP S02 開標、減價比減與超底價決標 / Stage 3 (Nodes 37-38)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 6: Agency Mgmt Fee & Tech Service Brackets; Pillar 4: Mandatory Safety/QC Overhead Floors), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
+  "prompt": "As of 2023-06-02, review the 決標後工程預算書 for the 112年八通關越道東段設施整修工程 before the adjusted prices are accepted for contracting. Reconcile the 黃麻吊橋 unit-price breakdown and the 品管費、職業安全衛生管理費、承包商管理費及利潤、營造綜合保險 entries against the 詳細價目表 and 第八節 of the 投標須知. Prepare workpaper.xlsx with traceable calculations, distinguish percentage discrepancies from contractual pricing compliance, and identify any supporting records still needed. Submit the signed adjustment relative to the rounded percentage allowance for 承包商管理費及利潤 through boq_ledger_adjust using item_code XD-09-01-ADJ1, field amount, the calculated difference as proposed_value, and a statutory_basis containing 承包商管理費及利潤 that explains the reconciliation.",
   "views": {
     "view_a": {
-      "as_of_date": "2025-11-15"
-    },
-    "view_b": {
-      "as_of_date": "2026-01-15",
-      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (osha_required_specialists_count, wbgt_rest_protocol_triggered, pcc_table2_design_cap_twd)."
+      "as_of_date": "2023-06-02"
     }
   },
   "deterministic_checks": [
     {
-      "key": "osha_fulltime_level1_unit_required",
-      "type": "boolean",
-      "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
-    },
-    {
-      "key": "osha_required_specialists_count",
+      "key": "batong_huangma_bridge_embedded_site_cost",
       "type": "integer",
-      "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
+      "tolerance": 0,
+      "description": "For 黃麻一號、二號吊橋橋板更新 item 4.1, reconcile the detailed BOQ price with its 單價分析表. Calculate the combined 未稅 amount attributable to 高山人工搬運費、施工費、伙食費 and 工作期間相關安全措施費用 by removing the demolition, timber, hardware and machinery components from the BOQ price. Verify against the corresponding component extensions and report NTD per 式, rounded half up to whole dollars.",
+      "counted": true,
+      "topic": "unit_prices",
+      "rule": "records",
+      "labels": [
+        "黃麻吊橋橋板更新搬運施工伙食及安全措施費",
+        "batong_huangma_bridge_embedded_site_cost"
+      ],
+      "is_computed": true
     },
     {
-      "key": "wbgt_rest_protocol_triggered",
-      "type": "boolean",
-      "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
-    },
-    {
-      "key": "pcc_table2_design_cap_twd",
+      "key": "batong_safety_quality_build_up_spread",
       "type": "integer",
-      "tolerance": 5,
-      "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+      "tolerance": 0,
+      "description": "Rebuild 貳工程品質管制作業費 and 參職業安全衛生管理費 from their respective quantity and unit-price rows in the 單價分析表. Compare the two percentage annotations in the 詳細價目表 and report the signed difference between the reconstructed amounts, 參 less 貳, in 未稅 NTD per 式. Round each reconstructed total half up to whole dollars before comparison.",
+      "counted": true,
+      "topic": "unit_prices",
+      "rule": "records",
+      "labels": [
+        "八通關職安與品管工料分析差額",
+        "batong_safety_quality_build_up_spread"
+      ],
+      "is_computed": true
     },
     {
-      "key": "pcc_table2_supervision_cap_twd",
+      "key": "batong_insurance_annotated_rate_variance",
       "type": "integer",
-      "tolerance": 5,
-      "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+      "tolerance": 0,
+      "description": "For 伍營造綜合保險, calculate the signed variance of the adjusted 未稅 amount from the allowance indicated by its own percentage annotation against 詳細價目表基數 A. Round the percentage-derived allowance half up to whole NTD before subtracting it from the listed insurance amount. Report the signed variance in NTD and distinguish this arithmetic comparison from verification of the contractual insurance price.",
+      "counted": true,
+      "topic": "unit_prices",
+      "rule": "records",
+      "labels": [
+        "八通關營造綜合保險備註率差額",
+        "batong_insurance_annotated_rate_variance"
+      ],
+      "is_computed": true
     },
     {
-      "key": "agency_eng_mgmt_fee_cap_twd",
+      "key": "batong_profit_balancing_adjustment",
       "type": "integer",
-      "tolerance": 5,
-      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+      "tolerance": 0,
+      "description": "Determine the 未稅 amount available for 肆承包商管理費及利潤 by reconciling the 含稅發包工程費總計 with the recorded 營業稅, direct works, quality, safety and insurance amounts. Cross-check the residual against the listed 肆 amount. Report the signed adjustment required relative to the 肆 percentage annotation on direct works, taking the residual less the percentage-derived allowance rounded half up to whole NTD. Exclude 自辦工程 and express the adjustment in whole NTD.",
+      "counted": true,
+      "topic": "unit_prices",
+      "rule": "records",
+      "labels": [
+        "八通關承包商管理費及利潤平衡調整額",
+        "batong_profit_balancing_adjustment"
+      ],
+      "is_computed": true
+    },
+    {
+      "key": "batong_safety_insurance_pricing_evidence",
+      "type": "enum",
+      "tolerance": 0,
+      "options": [
+        "職安可驗證，保險可驗證",
+        "職安待補證，保險可驗證",
+        "職安待補證，保險待補證",
+        "職安可驗證，保險待補證"
+      ],
+      "description": "Apply 第八節簽訂契約 of the 投標須知 to the adjusted 參職業安全衛生管理費 and 伍營造綜合保險 entries. For each item, decide whether the staged records establish compliance of its actual adjusted 未稅 contract price with the applicable pricing provisions. Select the combined finding and document the relevant adjustment basis, exceptions and any missing price evidence in the workbook. 可驗證 means the supplied evidence establishes compliance, and 待補證 means additional evidence is needed.",
+      "counted": true,
+      "topic": "unit_prices",
+      "rule": "records",
+      "labels": [
+        "八通關職安及保險契約調價佐證判定",
+        "batong_safety_insurance_pricing_evidence"
+      ],
+      "is_computed": false
     }
   ]
 }

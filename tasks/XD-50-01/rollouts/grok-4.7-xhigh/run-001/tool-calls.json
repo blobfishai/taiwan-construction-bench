@@ -1,0 +1,612 @@
+[
+  {
+    "seq": 1,
+    "tool": "world_info",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "4f8e80fa21de708e67a72eac3570f0583cbf8318a0f9aff99bed207253f4a37d"
+  },
+  {
+    "seq": 2,
+    "tool": "documents_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "1b29ce29a9f5bf7cf5618f648072977f065ca9842c8236e784fbf0f952689940"
+  },
+  {
+    "seq": 3,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保固",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7d122d1cf0b52dbb4c2e5ce3f10c1a7348eddcfaf03490192f9dc2ba766c34d6"
+  },
+  {
+    "seq": 4,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150910001-修正保固金額_redacted.txt",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8e16ebe4cb6f297fa8196749ca27d0412b96064dd496ce7442e0fa6990d003aa"
+  },
+  {
+    "seq": 5,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/1150910001-修正保固金額.docx",
+      "offset": 0,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "aa3d89a4176dddb4647b2faf417fa6f1e66b8e0739e2328550455cce40342d3f"
+  },
+  {
+    "seq": 6,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/長良-保固切結書.pdf",
+      "offset": 0,
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "b7a94a6d1f425ff3a3f4fb868793f0cc47159cfbbaae3c13c735c88d4a8f10f2"
+  },
+  {
+    "seq": 7,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/長良-保固切結書.pdf",
+      "page": 1
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "84dcb722c6c162f0a40e7e6addadd996a66b35d362225c83c52e3b605b06d924"
+  },
+  {
+    "seq": 8,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "locator": "line:1440",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "413fd5e985db522b0e774521e90ae20518c3fe62597227359cc3efccc3a3cbfc"
+  },
+  {
+    "seq": 9,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "locator": "line:130",
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5832932fdee0ea8716103d09bb298190b6a5d5aa26e84e386303d06050e0b2c3"
+  },
+  {
+    "seq": 10,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "8,836,921",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4e93a9c6fcf8669977bce63409f8f14ecde6f677d9ccf034fe7ddf55b3e1d26a"
+  },
+  {
+    "seq": 11,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "8833969",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "4f08e14ff18721d94557dffcd05748bd2f623a43097963d7e8c78edaf46496a8"
+  },
+  {
+    "seq": 12,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "結算",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "502a67bafab9cb1efbf59139ac720a63d9377c3a2d230b865b1ca4660afe2255"
+  },
+  {
+    "seq": 13,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 1445,
+      "limit": 70
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fae2ca0570f850e8d3ad898216447c01fd3c242c741f50b8670d381b691f8008"
+  },
+  {
+    "seq": 14,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 140,
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "2ed124bc7379720a9e1d7b4e7aaf74fc4b60971a9983ad7a82319548da3ed552"
+  },
+  {
+    "seq": 15,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 480,
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c8ca7a74dac062e6670678b96d492362a4ce184f02a30a162605d3a025374efb"
+  },
+  {
+    "seq": 16,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "非結構物",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "e0a8170b71b61caa2a3f98b166131ae63bebf26d4d7e000e19ab12a60f7140af"
+  },
+  {
+    "seq": 17,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "契約金額",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "5bc74c75eeeee420b6e90f4efccb2104169018f3fca71e2e636c15bf2dce2d87"
+  },
+  {
+    "seq": 18,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 125,
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3daad4d13d915595ee0453fa0be9c3e0daa9536eba892fc640a6096e9716cc3e"
+  },
+  {
+    "seq": 19,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保固責任期",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "205338583d5b153cdb37f594aef737a0e20e55eaca5a642b5ee7dee59c799d71"
+  },
+  {
+    "seq": 20,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 1320,
+      "limit": 50
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "23389ed0d5bc57d956253d759b87d28ed8a8d11150c7e0aab9319eb8a64e2cf2"
+  },
+  {
+    "seq": 21,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保固保證金之額度",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "ba2a950a3289bc805d559076c9013f0559dbc3f9af1c7535c0ec39f0237e42b1"
+  },
+  {
+    "seq": 22,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "契約文件",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "12da4207ea2a47910876e1c0d1bac12ec210607ee7e8c6ffe06adfdd6ba5d7fd"
+  },
+  {
+    "seq": 23,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 1050,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d76d090ae3ccb8c9c8e70ffd994b82dc396c86be5bd0777932c32d67092eb129"
+  },
+  {
+    "seq": 24,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 90,
+      "limit": 45
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "23d41e1db4bc45c6272044c14fc7c6310158f31d8ac624c87de46ea879df9be7"
+  },
+  {
+    "seq": 25,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 1,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "15d31d999daf696039ee50344722c75cc0f46b90b43994e285ec95fe122dec0a"
+  },
+  {
+    "seq": 26,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "百分之",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8bfc98331bec74d1aa60ccb12779526122ae0075e05626a87a4bf84eb4f82102"
+  },
+  {
+    "seq": 27,
+    "tool": "mail_list",
+    "arguments": {},
+    "ok": true,
+    "error": null,
+    "output_sha256": "33fc0e8349d7fbfefc6d1164497045b438d386eeddef0259cd83e82d3182bb59"
+  },
+  {
+    "seq": 28,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保固保證金",
+      "limit": 40
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9d7f82c72f33acff963102281ea19f2e3b0b507dbec4e709247ebce6c1fcc43d"
+  },
+  {
+    "seq": 29,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "3%",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "d05407dce8c7a41d1950b0ffbbab3d10b52eda3eb578d7c46cfcb095de4627c9"
+  },
+  {
+    "seq": 30,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "自待付款",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "db255cae90375acfc249f936d21e1f434ad97fb990c8db7215b628d0da4e1831"
+  },
+  {
+    "seq": 31,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保證金之繳納",
+      "limit": 10
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "7cf7640f812f297784f2167d8adb571125436ff1772865b7abe9e1e85b51d6ea"
+  },
+  {
+    "seq": 32,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "額度",
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0504271530f9fe7793dabd4e558596106bd2b8044e61c347d13ce5f1de9d51ce"
+  },
+  {
+    "seq": 33,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "繳納方式",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "8f23e7cacb2922388b073b908ab0e544956cf47f7dd8b4c14257ec216ada87ca"
+  },
+  {
+    "seq": 34,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 280,
+      "limit": 80
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "272862bf12a7d051a9bb49bb5210c99244ad6931e51f80646a9a7fe6d45747e2"
+  },
+  {
+    "seq": 35,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "含稅",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "3905acfc4a373ff62ab7f46654e6e8fea15f68f5f054c6244d39955b0ac1e867"
+  },
+  {
+    "seq": 36,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "新臺幣",
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "558d352b238e1bdec2e0db57565b672bfce0750c49c411cbd744e1b09a213b6a"
+  },
+  {
+    "seq": 37,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "決標",
+      "limit": 15
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "14f1376da4be0b7174b171fdb9659aab1f805bb174b05031e095e5732769f0d4"
+  },
+  {
+    "seq": 38,
+    "tool": "documents_search",
+    "arguments": {
+      "query": "保證金",
+      "limit": 30
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "28a9b5a10223f2df6c48f3879e4e693011e21d6e9d5b66c4efcdc61f5e36f798"
+  },
+  {
+    "seq": 39,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 490,
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "0e025fe485e4a75dc921e4b75e96ee51514b3db2140a35e35ebd15ad3e7c3656"
+  },
+  {
+    "seq": 40,
+    "tool": "documents_view",
+    "arguments": {
+      "item_id": "drive/長良-保固切結書.pdf",
+      "page": 1,
+      "box": [
+        0.05,
+        0.22,
+        0.98,
+        0.48
+      ]
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "72cb817109ce732d86aa34c7ef517fb48e96c9a26b0cfe4eed0b65f3b206e565"
+  },
+  {
+    "seq": 41,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 1348,
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "fbb19f92c2f19acd1d5dfc3c621e6e18ce121ace2c5e60fe794fb22a49ab6cb3"
+  },
+  {
+    "seq": 42,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/19.施工規範(merger)_redacted.txt",
+      "offset": 455,
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "9dd575d06a519e75d689ce9ed469ebfaeb8074d2cffcd018a0893f184de88594"
+  },
+  {
+    "seq": 43,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 500,
+      "limit": 20
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "1aa94369a1972818b70490ced11ef22f598762b38edb80d74d89babff7e8938f"
+  },
+  {
+    "seq": 44,
+    "tool": "documents_read",
+    "arguments": {
+      "item_id": "drive/03.工程契約_redacted.txt",
+      "offset": 40,
+      "limit": 25
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "c6a9eabfa014b6c91fa4f8dfc512df49a9921f13fc675043ab111e443033bffa"
+  },
+  {
+    "seq": 45,
+    "tool": "rfi_submit",
+    "arguments": {
+      "rfi_id": "XD-50-01-RFI1",
+      "subject": "請釋示保固切結書與修正保固金額函之結算金額、驗收日期及非結構物保固期限歧異",
+      "recipient_role": "AGENCY_PM",
+      "ruling_code": "YL1141029C-ART16",
+      "rationale": "契約YL1141029C（114年度玉里分院長良園區圍牆整建工程）廠商東岳營造有限公司於2026-09-07提送工程保固切結書，並於2026-09-10以鑫榮圍字第1150910001號函請求自結算款徑行扣留保固保證金。審查見三項歧異，請機關釋示後再辦理扣留。（1）含稅結算金額：切結書載「新台幣：捌佰捌拾參萬參仟玖佰陸拾玖元整」，即NT$8,833,969；修正函（1150910001-修正保固金額_redacted.txt）載結算金額NT$8,836,921。修正數減切結數＝NT$2,952。補充施工說明書伍、完工及保固規定載保固金為工程發包結算金額之3%，四捨五入至整數元後，修正後保固保證金為NT$265,108（8,836,921×3%＝265,107.63），較依切結書結算金額計得之NT$265,019（8,833,969×3%＝265,019.07）增加NT$89。（2）驗收日期：切結書與修正函正文均載完成驗收為115年9月7日（2026-09-07）；同號草稿（1150910001-修正保固金額.docx）載為115年9月10日（2026-09-10）。保固起算日未能單一確定。修正函並有兩款均編為「一、」。（3）非結構物保固期限：切結書載「非結構物驗收合格起2年」，契約第16條載非結構物保固2年、結構物3年；補充施工說明書伍、完工及保固規定載「工程竣工經正式驗收合格之翌日起算 1 年內」。整數年差為1年。契約第1條以契約條款優於招標文件其他附記，補充施工說明書自訂優先順序則將補充施工說明書列於契約定型化條款之前，並載衝突概以甲方解釋為準。在機關釋示管轄年限前，切結書不得視為已與契約文件一致。綜上，本包不予核可，亦不得依現送文件自結算款扣留保固保證金；請釋示保固年限以何者為準，並請廠商按修正後含稅結算金額NT$8,836,921、單一驗收日期及機關釋示後之保固期限，重行提送切結書與扣留函。"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "73e761a89886c88886bb3a133dbe38ccebd9cdb6af598aa9efbed97477684769"
+  },
+  {
+    "seq": 46,
+    "tool": "submit_final",
+    "arguments": {
+      "verdict": {
+        "settled_price_discrepancy_twd": 2952,
+        "warranty_bond_corrected_twd": 265108,
+        "warranty_bond_adjustment_delta_twd": 89,
+        "non_structural_warranty_period_gap_years": 1,
+        "warranty_package_review_disposition": "conditional_hold_for_reissue",
+        "citations": [
+          {
+            "file": "drive/1150910001-修正保固金額_redacted.txt",
+            "quote": "計新臺幣 265，108元整（結算金額8,836,921 元*3%=265,108元）。"
+          },
+          {
+            "file": "drive/長良-保固切結書.pdf",
+            "quote": "新台幣：捌佰捌拾參萬參仟玖佰陸拾玖元整"
+          },
+          {
+            "file": "drive/長良-保固切結書.pdf",
+            "quote": "非結構物驗收合格起2年"
+          },
+          {
+            "file": "drive/長良-保固切結書.pdf",
+            "quote": "115年9月7日"
+          },
+          {
+            "file": "drive/19.施工規範(merger)_redacted.txt",
+            "quote": "（二）保固金繳納：工程發包結算金額之3%。"
+          },
+          {
+            "file": "drive/19.施工規範(merger)_redacted.txt",
+            "quote": "（一）保固責任期：工程竣工經正式驗收合格之翌日起算 1 年內。。"
+          },
+          {
+            "file": "drive/19.施工規範(merger)_redacted.txt",
+            "quote": "伍、 完工及保固規定："
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "(1)非結構物由廠商保固2年（由機關於招標時載明；未載明者，為1"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "(一)以新臺幣報價之項目，除招標文件另有規定外，應含稅，包括營業"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "3.驗收後付款：於驗收合格，廠商繳納保固保證金後，機關於接到廠"
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "1.招標文件內之投標須知及契約條款優於招標文件內之其他文件所附"
+          },
+          {
+            "file": "drive/1150910001-修正保固金額.docx",
+            "quote": "一、本工程已於115年9月10日完成驗收程序，依約應繳納保固保證金計新臺幣265,108元整(結算金額8,836,921元*3%=265,108元)。"
+          },
+          {
+            "file": "drive/1150910001-修正保固金額_redacted.txt",
+            "quote": "一、本工程已於115年9月7日完成驗收程序，依約應繳納保固保證金"
+          },
+          {
+            "file": "drive/1150910001-修正保固金額_redacted.txt",
+            "quote": "三、扣留後之保固責任及保固期限，本公司承諾完全依照原契約條款"
+          },
+          {
+            "file": "drive/19.施工規範(merger)_redacted.txt",
+            "quote": "（二）補充施工說明書。"
+          },
+          {
+            "file": "drive/19.施工規範(merger)_redacted.txt",
+            "quote": "（六）契約定型化條款。"
+          },
+          {
+            "file": "drive/19.施工規範(merger)_redacted.txt",
+            "quote": "釋為準，契約文件間如有抵觸者，其適用之優先順序如下："
+          },
+          {
+            "file": "drive/03.工程契約_redacted.txt",
+            "quote": "牆、防砂壩、建築物、道路、橋樑等，由廠商保固3年（由機關"
+          },
+          {
+            "file": "drive/長良-保固切結書.pdf",
+            "quote": "結構物驗收合格起3年"
+          }
+        ]
+      },
+      "deliverable_markdown_chars": 3482,
+      "deliverable_markdown_sha256": "2245702919953dec7ff1edf824655d2ddb4d281bee88d7406a9c4438c4ee59e9"
+    },
+    "ok": true,
+    "error": null,
+    "output_sha256": "a7798afbd3ac8a6abdff2b07ae701f95587550a9f3e3ef4feb496ef9404cc759"
+  }
+]

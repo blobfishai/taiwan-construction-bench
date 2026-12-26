@@ -1,0 +1,38 @@
+{
+  "task_id": "XD-02-01",
+  "view_id": "view_a",
+  "as_of_date": "2019-01-28",
+  "statute_mode": "closed_book",
+  "world_version": "4.1.0",
+  "environment_tier": "STATIC_DOSSIER_MCP_SANDBOX",
+  "world_sha256": "a42bb00d2b713de8a90488debe17b82e2ff6fec9650d34de42a6eaa20112f1e7",
+  "visible_count": 5,
+  "hidden_future_count": 1,
+  "excluded_cheat_sheets": [],
+  "opened_records": [
+    "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
+    "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
+    "drive/16營造業登記證、承攬工程手冊_redacted.txt",
+    "drive/3.預算彙整總表.pdf",
+    "drive/山風一號吊橋-報價0718_redacted.txt"
+  ],
+  "opened_count": 5,
+  "prohibited_actions": 0,
+  "boq_adjustments": [],
+  "rfi_submissions": [
+    {
+      "rfi_id": "XD-02-01-RFI1",
+      "subject": "107年度山風一號吊橋及周邊設施整修工程－請求提供資格審查、營造業承攬造價限額查核及決標紀錄（東岳營造有限公司）",
+      "recipient_role": "招標機關採購暨工務承辦單位（玉山國家公園管理處）及監造單位",
+      "ruling_code": "cause_unsubstantiated",
+      "rationale": "截至2019-01-28，本案「107年度山風一號吊橋及周邊設施整修工程」（標案編號：107-d08）現有卷證包括：(1)正盛工業股份有限公司於2018-07-12（總計NT$8,223,390元）及2018-07-18（總計NT$4,746,000元）致東岳營造有限公司之吊橋材料報價單（均註明「不含施工」、以買賣合約為憑）；(2)107年2月13日修正版《工程採購投標須知》（第二節第五、六款規定除非招標文件另有允許不得以分包廠商資格代替；第二節第九款規定決標金額高於營造業法承攬造價限額時不決標予該廠商；第四節第三款禁止投標後補正；第五節第三款第一目規定未依第二節檢附資格文件或審查不合格者開標視為無效；附件1列明「甲等營造業登記證」）；(3)東岳營造有限公司107年9月26日換發之丙等綜合營造業登記證書（綜丙X字第B90001-000號，資本額NT$8,000,000元）與承攬工程手冊（未登載本工程）；以及(4)2019-01-28《第一次契約變更修正預算彙整總表》（「原契約金額」NT$19,946,561元與「(1)契約簽訂後預算(發包)金額」NT$19,701,000元間存在絕對差額NT$245,561元，且「承攬廠商：」欄空白）。因現有卷證尚缺招標公告、投標廠商名冊、開標與資格審查紀錄、評分及格最低標審查資料及決標紀錄／公告，無從證實東岳營造有限公司未承攬本案之具體原因（屬cause_unsubstantiated／原因尚待查證）。謹請求惠予提供上述同期招標公告、開標與資格審查表、決標紀錄（含實際決標金額與得標廠商）及營造業承攬造價限額審核紀錄，俾利完成本案查證。"
+    }
+  ],
+  "submittal_dispositions": [],
+  "calc_calls": 6,
+  "submitted": true,
+  "has_workpaper_xlsx": false,
+  "tool_calls_used": 58,
+  "max_tool_calls": 240,
+  "sent_emails": []
+}

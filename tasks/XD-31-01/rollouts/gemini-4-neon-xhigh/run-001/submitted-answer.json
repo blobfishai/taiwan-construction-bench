@@ -1,0 +1,51 @@
+{
+  "verdict": {
+    "batong113_bid_bond_to_budget_pct": 4.999,
+    "batong113_ex_tax_escalation_threshold_twd": 105734,
+    "batong113_open_end_daily_budget_ceiling_twd": 18126,
+    "batong113_open_end_extension_ceiling_status": "reject_expansion_enforce_hard_ceiling",
+    "citations": [
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "採 標案案號          113-d02"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "購 標案名稱          113年八通關越道東段設施整修工程(開口契約)"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "採購金額          4,440,841元"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "預算金額          4,440,841元"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "後續擴充          否"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "開標時間        113/04/30 14:30"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "押標金額度：222000"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "履約期限        自機關簽約日起至113年12月31日止。"
+      },
+      {
+        "file": "drive/公開招標資訊_redacted.txt",
+        "quote": "指數調整價金規定    依總指數漲跌幅調整幅度: 2.5%"
+      }
+    ]
+  },
+  "deliverable_docx": "action-memo.docx",
+  "deliverable_docx_sha256": "67f328a5d56247a8c1b5618a6c7d505ac6725da65a685cca49a66777dba7bd8c",
+  "deliverable_markdown_chars": 0,
+  "workpaper_xlsx": "workpaper.xlsx",
+  "workpaper_xlsx_sha256": "55b7b78ac769667c693ede892698781f6f344dc332e2cd9fe20f8d57acd11092"
+}

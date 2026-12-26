@@ -1,0 +1,10 @@
+[
+  {
+    "tool": "submittal_disposition_set",
+    "arguments": {
+      "disposition": "HOLD_FOR_RETEST",
+      "statutory_basis": "自主檢查",
+      "submittal_id": "XD-35-01-SUB1"
+    }
+  }
+]

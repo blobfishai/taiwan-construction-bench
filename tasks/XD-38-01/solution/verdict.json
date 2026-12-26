@@ -1,23 +1,28 @@
 {
-  "swcb_statutory_bond_twd": 790000,
-  "tax_exclusive_base_twd": 2641068,
-  "contractor_stamp_tax_twd": 2641,
+  "unbilled_load_cell_direct_cost_twd": 98896,
+  "payapp3_anchors_lacking_acceptance_test_count": 37,
+  "monitoring_plan_post_payapp3_lag_days": 46,
+  "partial_completion_monitoring_submittal_disposition": "hold_for_monitoring_report",
   "citations": [
     {
-      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
-      "quote": "工程專案審核基本資料表（XD-38-01）"
+      "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "quote": "31 地錨荷重計安裝與量測 組 24724 6 0 2 ok 已安裝，未有試驗報告"
     },
     {
-      "file": "drive/01-1130626-113山風一號吊橋邊坡整修-監測工程估價單.pdf",
-      "quote": "報價價日期:113年6月26日"
+      "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
+      "quote": "17 F-60T地錨*L40m與搭架費 支 109771 8 0 8 ok 地錨例行性試驗已做、驗收性未做"
     },
     {
-      "file": "drive/02-張淑芬品管費.pdf",
-      "quote": "113 年山風一號吊橋邊坡整修工程"
+      "file": "inbox/107山風吊橋部分工程竣工報告.docx",
+      "quote": "22.土包袋溝 21 M23.地錨荷重計安裝與量測 6 組"
     },
     {
-      "file": "drive/03-傾斜管-完工切結書_表APB-02_1.docx",
-      "quote": "營建工程空污費完工切結書"
+      "file": "drive/20190923094113.pdf",
+      "quote": "1n7 年度山風一號吊橋及周邊設施整修工程."
+    },
+    {
+      "file": "drive/20190916-新設吊橋部分驗收圖說_redacted.txt",
+      "quote": "工程名稱：107年度山風一號吊橋及周邊設施整修工程"
     }
   ]
 }
