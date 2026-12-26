@@ -2665,7 +2665,7 @@
     "docker/Dockerfile.base": "3f3a047f24da0c97bde2d9bda6e80d1839111b1ea409942e57bb0299c5bb3b66",
     "edition_manifest.json": "c31107735680d43c8c2dd722f804a41e4d2f7bee1c4791423e17f1004463bf7d",
     "estate_catalog_public.json": "3a4c32fc86a55ea08008a943e60bbe00fecd8033ff3d5f6e489b26249efa1246",
-    "pyproject.toml": "e59a8ce23ee1e2ce51503965d9f6e049a0ad6da601423b4f553a6ef183ae0a32",
+    "pyproject.toml": "fa4705546f5b35065476668d8599534a19e8936785da3ba03e877112a8aa5a5d",
     "quality/evidence/release-controls.json": "c9939aa6e6f0facc4da80e84cfc7d32e61a9e3663a56edd8b20a5d4fa0c6c4d1",
     "quality/evidence/replay-summary.json": "e950f6efaf60830c277898eebe9766d42669ad4d88e01e7240f0aefb12b51691",
     "quality/reviews/XD-01-01.json": "7eb588f08c7a74a5cfdf3d233eccb1ab06dda235eb4a2c0dd85d36edbb997e0a",
