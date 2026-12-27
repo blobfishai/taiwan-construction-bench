@@ -5,179 +5,69 @@
   "wing_name": "Wing 7: OSHA Safety, Construction Insurance, Environmental & SWCB Compliance",
   "category_id": 43,
   "category_slug": "43-site-superintendent-and-prestart-filings",
-  "practice_area": "Construction Licensing & Permits",
-  "work_type": "audit",
-  "sop_stages": "Stage 7 (Nodes 97-108)",
-  "sop_stage_code": "S07",
-  "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "letter",
-  "as_of_date": "2026-05-12",
-  "item_dates": {
-    "drive/19.施工規範(merger)_redacted.txt": "2026-05-12",
-    "drive/22.施工廠商品質管制補充規定.docx": "2026-05-12",
-    "inbox/施工及品質計畫1218_redacted.txt": "2025-12-18",
-    "drive/施工計畫_瑞穗鄉瑞美運動公園環境改善計畫1224_redacted.txt": "2026-05-12",
-    "drive/施工計畫_花蓮縣光復鄉馬太鞍部落故事牆工程_redacted.txt": "2026-05-12",
-    "drive/115-崙山-趕工計畫.docx": "2026-05-12",
-    "drive/法規/法規-工地主任.txt": "2026-05-12"
-  },
-  "fact_source": "own_event",
-  "event_id": "C43-03",
-  "contract_id": "changliang-wall",
-  "written_by": "google",
-  "authored_files": [],
-  "held_back": [
-    {
-      "sha256": "60b6e17d63332e723477089fa7c7e1bb31c04bdba5d93b49117cc6c693ac014e",
-      "date": "2025-12-29",
-      "figures": []
-    },
-    {
-      "sha256": "fa27ea0744c6d53335e2fd86146dad36db615332a2c497aff76471d55400403f",
-      "date": "2026-07-08",
-      "figures": []
-    },
-    {
-      "sha256": "14384950c2733308f4b5b30ae358a9b11c160b9126d3d62aecd50174f77a15b7",
-      "date": "2026-08-05",
-      "figures": []
-    },
-    {
-      "sha256": "29a50a1e7e1ed3508b3ec1ad6eeab8933e575f724815bc62d746f73af7d3681d",
-      "date": "2026-08-06",
-      "figures": []
-    },
-    {
-      "sha256": "048603df1001ad3e590ba272325826c624e0d1d4917a63c1d567901cf49270a8",
-      "date": "2026-08-07",
-      "figures": []
-    }
+  "sop_stages": "Stage 0 & 5 (Nodes 4-5, 65, 71)",
+  "sop_stage_code": "S04",
+  "code_pillars": [
+    "Pillar 7: Construction Act §30/§18 (50M/36m/10m/25m)",
+    "Pillar 4: Hazardous Workplace & OSHA 100-Worker Unit"
   ],
-  "has_paired_view_b": false,
+  "pilot_anchor_reference": "XD-H01",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
   "expected_world_actions": [
     {
       "tool": "submittal_disposition_set",
       "required_args_subset": {
-        "submittal_id": "XD-43-01-SUB1",
-        "disposition": "REJECT",
-        "statutory_basis_contains": "品管"
+        "submittal_id": "XD-43-01-SUB1"
       }
     }
   ],
-  "prompt": "As of 2026-05-12, you are conducting a pre-start personnel and filing compliance audit for Taipei Veterans General Hospital Yuli Branch (臺北榮民總醫院玉里分院) on the Changliang Campus Wall Renovation Project (114年度玉里分院長良園區圍牆整建工程, Contract YL1141029C), whose Construction and Quality Plan (施工及品質計畫) was submitted on 2025-12-18 by East-Yue Construction (東岳營造有限公司). Review the staged contract specifications (補充施工說明書, 施工廠商品質管制補充規定), statutory rule sheets, and the contractor's concurrent project plans in Hualien (瑞美運動公園環境改善計畫, 馬太鞍部落故事牆工程, and 崙山部落文化廊道工程) to quantify the overlapping workload, verify statutory site-superintendent (工地主任) and professional-engineer (專任工程人員) versus quality-officer (品管人員) rules, and issue a formal review memo (action-memo.docx) with your disposition. Record your formal submittal decision via submittal_disposition_set using submittal_id \"XD-43-01-SUB1\" with the appropriate disposition enum and statutory_basis_contains keyword.",
+  "manifest_disjoint_file_count": 23,
+  "manifest_approx_mb": 13.29,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 114年庫哈諾辛山屋及步道設施整修工程 + 1131008廣原國小營造原住民族文化學習場域計畫 (XD-43-01, Wing 7: OSHA Safety, Construction Insurance, Environmental & SWCB Compliance, SOP S04 開工前人員報備、保險與環保水保許可 / Stage 0 & 5 (Nodes 4-5, 65, 71)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 7: Construction Act §30/§18 (50M/36m/10m/25m); Pillar 4: Hazardous Workplace & OSHA 100-Worker Unit), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
   "views": {
     "view_a": {
-      "as_of_date": "2026-05-12"
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (osha_fulltime_level1_unit_required, wbgt_rest_protocol_triggered, site_superintendent_mandatory)."
     }
   },
   "deterministic_checks": [
     {
-      "key": "changliang_concurrent_other_contracts_total_twd",
-      "type": "integer",
-      "tolerance": 0,
-      "description": "Compute the combined tax-inclusive contract sum (契約金額, 含稅, in TWD, exact integer) of the three other Hualien public-works projects (瑞穗鄉瑞美運動公園環境改善計畫, 花蓮縣光復鄉馬太鞍部落故事牆工程, and 卓溪鄉崙山村崙山部落文化廊道工程) on which the same quality officer (品管人員) is concurrently listed in East-Yue Construction's staged plans.",
-      "counted": true,
-      "topic": "qcstaff",
-      "rule": "records",
-      "labels": [
-        "同時期其他三案契約金額合計(含稅新台幣元)",
-        "changliang_concurrent_other_contracts_total_twd"
-      ],
-      "is_computed": true
-    },
-    {
-      "key": "ruimei_concurrent_contract_superintendent_required",
+      "key": "osha_fulltime_level1_unit_required",
       "type": "boolean",
-      "tolerance": 0,
-      "description": "Under Construction Industry Act Art. 30 and Enforcement Rules Art. 18 (營造業法第30條及施行細則第18條), verify directly whether the largest of the three concurrent overlapping contracts (瑞穗鄉瑞美運動公園環境改善計畫, park and outdoor walkway/court improvement works) triggers the mandatory statutory requirement to assign a dedicated site superintendent (工地主任).",
-      "counted": true,
-      "topic": "super",
-      "rule": "staff.superintendent",
-      "labels": [
-        "瑞美運動公園案依法是否須設置工地主任",
-        "ruimei_concurrent_contract_superintendent_required"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "price": {
-          "value": 16780000,
-          "file": "drive/施工計畫_瑞穗鄉瑞美運動公園環境改善計畫1224_redacted.txt",
-          "quote": "契約金額:$16,780,000元"
-        }
-      }
+      "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
     },
     {
-      "key": "changliang_plan_submission_to_audit_elapsed_days",
+      "key": "osha_required_specialists_count",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Calculate the elapsed calendar days from the first submission date of the Changliang Construction and Quality Plan (施工及品質計畫提報日期) to the 2026-05-12 audit date (also the submission date of the Lunshan catch-up plan still naming the same quality officer), using exact date subtraction (end_date - start_date, integer calendar days).",
-      "counted": true,
-      "topic": "start_filings",
-      "rule": "records",
-      "labels": [
-        "長良案計畫提報日至查核基準日歷經日曆天數",
-        "changliang_plan_submission_to_audit_elapsed_days"
-      ],
-      "is_computed": true
+      "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
     },
     {
-      "key": "changliang_pe_and_qc_concurrency_audit_finding",
-      "type": "enum",
-      "tolerance": 0,
-      "options": [
-        "pe_barred_across_jobs_and_qc_barred_across_jobs",
-        "pe_permitted_across_jobs_but_qc_barred_across_jobs",
-        "pe_barred_across_jobs_while_qc_allowed_under_50km",
-        "pe_and_qc_both_allowed_across_jobs_under_20m_twd"
-      ],
-      "description": "Reconciling Changliang's Supplementary Construction Specification (補充施工說明書 Section 拾) and Quality Control Supplement (施工廠商品質管制補充規定) against the staged plans for Ruimei, Mataian, and Lunshan, select the accurate compliance finding regarding the contractor's named professional engineer (專任工程人員) and quality officer (品管人員) appearing across multiple firm contracts.",
-      "counted": true,
-      "topic": "engineer_filing",
-      "rule": "records",
-      "labels": [
-        "專任工程人員與品管人員跨標案合規查核結論",
-        "changliang_pe_and_qc_concurrency_audit_finding"
-      ],
-      "is_computed": false
+      "key": "wbgt_rest_protocol_triggered",
+      "type": "boolean",
+      "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
     },
     {
-      "key": "changliang_prestart_plan_submittal_disposition",
-      "type": "enum",
-      "tolerance": 0,
-      "options": [
-        "approve_plan_as_submitted",
-        "reject_and_replace_qc_staff",
-        "hold_for_distance_recheck"
-      ],
-      "description": "Determine the required agency review disposition for submittal XD-43-01-SUB1 (Changliang Construction and Quality Plan and pre-start personnel filing) as of 2026-05-12.",
-      "counted": true,
-      "topic": "start_filings",
-      "rule": "records",
-      "role": "decision",
-      "stated_as": {
-        "approve_plan_as_submitted": [
-          "同意核定",
-          "准予核定",
-          "審查合格"
-        ],
-        "reject_and_replace_qc_staff": [
-          "退回修正",
-          "不予核定",
-          "應更換品管人員",
-          "重新提報"
-        ],
-        "hold_for_distance_recheck": [
-          "暫緩核定",
-          "補查距離",
-          "留待查證"
-        ]
-      },
-      "labels": [
-        "長良案開工前計畫與人員申報審查決定",
-        "changliang_prestart_plan_submittal_disposition"
-      ],
-      "is_computed": false
+      "key": "site_superintendent_mandatory",
+      "type": "boolean",
+      "description": "Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18"
+    },
+    {
+      "key": "qc_staffing_min_fulltime_engineers",
+      "type": "integer",
+      "description": "Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4"
     }
   ]
 }

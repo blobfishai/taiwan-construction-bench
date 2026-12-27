@@ -1,65 +1,36 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.1.0",
+  "world_version": "4.0.0",
   "task_id": "XD-34-01",
   "view_id": "view_a",
-  "as_of_date": "2026-05-22",
+  "as_of_date": "2025-11-15",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
-  "item_dates": {
-    "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt": "2026-01-13",
-    "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt": "2026-03-04",
-    "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt": "2026-03-10"
-  },
   "deliverables": [
     "workpaper.xlsx",
+    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 0,
-  "min_citations": 0,
-  "min_distinct_cited_files": 0,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
   "public_contract": {
     "task_id": "XD-34-01",
     "view_id": "view_a",
-    "as_of_date": "2026-05-22",
+    "as_of_date": "2025-11-15",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "changliang_mill_cert_total_tonnage",
-        "type": "decimal",
-        "tolerance": 0.01,
-        "description": "Combined total reinforcing bar weight (in metric tons, TON, rounded to 2 decimal places) across all three Shyeh Sheng Fuat (協勝發鋼鐵廠) quality test certificates (品質證明書 Nos. 251114D0032, 251218D0022, and 251113D0049) approved under letter 北總玉醫秘字第1150000051號."
-      },
-      {
-        "key": "d16_sd280w_yield_upper_margin_n_mm2",
+        "key": "pcc03310_required_concrete_test_sets",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Remaining margin below the CNS 560:2018 upper yield strength limit (in N/mm², exact integer) for the tested D16 SD280W rebar specimen in TAF lab report No. 2601882, computed as the upper yield limit minus the measured yield point (降伏點規範上限減試驗值)."
+        "description": "Required 28-day concrete cylinder test sets under PCC Chapter 03310 for the daily placement volume"
       },
       {
-        "key": "d10_sd280_tensile_excess_n_mm2",
+        "key": "pcc03310_min_single_set_strength_kgf_cm2",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Margin by which the measured tensile strength exceeds the CNS 560:2018 minimum requirement (in N/mm², exact integer) for the tested D10 SD280 rebar specimen in TAF lab report No. 2601941, computed as the measured tensile strength minus the minimum limit (抗拉強度試驗值減規範下限)."
-      },
-      {
-        "key": "d16_sd280w_elongation_surplus_pct",
-        "type": "integer",
-        "tolerance": 0,
-        "description": "Margin by which the measured elongation exceeds the CNS 560:2018 minimum requirement (in percentage points, exact integer) for the tested D16 SD280W rebar specimen in TAF lab report No. 2601882, computed as measured elongation minus minimum specification elongation (伸長率試驗值減規範下限)."
-      },
-      {
-        "key": "changliang_rebar_test_submittal_disposition",
-        "type": "enum",
-        "tolerance": 0,
-        "options": [
-          "APPROVE",
-          "REJECT",
-          "HOLD_FOR_RETEST"
-        ],
-        "description": "Formal engineering disposition for rebar test report submittal XD-34-01-SUB1 (Reports No. 2601882 and No. 2601941) after verifying all measured physical, mechanical, and bend test parameters against CNS 560:2018 and accounting for the TAF laboratory's non-conformity-statement footnote."
+        "description": "Minimum acceptable single-set 28-day compressive strength (f'c - 35 kgf/cm2) under PCC Chapter 03310"
       }
     ]
   },

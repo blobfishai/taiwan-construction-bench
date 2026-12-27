@@ -1,34 +1,45 @@
-# XD-10-01
+# XD-10-01 — Taiwan Construction Bench (TCB)
 
-As of 2018-07-18, prepare workpaper.xlsx for the 山風一號吊橋 material procurement review using the 2018-07-12 報價單 and the 契約簽訂(發包)後預算 column of the 預算詳細表. Reconcile the steelwork quantities, compare the rope package against contract pricing, and identify the costs requiring separate treatment because of supply scope or delivery terms. Show the source quantities, prices and calculations in 未稅新臺幣元, rounding final monetary results to the nearest whole dollar. Submit the normalized steelwork package subtotal through boq_ledger_adjust using item_code XD-10-01-ADJ1, field amount and the full reviewed subtotal as proposed_value, explaining the 下縱桁槽鋼 quantity basis in statutory_basis.
+- **Wing:** Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement
+- **SOP Stage:** Stage 3 (Nodes 34-35)
+- **As-Of Date (Temporal Cutoff):** `2025-11-15`
+- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 3: CNS 560 Rebar / Steel Lot Testing, Pillar 8: Tax-Exclusive Margin & Subcontract Quotes
+- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
 
-Today is 2018-07-18. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
+---
 
-## What to hand in
+## Assignment
 
-1. Record your decision with `boq_ledger_adjust`, under `item_code` `XD-10-01-ADJ1`. These fields are graded: `field`, `proposed_value`, `statutory_basis`.
-2. Hand in your work with `submit_final`:
-   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
-   - A workbook, in `workpaper_sheets` (or a file in `workpaper_xlsx_b64`). Give each calculated value its own row whose label includes its exact check key from below (e.g. `key_name`), and calculate it with an Excel formula from its inputs.
+As licensed Taiwan public-works specialist auditing 已完工 (XD-10-01, Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement, SOP S02 開標、減價比減與超底價決標 / Stage 3 (Nodes 34-35)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 3: CNS 560 Rebar / Steel Lot Testing; Pillar 8: Tax-Exclusive Margin & Subcontract Quotes), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
 
-Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
+## World Tools & Governance Rules
 
-- `shanfeng_0712_steelwork_normalized_amount` (whole number): What is the normalized 未稅 procurement subtotal for 主索錨碇構件、橫桁與護欄柱組、下縱桁槽鋼 and 橋門柱與橋面接合設施 together, using the 2018-07-12 報價單 unit prices and the corresponding 契約簽訂(發包)後預算 quantities? Report the full package amount in 新臺幣元, rounding only the final subtotal to the nearest whole dollar.
-- `shanfeng_channel_quote_quantity_cost_effect` (whole number): For 下縱桁槽鋼, what signed 未稅 amount is attributable solely to the difference between the quoted and contracted lengths, holding the 2018-07-12 報價單 unit price constant? Use quoted length less contract length, retain the recorded metre precision and round the final result to the nearest 新臺幣元.
-- `shanfeng_rope_four_lines_contract_variance` (whole number): For 主索F200T、護欄索F130T、鍍鋅鋼索D10mm and 抗風索單元組件, reconcile specifications, units and quantities against the 契約簽訂(發包)後預算 column. What is the combined signed 未稅 variance of the 2018-07-12 quoted extensions less the corresponding contract amounts, rounded to the nearest 新臺幣元?
-- `shanfeng_anchor_supply_scope_review_amount` (whole number): Match the F-60T and F-30T 地錨 entries in the 2018-07-12 報價單 to the contract schedule by capacity and length. What combined 未稅 quoted amount requires a separate scope review because the corresponding contract descriptions include 搭架費? Use the supplier's quoted extensions and round the final subtotal to the nearest 新臺幣元.
-- `shanfeng_0712_testing_unloading_disposition` (one of `試驗費已含，買方另列卸貨及小搬運`, `試驗費另詢，賣方負擔卸貨及小搬運`, `試驗費另詢，買方另列卸貨及小搬運`, `試驗費已含，賣方負擔卸貨及小搬運`): When preparing the 山風一號吊橋 未稅 material cost comparison, which treatment of 材料試驗費 and the unloading and onward handling costs is supported jointly by the price entries and 交貨說明 of the 2018-07-12 報價單? Select the treatment that preserves the documented supplier scope without assigning an unsupported price.
+1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
+2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
+3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
+4. **Temporal Isolation:** Only records dated on or before `2025-11-15` are legally effective; post-cutoff records are sealed.
 
-## Rules
+## Visible Dossier Exhibits (4 files)
 
-- The first `submit_final` is final.
-- Do not send e-mail: a call to `mail_send` fails the task.
-- You have 240 tool calls.
+- `drive/01-戊廠商鋼材報價明細表.docx`
+- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
+- `inbox/02-1140203-府原建字第1140019584號函-有關提送之鋼筋_礫石_混凝土_鋼材材料送審_.pdf`
+- `inbox/03-1150904-戊廠商報價單_用印回傳.pdf`
 
-## Files (2)
+## Required Deliverables (via `tool call submit_final`)
 
-- `drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt`
-- `drive/7.第一次修正後預算詳細表.pdf`
+Submit all three synchronized deliverables through `submit_final`:
+
+1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
+2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
+3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
+
+### Required Deterministic Check Keys
+
+- **`pcc03310_required_concrete_test_sets`** (`integer`): Required 28-day concrete cylinder test sets under PCC Chapter 03310 for the daily placement volume
+- **`pcc03310_min_single_set_strength_kgf_cm2`** (`integer`): Minimum acceptable single-set 28-day compressive strength (f'c - 35 kgf/cm2) under PCC Chapter 03310
+- **`tax_exclusive_base_twd`** (`integer`, tolerance: `±2`): Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD
+- **`contractor_stamp_tax_twd`** (`integer`, tolerance: `±2`): Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

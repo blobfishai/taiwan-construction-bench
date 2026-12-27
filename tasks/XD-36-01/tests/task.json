@@ -5,198 +5,71 @@
   "wing_name": "Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control",
   "category_id": 36,
   "category_slug": "36-audit-deficiency-rectification-and-penalties",
-  "practice_area": "Public Works Quality Audits",
-  "work_type": "investigate",
-  "sop_stages": "Stage 6 (Nodes 85-96)",
-  "sop_stage_code": "S06",
-  "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "letter",
-  "as_of_date": "2026-05-14",
-  "item_dates": {
-    "inbox/1150313 北總玉醫秘字第1159902388號-1150429查核全院區路面及排水設施改善工程(B區)及114年度_redacted.txt": "2026-03-13",
-    "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt": "2026-05-14",
-    "drive/改善-長良.docx": "2026-05-14"
-  },
-  "fact_source": "own_event",
-  "event_id": "C36-01",
-  "contract_id": "changliang-wall",
-  "written_by": "google",
-  "authored_files": [],
-  "held_back": [
-    {
-      "sha256": "df9bb177976a78f19dc0b25c8705ad2f39af9de80a991378d4c67076a044c9f8",
-      "date": "2026-06-16",
-      "figures": []
-    },
-    {
-      "sha256": "e10637a353de247567334d18b181ee0abbd96ecb165ebe862d969c36f1997346",
-      "date": "2026-07-27",
-      "figures": []
-    }
+  "sop_stages": "Stage 6 (Nodes 77, 79)",
+  "sop_stage_code": "S05",
+  "code_pillars": [
+    "Pillar 3: PCC Concrete/Material Testing Non-Conformance",
+    "Pillar 12: Audit Deficiency Penalty Math"
   ],
-  "has_paired_view_b": false,
+  "pilot_anchor_reference": "XD-H08",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
   "expected_world_actions": [
     {
       "tool": "submittal_disposition_set",
       "required_args_subset": {
-        "submittal_id": "XD-36-01-SUB1",
-        "disposition": "REJECT",
-        "statutory_basis_contains": "查核"
+        "submittal_id": "XD-36-01-SUB1"
       }
     }
   ],
-  "prompt": "As of 2026-05-14, review the Veterans Affairs Council construction audit record (工程施工查核小組查核紀錄, 查核日期 115年4月29日, 查核分數 76 乙等) and the contractor's internal rectification tracking draft (改善-長良.docx) for the Taipei Veterans General Hospital Yuli Branch Changliang Campus Perimeter Wall Reconstruction Project (114年度玉里分院長良園區圍牆整建工程, submittal ID XD-36-01-SUB1). Reconcile the recorded cumulative expenditure shortfall, remaining contract duration after the audit date, supervision-unit quality deduction points (扣點), and the contractor's internal rectification workstream count across the staged project records. Prepare an engineering review action memo (action-memo.docx) and record your submittal disposition for XD-36-01-SUB1 with the governing audit basis.",
+  "manifest_disjoint_file_count": 133,
+  "manifest_approx_mb": 637.21,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 113卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程 (XD-36-01, Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control, SOP S05 施工執行與三級品管人員配置 / Stage 6 (Nodes 77, 79)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 3: PCC Concrete/Material Testing Non-Conformance; Pillar 12: Audit Deficiency Penalty Math), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
   "views": {
     "view_a": {
-      "as_of_date": "2026-05-14"
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (pcc03310_required_concrete_test_sets, pcc03310_min_single_set_strength_kgf_cm2, pcc_retention_deduction_twd)."
     }
   },
   "deterministic_checks": [
     {
-      "key": "changliang_march_expenditure_shortfall_twd",
+      "key": "pcc03310_required_concrete_test_sets",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Compute the cumulative expenditure shortfall in whole TWD as of the end of March 2026 (截至115年03月止), defined as planned cumulative expenditure minus actual cumulative expenditure using the contract-basis figures printed in thousands of TWD in the 2026-05-14 audit record (convert 千元 to whole TWD without applying any separate tax adjustment).",
-      "counted": true,
-      "topic": "audit_findings",
-      "rule": "records",
-      "labels": [
-        "截至115年3月止累計經費支用落後金額(元)",
-        "changliang_march_expenditure_shortfall_twd"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "planned_expenditure_k_twd": {
-          "value": 6543.68,
-          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
-          "quote": "二、經費累計支用：預定 6543.680 千元；實際 2371.600 千元。"
-        },
-        "actual_expenditure_k_twd": {
-          "value": 2371.6,
-          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
-          "quote": "二、經費累計支用：預定 6543.680 千元；實際 2371.600 千元。"
-        }
-      }
+      "description": "Required 28-day concrete cylinder test sets under PCC Chapter 03310 for the daily placement volume"
     },
     {
-      "key": "changliang_remaining_days_audit_to_completion",
+      "key": "pcc03310_min_single_set_strength_kgf_cm2",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Compute the remaining contract calendar days from the audit date (115年04月29日 / 2026-04-29) through the scheduled completion date (115年05月17日 / 2026-05-17), calculated as scheduled completion date minus audit date in calendar days (exclusive of the audit date, inclusive of the scheduled completion date).",
-      "counted": true,
-      "topic": "audit_findings",
-      "rule": "records",
-      "labels": [
-        "查核日至預定完工日剩餘工期(日曆天)",
-        "changliang_remaining_days_audit_to_completion"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "audit_date": {
-          "value": "2026-04-29",
-          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
-          "quote": "查核日期      115 年 04 月 29 日"
-        },
-        "scheduled_completion_date": {
-          "value": "2026-05-17",
-          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
-          "quote": "日期    115 年 05 月 17 日"
-        }
-      }
+      "description": "Minimum acceptable single-set 28-day compressive strength (f'c - 35 kgf/cm2) under PCC Chapter 03310"
     },
     {
-      "key": "changliang_supervisor_recorded_deduction_points",
+      "key": "pcc_retention_deduction_twd",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Sum the total quality deduction points (扣點) explicitly recorded against the supervision unit (監造單位, defect codes 4.02.*, items 1 through 7) in the staged 2026-05-14 audit record.",
-      "counted": true,
-      "topic": "audit_findings",
-      "rule": "records",
-      "labels": [
-        "監造單位查核缺失扣點合計(點)",
-        "changliang_supervisor_recorded_deduction_points"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "defect_6_deduction_points": {
-          "value": 2,
-          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
-          "quote": "圍籬且未追蹤改善。(扣 2 點)【M】(4.02.17.11)"
-        },
-        "defect_7_deduction_points": {
-          "value": 2,
-          "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
-          "quote": "7.施工進度嚴重落後，監造單位未落實進度管理，且未監督承攬廠商提送趕工計畫。(扣 2 點)"
-        }
-      }
+      "tolerance": 2,
+      "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
     },
     {
-      "key": "changliang_contractor_workstream_defects_total",
+      "key": "liquidated_damages_twd",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Sum the total number of numbered audit defect items allocated across the contractor's three internal rectification groups (office/QA paperwork items, field before/during/after photo items, and executive acceleration-schedule item, excluding the separate 其他建議 recommendation) in drive/改善-長良.docx.",
-      "counted": true,
-      "topic": "audit_findings",
-      "rule": "records",
-      "labels": [
-        "承攬廠商內部分工查核缺失總項數(項)",
-        "changliang_contractor_workstream_defects_total"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "office_qa_items_count": {
-          "value": 6,
-          "file": "drive/改善-長良.docx",
-          "quote": "第8、9、10、11、12、19項我會處理，"
-        },
-        "site_photo_items_count": {
-          "value": 6,
-          "file": "drive/改善-長良.docx",
-          "quote": "第13、14、15、16、17、18項請工地協助處理改善同角度前中後改善照片"
-        },
-        "executive_schedule_items_count": {
-          "value": 1,
-          "file": "drive/改善-長良.docx",
-          "quote": "20.目前工期已使用近90%，而實際進度僅約38%，工程進度嚴重落後，施工進度管理不佳，且趕工計畫尚未核定，未符合相關規定。"
-        }
-      }
+      "tolerance": 2,
+      "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
     },
     {
-      "key": "changliang_audit_rectification_submittal_disposition",
-      "type": "enum",
-      "options": [
-        "approve_rectification_package",
-        "reject_incomplete_draft",
-        "hold_for_material_retest"
-      ],
-      "description": "Determine the engineering review disposition as of 2026-05-14 for the contractor's audit rectification submittal draft (XD-36-01-SUB1) based on the staged audit record and internal tracking sheet.",
-      "counted": true,
-      "topic": "audit_findings",
-      "rule": "records",
-      "role": "decision",
-      "stated_as": {
-        "approve_rectification_package": [
-          "同意備查",
-          "核准結案",
-          "准予提報"
-        ],
-        "reject_incomplete_draft": [
-          "退回補正",
-          "不予核准",
-          "駁回草稿"
-        ],
-        "hold_for_material_retest": [
-          "暫緩核定",
-          "待複驗確認",
-          "保留再驗"
-        ]
-      },
-      "labels": [
-        "查核缺失改善提送文件審查決定",
-        "changliang_audit_rectification_submittal_disposition"
-      ],
-      "is_computed": false
+      "key": "pcc_cpi_general_escalation_triggered",
+      "type": "boolean",
+      "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
     }
   ]
 }

@@ -1,35 +1,48 @@
-# XD-23-01
+# XD-23-01 — Taiwan Construction Bench (TCB)
 
-As of 2026-10-08, prepare workpaper.xlsx for the contractor’s final-payment review of the 長良園區圍牆整建工程, reconciling the August 估驗款預扣 notice against the October 更正後工程結算驗收證明書 and the July 工程查核 notice. Audit the effective daily 逾期違約金 rate, reconstruct the settlement-based charge, and reconcile the corrected 其他違約金 with the documented payment history. Distinguish the certificate-level adjustment from the cash adjustment attributable to these penalties and identify what the available contract extracts establish about the overdue-penalty ceiling. Submit an RFI using XD-23-01-RFI1 with 逾期違約金 in the subject, requesting confirmation of the governing daily rate, applicable ceiling and final-payment reconciliation with supporting calculations.
+- **Wing:** Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions
+- **SOP Stage:** Stage 7 (Nodes 94-95)
+- **As-Of Date (Temporal Cutoff):** `2026-07-15`
+- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 12: Holiday-Inclusive 1‰/day LD & 20% Cap, Pillar 9: GPA §58 Low-Bid Guarantee Thresholds
+- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
 
-Today is 2026-10-08. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
+---
 
-## What to hand in
+## Assignment
 
-1. Record your decision with `rfi_submit`, under `rfi_id` `XD-23-01-RFI1`. These fields are graded: `subject`.
-2. Hand in your work with `submit_final`:
-   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
-   - A workbook, in `workpaper_sheets` (or a file in `workpaper_xlsx_b64`). Give each calculated value its own row whose label includes its exact check key from below (e.g. `key_name`), and calculate it with an Excel formula from its inputs.
+As licensed Taiwan public-works specialist auditing 已完工 (XD-23-01, Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions, SOP S08 異議、申訴與履約爭議處理時效 / Stage 7 (Nodes 94-95)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 12: Holiday-Inclusive 1‰/day LD & 20% Cap; Pillar 9: GPA §58 Low-Bid Guarantee Thresholds), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
 
-Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
+## World Tools & Governance Rules
 
-- `changliang_aug_withholding_implied_daily_pct` (number, within 0.0001): What effective daily percentage of the August decision-price base is evidenced by the provisional construction-delay charge and recorded overdue duration? Use the 決標金額 at its stated gross value without any 含稅/未稅 conversion, exclude document-submission penalties, and report percentage points per calendar day rounded to four decimal places.
-- `changliang_acceptance_deduction_ld_rebuild` (whole number): Reconstruct the October construction-delay charge using the certificate’s contract amount, acceptance deduction, chargeable duration and the numerical calculation basis demonstrated in the August attachment. Reconcile the resulting base against the written-out 結算總價, excluding other penalties from the base adjustment. Use stated gross amounts without 含稅/未稅 conversion, retain full intermediate precision and round only the final charge to the nearest NT dollar.
-- `changliang_april_inspection_other_penalty_rebuild` (whole number): Rebuild the corrected 其他違約金 subtotal from the August non-construction-delay assessment and the April inspection finding identified in the October correction. Select the contractor’s own assessed points and the applicable per-point amount from the July contract extract, distinguishing the supervisor’s assessment and the inspection grade. Report the gross assessed liability before payment credits in whole NT dollars, without 含稅/未稅 conversion or intermediate rounding.
-- `changliang_oct_paid_fine_cash_release` (whole number): For reconciliation of the August announced aggregate pre-deduction at its full stated amount, what net credit belongs to the contractor at final payment after recognizing both October certificate penalty categories and the hospital-confirmed direct payment? Show the gross certificate adjustment separately in the workpaper, exclude unrelated acceptance and guarantee deductions, and report the net credit as a positive whole NT-dollar amount or an additional collection as negative. Use face amounts without 含稅/未稅 conversion and round to the nearest dollar.
-- `changliang_art17_ceiling_evidence_scope` (one of `art11_ceiling_governs_delay`, `art17_ceiling_expressly_verified`, `delay_ceiling_requires_clarification`, `combined_ceiling_expressly_verified`): Which conclusion about the contractual ceiling for the October construction-delay charge is supported by comparing the August Article 17 calculation extract with the July Article 11 ceiling provision and its cross-reference? Assess the documentary scope of the clauses without importing an external contract template.
+1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
+2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
+3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
+4. **Temporal Isolation:** Only records dated on or before `2026-07-15` are legally effective; post-cutoff records are sealed.
 
-## Rules
+## Visible Dossier Exhibits (4 files)
 
-- The first `submit_final` is final.
-- Do not send e-mail: a call to `mail_send` fails the task.
-- You have 240 tool calls.
+- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
+- `inbox/01-1141125_玉環字第1140004693號_已逾期施工期限.pdf`
+- `inbox/02-1150528_北總玉醫秘字第1150002407號_逾期意見陳述_請進查明提出專業審查意見.pdf`
+- `inbox/03-1150626_115隆_長良_字第1150626001號_本工程已逾期制定之工項施作_請妥散規.pdf`
 
-## Files (3)
+## Required Deliverables (via `tool call submit_final`)
 
-- `drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt`
-- `drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt`
-- `drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt`
+Submit all three synchronized deliverables through `submit_final`:
+
+1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
+2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
+3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
+
+### Required Deterministic Check Keys
+
+- **`gpa_waiting_period_calendar_days`** (`integer`): Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9
+- **`gpa58_differential_bond_twd`** (`integer`, tolerance: `±5`): Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)
+- **`gpa58_in_no_cure_sub70_band`** (`boolean`): Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)
+- **`gpa_performance_bond_cap_twd`** (`integer`, tolerance: `±2`): Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15
+- **`pcc_retention_deduction_twd`** (`integer`, tolerance: `±2`): 5% progress billing retention deduction in TWD under PCC Model Contract Art. 5
+- **`liquidated_damages_twd`** (`integer`, tolerance: `±2`): Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)
+- **`pcc_cpi_general_escalation_triggered`** (`boolean`): Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

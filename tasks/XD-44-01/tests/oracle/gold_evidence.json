@@ -1,64 +1,17 @@
 {
-  "collapse_clearing_unit_rate_revision_increase_twd": [
+  "moenv_bridge_class_level": [
     {
-      "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
-      "quote": "增加金額 = 209,840元"
-    },
-    {
-      "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
-      "quote": "路徑崩塌簡易清理 m 430 0.00 488.00 488.00 0 209,840"
-    },
-    {
-      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
-      "quote": "增加金額=266.520元"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "typhoon_direct_restoration_net_shift_0821_to_0831_twd": [
+  "moenv_bridge_air_fee_twd": [
     {
-      "file": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
-      "quote": "颱風災損整修小計"
-    },
-    {
-      "file": "drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt",
-      "quote": "830,095"
-    },
-    {
-      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
-      "quote": "963,354"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "co1_revised_budget_delta_0823_to_0831_incl_tax_twd": [
+  "swcb_statutory_bond_twd": [
     {
-      "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
-      "quote": "7,880,000   7,880,000   1    878,964   362,700    516,264    8,396,264"
-    },
-    {
-      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
-      "quote": "8,571,086"
-    }
-  ],
-  "collapse_clearing_share_of_0831_typhoon_direct_pct": [
-    {
-      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
-      "quote": "增加金額=266.520元"
-    },
-    {
-      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
-      "quote": "963,354"
-    }
-  ],
-  "batongguan_co2_0918_submittal_disposition": [
-    {
-      "file": "inbox/112八通關-第二次變更(1120918(用印_redacted.txt",
-      "quote": "【第二次變更設計預算書】"
-    },
-    {
-      "file": "drive/2023-09-15_營玉園字第1121008856號公告-開放八通關入園_redacted.txt",
-      "quote": "公告自112年9月16日起恢復玉山國家公園八通關越嶺線、新康山線及瓦拉米線等生態保護區登山路線之入園活動。"
-    },
-    {
-      "file": "drive/2023-09-15_營玉園字第1121008856號公告-開放八通關入園_redacted.txt",
-      "quote": "四、受低壓影響,山區仍易有降雨情形,地質不穩,並常有落石、崩塌危險,入園時務請注意路況及自身安全。"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ]
 }

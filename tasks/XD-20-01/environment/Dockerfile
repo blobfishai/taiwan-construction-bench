@@ -10,6 +10,6 @@ COPY --chmod=0755 tool /usr/local/bin/tool
 COPY --chmod=0600 world.py world_config.json ocr_sidecar.json /opt/world/
 COPY --chmod=0700 entrypoint.sh /opt/world/entrypoint.sh
 COPY --chmod=0400 documents/ /opt/world/documents/
-ENV PYTHONUNBUFFERED=1 TCB_DISABLE_LIVE_OCR=1
+ENV PYTHONUNBUFFERED=1
 ENTRYPOINT ["bash", "/opt/world/entrypoint.sh"]
 CMD ["sleep", "infinity"]

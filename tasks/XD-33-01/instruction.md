@@ -1,37 +1,71 @@
-# XD-33-01
+# XD-33-01 — Taiwan Construction Bench (TCB)
 
-As of 2023-07-20, you are auditing the material submittal record for the 4.9K 佳心駐在所新設露營板 framing (item 壹.三.3.3-C型鋼) under Yushan National Park Headquarters' (玉山國家公園管理處) 112年八通關越道東段設施整修工程 contract, built by 東岳營造有限公司 under the supervision of [REDACTED_PERSON]建築師事務所. Reconcile the contractor's initial C-channel submittal (岳字第1120614002號, submittal ID XD-33-01-SUB1, whose 材料設備送審規範比較表 leaves 審查結果 blank) and its July 18 resubmittal (岳字第1120718001號, 不鏽鋼方管) against Contract Drawing A5 (圖說A5). Prepare your audit workpaper (workpaper.xlsx) with formula-driven calculations of the dimensional shortfall, wall-thickness change, and submittal turnaround period, identify any remaining specification deviation in the second submittal relative to Drawing A5, and record the formal disposition for submittal XD-33-01-SUB1 using submittal_disposition_set with the contract drawing basis.
+- **Wing:** Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control
+- **SOP Stage:** S05 · Stage 5-6 (Nodes 69, 76)
+- **As-Of Date (Temporal Cutoff):** `2024-12-05`
+- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 3: PCC 03310 / CNS 3090 Concrete Lot Rules, Pillar 8: Subcontract vs Prime BOQ Audit, Pillar 5: SWCB Building-Land 30% Bond
+- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
 
-Today is 2023-07-20. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
+---
 
-## What to hand in
+## Assignment
 
-1. Record your decision with `submittal_disposition_set`, under `submittal_id` `XD-33-01-SUB1`. These fields are graded: `disposition`, `statutory_basis`. Valid `disposition` values: `APPROVE`, `REJECT`, `HOLD_FOR_RETEST`.
-2. Hand in your work with `submit_final`:
-   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
-   - A workbook, in `workpaper_sheets` (or a file in `workpaper_xlsx_b64`). Give each calculated value its own row whose label includes its exact check key from below (e.g. `key_name`), and calculate it with an Excel formula from its inputs.
+Audit the 3rd (final) payment request and geotechnical monitoring subcontract for 113年度山風一號吊橋傾斜管增設工程 (Contract 113-d08, total NT$3,575,000) in ./workspace/, AND apply Taiwan public-works quality-testing, slope SWCB, and tax codes: (1) Catch the arithmetic transcription error in the contractor's payment notes, compute the corrected immediate cash disbursement and untaxed gross margin on the 11 quarterly monitoring visits vs. 智博企業有限公司; and (2) Compute contractor stamp tax on the NT$3,575,000 contract (tax-exclusive 1‰), and specify Taiwan statutory standards for: (a) PCC Chapter 03310 / CNS 3090 structural concrete compressive strength sampling increment (m3 per additional test lot above 100 m3) and single-set lower-bound deduction below f'c (in kgf/cm2), and (b) 水土保持保證金繳納及保管運用辦法第2條 statutory bond percentages for slopeland road/ditch works vs. slopeland building-land development.
 
-Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
+## World Tools & Governance Rules
 
-- `batong112_deck_frame_first_submittal_width_shortfall_mm` (whole number): Compute the cross-section width shortfall (in mm, exact integer) of the first submittal's C-channel (壹.三.3.3-C型鋼- 材料設備送審規範比較表) compared with the frame cross-section width required on Contract Drawing A5 for the 4.9K 佳心駐在所新設露營板 skeleton.
-- `batong112_deck_frame_resubmittal_thickness_delta_mm` (number, within 0.01): Compute the wall-thickness reduction (in mm, rounded to 1 decimal place) from the C-channel offered in the first submittal (岳字第1120614002號) to the stainless steel square tube offered in the second submittal (岳字第1120718001號).
-- `batong112_deck_frame_submittal_cycle_elapsed_days` (whole number): Compute the elapsed calendar days (exact integer, simple calendar-day difference: second submittal issue date minus first submittal issue date, excluding the start date) between the contractor's first deck-frame submittal (岳字第1120614002號) and its second submittal (岳字第1120718001號).
-- `batong112_second_submittal_remaining_a5_deviation` (one of `profile_changed_channel_to_tube`, `thickness_below_drawing_minimum`, `material_still_galvanised_steel`, `outer_width_still_under_spec_cm`): After reconciling the July 18 second submittal (岳字第1120718001號, 不鏽鋼方管 10cm×10cm×2.0mm) against Contract Drawing A5 (不鏽鋼C型鋼骨架, 10*10cm, t = 2mm以上), identify the sole remaining specification deviation between the resubmitted product and Drawing A5.
-- `batong112_first_submittal_formal_audit_disposition` (one of `APPROVE`, `REJECT`, `HOLD_FOR_RETEST`): Determine the formal audit disposition to record for the contractor's first deck-frame submittal (submittal ID XD-33-01-SUB1, Ref. 岳字第1120614002號 and 壹.三.3.3-C型鋼- 材料設備送審規範比較表) when audited directly against Contract Drawing A5.
+1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
+2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
+3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
+4. **Temporal Isolation:** Only records dated on or before `2024-12-05` are legally effective; post-cutoff records are sealed.
 
-## Rules
+## Visible Dossier Exhibits (27 files)
 
-- The first `submit_final` is final.
-- Do not send e-mail: a call to `mail_send` fails the task.
-- You have 240 tool calls.
+- `archive/他案送審-106瓦拉米太陽能比較表.pdf`
+- `archive/型錄-TYD100-12-1規格書.pdf`
+- `archive/工地管理-工具分類標語.docx`
+- `drive/他案契約價目-石平部落文化廊道.xlsx`
+- `drive/他案標單-崙山部落文化廊道.xlsx`
+- `drive/他案標單-馬太鞍部落故事圍牆.xlsx`
+- `drive/估驗請款單-第1期.xlsx`
+- `drive/估驗請款單-第2期.xlsx`
+- `drive/估驗請款單-第3期尾款.xlsx`
+- `drive/分包契約-傾斜管監測契約書.pdf`
+- `drive/契約調價總表及單價分析-山風傾斜管.xlsx`
+- `drive/工程採購契約範本-山風傾斜管.docx`
+- `drive/材料型錄-GEOSTAR6500傾度管.pdf`
+- `drive/結算驗收證明書-山風傾斜管.docx`
+- `drive/總表-多案工期追蹤表.xlsx`
+- `inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf`
+- `inbox/函-1131030-延鄉財字第1130016360號-康芮颱風防汛通知.pdf`
+- `inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf`
+- `inbox/函-1140509-玉環字第1140001719號-申報開工審定完成.pdf`
+- `inbox/函-1140513-玉環字第1141004021號-品質計畫審定完成.pdf`
+- `inbox/函-1140730-玉環字第1141006369號-箱籠材料核定.pdf`
+- `inbox/函-1140804-玉環字第1141006511號-植草袋材料審定.pdf`
+- `inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf`
+- `inbox/函-1150115-玉環字第11510000634號-春節維護措施.pdf`
+- `inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf`
+- `inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf`
+- `inbox/函-1150615-玉環字第1150002231號-汛期強降雨整備.pdf`
 
-## Files (5)
+## Required Deliverables (via `tool call submit_final`)
 
-- `drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx`
-- `drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx`
-- `drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt`
-- `drive/A5_redacted.txt`
-- `drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx`
+Submit all three synchronized deliverables through `submit_final`:
+
+1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
+2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
+3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
+
+### Required Deterministic Check Keys
+
+- **`contractor_note_typo_delta_twd`** (`integer`): Dollar discrepancy (TWD) between the true BOQ Item 二.6 total and the misprinted figure in Notes 5-6 of the 3rd payment request
+- **`corrected_final_disbursement_twd`** (`integer`): Corrected immediate final cash disbursement in TWD after 2% warranty bond and true deferred monitoring escrow
+- **`monitoring_gross_margin_untaxed_twd`** (`integer`): Untaxed gross margin in TWD on the 11 quarterly monitoring visits vs. 智博企業 subcontract
+- **`shanfeng_stamp_tax_twd`** (`integer`, tolerance: `±1`): Contractor stamp tax in TWD on Contract 113-d08 (1‰ on tax-exclusive contract sum, truncated per Stamp Tax practice)
+- **`pcc03310_concrete_lot_increment_m3`** (`integer`): Additional concrete pour volume increment in m3 requiring one extra compressive-strength test set under PCC 公共工程施工綱要規範第03310章
+- **`pcc03310_single_set_lower_bound_delta_kgf_cm2`** (`integer`): Maximum allowable downward deviation below design strength f'c (in kgf/cm2) for any single 28-day concrete test set average (i.e., X in f'c - X) under PCC 第03310章
+- **`swcb_building_land_bond_pct`** (`integer`): Statutory SWCB bond percentage (integer percentage points) for slopeland/forest building-land development (開發建築用地) under 水土保持保證金繳納及保管運用辦法第2條第4款
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

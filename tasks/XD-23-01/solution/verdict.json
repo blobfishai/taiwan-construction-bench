@@ -1,33 +1,27 @@
 {
-  "changliang_aug_withholding_implied_daily_pct": 0.1,
-  "changliang_acceptance_deduction_ld_rebuild": 424172,
-  "changliang_april_inspection_other_penalty_rebuild": 126000,
-  "changliang_oct_paid_fine_cash_release": 40468,
-  "changliang_art17_ceiling_evidence_scope": "delay_ceiling_requires_clarification",
+  "gpa_waiting_period_calendar_days": 26,
+  "gpa58_differential_bond_twd": 0,
+  "gpa58_in_no_cure_sub70_band": false,
+  "gpa_performance_bond_cap_twd": 24750000,
+  "pcc_retention_deduction_twd": 3465000,
+  "liquidated_damages_twd": 11137500,
+  "pcc_cpi_general_escalation_triggered": true,
   "citations": [
     {
-      "file": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
-      "quote": "二、另本工程實際於115年7月4日竣工,逾期48日。依契約第\n17條第(一)款按「契約價金總額」每日1%計罰,因本案\n尚待驗收完成以確認最終結算總價,現階段暫以決標金\n額9,680,000元整為估算依據,工程逾期違約金約為\n464,640元整(附件2)。"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-23-01）"
     },
     {
-      "file": "drive/1150831 北總玉醫秘字第 1150100561號 逾期違約金將先行自估驗計價款中預扣，尾款正式結算時依實歸還_redacted.txt",
-      "quote": "三、前開款項(合計586,640元)本院將先自貴公司估驗款中\n預扣;俟完成正式驗收與結算,倘有溢扣金額,將於尾\n款依實歸還。"
+      "file": "inbox/01-1141125_玉環字第1140004693號_已逾期施工期限.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處 函"
     },
     {
-      "file": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
-      "quote": "二、本案為未達新臺幣1,000萬元之工程,貴公司品質缺失扣4\n點,依契約第11條第10款第1目第4子目每點應扣罰新台\n幣1,000元整,本次查核應扣款4,000元,如附件二。"
+      "file": "inbox/02-1150528_北總玉醫秘字第1150002407號_逾期意見陳述_請進查明提出專業審查意見.pdf",
+      "quote": "臺北榮民總醫院玉里分院 函"
     },
     {
-      "file": "drive/1150727 北總玉醫秘字第1150100511號 115年4月29日工程查核，品質缺失扣4點，罰4000元，請於收到_redacted.txt",
-      "quote": "4. 品質缺失懲罰性違約金之總額,以契約價金總額之20%(由機關於招\n標時載明;未載明者,為20%)為上限。所稱契約價金總額,依第17\n條第11款認定。"
-    },
-    {
-      "file": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
-      "quote": "一、旨揭工程結算驗收證明書原列「其他違約金」為新臺幣\n(下同)122,000元。因漏列工程查核品質缺失4點之扣罰\n罰金計4,000元,爰更正調增4,000元,更正後該項違約金\n總計為126,000元。"
-    },
-    {
-      "file": "drive/1151008 北總玉醫秘字第1150100693號 更正長良驗收證明_redacted.txt",
-      "quote": "二、前項補列之品質缺失罰金4,000元,貴公司業於115年10月\n2日繳納完成並經本院核對[REDACTED_PERSON],隨函檢附更正後之工程\n結算驗收證明書。"
+      "file": "inbox/03-1150626_115隆_長良_字第1150626001號_本工程已逾期制定之工項施作_請妥散規.pdf",
+      "quote": "地址：花蓮市建華路183號"
     }
   ]
 }

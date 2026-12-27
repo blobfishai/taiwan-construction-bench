@@ -5,138 +5,77 @@
   "wing_name": "Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement",
   "category_id": 13,
   "category_slug": "13-subcontractor-po-and-prohibited-assignment",
-  "practice_area": "Construction Subcontracting Law",
-  "work_type": "audit",
-  "sop_stages": "Stage 2 (Nodes 21-38)",
+  "sop_stages": "Stage 3 & 6 (Nodes 35, 81)",
   "sop_stage_code": "S02",
+  "code_pillars": [
+    "Pillar 9: GPA §65 Prohibited Assignment vs Subcontracting",
+    "Pillar 7: Class-C/B Statutory Caps"
+  ],
+  "pilot_anchor_reference": "XD-H02",
   "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "letter",
-  "as_of_date": "2026-05-31",
-  "item_dates": {
-    "drive/外包工項-長良.xlsx": "2026-05-31",
-    "drive/長良-3月各工項.xlsx": "2026-05-31",
-    "drive/第一期估驗-修.xlsx": "2026-05-31",
-    "drive/掃描部分-長良契約書-第1-7條_redacted.txt": "2026-05-31"
-  },
-  "fact_source": "own_event",
-  "event_id": "C13-12",
-  "contract_id": "changliang-wall",
-  "written_by": "openai",
-  "authored_files": [],
-  "held_back": [],
-  "has_paired_view_b": false,
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "differential bond cures any bid below 70% unconditionally"
+  ],
   "expected_world_actions": [
     {
       "tool": "boq_ledger_adjust",
       "required_args_subset": {
-        "item_code": "XD-13-01-ADJ1",
-        "field": "amount",
-        "proposed_value": 16005,
-        "statutory_basis_contains": "200型"
+        "item_code": "XD-13-01-CO1"
       }
     }
   ],
-  "prompt": "As of 2026-05-31, prepare a Traditional Chinese action letter (action-memo.docx) for the 114年度玉里分院長良園區圍牆整建工程 reviewing whether the 外包工項 and March 工程日誌 establish the scope of 分包 or 轉包 under the contract’s definition. Reconcile the hired excavator classifications, concurrent machine and labour records, and the 200型 first-valuation discrepancy, distinguishing recorded resource use from contractual performance by another contractor. Submit a boq_ledger_adjust proposal for XD-13-01-ADJ1 using field amount for the unsigned 未稅 contract-rate value of the difference between March 200型 logged hours and 本期估驗 hours, identifying 200型 in statutory_basis and explaining the supporting records. State the recommended disposition on a dedicated 決定： line and identify the evidence needed to resolve the performance boundary.",
+  "manifest_disjoint_file_count": 4,
+  "manifest_approx_mb": 0.32,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 10_比對新增檔案/03_估價詢價與訂購單 (XD-13-01, Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement, SOP S02 開標、減價比減與超底價決標 / Stage 3 & 6 (Nodes 35, 81)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 9: GPA §65 Prohibited Assignment vs Subcontracting; Pillar 7: Class-C/B Statutory Caps), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
   "views": {
     "view_a": {
-      "as_of_date": "2026-05-31"
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (site_superintendent_mandatory, qc_staffing_min_fulltime_engineers, gpa_waiting_period_calendar_days)."
     }
   },
   "deterministic_checks": [
     {
-      "key": "changliang_unmatched_excavator_class_hours",
-      "type": "integer",
-      "tolerance": 0,
-      "description": "Across the March 工程日誌, how many excavator hours belong to machine classifications without an identical numerical model designation among the excavator items in the 第一期估驗明細表? Reconcile both 主體設施工程 and 雜項工程, excluding trucks and entries expressed in days. Report exact whole hours.",
-      "counted": true,
-      "topic": "subcontract",
-      "rule": "records",
-      "labels": [
-        "長良未同型對應怪手工時",
-        "changliang_unmatched_excavator_class_hours"
-      ],
-      "is_computed": true
+      "key": "site_superintendent_mandatory",
+      "type": "boolean",
+      "description": "Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18"
     },
     {
-      "key": "changliang_mixed_fleet_labour_dates_hours",
+      "key": "qc_staffing_min_fulltime_engineers",
       "type": "integer",
-      "tolerance": 0,
-      "description": "For the March 分包 scope review, isolate dates on which the 工程日誌 records 點工 and more than one distinct excavator model. What is the combined excavator operating time on those dates? Include every separately recorded excavator entry once, regardless of repeated 點工 entries, and exclude road vehicles. Report exact whole machine-hours.",
-      "counted": true,
-      "topic": "subcontract",
-      "rule": "records",
-      "labels": [
-        "長良多機型與點工同日工時",
-        "changliang_mixed_fleet_labour_dates_hours"
-      ],
-      "is_computed": true
+      "description": "Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4"
     },
     {
-      "key": "changliang_fence_haul_linked_labour_hours",
+      "key": "gpa_waiting_period_calendar_days",
       "type": "integer",
-      "tolerance": 0,
-      "description": "In 外包工項-長良, reconcile the dated 圍籬載運(瑞美-長良) entries with the separately recorded 點工 entries. How many explicitly documented 點工 hours fall on dates that also contain both fence transport and excavator attendance? Report exact whole labour-hours without converting excavator days or transport trips.",
-      "counted": true,
-      "topic": "subcontract",
-      "rule": "records",
-      "labels": [
-        "長良圍籬載運及怪手同日點工時數",
-        "changliang_fence_haul_linked_labour_hours"
-      ],
-      "is_computed": true
+      "description": "Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9"
     },
     {
-      "key": "changliang_200_logged_valuation_review_twd",
+      "key": "gpa58_differential_bond_twd",
       "type": "integer",
-      "tolerance": 0,
-      "description": "What unsigned 未稅 amount should be entered in the 200型 discrepancy review ledger for the difference between all March 怪手200 logged hours and the 雜項工程 本期估驗 quantity? Use the corresponding main-contract hourly rate, reconcile the 數量計算表 expression against its quantity total and the 估驗明細表, and report exact whole TWD. This is a reconciliation amount only, without determining a subcontract purchase price or payment entitlement.",
-      "counted": true,
-      "topic": "subcontract",
-      "rule": "records",
-      "labels": [
-        "長良200型外包紀錄與本期估驗待核差額",
-        "changliang_200_logged_valuation_review_twd"
-      ],
-      "is_computed": true
+      "tolerance": 5,
+      "description": "Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)"
     },
     {
-      "key": "changliang_hired_resources_performance_finding",
-      "type": "enum",
-      "options": [
-        "認列專業分包並確認履約範圍",
-        "認定主要部分轉包並移送處理",
-        "保留履約定性並補查分工事證",
-        "認列全部自辦並結束外包審查"
-      ],
-      "description": "Which disposition is supported as of the review date by the contract’s 分包 definition, the two hired-work lists, and the first-valuation machine records? Assess whether the papers establish who undertook a defined contractual portion, whether the principal work was transferred, and whether the logged resources establish the contractor’s own performance. Use the selected disposition verbatim on the 決定： line.",
-      "counted": true,
-      "topic": "subcontract",
-      "rule": "records",
-      "role": "decision",
-      "stated_as": {
-        "認列專業分包並確認履約範圍": [
-          "認列專業分包並確認履約範圍",
-          "確認專業分包及其履約範圍"
-        ],
-        "認定主要部分轉包並移送處理": [
-          "認定主要部分轉包並移送處理",
-          "認定主要部分已轉包並移送"
-        ],
-        "保留履約定性並補查分工事證": [
-          "保留履約定性並補查分工事證",
-          "暫緩認定並補查實際履約分工"
-        ],
-        "認列全部自辦並結束外包審查": [
-          "認列全部自辦並結束外包審查",
-          "確認全部自行履約並結案"
-        ]
-      },
-      "labels": [
-        "長良機具點工履約定性決定",
-        "changliang_hired_resources_performance_finding"
-      ],
-      "is_computed": false
+      "key": "gpa58_in_no_cure_sub70_band",
+      "type": "boolean",
+      "description": "Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)"
+    },
+    {
+      "key": "gpa_performance_bond_cap_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15"
     }
   ]
 }

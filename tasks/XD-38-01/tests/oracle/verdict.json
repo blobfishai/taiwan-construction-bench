@@ -2,77 +2,105 @@
   "task_id": "XD-38-01",
   "views": {
     "view_a": {
-      "as_of_date": "2019-09-24",
       "answers": {
-        "unbilled_load_cell_direct_cost_twd": 98896,
-        "payapp3_anchors_lacking_acceptance_test_count": 37,
-        "monitoring_plan_post_payapp3_lag_days": 46,
-        "partial_completion_monitoring_submittal_disposition": "hold_for_monitoring_report"
+        "swcb_statutory_bond_twd": 790000,
+        "tax_exclusive_base_twd": 2641068,
+        "contractor_stamp_tax_twd": 2641
       },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-38-01）"
+        },
+        {
+          "file": "drive/01-1130626-113山風一號吊橋邊坡整修-監測工程估價單.pdf",
+          "quote": "報價價日期:113年6月26日"
+        },
+        {
+          "file": "drive/02-張淑芬品管費.pdf",
+          "quote": "113 年山風一號吊橋邊坡整修工程"
+        },
+        {
+          "file": "drive/03-傾斜管-完工切結書_表APB-02_1.docx",
+          "quote": "營建工程空污費完工切結書"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "stamp tax is calculated on the VAT-inclusive total",
+        "SWCB bond rounds up to the nearest NT$10,000"
+      ],
       "gold_evidence": {
-        "unbilled_load_cell_direct_cost_twd": [
+        "swcb_statutory_bond_twd": [
           {
-            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-            "quote": "31 地錨荷重計安裝與量測 組 24724 6 0 2 ok 已安裝，未有試驗報告"
-          },
-          {
-            "file": "inbox/107山風吊橋部分工程竣工報告.docx",
-            "quote": "22.土包袋溝 21 M23.地錨荷重計安裝與量測 6 組"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "payapp3_anchors_lacking_acceptance_test_count": [
+        "tax_exclusive_base_twd": [
           {
-            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-            "quote": "17 F-60T地錨*L40m與搭架費 支 109771 8 0 8 ok 地錨例行性試驗已做、驗收性未做"
-          },
-          {
-            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-            "quote": "18 F-60T地錨*L30m與搭架費 支 91476 8 0 8 ok 地錨例行性試驗已做、驗收性未做"
-          },
-          {
-            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-            "quote": "19 F-30T地錨*L35m與搭架費 支 87520 25 19 0 ok 地錨例行性試驗未做、驗收性未做"
-          },
-          {
-            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-            "quote": "20 F-30T地錨*L25m與搭架費 支 70710 2 0 2 ok 地錨例行性試驗已做、驗收性未做"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "monitoring_plan_post_payapp3_lag_days": [
+        "contractor_stamp_tax_twd": [
           {
-            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-            "quote": "計　畫　號　碼 估驗日期 108年8月8日"
-          },
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "swcb_statutory_bond_twd": 650000,
+        "tax_exclusive_base_twd": 3275238,
+        "contractor_stamp_tax_twd": 3275
+      },
+      "oracle_citations": [
+        {
+          "file": "drive/01-1130626-113山風一號吊橋邊坡整修-監測工程估價單.pdf",
+          "quote": "報價價日期:113年6月26日"
+        },
+        {
+          "file": "drive/01-1130626-113山風一號吊橋邊坡整修-監測工程估價單.pdf",
+          "quote": "報價價日期:113年6月26日"
+        },
+        {
+          "file": "drive/01-1130626-113山風一號吊橋邊坡整修-監測工程估價單.pdf",
+          "quote": "報價價日期:113年6月26日"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 2,773,121 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 3,439,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "stamp tax is calculated on the VAT-inclusive total",
+        "SWCB bond rounds up to the nearest NT$10,000"
+      ],
+      "gold_evidence": {
+        "swcb_statutory_bond_twd": [
           {
-            "file": "drive/20190923094113.pdf",
-            "quote": "監測設施計晝書"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "partial_completion_monitoring_submittal_disposition": [
+        "tax_exclusive_base_twd": [
           {
-            "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-            "quote": "31 地錨荷重計安裝與量測 組 24724 6 0 2 ok 已安裝，未有試驗報告"
-          },
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "contractor_stamp_tax_twd": [
           {
-            "file": "inbox/107山風吊橋部分工程竣工報告.docx",
-            "quote": "申報完工日期 | 108年9月24日 | ＊應檢附工期計算表送監造單位審查後，隨本報告一併送請本處核定。"
-          },
-          {
-            "file": "drive/20190923094113.pdf",
-            "quote": "監測設施計晝書"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ]
       },
-      "expected_world_actions": [
-        {
-          "tool": "submittal_disposition_set",
-          "required_args_subset": {
-            "submittal_id": "XD-38-01-SUB1",
-            "disposition": "HOLD_FOR_RETEST",
-            "statutory_basis_contains": "監測"
-          }
-        }
-      ]
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (swcb_statutory_bond_twd, tax_exclusive_base_twd, contractor_stamp_tax_twd)."
     }
   }
 }

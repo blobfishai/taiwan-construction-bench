@@ -1,66 +1,67 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.1.0",
+  "world_version": "4.0.0",
   "task_id": "XD-27-01",
   "view_id": "view_a",
-  "as_of_date": "2019-02-21",
+  "as_of_date": "2025-11-15",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
-  "item_dates": {
-    "inbox/3.預算彙整總表.pdf": "2019-02-21",
-    "inbox/4.統計表_redacted.txt": "2019-02-21",
-    "drive/5.概要表_redacted.txt": "2019-02-21",
-    "drive/1080211展發1080102-107山風一號橋 議定書_redacted.txt": "2019-02-01"
-  },
   "deliverables": [
     "workpaper.xlsx",
+    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 0,
-  "min_citations": 0,
-  "min_distinct_cited_files": 0,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
   "public_contract": {
     "task_id": "XD-27-01",
     "view_id": "view_a",
-    "as_of_date": "2019-02-21",
+    "as_of_date": "2025-11-15",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "shanfeng_signed_contract_addition_ratio_pct",
-        "type": "decimal",
-        "tolerance": 0.01,
-        "description": "Verify directly from 3.預算彙整總表.pdf and 4.統計表_redacted.txt the cumulative addition ratio for 壹.發包工作費 using 歷次契約變更加帳累計 divided by the signed contract amount 契約簽訂後預算(發包)金額 (excluding 間接工程費), expressed as a percentage rounded half up to 2 decimal places (e.g., 2.99 for 2.99%)."
-      },
-      {
-        "key": "shanfeng_budget_vs_signed_base_gap_twd",
+        "key": "moenv_bridge_class_level",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Compute the exact integer TWD difference between the pre-award budget figure labeled 原契約金額 in 3.預算彙整總表.pdf (原預算 in 4.統計表_redacted.txt) and the signed contract amount 契約簽訂後預算(發包)金額 for 壹.發包工作費, on the same basis as the staged tables."
+        "description": "Statutory MOENV Class level (1 or 2) for bridge under 營建工程空氣污染防制設施管理辦法§4"
       },
       {
-        "key": "shanfeng_design_fault_abs_change_twd",
+        "key": "moenv_bridge_air_fee_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "From 5.概要表_redacted.txt, compute the sum of the absolute values (增加金額與減少金額絕對值合計, in exact integer TWD on the same basis as the table) of all change-order items whose 責任歸屬 is assigned to 設計單位 (items 壹.一.6, 壹.一.28, 壹.一.39, and 壹.一.44)."
+        "tolerance": 5,
+        "description": "Statutory MOENV bridge air pollution fee in TWD (area × duration_days/30 × class rate)"
       },
       {
-        "key": "shanfeng_contract_vs_itemized_gap_twd",
+        "key": "pcc_table2_design_cap_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Reconcile the contract-level net change for 壹.發包工作費 (歷次契約變更加、減帳淨值 in 3.預算彙整總表.pdf and 4.統計表_redacted.txt) against the net sum of all ten itemized direct-work entries in 5.概要表_redacted.txt (water-soil conservation review items plus design-unit items), and compute the unitemized difference in exact integer TWD."
+        "tolerance": 5,
+        "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
       },
       {
-        "key": "shanfeng_change_order_audit_ruling",
-        "type": "enum",
-        "options": [
-          "correct_ratio_base_and_confirm_within_limits",
-          "reject_change_order_for_exceeding_cap_limits",
-          "approve_summary_ratio_as_submitted_no_change",
-          "require_open_retender_for_new_item_addition"
-        ],
-        "description": "Based strictly on the staged Change Order #1 documents (3.預算彙整總表.pdf, 4.統計表_redacted.txt, and 5.概要表_redacted.txt), select the appropriate audit disposition regarding the summary table's reported change-order ratio base and compliance with the documented 50% addition cap and 5% design-fault threshold."
+        "key": "pcc_table2_supervision_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+      },
+      {
+        "key": "agency_eng_mgmt_fee_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+      },
+      {
+        "key": "tax_exclusive_base_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
+      },
+      {
+        "key": "contractor_stamp_tax_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
       }
     ]
   },

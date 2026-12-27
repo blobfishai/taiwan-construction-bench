@@ -1,73 +1,51 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.1.0",
+  "world_version": "4.0.0",
   "task_id": "XD-11-01",
   "view_id": "view_a",
-  "as_of_date": "2026-08-12",
+  "as_of_date": "2025-11-15",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
-  "item_dates": {
-    "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx": "2026-08-12",
-    "drive/第一期估驗-修.xlsx": "2026-08-12",
-    "drive/第一期估驗-修3.xlsx": "2026-08-12",
-    "drive/第一期估驗-修4.xlsx": "2026-08-12",
-    "drive/竣工後估驗計價會勘紀錄(長良)-已簽名_redacted.txt": "2026-08-12",
-    "drive/外包工項-長良.xlsx": "2026-08-12"
-  },
   "deliverables": [
     "workpaper.xlsx",
+    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 0,
-  "min_citations": 0,
-  "min_distinct_cited_files": 0,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 1,
   "public_contract": {
     "task_id": "XD-11-01",
     "view_id": "view_a",
-    "as_of_date": "2026-08-12",
+    "as_of_date": "2025-11-15",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "changliang_formwork_three_sides_raw_m2",
-        "type": "decimal",
-        "tolerance": 0.01,
-        "description": "For 普通模板，製作及裝拆 in the 修 quantity calculation sheet, aggregate the printed individual takeoff results for 東側、西側、北側 before the whole-unit quantity is carried into the priced schedule. Report the combined formwork area in m² to two decimal places, using the contractual measurement unit in the item heading."
+        "key": "osha_fulltime_level1_unit_required",
+        "type": "boolean",
+        "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
       },
       {
-        "key": "changliang_formwork_balance_labour_gong",
-        "type": "decimal",
-        "tolerance": 0.01,
-        "description": "Using the 普通模板製作及裝拆 resource coefficients in the blank 標單單價分析表, determine the combined 大工 and 小工 requirement corresponding to the contract formwork area remaining outside the 修4 cumulative priced quantity. Use the scheduled whole-m² quantities and report total labour in 工 to two decimal places."
-      },
-      {
-        "key": "changliang_formwork_support_quote_scope",
-        "type": "enum",
-        "options": [
-          "鋼管支撐架併入模板木料，拔釘清理刷油另列工料",
-          "鋼管支撐架另列機具租金，拔釘清理刷油併入木料",
-          "鋼管支撐架併入圍籬租金，拔釘清理刷油另列工料",
-          "鋼管支撐架另列機具租金，拔釘清理刷油併入小工"
-        ],
-        "description": "When preparing the 長良普通模板 quotation breakdown, which allocation of steel-pipe support and stripping-related cleaning resources agrees with the published 單價分析表 and the separate rented-fence item in the 詳細價目表?"
-      },
-      {
-        "key": "changliang_fence_r3_over_r_rental_twd",
+        "key": "osha_required_specialists_count",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Reprice the change in 本期估驗 length of the rented 工程圍籬 including 半阻隔式及夜間防護燈 from 修 to 修3 at the common contractual rate per metre. Report the signed additional direct rental amount for 修3 relative to 修 in 未稅 TWD, rounded to the nearest whole yuan, and reconcile it against both printed fence extensions."
+        "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
       },
       {
-        "key": "changliang_ruimei_fence_rental_evidence",
-        "type": "enum",
-        "options": [
-          "可確認載運趟次及架設全長，租用起訖仍待查證",
-          "可確認載運趟次及租用起日，架設全長仍待查證",
-          "可確認載運趟次，架設全長及租用起訖仍待查證",
-          "可確認架設全長及租用起訖，載運趟次仍待查證"
-        ],
-        "description": "Compare the 瑞美至長良 fence transport entries in 外包工項 with the differing rented-fence quantities in 修、修3、修4. Which conclusion about transport, installed length and rental-period evidence is supportable for the temporary works quotation review using these records?"
+        "key": "wbgt_rest_protocol_triggered",
+        "type": "boolean",
+        "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
+      },
+      {
+        "key": "workzone_required_diamond_sign_side_cm",
+        "type": "integer",
+        "description": "Required diamond construction warning sign side length (cm: 70 standard, 90 high-speed/expressway >=60 km/h) under 道路交通標誌標線號誌設置規則§142"
+      },
+      {
+        "key": "workzone_flashing_lamp_compliant",
+        "type": "boolean",
+        "description": "Whether the field-tested nighttime flashing warning lamp falls within the statutory 20-40 cd band under §144"
       }
     ]
   },

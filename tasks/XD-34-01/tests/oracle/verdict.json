@@ -2,72 +2,89 @@
   "task_id": "XD-34-01",
   "views": {
     "view_a": {
-      "as_of_date": "2026-05-22",
       "answers": {
-        "changliang_mill_cert_total_tonnage": 86.16,
-        "d16_sd280w_yield_upper_margin_n_mm2": 42,
-        "d10_sd280_tensile_excess_n_mm2": 61,
-        "d16_sd280w_elongation_surplus_pct": 13,
-        "changliang_rebar_test_submittal_disposition": "APPROVE"
+        "pcc03310_required_concrete_test_sets": 4,
+        "pcc03310_min_single_set_strength_kgf_cm2": 175
       },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-34-01）"
+        },
+        {
+          "file": "drive/01-紅膠木-出廠證明書.pdf",
+          "quote": "主辦機關：臺東縣海端鄉廣原國民小學"
+        },
+        {
+          "file": "drive/02-辛廠商出廠證明.pdf",
+          "quote": "工程名稱：卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程"
+        },
+        {
+          "file": "drive/03-紅膠木-出廠證明書.pdf",
+          "quote": "主辦機關：臺東縣海端鄉廣原國民小學"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
       "gold_evidence": {
-        "changliang_mill_cert_total_tonnage": [
+        "pcc03310_required_concrete_test_sets": [
           {
-            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
-            "quote": "WEIGHT(TON)\n12\n28.720"
-          },
-          {
-            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
-            "quote": "TOTAL\nWEIGHT(TON)\n28.980"
-          },
-          {
-            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
-            "quote": "TOTAL\nWEIGHTCTON)\n28.460"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "d16_sd280w_yield_upper_margin_n_mm2": [
+        "pcc03310_min_single_set_strength_kgf_cm2": [
           {
-            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
-            "quote": "338\n494\n280~380\n420以上"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "pcc03310_required_concrete_test_sets": 6,
+        "pcc03310_min_single_set_strength_kgf_cm2": 210
+      },
+      "oracle_citations": [
+        {
+          "file": "drive/01-紅膠木-出廠證明書.pdf",
+          "quote": "主辦機關：臺東縣海端鄉廣原國民小學"
+        },
+        {
+          "file": "drive/01-紅膠木-出廠證明書.pdf",
+          "quote": "主辦機關：臺東縣海端鄉廣原國民小學"
+        },
+        {
+          "file": "drive/01-紅膠木-出廠證明書.pdf",
+          "quote": "主辦機關：臺東縣海端鄉廣原國民小學"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 247,500,000 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 306,900,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "pcc03310_required_concrete_test_sets": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "d10_sd280_tensile_excess_n_mm2": [
+        "pcc03310_min_single_set_strength_kgf_cm2": [
           {
-            "file": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
-            "quote": "0. 553\n329\n481\n33\nB區\n無裂痕\n0.526-0.594 280以上420以上"
-          }
-        ],
-        "d16_sd280w_elongation_surplus_pct": [
-          {
-            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
-            "quote": "31\n1.46\n18以上\n1.25以上"
-          }
-        ],
-        "changliang_rebar_test_submittal_disposition": [
-          {
-            "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
-            "quote": "審查符合契約約定,本院同意核定。"
-          },
-          {
-            "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
-            "quote": "(3).本實驗室為公共工程材料實驗室認證服務計畫認可實驗室。"
-          },
-          {
-            "file": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
-            "quote": "附註:(1).本實驗室報告不具符合性罄明;若有捉供規範值時,該規範值僅供我考:拿挣之判定必發託單但實際要求為主。"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ]
       },
-      "expected_world_actions": [
-        {
-          "tool": "submittal_disposition_set",
-          "required_args_subset": {
-            "submittal_id": "XD-34-01-SUB1",
-            "disposition": "APPROVE",
-            "statutory_basis_contains": "CNS 560"
-          }
-        }
-      ]
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (pcc03310_required_concrete_test_sets, pcc03310_min_single_set_strength_kgf_cm2)."
     }
   }
 }

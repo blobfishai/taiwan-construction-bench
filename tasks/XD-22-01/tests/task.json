@@ -5,303 +5,71 @@
   "wing_name": "Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions",
   "category_id": 22,
   "category_slug": "22-suspension-resumption-and-critical-path",
-  "practice_area": "Construction Schedule & Delay Claims",
-  "work_type": "analyze",
-  "sop_stages": "Stage 4 (Nodes 53-68)",
-  "sop_stage_code": "S04",
-  "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "letter",
-  "as_of_date": "2023-10-31",
-  "item_dates": {
-    "inbox/1121006-1121006001-有關展延材料搬運期間至130日曆天.docx": "2023-10-06",
-    "drive/112217-展延搬運事宜公文_redacted.txt": "2023-10-16",
-    "drive/112223-展延搬運公文(修正_redacted.txt": "2023-10-20",
-    "drive/1121020-1121020001-修正公文-展延材料搬運期間至112年10月29日_redacted.txt": "2023-10-20",
-    "drive/112223-展延搬運公文(修正-附件(用印.pdf": "2023-10-31"
-  },
-  "fact_source": "own_event",
-  "event_id": "C22-04",
-  "contract_id": "batong-112",
-  "written_by": "openai",
-  "authored_files": [],
-  "held_back": [
-    {
-      "sha256": "1f271c6378cf04726623ad6f8b11ff1e1f91f19fc977952aba171179f506fb9b",
-      "date": "2023-10-31",
-      "figures": []
-    },
-    {
-      "sha256": "5e1bccbbbbfc658227c60a0916da9332160c4eefe72e2b17d6f9568a6d6e54e8",
-      "date": "2023-10-29",
-      "figures": []
-    }
+  "sop_stages": "Stage 6 (Nodes 88-90)",
+  "sop_stage_code": "S06",
+  "code_pillars": [
+    "Pillar 12: Suspension/Resumption & Critical Path",
+    "Pillar 10: Work-Zone Traffic Control Compliance"
   ],
-  "has_paired_view_b": false,
+  "pilot_anchor_reference": "XD-H05",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
   "expected_world_actions": [
     {
       "tool": "rfi_submit",
       "required_args_subset": {
-        "rfi_id": "XD-22-01-RFI1",
-        "subject_contains": "搬運工期"
+        "rfi_id": "XD-22-01-RFI1"
       }
     }
   ],
-  "prompt": "As of 2023-10-31, prepare a contract-administration review letter in action-memo.docx for the 大分山屋 material delivery milestone under 工項六 of the 八通關越道東段設施整修工程. Reconcile the contractor's original and corrected requests with both supervising architect letters and the 搬運工期計算表, checking the claimed 施工要徑 impact, typhoon exclusions, design-change calculations and treatment of the 廁所改善 components. State your recommended disposition on a 決定： line, distinguish the submitted evidence from agency approval, and document the calculations supporting your recommendation. Submit an RFI using rfi_submit with ID XD-22-01-RFI1 and a subject containing 搬運工期, requesting clarification of the calculation discrepancy and supporting records for the critical-path impact.",
+  "manifest_disjoint_file_count": 13,
+  "manifest_approx_mb": 5.77,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 已完工 (XD-22-01, Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions, SOP S06 工地職安、噪音、交維、天候與契約變更 / Stage 6 (Nodes 88-90)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 12: Suspension/Resumption & Critical Path; Pillar 10: Work-Zone Traffic Control Compliance), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
   "views": {
     "view_a": {
-      "as_of_date": "2023-10-31"
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (workzone_required_diamond_sign_side_cm, workzone_flashing_lamp_compliant, pcc_retention_deduction_twd)."
     }
   },
   "deterministic_checks": [
     {
-      "key": "dafen_typhoon_disruption_days",
+      "key": "workzone_required_diamond_sign_side_cm",
       "type": "integer",
-      "tolerance": 0,
-      "description": "For the 大分山屋 delivery route, reconcile the typhoons identified in the corrected contractor request against the dated 不計工期 intervals in the 搬運工期計算表. How many distinct calendar days of weather-related disruption were requested in total, counting both endpoints of each interval and excluding design-change allowances? Report exact whole days.",
-      "counted": true,
-      "topic": "suspension",
-      "rule": "records",
-      "labels": [
-        "大分山屋搬運道路颱風中斷申請日數",
-        "dafen_typhoon_disruption_days"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "doksuri_days": {
-          "value": 7,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "因受颱風「杜蘇芮」影響，申請112年7月24日至7月30日共7天不計工期"
-        },
-        "khanun_days": {
-          "value": 7,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "申請於112年8月2日至8月8日共7天不計工期"
-        },
-        "saola_days": {
-          "value": 2,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "因受颱風「蘇拉」影響，申請112年8月29日至8月30日共2天不計工期"
-        },
-        "haikui_days": {
-          "value": 5,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "因受颱風「海葵」影響，申請112年9月1日至9月5日共5天不計工期"
-        },
-        "koinu_days": {
-          "value": 4,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "因受颱風「小犬」影響，申請112年10月2日至10月5日共4天不計工期"
-        }
-      }
+      "description": "Required diamond construction warning sign side length (cm: 70 standard, 90 high-speed/expressway >=60 km/h) under 道路交通標誌標線號誌設置規則§142"
     },
     {
-      "key": "batong_first_change_duration_conflict_days",
-      "type": "integer",
-      "tolerance": 0,
-      "description": "Audit the first design-change allowance associated with 杜蘇芮 and 卡努. Reconstruct the net duration from the individual added activities and the deleted 遮雨板 activity in 註4, then report the absolute discrepancy against the first-change duration stated in 註3, in exact whole calendar days.",
-      "counted": true,
-      "topic": "excluded_days",
-      "rule": "records",
-      "labels": [
-        "第一次變更設計註載與淨工期差異",
-        "batong_first_change_duration_conflict_days"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "first_change_summary": {
-          "value": 18,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "本次變更共新增6項，施工位置共有27處，展延工期共18天。"
-        },
-        "bridge_slope": {
-          "value": 6,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "山風一號吊橋護坡修復（6天）"
-        },
-        "boardwalk_16_3k": {
-          "value": 6,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "既有16.3K棧橋損壞修復（6天）"
-        },
-        "stairs_27_5k": {
-          "value": 4,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "既有27.5K木梯損壞修復（4天）"
-        },
-        "boardwalk_30_4k": {
-          "value": 2,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "既有30.4K棧橋土石清理（2天）"
-        },
-        "route_clearance": {
-          "value": 12,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "路徑崩塌簡易清理（12天）"
-        },
-        "deleted_canopy": {
-          "value": 17,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "減項：2F新設透光遮雨板（17天，依據施工計畫內容）"
-        }
-      }
+      "key": "workzone_flashing_lamp_compliant",
+      "type": "boolean",
+      "description": "Whether the field-tested nighttime flashing warning lamp falls within the statutory 20-40 cd band under §144"
     },
     {
-      "key": "dafen_corrected_vs_initial_extension_days",
+      "key": "pcc_retention_deduction_twd",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Using the original material delivery deadline identified by the supervising architect, determine the signed difference between the extension represented by the contractor's corrected fixed-date request and the extension requested in its original letter. Report exact calendar days, excluding the original deadline and including the requested deadline, with a positive result for a longer corrected extension.",
-      "counted": true,
-      "topic": "excluded_days",
-      "rule": "records",
-      "labels": [
-        "大分山屋修正申請較原申請展延增減日數",
-        "dafen_corrected_vs_initial_extension_days"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "original_month": {
-          "value": 9,
-          "file": "drive/112217-展延搬運事宜公文_redacted.txt",
-          "quote": "承包廠商應於 112 年 9 月 11 日前完成搬運"
-        },
-        "original_day": {
-          "value": 11,
-          "file": "drive/112217-展延搬運事宜公文_redacted.txt",
-          "quote": "承包廠商應於 112 年 9 月 11 日前完成搬運"
-        },
-        "corrected_month": {
-          "value": 10,
-          "file": "drive/1121020-1121020001-修正公文-展延材料搬運期間至112年10月29日_redacted.txt",
-          "quote": "申請展延至112年10月29日，相關"
-        },
-        "corrected_day": {
-          "value": 29,
-          "file": "drive/1121020-1121020001-修正公文-展延材料搬運期間至112年10月29日_redacted.txt",
-          "quote": "申請展延至112年10月29日，相關"
-        },
-        "initial_extension": {
-          "value": 30,
-          "file": "inbox/1121006-1121006001-有關展延材料搬運期間至130日曆天.docx",
-          "quote": "施工要徑變更，申請展延30日曆天，詳如說明，請  查照。"
-        }
-      }
+      "tolerance": 2,
+      "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
     },
     {
-      "key": "dafen_path_implied_first_change_days",
+      "key": "liquidated_damages_twd",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Reconcile the supervising architect's corrected 搬運要徑 milestone with the original delivery deadline. What first design-change allowance is implied by the elapsed calendar-day shift after accounting for all distinct typhoon exclusion intervals and the second route-clearance change reconstructed from the measured lengths and original clearance duration? Apply 註7's upward rounding to the second change only, exclude the original deadline and include the revised deadline. Report exact whole days.",
-      "counted": true,
-      "topic": "suspension",
-      "rule": "records",
-      "labels": [
-        "搬運要徑修正期限反推第一次變更工期",
-        "dafen_path_implied_first_change_days"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "original_month": {
-          "value": 9,
-          "file": "drive/112223-展延搬運公文(修正_redacted.txt",
-          "quote": "承包廠商應於 112 年 9 月 11 日前完成搬運"
-        },
-        "original_day": {
-          "value": 11,
-          "file": "drive/112223-展延搬運公文(修正_redacted.txt",
-          "quote": "承包廠商應於 112 年 9 月 11 日前完成搬運"
-        },
-        "revised_month": {
-          "value": 10,
-          "file": "drive/112223-展延搬運公文(修正_redacted.txt",
-          "quote": "請承包廠商於 112 年 10 月 29 日前完成"
-        },
-        "revised_day": {
-          "value": 29,
-          "file": "drive/112223-展延搬運公文(修正_redacted.txt",
-          "quote": "請承包廠商於 112 年 10 月 29 日前完成"
-        },
-        "doksuri_days": {
-          "value": 7,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "因受颱風「杜蘇芮」影響，申請112年7月24日至7月30日共7天不計工期"
-        },
-        "khanun_days": {
-          "value": 7,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "申請於112年8月2日至8月8日共7天不計工期"
-        },
-        "saola_days": {
-          "value": 2,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "因受颱風「蘇拉」影響，申請112年8月29日至8月30日共2天不計工期"
-        },
-        "haikui_days": {
-          "value": 5,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "因受颱風「海葵」影響，申請112年9月1日至9月5日共5天不計工期"
-        },
-        "koinu_days": {
-          "value": 4,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "因受颱風「小犬」影響，申請112年10月2日至10月5日共4天不計工期"
-        },
-        "second_clearance_metres": {
-          "value": 383,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "第二次變更路徑崩塌簡易清理 383m"
-        },
-        "first_clearance_metres": {
-          "value": 488,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "第一次變更路徑崩塌簡易清理488m"
-        },
-        "first_clearance_days": {
-          "value": 12,
-          "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-          "quote": "第一次變更給予工期12天"
-        }
-      }
+      "tolerance": 2,
+      "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
     },
     {
-      "key": "dafen_path_delivery_review_disposition",
-      "type": "enum",
-      "options": [
-        "依原申請增列日數，廁所構件另期送審",
-        "依修正函統一搬運期限，提請機關審核",
-        "依初函分列搬運期限，提請機關審核",
-        "依修正函統一搬運期限，認定機關已核定"
-      ],
-      "description": "Which disposition accurately carries forward the latest documented recommendation for the 大分山屋 delivery critical path, considering the contractor's revisions, the supervising architect's correction, the applicability of the 廁所改善 exception and the approval status demonstrated by the available correspondence? State the selected disposition on the letter's 決定： line.",
-      "counted": true,
-      "topic": "suspension",
-      "rule": "records",
-      "role": "decision",
-      "stated_as": {
-        "依原申請增列日數，廁所構件另期送審": [
-          "依原申請增列日數，廁所構件另期送審",
-          "採原申請展延日數，廁所構件另訂期限送審"
-        ],
-        "依修正函統一搬運期限，提請機關審核": [
-          "依修正函統一搬運期限，提請機關審核",
-          "依修正函採單一搬運期限，呈請機關審核"
-        ],
-        "依初函分列搬運期限，提請機關審核": [
-          "依初函分列搬運期限，提請機關審核",
-          "依監造初函分訂搬運期限，呈請機關審核"
-        ],
-        "依修正函統一搬運期限，認定機關已核定": [
-          "依修正函統一搬運期限，認定機關已核定",
-          "依修正函採單一搬運期限，認定機關已同意"
-        ]
-      },
-      "labels": [
-        "決定",
-        "大分山屋搬運要徑審查決定",
-        "dafen_path_delivery_review_disposition"
-      ],
-      "is_computed": false,
-      "inputs": {}
+      "key": "pcc_cpi_general_escalation_triggered",
+      "type": "boolean",
+      "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
     }
   ]
 }

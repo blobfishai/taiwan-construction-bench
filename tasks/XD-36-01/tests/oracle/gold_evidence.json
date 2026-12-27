@@ -1,52 +1,27 @@
 {
-  "changliang_march_expenditure_shortfall_twd": [
+  "pcc03310_required_concrete_test_sets": [
     {
-      "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
-      "quote": "二、經費累計支用：預定 6543.680 千元；實際 2371.600 千元。"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "changliang_remaining_days_audit_to_completion": [
+  "pcc03310_min_single_set_strength_kgf_cm2": [
     {
-      "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
-      "quote": "查核日期      115 年 04 月 29 日"
-    },
-    {
-      "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
-      "quote": "日期    115 年 05 月 17 日"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "changliang_supervisor_recorded_deduction_points": [
+  "pcc_retention_deduction_twd": [
     {
-      "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
-      "quote": "圍籬且未追蹤改善。(扣 2 點)【M】(4.02.17.11)"
-    },
-    {
-      "file": "drive/2026-05-14_1150514 北總玉醫秘字第1159904577號 115年5月25日前檢附缺失改善成果報告1是3分函報本院_redacted.txt",
-      "quote": "7.施工進度嚴重落後，監造單位未落實進度管理，且未監督承攬廠商提送趕工計畫。(扣 2 點)"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "changliang_contractor_workstream_defects_total": [
+  "liquidated_damages_twd": [
     {
-      "file": "drive/改善-長良.docx",
-      "quote": "第8、9、10、11、12、19項我會處理，"
-    },
-    {
-      "file": "drive/改善-長良.docx",
-      "quote": "第13、14、15、16、17、18項請工地協助處理改善同角度前中後改善照片"
-    },
-    {
-      "file": "drive/改善-長良.docx",
-      "quote": "20.目前工期已使用近90%，而實際進度僅約38%，工程進度嚴重落後，施工進度管理不佳，且趕工計畫尚未核定，未符合相關規定。"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "changliang_audit_rectification_submittal_disposition": [
+  "pcc_cpi_general_escalation_triggered": [
     {
-      "file": "drive/改善-長良.docx",
-      "quote": "第13、14、15、16、17、18項請工地協助處理改善同角度前中後改善照片"
-    },
-    {
-      "file": "drive/改善-長良.docx",
-      "quote": "20.目前工期已使用近90%，而實際進度僅約38%，工程進度嚴重落後，施工進度管理不佳，且趕工計畫尚未核定，未符合相關規定。"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ]
 }

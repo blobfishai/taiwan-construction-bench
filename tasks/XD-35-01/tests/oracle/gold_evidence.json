@@ -1,46 +1,27 @@
 {
-  "batong_rectification_elapsed_days": [
+  "osha_fulltime_level1_unit_required": [
     {
-      "file": "drive/3.1121204缺失改善_redacted.txt",
-      "quote": "依據112年11月15日玉環字第1121011096號函辦理。"
-    },
-    {
-      "file": "drive/3.1121204缺失改善_redacted.txt",
-      "quote": "發文日期:中華民國112年12月4日"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "batong_wpc_board_center_pitch_mm": [
+  "osha_required_specialists_count": [
     {
-      "file": "drive/露營板自主檢查表1121015.pdf",
-      "quote": "塑木250cmx14cmx2cm"
-    },
-    {
-      "file": "drive/露營板自主檢查表1121015.pdf",
-      "quote": "塑木板-10mm"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "batong_steel_tube_clear_gap_cm": [
+  "wbgt_rest_protocol_triggered": [
     {
-      "file": "drive/露營板自主檢查表1121015.pdf",
-      "quote": "不鏽鋼方管 250cmx10cmx10cmx2cm"
-    },
-    {
-      "file": "drive/露營板自主檢查表1121015.pdf",
-      "quote": "不鏽鋼方管-心對心30cm"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "batong_deck_rectification_disposition": [
+  "site_superintendent_mandatory": [
     {
-      "file": "drive/3.1121204缺失改善_redacted.txt",
-      "quote": "2. 檢附缺失改善照片。"
-    },
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "qc_staffing_min_fulltime_engineers": [
     {
-      "file": "drive/3.1121204缺失改善_redacted.txt",
-      "quote": "未依工程契約"
-    },
-    {
-      "file": "drive/露營板自主檢查表1121015.pdf",
-      "quote": "表3-2 露營板工程自主檢查表"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ]
 }

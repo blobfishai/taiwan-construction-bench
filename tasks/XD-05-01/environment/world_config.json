@@ -1,69 +1,67 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.1.0",
+  "world_version": "4.0.0",
   "task_id": "XD-05-01",
   "view_id": "view_a",
-  "as_of_date": "2024-01-26",
+  "as_of_date": "2026-10-05",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
-  "item_dates": {
-    "drive/01工程採購契約1120411-f1.docx": "2024-01-26",
-    "inbox/1121027-1121027001-退還履約保證金50_(含附件)_redacted.txt": "2023-10-27",
-    "drive/退還50_1121101_redacted.txt": "2023-11-01",
-    "drive/1120814-營玉環字第1121007290-所送第一次估驗計價核定完成_redacted.txt": "2023-08-14",
-    "drive/1121026-玉環字第1121010310-第2次估驗計價，本處核定完成_redacted.txt": "2023-10-26",
-    "drive/結算驗收證明書-112八通關(final).docx": "2024-01-26",
-    "drive/法規/法規-履約保證金.txt": "2024-01-26"
-  },
   "deliverables": [
+    "workpaper.xlsx",
     "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 0,
-  "min_citations": 0,
-  "min_distinct_cited_files": 0,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
   "public_contract": {
     "task_id": "XD-05-01",
     "view_id": "view_a",
-    "as_of_date": "2024-01-26",
+    "as_of_date": "2026-10-05",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "batong112_original_price_bond_guideline_twd",
+        "key": "pe_cert_total_fee_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Compute the percentage-based 履約保證金 guideline ceiling under 押標金保證金暨其他擔保作業辦法第15條 using the original 第3條契約價金（含稅）for 八通關越道東段. Report whole New Taiwan dollars, rounded to the nearest dollar, without using the subsequent settlement amount."
+        "description": "Total statutory registration fee in TWD payable under Hualien County letter 府建管字第1150020173號"
       },
       {
-        "key": "batong112_oct27_receipt_original_price_pct",
-        "type": "decimal",
-        "tolerance": 0.01,
-        "description": "For the October 27 八通關 release application, express the amount written in Chinese financial numerals on the attached 履約保證金領據 as a percentage of the original 含稅契約價金. Report percentage units rounded to two decimal places, using the receipt face amount without grossing it up to the full security."
+        "key": "walami_warranty_refund_twd",
+        "type": "integer",
+        "description": "Warranty bond refund amount in TWD requested for 111年度瓦拉米步道整修工程"
       },
       {
-        "key": "batong112_oct15_log_release_margin_pp",
-        "type": "decimal",
-        "tolerance": 0.01,
-        "description": "Using the October 15 八通關施工日誌, quantify the signed margin of the recorded 實際進度 over the bond-release percentage requested in the October 27 letter. Use the precise daily-log entry rather than the approximate progress statement in the application. Report percentage points rounded to two decimal places, positive when actual progress exceeds the requested share."
-      },
-      {
-        "key": "batong112_oct27_approved_vs_log_gap_pp",
-        "type": "decimal",
-        "tolerance": 0.01,
-        "description": "For the 八通關 October 27 bond review, reconcile the October 15 施工日誌實際進度 with the cumulative approved valuation progress documented by the first and second agency approvals issued by the application date. Use the printed individual-period 核定百分比, without reconstructing percentages from payment amounts. Report the daily-log figure less the cumulative approved figure in percentage points, rounded to two decimal places."
-      },
-      {
-        "key": "batong112_oct27_release_evidence_decision",
+        "key": "diff_bond_unchecked_project",
         "type": "enum",
         "options": [
-          "valuation_supports_log_distinct",
-          "valuation_short_log_sufficient",
-          "both_progress_measures_short",
-          "neither_measure_verifiable"
+          "RUIMEI",
+          "LUNSHAN",
+          "CHANGLIANG",
+          "MATAAN"
         ],
-        "description": "Which evidentiary finding should the owner record for the October 27 八通關履約保證金 application? Compare the requested share against both the cumulative approved valuation percentages and the dated daily-log actual progress. Classify whether the valuation record supports the requested share while remaining distinct from the site record, only the site record reaches the share, both fall short, or neither can be verified. Limit the finding to documentary support for the requested percentage, without determining final contractual entitlement or actual disbursement."
+        "description": "Which of the 4 contracts leaves the bid-difference bond clause (差額保證金之發還，同履約保證金) unchecked (□)?"
+      },
+      {
+        "key": "class_c_min_capital_twd",
+        "type": "integer",
+        "description": "Statutory minimum paid-in capital in TWD required for a Class-C General Contractor (丙等綜合營造業) under 營造業法施行細則"
+      },
+      {
+        "key": "class_b_single_contract_cap_twd",
+        "type": "integer",
+        "description": "Statutory single-project contract value cap in TWD for a Class-B General Contractor (乙等綜合營造業)"
+      },
+      {
+        "key": "class_b_upgrade_5yr_cumulative_twd",
+        "type": "integer",
+        "description": "Minimum 5-year cumulative completed engineering value in TWD legally required under 營造業法第7條 to upgrade from Class-C to Class-B"
+      },
+      {
+        "key": "site_superintendent_bridge_span_trigger_m",
+        "type": "integer",
+        "description": "Minimum bridge pier-to-pier span length in meters under 營造業法施行細則第18條第4款 mandating assignment of a licensed Site Superintendent (工地主任)"
       }
     ]
   },

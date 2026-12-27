@@ -1,75 +1,46 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.1.0",
+  "world_version": "4.0.0",
   "task_id": "XD-15-01",
   "view_id": "view_a",
-  "as_of_date": "2018-12-22",
+  "as_of_date": "2025-11-15",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
-  "item_dates": {
-    "drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx": "2018-12-22",
-    "drive/44工程設計圖說_redacted.txt": "2018-03-28",
-    "drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt": "2018-12-10"
-  },
   "deliverables": [
+    "workpaper.xlsx",
     "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 0,
-  "min_citations": 0,
-  "min_distinct_cited_files": 0,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
   "public_contract": {
     "task_id": "XD-15-01",
     "view_id": "view_a",
-    "as_of_date": "2018-12-22",
+    "as_of_date": "2025-11-15",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "shanfeng_east_wall_d03_total_shortfall_cm",
+        "key": "building_assembly_total_live_load_kgf",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Using the D-03 depth recorded in the audit finding for the east abutment grid-beam retaining wall, what is the cumulative depth deficiency across the recorded #6植筋 measurements? Evaluate each measurement separately, without offsetting deficiencies by excess embedment elsewhere. Report exact whole centimetres."
+        "description": "Total minimum statutory design live load (kgf) for the movable-seat assembly hall (area × 建築技術規則建築構造編§17 unit live load)"
       },
       {
-        "key": "shanfeng_east_wall_d06_max_deficit_cm",
+        "key": "floor_impact_sound_compliant",
+        "type": "boolean",
+        "description": "Whether the reported slab ΔLw test meets 建築技術規則建築設計施工編§46-6 minimum impact-sound reduction over a >=15cm RC slab"
+      },
+      {
+        "key": "site_superintendent_mandatory",
+        "type": "boolean",
+        "description": "Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18"
+      },
+      {
+        "key": "qc_staffing_min_fulltime_engineers",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Against the D-06 #6植筋 depth cited by the audit, what is the greatest individual embedment deficiency among the field measurements at the damaged east abutment grid-beam wall? Report exact whole centimetres."
-      },
-      {
-        "key": "shanfeng_grid_wall_inspection_gaps",
-        "type": "enum",
-        "options": [
-          "監造僅缺計畫項目，承商缺自檢及申驗",
-          "監造僅缺現場查驗，承商缺自檢及申驗",
-          "監造缺計畫及查驗，承商僅缺分段申驗",
-          "監造缺計畫及查驗，承商缺自檢及申驗"
-        ],
-        "description": "Which combination accurately reconciles the audit findings concerning the wall 植筋 quality-management standards and inspection forms in the 監造計畫, actual supervisory verification, contractor self-inspection documentation and staged inspection requests? Distinguish a planning omission from an execution or submission gap."
-      },
-      {
-        "key": "shanfeng_adhesive_pullout_evidence_status",
-        "type": "enum",
-        "options": [
-          "會議列待送審，查核建議辦理拉拔",
-          "會議列已備查，查核建議辦理拉拔",
-          "會議列待送審，查核確認拉拔完成",
-          "會議列已備查，查核確認拉拔完成"
-        ],
-        "description": "What combined evidence status is supported by the fourth site meeting decision on 植筋劑 submission at the time of that meeting and the audit-day 建議 concerning adhesive pull-out testing at the east grid-beam retaining wall? Distinguish the meeting's material disposition from evidence of completed testing."
-      },
-      {
-        "key": "shanfeng_d03_d06_wall_bar_disposition",
-        "type": "enum",
-        "options": [
-          "全數列為不足，請監造依D-06改圖",
-          "部分列為不足，餘點依D-03認列",
-          "共通不足列改善，分歧點待監造釋疑",
-          "全數暫緩判定，待監造釋疑再列改善"
-        ],
-        "description": "Which disposition should appear on the 決定： line for the installed east abutment wall bars as of the audit date? Reconcile the point-by-point results under both drawings with the audit's requested action and the contract drawing instructions governing inconsistent dimensions and authority to resolve them."
+        "description": "Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4"
       }
     ]
   },

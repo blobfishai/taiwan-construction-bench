@@ -1,63 +1,49 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.1.0",
+  "world_version": "4.0.0",
   "task_id": "XD-25-01",
   "view_id": "view_a",
-  "as_of_date": "2023-10-11",
+  "as_of_date": "2025-11-15",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
-  "item_dates": {
-    "inbox/17.pdf": "2023-08-17",
-    "drive/112八通關-第一次變更工期計算1120823(用印_redacted.txt": "2023-08-23",
-    "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt": "2023-08-31",
-    "drive/112八通關工期計算表1120923修正.xlsx": "2023-09-23",
-    "drive/18_redacted.txt": "2023-09-18",
-    "drive/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt": "2023-09-22",
-    "drive/01工程採購契約1120411-f1.docx": "2023-10-11"
-  },
   "deliverables": [
+    "workpaper.xlsx",
     "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 0,
-  "min_citations": 0,
-  "min_distinct_cited_files": 0,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
   "public_contract": {
     "task_id": "XD-25-01",
     "view_id": "view_a",
-    "as_of_date": "2023-10-11",
+    "as_of_date": "2025-11-15",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "batong_typhoon_change_net_extension",
+        "key": "moenv_pipeline_class_level",
         "type": "integer",
-        "tolerance": 0,
-        "description": "For the 八通關第一次變更設計, reconstruct the net extension from the individual storm-repair durations and the cancelled work in the September 工期計算表. Reconcile the result against the August submission and the September 施工日誌. Report the supported net extension in whole calendar days, excluding weather-related 不計工期."
+        "description": "Statutory MOENV Class level (1 or 2) for pipeline under 營建工程空氣污染防制設施管理辦法§4"
       },
       {
-        "key": "batong_doksuri_khanun_excluded_days",
+        "key": "moenv_pipeline_air_fee_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Use the first-change section of the September revised 工期計算表 to reconcile the 杜蘇芮 and 卡努 non-counting applications against the earlier submission and the September construction log. Report the combined number of distinct calendar days requested as 不計工期, counting both endpoints of each documented period and excluding design-change extension days."
+        "tolerance": 5,
+        "description": "Statutory MOENV pipeline air pollution fee in TWD (area × duration_days/30 × class rate)"
       },
       {
-        "key": "shanfeng_slope_work_negotiation_gap_days",
+        "key": "tax_exclusive_base_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Compare the dated 施工日誌 documenting actual 山風一號吊橋護坡修復 activity with the scheduled negotiation date in the agency's first-change 議價通知. Report the signed difference in whole calendar days, positive when the recorded work precedes the scheduled negotiation, excluding the earlier date and including the later date. Use the scheduled meeting date rather than the notice issuance date."
+        "tolerance": 2,
+        "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
       },
       {
-        "key": "batong_storm_repair_scope_disposition",
-        "type": "enum",
-        "options": [
-          "accept_august_scope",
-          "accept_september_scope",
-          "reconcile_item_mapping",
-          "exclude_both_clearance_items"
-        ],
-        "description": "Determine the appropriate disposition of the 八通關 storm-repair clearance items before change-account closure. Compare the work descriptions and item identifiers in the August 變更概要表 with the September 施工日誌 and revised 工期計算表. Select whether to accept the August scope unchanged, accept the September scope unchanged, request item-by-item reconciliation, or exclude both clearance items. Base the decision on the documentary support for scope continuity and authorization."
+        "key": "contractor_stamp_tax_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
       }
     ]
   },

@@ -1,70 +1,58 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.1.0",
+  "world_version": "4.0.0",
   "task_id": "XD-01-01",
   "view_id": "view_a",
-  "as_of_date": "2025-11-17",
+  "as_of_date": "2025-11-15",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
-  "item_dates": {
-    "drive/公開招標公告_redacted.txt": "2025-05-12",
-    "drive/2025-11-17_公開招標_redacted.txt": "2025-11-17",
-    "drive/法規/法規-招標期限.txt": "2025-11-17"
-  },
   "deliverables": [
+    "workpaper.xlsx",
     "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 0,
-  "min_citations": 0,
-  "min_distinct_cited_files": 0,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
   "public_contract": {
     "task_id": "XD-01-01",
     "view_id": "view_a",
-    "as_of_date": "2025-11-17",
+    "as_of_date": "2025-11-15",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "changliang_wall_scope_budget_contraction_twd",
+        "key": "site_superintendent_mandatory",
+        "type": "boolean",
+        "description": "Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18"
+      },
+      {
+        "key": "qc_staffing_min_fulltime_engineers",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Quantify the decrease in published 預算金額 from the May wall procurement to the November procurement as part of the tender continuity review. Report the positive difference in whole NT dollars using the published budget amounts without converting between 含稅 and 未稅 or rounding."
+        "description": "Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4"
       },
       {
-        "key": "changliang_wall_retender_identity_matrix",
-        "type": "enum",
-        "options": [
-          "same_number_scope_changed_class_changed",
-          "new_number_scope_changed_class_same",
-          "new_number_scope_changed_class_changed",
-          "new_number_scope_same_class_changed"
-        ],
-        "description": "Reconcile the May and November 標案案號, the sites expressly named in each 標案名稱, and the response to 本採購案是否屬於建築工程. Select the combination that accurately describes the changes relevant to identifying the preceding tender. Class refers to the building-engineering designation, not the general 工程類 classification."
-      },
-      {
-        "key": "changliang_november_advertised_submission_days",
+        "key": "gpa_waiting_period_calendar_days",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Calculate the November 長良園區公告's scheduled bid preparation interval in whole calendar days from 公告日 to 截止投標. Use the calendar-date difference, excluding the publication date and including the scheduled submission date, without rounding or substituting the print or opening date."
+        "description": "Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9"
       },
       {
-        "key": "changliang_november_documented_wait_minimum_days",
+        "key": "gpa58_differential_bond_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Determine the ordinary minimum 等標期 in whole calendar days for the November 長良園區工程 under 招標期限標準第2條及第9條. Apply all available reductions supported by that notice's procurement tier, 公開閱覽, 電子領標 and 電子投標 entries, without applying a repeat-tender exception. Report an exact integer."
+        "tolerance": 5,
+        "description": "Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)"
       },
       {
-        "key": "changliang_wall_predecessor_linkage_disposition",
-        "type": "enum",
-        "options": [
-          "accept_may_as_predecessor",
-          "accept_november_round_marker",
-          "defer_pending_linkage_records",
-          "reject_repeat_status_finally"
-        ],
-        "description": "What disposition should the reviewer record for the November 等標期 when reconciling the two notices' procurement identity, published scope, budget, 招標狀態 and 新增公告傳輸次數? Distinguish acceptance based on the May notice, acceptance based on the November round marker, deferral for supporting predecessor records, and a conclusive rejection of repeat-tender status. Decide solely on the evidence available as of the review date."
+        "key": "gpa58_in_no_cure_sub70_band",
+        "type": "boolean",
+        "description": "Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)"
+      },
+      {
+        "key": "gpa_performance_bond_cap_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15"
       }
     ]
   },

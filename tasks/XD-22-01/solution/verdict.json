@@ -1,33 +1,25 @@
 {
-  "dafen_typhoon_disruption_days": 25,
-  "batong_first_change_duration_conflict_days": 5,
-  "dafen_corrected_vs_initial_extension_days": 18,
-  "dafen_path_implied_first_change_days": 13,
-  "dafen_path_delivery_review_disposition": "依修正函統一搬運期限，提請機關審核",
+  "workzone_required_diamond_sign_side_cm": 70,
+  "workzone_flashing_lamp_compliant": false,
+  "pcc_retention_deduction_twd": 110300,
+  "liquidated_damages_twd": 267920,
+  "pcc_cpi_general_escalation_triggered": false,
   "citations": [
     {
-      "file": "inbox/1121006-1121006001-有關展延材料搬運期間至130日曆天.docx",
-      "quote": "施工要徑變更，申請展延30日曆天，詳如說明，請  查照。"
+      "file": "drive/02-112年八通關周進度表0715_0721.pdf",
+      "quote": "「112年八通關越道東段設施整修工程」周進度表"
     },
     {
-      "file": "drive/112217-展延搬運事宜公文_redacted.txt",
-      "quote": "組合完成再搬運至工地，本所建議此工項可延至 112 年 11 月 18 日前完成搬"
+      "file": "drive/03-112年八通關周進度表0819_0825.pdf",
+      "quote": "「112年八通關越道東段設施整修工程」周進度表"
     },
     {
-      "file": "drive/1121020-1121020001-修正公文-展延材料搬運期間至112年10月29日_redacted.txt",
-      "quote": "現場，因受五個颱風影響，運輸道路中斷，施工要徑變更，申請\n展延至112年10月29日，詳如說明，請查照。"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-22-01）"
     },
     {
-      "file": "drive/112223-展延搬運公文(修正_redacted.txt",
-      "quote": "經本所檢討並納入五個颱風之不計工期及二次變更設計之展延工期重新計算"
-    },
-    {
-      "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-      "quote": "因受「杜蘇芮」及「卡努」颱風影響辦理第一次變更設計，本次變更共新增6項，施工位置共有27處，展延工期共18天。"
-    },
-    {
-      "file": "drive/112223-展延搬運公文(修正-附件(用印.pdf",
-      "quote": "新增項目（30天）- 減項：2F新設透光遮雨板（17天，依據施工計畫內容）= 13天。"
+      "file": "inbox/01-1140704-玉環字第1141005612-文到7日內函文說明預估至10月底工程進度即可估金額.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處 書函"
     }
   ]
 }

@@ -1,29 +1,22 @@
 {
-  "changliang_mill_cert_total_tonnage": 86.16,
-  "d16_sd280w_yield_upper_margin_n_mm2": 42,
-  "d10_sd280_tensile_excess_n_mm2": 61,
-  "d16_sd280w_elongation_surplus_pct": 13,
-  "changliang_rebar_test_submittal_disposition": "APPROVE",
+  "pcc03310_required_concrete_test_sets": 4,
+  "pcc03310_min_single_set_strength_kgf_cm2": 175,
   "citations": [
     {
-      "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
-      "quote": "二、旨揭工程貴公司提送材料送審資料,經監造廠商依權責"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-34-01）"
     },
     {
-      "file": "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt",
-      "quote": "茲證明本表所列產品,均依材料規格製造及試驗,並符合規格之要求"
+      "file": "drive/01-紅膠木-出廠證明書.pdf",
+      "quote": "主辦機關：臺東縣海端鄉廣原國民小學"
     },
     {
-      "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
-      "quote": "(3).本實驗室為公共工程材料實驗室認證服務計畫認可實驗室。"
+      "file": "drive/02-辛廠商出廠證明.pdf",
+      "quote": "工程名稱：卓溪鄉古風村崙天秀巒射耳場周邊設施改善工程"
     },
     {
-      "file": "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt",
-      "quote": "附註:C1)本費驗室報告不具符合性聲明:若有耗供規範位時,該規範值僅供參書,合格之判定以會的會正兼需事整容。"
-    },
-    {
-      "file": "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt",
-      "quote": "附註:(1).本實驗室報告不具符合性罄明;若有捉供規範值時,該規範值僅供我考:拿挣之判定必發託單但實際要求為主。"
+      "file": "drive/03-紅膠木-出廠證明書.pdf",
+      "quote": "主辦機關：臺東縣海端鄉廣原國民小學"
     }
   ]
 }

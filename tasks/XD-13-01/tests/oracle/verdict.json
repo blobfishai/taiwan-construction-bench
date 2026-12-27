@@ -2,133 +2,139 @@
   "task_id": "XD-13-01",
   "views": {
     "view_a": {
-      "as_of_date": "2026-05-31",
       "answers": {
-        "changliang_unmatched_excavator_class_hours": 46,
-        "changliang_mixed_fleet_labour_dates_hours": 34,
-        "changliang_fence_haul_linked_labour_hours": 8,
-        "changliang_200_logged_valuation_review_twd": 16005,
-        "changliang_hired_resources_performance_finding": "保留履約定性並補查分工事證"
+        "site_superintendent_mandatory": true,
+        "qc_staffing_min_fulltime_engineers": 0,
+        "gpa_waiting_period_calendar_days": 8,
+        "gpa58_differential_bond_twd": 0,
+        "gpa58_in_no_cure_sub70_band": true,
+        "gpa_performance_bond_cap_twd": 296641
       },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-13-01）"
+        },
+        {
+          "file": "inbox/01-延平吊橋估價單131203.pdf",
+          "quote": "縱樑及橋面緣木木材(太平洋鐵木)"
+        },
+        {
+          "file": "inbox/02-延平吊橋估價單131206.pdf",
+          "quote": "報價價日期:113年12月6日"
+        },
+        {
+          "file": "inbox/03-延平吊橋估價單131206.xlsx",
+          "quote": "中華民國 98 年 4 月 21 日 加油亭防水工程"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "differential bond cures any bid below 70% unconditionally"
+      ],
       "gold_evidence": {
-        "changliang_unmatched_excavator_class_hours": [
+        "site_superintendent_mandatory": [
           {
-            "file": "drive/長良-3月各工項.xlsx",
-            "quote": "115年3月06日 | 怪手135 | 5 | 小時 | 115年3月20日 | 怪手120 | 8 | 小時"
-          },
-          {
-            "file": "drive/長良-3月各工項.xlsx",
-            "quote": "115年3月08日 | 怪手135 | 4 | 小時 | 115年3月23日 | 怪手120 | 4 | 小時"
-          },
-          {
-            "file": "drive/長良-3月各工項.xlsx",
-            "quote": "115年3月13日 | 怪手135 | 4 | 小時 | 115年3月26日 | 怪手120 | 2 | 小時"
-          },
-          {
-            "file": "drive/長良-3月各工項.xlsx",
-            "quote": "115年3月14日 | 怪手135 | 4 | 小時 | 115年3月27日 | 怪手120 | 8 | 小時"
-          },
-          {
-            "file": "drive/長良-3月各工項.xlsx",
-            "quote": "115年3月19日 | 怪手135 | 7 | 小時"
-          },
-          {
-            "file": "drive/第一期估驗-修.xlsx",
-            "quote": "5 | 開挖機，作業機40型 | 時 | 1067 | 104 | 110968 | 0 | 0 | 92 | 98164 | 92 | 98164"
-          },
-          {
-            "file": "drive/第一期估驗-修.xlsx",
-            "quote": "3 | 挖土機作業-作業機200型(含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆置) | HR | 1455 | 24 | 34920 | 0 | 0 | 8 | 11640 | 8 | 11640"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "changliang_mixed_fleet_labour_dates_hours": [
+        "qc_staffing_min_fulltime_engineers": [
           {
-            "file": "drive/長良-3月各工項.xlsx",
-            "quote": "115年3月19日 | 怪手135 | 7 | 小時 | 115年3月14日 | 點工\n115年3月19日 | 點工\n115年3月19日 | 點工\n115年3月20日 | 點工"
-          },
-          {
-            "file": "drive/長良-3月各工項.xlsx",
-            "quote": "115年3月20日 | 怪手120 | 8 | 小時"
-          },
-          {
-            "file": "drive/長良-3月各工項.xlsx",
-            "quote": "115年3月19日 | 怪手200 | 7 | 小時 | 115年3月6日 | 卡車 | 4 | 小時 | 115年3月19日 | 鐵工漏斗(車棚) | 1 | 台 | 5000\n115年3月19日 | 怪手200 | 8 | 小時\n115年3月20日 | 怪手200 | 4 | 小時"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "changliang_fence_haul_linked_labour_hours": [
+        "gpa_waiting_period_calendar_days": [
           {
-            "file": "drive/外包工項-長良.xlsx",
-            "quote": "2026-02-26 00:00:00 圍籬載運(瑞美-長良) 2趟 [REDACTED_PERSON]\n2026-02-26 00:00:00 點工 4小時 [REDACTED_PERSON]\n2026-02-26 00:00:00 怪手 1天 [REDACTED_PERSON]"
-          },
-          {
-            "file": "drive/外包工項-長良.xlsx",
-            "quote": "2026-03-02 00:00:00 圍籬載運(瑞美-長良) 2趟 [REDACTED_PERSON]\n2026-03-02 00:00:00 點工 4小時 [REDACTED_PERSON]\n2026-03-02 00:00:00 怪手 1天 [REDACTED_PERSON]"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "changliang_200_logged_valuation_review_twd": [
+        "gpa58_differential_bond_twd": [
           {
-            "file": "drive/長良-3月各工項.xlsx",
-            "quote": "115年3月19日 | 怪手200 | 7 | 小時 | 115年3月6日 | 卡車 | 4 | 小時 | 115年3月19日 | 鐵工漏斗(車棚) | 1 | 台 | 5000\n115年3月19日 | 怪手200 | 8 | 小時\n115年3月20日 | 怪手200 | 4 | 小時"
-          },
-          {
-            "file": "drive/第一期估驗-修.xlsx",
-            "quote": "項次 | 項 目 名 稱 | 單位 | 單 價 | 契 約 | 以前估驗 | 本期估驗 | 累計估驗 | 備 註"
-          },
-          {
-            "file": "drive/第一期估驗-修.xlsx",
-            "quote": "3 | 挖土機作業-作業機200型(含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆置) | HR | 1455 | 24 | 34920 | 0 | 0 | 8 | 11640 | 8 | 11640"
-          },
-          {
-            "file": "drive/第一期估驗-修.xlsx",
-            "quote": "3 | 挖土機作業-作業機200型(含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆置) | HR | =8*3=24時 | 8 | 8"
-          },
-          {
-            "file": "drive/第一期估驗-修.xlsx",
-            "quote": "八 | 營業稅(5%) | 式 | 460952 | 1 | 460952 | 0 | 0 | 0 | 380387 | 0 | 380387"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "changliang_hired_resources_performance_finding": [
+        "gpa58_in_no_cure_sub70_band": [
           {
-            "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
-            "quote": "8. 分包，謂非轉包而將契約之部分由其他廠商代為履行。"
-          },
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa_performance_bond_cap_twd": [
           {
-            "file": "drive/掃描部分-長良契約書-第1-7條_redacted.txt",
-            "quote": "2. 工作事項：詳如標單總表、標單詳細價目表、施工規範及圖說。"
-          },
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "site_superintendent_mandatory": false,
+        "qc_staffing_min_fulltime_engineers": 1,
+        "gpa_waiting_period_calendar_days": 14,
+        "gpa58_differential_bond_twd": 0,
+        "gpa58_in_no_cure_sub70_band": false,
+        "gpa_performance_bond_cap_twd": 344100
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/01-延平吊橋估價單131203.pdf",
+          "quote": "縱樑及橋面緣木木材(太平洋鐵木)"
+        },
+        {
+          "file": "inbox/01-延平吊橋估價單131203.pdf",
+          "quote": "縱樑及橋面緣木木材(太平洋鐵木)"
+        },
+        {
+          "file": "inbox/01-延平吊橋估價單131203.pdf",
+          "quote": "縱樑及橋面緣木木材(太平洋鐵木)"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 2,966,411 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 3,441,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "differential bond cures any bid below 70% unconditionally"
+      ],
+      "gold_evidence": {
+        "site_superintendent_mandatory": [
           {
-            "file": "drive/外包工項-長良.xlsx",
-            "quote": "日期 工項名稱 天數 監工姓名\n2026-02-25 00:00:00 怪手 半天 [REDACTED_PERSON]"
-          },
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "qc_staffing_min_fulltime_engineers": [
           {
-            "file": "drive/長良-3月各工項.xlsx",
-            "quote": "日期 | 品名 | 數量 | 單位 | 單價 | 合計 | 備註 | 日期 | 品名 | 數量 | 單位 | 單價 | 合計 | 備註"
-          },
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa_waiting_period_calendar_days": [
           {
-            "file": "drive/長良-3月各工項.xlsx",
-            "quote": "115年3月19日 | 怪手200 | 7 | 小時 | 115年3月6日 | 卡車 | 4 | 小時 | 115年3月19日 | 鐵工漏斗(車棚) | 1 | 台 | 5000"
-          },
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa58_differential_bond_twd": [
           {
-            "file": "drive/第一期估驗-修.xlsx",
-            "quote": "5 | 開挖機，作業機40型 | 時 | 東側:8*1.5=12時 西側:8*4=32時 北側:8*6=48時 | 92 | 92"
-          },
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa58_in_no_cure_sub70_band": [
           {
-            "file": "drive/第一期估驗-修.xlsx",
-            "quote": "3 | 挖土機作業-作業機200型(含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆置) | HR | =8*3=24時 | 8 | 8"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "gpa_performance_bond_cap_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ]
       },
-      "expected_world_actions": [
-        {
-          "tool": "boq_ledger_adjust",
-          "required_args_subset": {
-            "item_code": "XD-13-01-ADJ1",
-            "field": "amount",
-            "proposed_value": 16005,
-            "statutory_basis_contains": "200型"
-          }
-        }
-      ]
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (site_superintendent_mandatory, qc_staffing_min_fulltime_engineers, gpa_waiting_period_calendar_days)."
     }
   }
 }

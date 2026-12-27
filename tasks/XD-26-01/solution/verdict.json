@@ -1,33 +1,27 @@
 {
-  "batong_p1_walami_added_direct_twd": 49145,
-  "batong_p1_supervisor_vat_excess_twd": 12903,
-  "batong_p1_net_payable_variance_twd": 61280,
-  "batong_p1_supervisor_statutory_pretax_twd": 2756129,
-  "batong_p1_site_log_overclaim_item": "item_4_10_walami_transport_meals",
+  "six_new_items_negotiated_subtotal_twd": 1041800,
+  "total_project_budget_overrun_twd": 1618,
+  "change_order_revised_duration_days": 255,
+  "wuling_co1_incremental_stamp_tax_twd": 1317,
+  "wuling_revised_agency_mgmt_fee_cap_twd": 164445,
+  "wuling_pcc_table2_supervision_cap_twd": 259878,
+  "moenv_bridge_class2_rate_twd_m2_mo": 0.28,
   "citations": [
     {
-      "file": "inbox/112年八通關第1次估驗單-1120728.xlsx",
-      "quote": "112年八通關越道東段設施整修工程 包商名稱：東岳營造有限公司"
+      "file": "archive/他案送審-106瓦拉米太陽能比較表.pdf",
+      "quote": "106 年度園區山屋維修工程"
     },
     {
-      "file": "drive/01工程採購契約1120411-f1.docx",
-      "quote": "本工程契約價金計新台幣柒佰捌拾捌萬元整，詳如標單工程詳細表。"
+      "file": "archive/參考-工程採購發包十大原則.pdf",
+      "quote": "專業•誠信 流程•控風險•創價值"
     },
     {
-      "file": "drive/檢查-112八通關越道東段1120728施工日誌 (標示黃色部分是比估驗單數量還少.pdf",
-      "quote": "4.10 瓦拉米山屋(14k)相關材料搬運及施工過程伙食費    式      1.00   0.00    0.30"
+      "file": "archive/型錄-TYD100-12-1規格書.pdf",
+      "quote": "TY DYNAMIC CO., LTD."
     },
     {
-      "file": "drive/附件-112132-112年八通關第1次估驗單-1120731(已審查用印_redacted.txt",
-      "quote": "2. 本案依工程合約第五條第一項辦理。"
-    },
-    {
-      "file": "drive/附件-112132工程估驗報告-112年八通關-第1次估驗(已審查用印1_redacted.txt",
-      "quote": "本工程至112年7月20日止經核算已完成 50％，依工程契約書第十五條規定"
-    },
-    {
-      "file": "drive/郭建所字第112132號-第一次估驗計價_redacted.txt",
-      "quote": "有關本案之第一期工程估驗文件，經本所審查核准，呈請 貴處予以"
+      "file": "archive/工地管理-工具分類標語.docx",
+      "quote": "15.假設工程【設備B(架.板)具】"
     }
   ]
 }

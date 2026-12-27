@@ -1,64 +1,17 @@
 {
-  "shanfeng_co1_swcb_opinion16_access_road_subtotal_twd": [
+  "moenv_pipeline_class_level": [
     {
-      "file": "drive/5.概要表_redacted.txt",
-      "quote": "+203,954元            議紀錄意見(16)辦理"
-    },
-    {
-      "file": "drive/5.概要表_redacted.txt",
-      "quote": "+133,534元"
-    },
-    {
-      "file": "drive/5.概要表_redacted.txt",
-      "quote": "土設施金額+82,008"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "shanfeng_co1_design_unit_absolute_change_twd": [
+  "moenv_pipeline_air_fee_twd": [
     {
-      "file": "drive/5.概要表_redacted.txt",
-      "quote": "項目(2)(3)(4)(9)為設計單位追加施作項目,金額合計 84,705元,比重(絕對值) +0.86%。"
-    },
-    {
-      "file": "drive/5.概要表_redacted.txt",
-      "quote": "額-42,525元"
-    },
-    {
-      "file": "drive/5.概要表_redacted.txt",
-      "quote": "+73,700元"
-    },
-    {
-      "file": "drive/5.概要表_redacted.txt",
-      "quote": "台金額+53,530元"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "shanfeng_co1_summary_vs_itemized_net_gap_twd": [
+  "swcb_statutory_bond_twd": [
     {
-      "file": "drive/4.統計表_redacted.txt",
-      "quote": "壹.發包工作費 19,946,561      19,701,000   19,701,000   1   749,310   - 42,525   706,785   20,407,785"
-    },
-    {
-      "file": "drive/5.概要表_redacted.txt",
-      "quote": "項目(1)(5)(6)(7)(8)(10)為簡易水土保持申報案現勘審查會議意見,金額合計 507,496元,比重(絕對值) +2.58%。"
-    },
-    {
-      "file": "drive/5.概要表_redacted.txt",
-      "quote": "項目(2)(3)(4)(9)為設計單位追加施作項目,金額合計 84,705元,比重(絕對值) +0.86%。"
-    }
-  ],
-  "shanfeng_owner_swcb_payable_bond_twd": [
-    {
-      "file": "drive/44工程設計圖說_redacted.txt",
-      "quote": "玉山國家公園管理處"
-    }
-  ],
-  "shanfeng_co1_swcb_package_disposition": [
-    {
-      "file": "drive/4.統計表_redacted.txt",
-      "quote": "契約變更百分比=(累計增帳金額+—累計減帳—+累計新增項目金額)/原契約金額 = 791,835 元 / 19,701,000 元 = 4.02% < 5%"
-    },
-    {
-      "file": "drive/5.概要表_redacted.txt",
-      "quote": "項目(1)(5)(6)(7)(8)(10)為簡易水土保持申報案現勘審查會議意見,金額合計 507,496元,比重(絕對值) +2.58%。"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ]
 }

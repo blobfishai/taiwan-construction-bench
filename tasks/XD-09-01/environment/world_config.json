@@ -1,65 +1,59 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.1.0",
+  "world_version": "4.0.0",
   "task_id": "XD-09-01",
   "view_id": "view_a",
-  "as_of_date": "2023-06-02",
+  "as_of_date": "2025-11-15",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
-  "item_dates": {
-    "drive/02工程採購投標須知1110513-f1_redacted.txt": "2022-05-13",
-    "drive/112八通關-工程預算書1120602(決標後調價-R.xlsx": "2023-06-02"
-  },
   "deliverables": [
     "workpaper.xlsx",
+    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 0,
-  "min_citations": 0,
-  "min_distinct_cited_files": 0,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
   "public_contract": {
     "task_id": "XD-09-01",
     "view_id": "view_a",
-    "as_of_date": "2023-06-02",
+    "as_of_date": "2025-11-15",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "batong_huangma_bridge_embedded_site_cost",
-        "type": "integer",
-        "tolerance": 0,
-        "description": "For 黃麻一號、二號吊橋橋板更新 item 4.1, reconcile the detailed BOQ price with its 單價分析表. Calculate the combined 未稅 amount attributable to 高山人工搬運費、施工費、伙食費 and 工作期間相關安全措施費用 by removing the demolition, timber, hardware and machinery components from the BOQ price. Verify against the corresponding component extensions and report NTD per 式, rounded half up to whole dollars."
+        "key": "osha_fulltime_level1_unit_required",
+        "type": "boolean",
+        "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
       },
       {
-        "key": "batong_safety_quality_build_up_spread",
+        "key": "osha_required_specialists_count",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Rebuild 貳工程品質管制作業費 and 參職業安全衛生管理費 from their respective quantity and unit-price rows in the 單價分析表. Compare the two percentage annotations in the 詳細價目表 and report the signed difference between the reconstructed amounts, 參 less 貳, in 未稅 NTD per 式. Round each reconstructed total half up to whole dollars before comparison."
+        "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
       },
       {
-        "key": "batong_insurance_annotated_rate_variance",
-        "type": "integer",
-        "tolerance": 0,
-        "description": "For 伍營造綜合保險, calculate the signed variance of the adjusted 未稅 amount from the allowance indicated by its own percentage annotation against 詳細價目表基數 A. Round the percentage-derived allowance half up to whole NTD before subtracting it from the listed insurance amount. Report the signed variance in NTD and distinguish this arithmetic comparison from verification of the contractual insurance price."
+        "key": "wbgt_rest_protocol_triggered",
+        "type": "boolean",
+        "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
       },
       {
-        "key": "batong_profit_balancing_adjustment",
+        "key": "pcc_table2_design_cap_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Determine the 未稅 amount available for 肆承包商管理費及利潤 by reconciling the 含稅發包工程費總計 with the recorded 營業稅, direct works, quality, safety and insurance amounts. Cross-check the residual against the listed 肆 amount. Report the signed adjustment required relative to the 肆 percentage annotation on direct works, taking the residual less the percentage-derived allowance rounded half up to whole NTD. Exclude 自辦工程 and express the adjustment in whole NTD."
+        "tolerance": 5,
+        "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
       },
       {
-        "key": "batong_safety_insurance_pricing_evidence",
-        "type": "enum",
-        "tolerance": 0,
-        "options": [
-          "職安可驗證，保險可驗證",
-          "職安待補證，保險可驗證",
-          "職安待補證，保險待補證",
-          "職安可驗證，保險待補證"
-        ],
-        "description": "Apply 第八節簽訂契約 of the 投標須知 to the adjusted 參職業安全衛生管理費 and 伍營造綜合保險 entries. For each item, decide whether the staged records establish compliance of its actual adjusted 未稅 contract price with the applicable pricing provisions. Select the combined finding and document the relevant adjustment basis, exceptions and any missing price evidence in the workbook. 可驗證 means the supplied evidence establishes compliance, and 待補證 means additional evidence is needed."
+        "key": "pcc_table2_supervision_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+      },
+      {
+        "key": "agency_eng_mgmt_fee_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
       }
     ]
   },

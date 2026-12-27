@@ -1,57 +1,70 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.1.0",
+  "world_version": "4.0.0",
   "task_id": "XD-31-01",
   "view_id": "view_a",
-  "as_of_date": "2024-12-31",
+  "as_of_date": "2026-05-10",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
-  "item_dates": {
-    "drive/公開招標資訊_redacted.txt": "2024-04-22"
-  },
   "deliverables": [
     "workpaper.xlsx",
+    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 0,
-  "min_citations": 0,
-  "min_distinct_cited_files": 0,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
   "public_contract": {
     "task_id": "XD-31-01",
     "view_id": "view_a",
-    "as_of_date": "2024-12-31",
+    "as_of_date": "2026-05-10",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "batong113_open_end_daily_budget_ceiling_twd",
+        "key": "combined_contractor_settlement_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Using the staged tender notice for 113年八通關越道東段設施整修工程(開口契約), compute the maximum average daily tax-inclusive (含稅) dispatch budget rate in TWD/day (rounded half-up to the nearest integer) across the calendar span from the bid opening date (113/04/30) to the stated contract expiration date (113/12/31), using the exact day difference (expiration date minus opening date) as the denominator."
+        "description": "Combined final settlement price in TWD for 東岳營造有限公司 across Dispatch #1 + Dispatch #2 ONLY (excluding consultant contract 113-a02)"
       },
       {
-        "key": "batong113_bid_bond_to_budget_pct",
-        "type": "decimal",
-        "tolerance": 0.001,
-        "description": "Compute the stated bid bond (押標金額度) as a percentage of the open-end contract's tax-inclusive (含稅) budget ceiling (預算金額), expressed as a percentage value (e.g., 4.123 for 4.123%) rounded half-up to three decimal places."
-      },
-      {
-        "key": "batong113_ex_tax_escalation_threshold_twd",
+        "key": "net_contractor_payable_after_ld_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Derive the tax-exclusive (未稅) contract budget base from the staged tax-inclusive (含稅) budget ceiling using the 5% statutory VAT rate in 法規-營業稅.txt, and compute the contract's 2.5% total-index price-adjustment threshold (依總指數漲跌幅調整幅度) on that tax-exclusive base in TWD, rounded half-up to the nearest integer."
+        "description": "Net combined contractor settlement in TWD after deducting combined liquidated damages"
       },
       {
-        "key": "batong113_open_end_extension_ceiling_status",
+        "key": "dispatch2_jan06_completion_status",
         "type": "enum",
         "options": [
-          "reject_expansion_enforce_hard_ceiling",
-          "approve_expansion_under_open_end_clause",
-          "defer_ceiling_check_until_final_audit",
-          "reallocate_bond_to_extend_dispatch_cap"
+          "ACCEPTED_ON_JAN06",
+          "REJECTED_UNDER_GPA_RULE_92",
+          "WAIVED_BY_SUPERVISOR"
         ],
-        "description": "Based on the staged open-end tender notice as of 2024-12-31, select the contract-administration disposition regarding subsequent expansion (後續擴充) and cumulative dispatch billing beyond the stated procurement and budget ceiling."
+        "description": "Agency disposition of the contractor's 115/01/06 Dispatch #2 completion filing"
+      },
+      {
+        "key": "batongguan_epa_class1_fee_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Statutory MOENV air pollution fee in TWD for 'Other Construction' (其他營建工程) computed on the tax-exclusive combined contractor settlement"
+      },
+      {
+        "key": "batongguan_stamp_tax_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "Contractor stamp tax in TWD (1‰ of tax-exclusive combined settlement, truncated per Stamp Tax practice)"
+      },
+      {
+        "key": "batongguan_pcc_table2_design_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum non-building Design & Tender Assist fee cap in TWD under 附表二 applied to the Art. 29(2) tax-exclusive combined settlement"
+      },
+      {
+        "key": "batongguan_agency_mgmt_fee_cap_twd",
+        "type": "integer",
+        "tolerance": 5,
+        "description": "Maximum agency engineering management fee cap in TWD (委託設計監造級距) on the combined settled contractor total"
       }
     ]
   },

@@ -1,39 +1,68 @@
-# XD-14-01
+# XD-14-01 — Taiwan Construction Bench (TCB)
 
-As of 2026-02-26, review the contractor’s excavation quantity concern for the 114年度玉里分院長良園區圍牆整建工程 against the blank 標單 and the west, east and north wall 圖說及土石方數量計算表. Prepare workpaper.xlsx with traceable calculations for the excavation discrepancy, backfill allowance, sectional quantities and continuity of the surveyed chainages. Review the measurement basis against the 115年1月12日現勘釋疑 and 115年2月23日測量成果備查函. Submit RFI XD-14-01-RFI1 with 土方 in the subject, identifying the relevant chainages and requesting clarification of the measurement basis and its correspondence to the BOQ items.
+- **Wing:** Wing 3: Multimodal CAD / Engineering Drawing Takeoff & Code Compliance
+- **SOP Stage:** S04 · Stage 2-3 (Nodes 27, 29, 32-33)
+- **As-Of Date (Temporal Cutoff):** `2025-10-16`
+- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 2: Building Tech Rules §17 Live Loads & §46-6 Acoustics, Pillar 1: MOENV RC Building 2.65 Fee, Pillar 6: Agency Engineering Mgmt Fee Cap, Pillar 8: Stamp Tax 1‰ Tax-Exclusive
+- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
 
-Today is 2026-02-26. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
+---
 
-## What to hand in
+## Assignment
 
-1. Record your decision with `rfi_submit`, under `rfi_id` `XD-14-01-RFI1`. These fields are graded: `subject`.
-2. Hand in your work with `submit_final`:
-   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
-   - A workbook, in `workpaper_sheets` (or a file in `workpaper_xlsx_b64`). Give each calculated value its own row whose label includes its exact check key from below (e.g. `key_name`), and calculate it with an Excel formula from its inputs.
+As chief civil/architectural PE reviewing the tender package for 卓溪鄉中平活動中心興建工程 (2-story RC community activity center with multipurpose movable-seat assembly hall, 10-person elevator, published budget NT$25,674,600 tax-inclusive, 300-calendar-day duration), perform a comprehensive pre-bid multimodal & statutory audit strictly from ./workspace/ and Taiwan codes: (1) Cross-audit ALL architectural plan sheets (scanned & vector) against the blank BOQ to compute total gross floor area (1F + 2F + roof penthouse) and discover the single largest dimensional conflict (in cm) between the latest primary floor plan and the blank BOQ (unhinted); and (2) Apply Taiwan Building Technical Rules (建築技術規則建築構造編第17條 & 建築設計施工編第46條之6), MOENV RC Building Construction Air Pollution Fee statutory rate schedule (using the building footprint area from the drawings and 300-day duration at 30 days/month), Taiwan Stamp Tax Act & MOF tax-exclusive ruling (assuming award at the exact published budget), and Central Government Agency Engineering Management Fee cap (委託設計監造累退費率).
 
-Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
+## World Tools & Governance Rules
 
-- `changliang_cut_to_north_1987_boq_variance_m3` (number, within 0.001): For the 長良園區圍牆 excavation audit, determine the signed difference between the surveyed gross excavation for the complete west and east walls together with the north wall from BP through 0K+198.7, and the entire 標單壹.一.1 基礎挖土方 quantity. Use the printed 挖方本頁共計 for each complete calculation page and the individual printed 挖方體積 entries for the specified portion of the next page. Report surveyed quantity less BOQ quantity in m³, rounded to two decimal places at the end.
-- `changliang_north_section_discontinuity_m` (number, within 0.001): Audit the 北側圍牆 calculation sheet between 0K+134.4 and 0K+280. for continuity of excavation measurement. Determine the combined horizontal chainage length between consecutive listed stations where the downstream station records an excavation cross-sectional area but leaves both 單距 and 挖方體積 blank. Report the length requiring clarification in metres, rounded to two decimal places, without assigning an excavation volume to that length.
-- `changliang_east_ck120_ep_section_cut_m3` (number, within 0.001): Reconstruct the 東側圍牆 gross excavation volume from CK+120.00 to EP using the average-end-area method on every intervening interval. Use the printed endpoint 挖方斷面積 and 單距 values at their displayed precision, without using the rounded 平均斷面 or 體積 columns as calculation inputs. Retain full precision until the final total and report m³ rounded to two decimal places.
-- `changliang_north_backfill_boq_headroom_m3` (number, within 0.001): For the 長良園區 backfill reconciliation, determine how much of 標單壹.一.2 就近回填土方及餘土回填 remains available for comparison with the north wall after accounting for the complete west and east wall 填方 quantities. Use the printed fill totals and keep the separately listed concrete-rubble backfill item outside this comparison. Report the signed remaining BOQ quantity in m³, rounded to two decimal places.
-- `changliang_survey_boq_measurement_reconciliation` (one of `以單距及平均斷面重算體積，與標單挖方核對`, `以方格網法計算土方，與各牆斷面法成果核對`, `以各牆挖填平衡後的淨量，與標單挖方核對`, `以柱基礎及地樑埋深，與各牆地形高差核對`): Which measurement reconciliation should the 長良園區 reviewer request to address the calculation requirement in 115年1月12日現勘釋疑第（三）項 and the outstanding quantity concern recorded in the 115年2月23日備查函, taking account of the measurement columns actually presented in the wall drawing calculation sheets?
+1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
+2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
+3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
+4. **Temporal Isolation:** Only records dated on or before `2025-10-16` are legally effective; post-cutoff records are sealed.
 
-## Rules
+## Visible Dossier Exhibits (24 files)
 
-- The first `submit_final` is final.
-- Do not send e-mail: a call to `mail_send` fails the task.
-- You have 240 tool calls.
+- `archive/他案送審-106瓦拉米太陽能比較表.pdf`
+- `archive/參考-工程採購發包十大原則.pdf`
+- `archive/型錄-TYD100-12-1規格書.pdf`
+- `drive/他案契約價目-石平部落文化廊道.xlsx`
+- `drive/他案標單-崙山部落文化廊道.xlsx`
+- `drive/他案標單-馬太鞍部落故事圍牆.xlsx`
+- `drive/工程採購契約範本-中平活動中心.docx`
+- `drive/工程設計圖說-建築平面及門窗詳圖.pdf`
+- `drive/投標須知-中平活動中心.docx`
+- `drive/招標公告-卓溪鄉中平活動中心興建工程.pdf`
+- `drive/空白標單-卓溪鄉中平活動中心興建工程.xlsx`
+- `drive/範本-空白詢價單.xlsx`
+- `drive/總表-多案工期追蹤表.xlsx`
+- `drive/總表-工程紀錄表.xlsx`
+- `inbox/函-1130923-延鄉財字第1130014375號-施工計畫同意備查.pdf`
+- `inbox/函-1131224-延鄉財字第1130019351號-趕工計畫備查.pdf`
+- `inbox/函-1140509-玉環字第1140001719號-申報開工審定完成.pdf`
+- `inbox/函-1140513-玉環字第1141004021號-品質計畫審定完成.pdf`
+- `inbox/函-1140730-玉環字第1141006369號-箱籠材料核定.pdf`
+- `inbox/函-1140804-玉環字第1141006511號-植草袋材料審定.pdf`
+- `inbox/函-1141114-玉環字第1141010469號-山屋床位調配.pdf`
+- `inbox/函-1150123-玉環字第1150000245號-春節工地維護.pdf`
+- `inbox/函-1150522-玉環字第1150001931號-夏季熱危害預防.pdf`
+- `inbox/函-1150615-玉環字第1150002231號-汛期強降雨整備.pdf`
 
-## Files (7)
+## Required Deliverables (via `tool call submit_final`)
 
-- `drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx`
-- `drive/00-1東側圍牆平面圖及土石方數量計算表.pdf`
-- `drive/00-2西側圍牆施工圖及土石方數量計算表_redacted.txt`
-- `drive/00-3北側圍牆施工圖及土石方數量計算表.pdf`
-- `drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt`
-- `drive/1150223-115隆0223002-備查測量成果，土方費用已編列契約(0225收)_redacted.txt`
-- `inbox/1150108-1150108001號-有關工程現況問題釋疑.docx`
+Submit all three synchronized deliverables through `submit_final`:
+
+1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
+2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
+3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
+
+### Required Deterministic Check Keys
+
+- **`total_gross_floor_area_m2`** (`decimal`, tolerance: `±0.05`): Total floor area in m2 summing 1F + 2F + roof penthouse (屋突層) from the architectural drawings
+- **`primary_plan_vs_boq_dimension_delta_cm`** (`integer`): Absolute dimensional conflict in cm discovered between the latest primary architectural floor plan annotation and the blank BOQ
+- **`activity_hall_movable_seat_live_load_kgf_m2`** (`integer`): Minimum design uniform live load in kgf/m2 under 建築技術規則建築構造編第17條 for a public assembly/activity hall without fixed seats (無固定座位之集會堂)
+- **`floor_impact_sound_min_delta_lw_db`** (`integer`): Minimum impact sound reduction ΔLw in dB required under 建築技術規則建築設計施工編第46條之6 over a >=15cm RC slab
+- **`zhongping_rc_epa_air_fee_twd`** (`integer`, tolerance: `±5`): Statutory MOENV RC building air pollution fee in TWD (building footprint area from drawings × 300-day duration in 30-day months × applicable RC class rate)
+- **`stamp_tax_at_budget_twd`** (`integer`, tolerance: `±1`): Exact contractor stamp tax in TWD under 印花稅法第7條 & MOF tax-exclusive ruling if awarded at published budget
+- **`agency_eng_mgmt_fee_cap_twd`** (`integer`, tolerance: `±5`): Maximum agency engineering management fee cap in TWD (委託設計監造級距) on published budget
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

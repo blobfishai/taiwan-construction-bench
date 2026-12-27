@@ -1,33 +1,26 @@
 {
-  "batong_saola_haikui_unique_claim_days": 9,
-  "batong_haikui_claim_outside_sea_warning_hours": 36,
-  "batong_haikui_full_land_warning_claim_days": 2,
-  "batong_saola_notice_warning_evidence_status": "公告日期可查、警報起訖待核",
-  "batong_two_typhoons_express_consent_register": "兩案均未見明示同意",
+  "osha_fulltime_level1_unit_required": true,
+  "osha_required_specialists_count": 1,
+  "wbgt_rest_protocol_triggered": false,
+  "pcc_retention_deduction_twd": 112000,
+  "liquidated_damages_twd": 136002,
+  "pcc_cpi_general_escalation_triggered": false,
   "citations": [
     {
-      "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
-      "quote": "東段設施整修工程」因受「蘇拉」颱風影響，申請於112\n年8月28日至8月31日共四天不計工期案，請准予同意不\n計工期，請查照。"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-20-01）"
     },
     {
-      "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
-      "quote": "1、 依據工程採購契約第7條第3款辦理。\n2、依據112年8月28日"
+      "file": "inbox/01-1140714-1140714001-有關丹娜絲颱風影響申請00_0711共5天不計工期.含附件.pdf",
+      "quote": "鎮中山座路江段0號蓮縣蓮鹽鎮野彭路路段服"
     },
     {
-      "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
-      "quote": "公告辦理。\n3、檢附中央氣象局颱風警報發布概況表。"
+      "file": "inbox/02-1140808-1140808001-申請0729_0807共10天不計工期.pdf",
+      "quote": "鎮中山座路江段0號蓮縣蓮鹽鎮野彭路路段段"
     },
     {
-      "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
-      "quote": "東段設施整修工程」因受「海葵」颱風影響，申請於112\n年9月1日至9月5日共五天不計工期案，請准予同意不\n計工期，請查照。"
-    },
-    {
-      "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
-      "quote": "1、 依據工程採購契約第7條第3款辦理。\n2、檢附中央氣象局颱風警報發布概況表。"
-    },
-    {
-      "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
-      "quote": "颱風概況表•\n名桶\n編號\n生成地點\n侵（近） 日期\n海葵 （HAIKUI）\n202311\n142.8,18.4\n海上2023-09-01 20:30:00\n陸上2023-09-02 11:30:00\n陸上 2023-09-05 05:30:00\n海上2023-09-05 08:30:00"
+      "file": "inbox/03-1140808-1140808001-申請1140729_0807共10天不計工期_副.pdf",
+      "quote": "鎮中山座山路江段0號蓮縣蓮鹽鎮野彭路路段段"
     }
   ]
 }

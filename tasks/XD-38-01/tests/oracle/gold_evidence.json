@@ -1,54 +1,17 @@
 {
-  "unbilled_load_cell_direct_cost_twd": [
+  "swcb_statutory_bond_twd": [
     {
-      "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-      "quote": "31 地錨荷重計安裝與量測 組 24724 6 0 2 ok 已安裝，未有試驗報告"
-    },
-    {
-      "file": "inbox/107山風吊橋部分工程竣工報告.docx",
-      "quote": "22.土包袋溝 21 M23.地錨荷重計安裝與量測 6 組"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "payapp3_anchors_lacking_acceptance_test_count": [
+  "tax_exclusive_base_twd": [
     {
-      "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-      "quote": "17 F-60T地錨*L40m與搭架費 支 109771 8 0 8 ok 地錨例行性試驗已做、驗收性未做"
-    },
-    {
-      "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-      "quote": "18 F-60T地錨*L30m與搭架費 支 91476 8 0 8 ok 地錨例行性試驗已做、驗收性未做"
-    },
-    {
-      "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-      "quote": "19 F-30T地錨*L35m與搭架費 支 87520 25 19 0 ok 地錨例行性試驗未做、驗收性未做"
-    },
-    {
-      "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-      "quote": "20 F-30T地錨*L25m與搭架費 支 70710 2 0 2 ok 地錨例行性試驗已做、驗收性未做"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "monitoring_plan_post_payapp3_lag_days": [
+  "contractor_stamp_tax_twd": [
     {
-      "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-      "quote": "計　畫　號　碼 估驗日期 108年8月8日"
-    },
-    {
-      "file": "drive/20190923094113.pdf",
-      "quote": "監測設施計晝書"
-    }
-  ],
-  "partial_completion_monitoring_submittal_disposition": [
-    {
-      "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-      "quote": "31 地錨荷重計安裝與量測 組 24724 6 0 2 ok 已安裝，未有試驗報告"
-    },
-    {
-      "file": "inbox/107山風吊橋部分工程竣工報告.docx",
-      "quote": "申報完工日期 | 108年9月24日 | ＊應檢附工期計算表送監造單位審查後，隨本報告一併送請本處核定。"
-    },
-    {
-      "file": "drive/20190923094113.pdf",
-      "quote": "監測設施計晝書"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ]
 }

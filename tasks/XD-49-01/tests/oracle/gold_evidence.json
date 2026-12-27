@@ -1,64 +1,32 @@
 {
-  "batong_net_settlement_increase_over_original_twd": [
+  "tax_exclusive_base_twd": [
     {
-      "file": "drive/1121218竣工報告-1121228修正.docx",
-      "quote": "契約金額 | 新台幣7,880,000元 | 契約編號 | 玉工契字第112-d10號"
-    },
-    {
-      "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
-      "quote": "8,220,208\n411,010\n8, 631,218"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "batong_omitted_works_and_insurance_pretax_reduction_twd": [
+  "contractor_stamp_tax_twd": [
     {
-      "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
-      "quote": "8,276,108\n413,805\n8, 689,913"
-    },
-    {
-      "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
-      "quote": "8,220,208\n411,010\n8, 631,218"
-    },
-    {
-      "file": "drive/扣款項目-沈.docx",
-      "quote": "6.決算金額已扣除15965及33930元二項工程不做(要記得再扣除保險費)"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "batong_settlement_vat_reduction_twd": [
+  "gpa_waiting_period_calendar_days": [
     {
-      "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
-      "quote": "8,276,108\n413,805\n8, 689,913"
-    },
-    {
-      "file": "drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt",
-      "quote": "8,220,208\n411,010\n8, 631,218"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "batong_milestone_rate_conflict_penalty_gap_twd": [
+  "gpa58_differential_bond_twd": [
     {
-      "file": "drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt",
-      "quote": "日為單位，應按逾期日數，每日依契約價金總額0.5%計算"
-    },
-    {
-      "file": "drive/1121218竣工報告-1121228修正.docx",
-      "quote": "而實際完成搬運日為同年11月13日，合計共逾期15天。"
-    },
-    {
-      "file": "drive/扣款項目-沈.docx",
-      "quote": "4.扣罰里程碑契約金額0.5‰(1131000106)\n5.記得結算要扣除保險費"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "batong_settlement_deduction_audit_disposition": [
+  "gpa58_in_no_cure_sub70_band": [
     {
-      "file": "drive/1121029-1121029001-大分山屋(42.3K)施工材料已於1121029全數搬運至施工現場_redacted.txt",
-      "quote": "112年10月29日，全數搬運至工地現場，請查照。"
-    },
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "gpa_performance_bond_cap_twd": [
     {
-      "file": "drive/1121218竣工報告-1121228修正.docx",
-      "quote": "而實際完成搬運日為同年11月13日，合計共逾期15天。"
-    },
-    {
-      "file": "drive/扣款項目-沈.docx",
-      "quote": "複驗有逾期9日\n里程碑逾期15日(扣罰基準不同)"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ]
 }

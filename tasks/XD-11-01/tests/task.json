@@ -5,132 +5,69 @@
   "wing_name": "Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement",
   "category_id": 11,
   "category_slug": "11-scaffolding-formwork-and-equipment-quotes",
-  "practice_area": "Construction Procurement & Subcontracting",
-  "work_type": "compare",
-  "sop_stages": "Stage 2 (Nodes 21-38)",
+  "sop_stages": "Stage 3 (Nodes 36)",
   "sop_stage_code": "S02",
-  "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "workbook",
-  "as_of_date": "2026-08-12",
-  "item_dates": {
-    "drive/(空白標單)114年度玉里分院長良園區圍牆整建工程.xlsx": "2026-08-12",
-    "drive/第一期估驗-修.xlsx": "2026-08-12",
-    "drive/第一期估驗-修3.xlsx": "2026-08-12",
-    "drive/第一期估驗-修4.xlsx": "2026-08-12",
-    "drive/竣工後估驗計價會勘紀錄(長良)-已簽名_redacted.txt": "2026-08-12",
-    "drive/外包工項-長良.xlsx": "2026-08-12"
-  },
-  "fact_source": "own_event",
-  "event_id": "C11-06",
-  "contract_id": "changliang-wall",
-  "written_by": "openai",
-  "authored_files": [],
-  "held_back": [
-    {
-      "sha256": "294807dc0f0978ad36012e89ff9876bb3765cc913dfa7508284839890b681637",
-      "date": null,
-      "figures": []
-    }
+  "code_pillars": [
+    "Pillar 4: Taiwan OSHA Temporary Works / Crane 10 m/s",
+    "Pillar 10: Work-Zone Traffic Control Specs"
   ],
-  "has_paired_view_b": false,
+  "pilot_anchor_reference": "XD-H05",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
   "expected_world_actions": [
     {
       "tool": "boq_ledger_adjust",
       "required_args_subset": {
-        "item_code": "XD-11-01-ADJ1",
-        "field": "amount",
-        "proposed_value": 88270,
-        "statutory_basis_contains": "圍籬"
+        "item_code": "XD-11-01-CO1"
       }
     }
   ],
-  "prompt": "As of 2026-08-12, prepare a temporary works quotation review for the 長良園區圍牆整建工程 covering 普通模板製作及裝拆, its steel-pipe supports, and the rented 工程圍籬 with 夜間防護燈. Reconcile the 標單單價分析表 with the directional formwork takeoff and the 修、修3、修4 versions of 第一期估驗明細表, and assess what the 外包工項 records establish about fence rental. Deliver workpaper.xlsx with traceable formulas, using 未稅 direct item prices in whole TWD and retaining the specified precision for physical quantities. Submit a boq_ledger_adjust proposal for XD-11-01-ADJ1 using field amount for the additional fence rental exposure in 修3 relative to 修, with the reconciliation basis identified by 圍籬 in statutory_basis.",
+  "manifest_disjoint_file_count": 6,
+  "manifest_approx_mb": 1.85,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 1,
+  "prompt": "As licensed Taiwan public-works specialist auditing 已完工 (XD-11-01, Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement, SOP S02 開標、減價比減與超底價決標 / Stage 3 (Nodes 36)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 4: Taiwan OSHA Temporary Works / Crane 10 m/s; Pillar 10: Work-Zone Traffic Control Specs), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
   "views": {
     "view_a": {
-      "as_of_date": "2026-08-12"
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (osha_fulltime_level1_unit_required, osha_required_specialists_count, wbgt_rest_protocol_triggered)."
     }
   },
   "deterministic_checks": [
     {
-      "key": "changliang_formwork_three_sides_raw_m2",
-      "type": "decimal",
-      "tolerance": 0.01,
-      "description": "For 普通模板，製作及裝拆 in the 修 quantity calculation sheet, aggregate the printed individual takeoff results for 東側、西側、北側 before the whole-unit quantity is carried into the priced schedule. Report the combined formwork area in m² to two decimal places, using the contractual measurement unit in the item heading.",
-      "counted": true,
-      "topic": "temporary_works",
-      "rule": "records",
-      "labels": [
-        "長良東西北三側普通模板未取整面積（m²）",
-        "changliang_formwork_three_sides_raw_m2"
-      ],
-      "is_computed": true
+      "key": "osha_fulltime_level1_unit_required",
+      "type": "boolean",
+      "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
     },
     {
-      "key": "changliang_formwork_balance_labour_gong",
-      "type": "decimal",
-      "tolerance": 0.01,
-      "description": "Using the 普通模板製作及裝拆 resource coefficients in the blank 標單單價分析表, determine the combined 大工 and 小工 requirement corresponding to the contract formwork area remaining outside the 修4 cumulative priced quantity. Use the scheduled whole-m² quantities and report total labour in 工 to two decimal places.",
-      "counted": true,
-      "topic": "temporary_works",
-      "rule": "records",
-      "labels": [
-        "長良普通模板未列計部分大小工需求（工）",
-        "changliang_formwork_balance_labour_gong"
-      ],
-      "is_computed": true
-    },
-    {
-      "key": "changliang_formwork_support_quote_scope",
-      "type": "enum",
-      "options": [
-        "鋼管支撐架併入模板木料，拔釘清理刷油另列工料",
-        "鋼管支撐架另列機具租金，拔釘清理刷油併入木料",
-        "鋼管支撐架併入圍籬租金，拔釘清理刷油另列工料",
-        "鋼管支撐架另列機具租金，拔釘清理刷油併入小工"
-      ],
-      "description": "When preparing the 長良普通模板 quotation breakdown, which allocation of steel-pipe support and stripping-related cleaning resources agrees with the published 單價分析表 and the separate rented-fence item in the 詳細價目表?",
-      "counted": true,
-      "topic": "temporary_works",
-      "rule": "records",
-      "labels": [
-        "長良模板鋼管支撐架及拆模清理報價歸屬",
-        "changliang_formwork_support_quote_scope"
-      ],
-      "is_computed": false
-    },
-    {
-      "key": "changliang_fence_r3_over_r_rental_twd",
+      "key": "osha_required_specialists_count",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Reprice the change in 本期估驗 length of the rented 工程圍籬 including 半阻隔式及夜間防護燈 from 修 to 修3 at the common contractual rate per metre. Report the signed additional direct rental amount for 修3 relative to 修 in 未稅 TWD, rounded to the nearest whole yuan, and reconcile it against both printed fence extensions.",
-      "counted": true,
-      "topic": "temporary_works",
-      "rule": "records",
-      "labels": [
-        "長良租用圍籬修3相對修增加報價（未稅元）",
-        "changliang_fence_r3_over_r_rental_twd"
-      ],
-      "is_computed": true
+      "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
     },
     {
-      "key": "changliang_ruimei_fence_rental_evidence",
-      "type": "enum",
-      "options": [
-        "可確認載運趟次及架設全長，租用起訖仍待查證",
-        "可確認載運趟次及租用起日，架設全長仍待查證",
-        "可確認載運趟次，架設全長及租用起訖仍待查證",
-        "可確認架設全長及租用起訖，載運趟次仍待查證"
-      ],
-      "description": "Compare the 瑞美至長良 fence transport entries in 外包工項 with the differing rented-fence quantities in 修、修3、修4. Which conclusion about transport, installed length and rental-period evidence is supportable for the temporary works quotation review using these records?",
-      "counted": true,
-      "topic": "temporary_works",
-      "rule": "records",
-      "labels": [
-        "瑞美至長良圍籬載運及租期佐證判讀",
-        "changliang_ruimei_fence_rental_evidence"
-      ],
-      "is_computed": false
+      "key": "wbgt_rest_protocol_triggered",
+      "type": "boolean",
+      "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
+    },
+    {
+      "key": "workzone_required_diamond_sign_side_cm",
+      "type": "integer",
+      "description": "Required diamond construction warning sign side length (cm: 70 standard, 90 high-speed/expressway >=60 km/h) under 道路交通標誌標線號誌設置規則§142"
+    },
+    {
+      "key": "workzone_flashing_lamp_compliant",
+      "type": "boolean",
+      "description": "Whether the field-tested nighttime flashing warning lamp falls within the statutory 20-40 cd band under §144"
     }
   ]
 }

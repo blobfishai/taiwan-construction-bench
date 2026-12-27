@@ -9,7 +9,7 @@ description = "Taiwan Construction Bench (TCB): Native Harbor 1.0 Public-Works B
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
-dependencies = ["pymupdf==1.25.3", "openpyxl==3.1.5", "python-docx==1.2.0", "pillow==12.2.0"]
+dependencies = ["pymupdf>=1.24.0", "openpyxl>=3.1.0", "python-docx>=1.1.0", "pillow>=10.0.0"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0.0"]

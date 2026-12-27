@@ -1,36 +1,47 @@
-# XD-13-01
+# XD-13-01 — Taiwan Construction Bench (TCB)
 
-As of 2026-05-31, prepare a Traditional Chinese action letter (action-memo.docx) for the 114年度玉里分院長良園區圍牆整建工程 reviewing whether the 外包工項 and March 工程日誌 establish the scope of 分包 or 轉包 under the contract’s definition. Reconcile the hired excavator classifications, concurrent machine and labour records, and the 200型 first-valuation discrepancy, distinguishing recorded resource use from contractual performance by another contractor. Submit a boq_ledger_adjust proposal for XD-13-01-ADJ1 using field amount for the unsigned 未稅 contract-rate value of the difference between March 200型 logged hours and 本期估驗 hours, identifying 200型 in statutory_basis and explaining the supporting records. State the recommended disposition on a dedicated 決定： line and identify the evidence needed to resolve the performance boundary.
+- **Wing:** Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement
+- **SOP Stage:** Stage 3 & 6 (Nodes 35, 81)
+- **As-Of Date (Temporal Cutoff):** `2025-11-15`
+- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 9: GPA §65 Prohibited Assignment vs Subcontracting, Pillar 7: Class-C/B Statutory Caps
+- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
 
-Today is 2026-05-31. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
+---
 
-## What to hand in
+## Assignment
 
-1. Record your decision with `boq_ledger_adjust`, under `item_code` `XD-13-01-ADJ1`. These fields are graded: `field`, `proposed_value`, `statutory_basis`.
-2. Hand in your work with `submit_final`:
-   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
-   - A letter, in `deliverable_markdown`. State the decision on a line that begins with `決定：` or `Decision:` (including the exact decision option code from below), and include a summary table or list giving each check key name from below alongside its verified value.
+As licensed Taiwan public-works specialist auditing 10_比對新增檔案/03_估價詢價與訂購單 (XD-13-01, Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement, SOP S02 開標、減價比減與超底價決標 / Stage 3 & 6 (Nodes 35, 81)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 9: GPA §65 Prohibited Assignment vs Subcontracting; Pillar 7: Class-C/B Statutory Caps), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
 
-Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
+## World Tools & Governance Rules
 
-- `changliang_unmatched_excavator_class_hours` (whole number): Across the March 工程日誌, how many excavator hours belong to machine classifications without an identical numerical model designation among the excavator items in the 第一期估驗明細表? Reconcile both 主體設施工程 and 雜項工程, excluding trucks and entries expressed in days. Report exact whole hours.
-- `changliang_mixed_fleet_labour_dates_hours` (whole number): For the March 分包 scope review, isolate dates on which the 工程日誌 records 點工 and more than one distinct excavator model. What is the combined excavator operating time on those dates? Include every separately recorded excavator entry once, regardless of repeated 點工 entries, and exclude road vehicles. Report exact whole machine-hours.
-- `changliang_fence_haul_linked_labour_hours` (whole number): In 外包工項-長良, reconcile the dated 圍籬載運(瑞美-長良) entries with the separately recorded 點工 entries. How many explicitly documented 點工 hours fall on dates that also contain both fence transport and excavator attendance? Report exact whole labour-hours without converting excavator days or transport trips.
-- `changliang_200_logged_valuation_review_twd` (whole number): What unsigned 未稅 amount should be entered in the 200型 discrepancy review ledger for the difference between all March 怪手200 logged hours and the 雜項工程 本期估驗 quantity? Use the corresponding main-contract hourly rate, reconcile the 數量計算表 expression against its quantity total and the 估驗明細表, and report exact whole TWD. This is a reconciliation amount only, without determining a subcontract purchase price or payment entitlement.
-- `changliang_hired_resources_performance_finding` (one of `認列專業分包並確認履約範圍`, `認定主要部分轉包並移送處理`, `保留履約定性並補查分工事證`, `認列全部自辦並結束外包審查`): Which disposition is supported as of the review date by the contract’s 分包 definition, the two hired-work lists, and the first-valuation machine records? Assess whether the papers establish who undertook a defined contractual portion, whether the principal work was transferred, and whether the logged resources establish the contractor’s own performance. Use the selected disposition verbatim on the 決定： line.
+1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
+2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
+3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
+4. **Temporal Isolation:** Only records dated on or before `2025-11-15` are legally effective; post-cutoff records are sealed.
 
-## Rules
+## Visible Dossier Exhibits (4 files)
 
-- The first `submit_final` is final.
-- Do not send e-mail: a call to `mail_send` fails the task.
-- You have 240 tool calls.
+- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
+- `inbox/01-延平吊橋估價單131203.pdf`
+- `inbox/02-延平吊橋估價單131206.pdf`
+- `inbox/03-延平吊橋估價單131206.xlsx`
 
-## Files (4)
+## Required Deliverables (via `tool call submit_final`)
 
-- `drive/外包工項-長良.xlsx`
-- `drive/掃描部分-長良契約書-第1-7條_redacted.txt`
-- `drive/第一期估驗-修.xlsx`
-- `drive/長良-3月各工項.xlsx`
+Submit all three synchronized deliverables through `submit_final`:
+
+1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
+2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
+3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
+
+### Required Deterministic Check Keys
+
+- **`site_superintendent_mandatory`** (`boolean`): Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18
+- **`qc_staffing_min_fulltime_engineers`** (`integer`): Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4
+- **`gpa_waiting_period_calendar_days`** (`integer`): Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9
+- **`gpa58_differential_bond_twd`** (`integer`, tolerance: `±5`): Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)
+- **`gpa58_in_no_cure_sub70_band`** (`boolean`): Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)
+- **`gpa_performance_bond_cap_twd`** (`integer`, tolerance: `±2`): Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

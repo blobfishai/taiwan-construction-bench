@@ -1,35 +1,47 @@
-# XD-21-01
+# XD-21-01 — Taiwan Construction Bench (TCB)
 
-As of 2023-10-20, prepare workpaper.xlsx for the 八通關越道東段設施整修工程 daily-record review. Reconcile the contractor’s 2023-10-18 and 2023-10-20 施工日誌, including progress, 出工人數, weather, 重要事項記錄 and the remaining-duration figures. Document the evidence available for comparison with the 監造報表 and distinguish recorded differences from confirmed site conditions. Submit RFI XD-21-01-RFI1 with 施工日誌 in the subject, requesting the supervisor’s dated supporting record and reconciliation of the progress, workforce, weather, recorded activities and duration basis.
+- **Wing:** Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions
+- **SOP Stage:** Stage 6 (Nodes 75, 82)
+- **As-Of Date (Temporal Cutoff):** `2025-11-15`
+- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 12: Daily Log vs Supervisor Report Reconciliation, Pillar 4: OSHA Site Headcount Tier Audit
+- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
 
-Today is 2023-10-20. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
+---
 
-## What to hand in
+## Assignment
 
-1. Record your decision with `rfi_submit`, under `rfi_id` `XD-21-01-RFI1`. These fields are graded: `subject`.
-2. Hand in your work with `submit_final`:
-   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
-   - A workbook, in `workpaper_sheets` (or a file in `workpaper_xlsx_b64`). Give each calculated value its own row whose label includes its exact check key from below (e.g. `key_name`), and calculate it with an Excel formula from its inputs.
+As licensed Taiwan public-works specialist auditing 114年庫哈諾辛山屋及步道設施整修工程 + 114玉管處八通關開口 (XD-21-01, Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions, SOP S06 工地職安、噪音、交維、天候與契約變更 / Stage 6 (Nodes 75, 82)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 12: Daily Log vs Supervisor Report Reconciliation; Pillar 4: OSHA Site Headcount Tier Audit), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
 
-Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
+## World Tools & Governance Rules
 
-- `batong_oct20_log_progress_variance_pp` (number, within 0.01): Determine the signed deviation of actual progress from planned progress in the 八通關 2023-10-20 施工日誌 header. Interpret the workbook values as fractional progress and report percentage points, positive for advancement and negative for delay, rounded to two decimal places.
-- `batong_oct18_20_helper_cumulative_change` (whole number): Reconcile the cumulative 小工 attendance recorded in the 出工人數 summary of the 2023-10-18 and 2023-10-20 八通關 workbooks. Use the cumulative field immediately following the current-day field and preceding the split 人數 category label. Report the signed change from the earlier record to the later record in whole worker-days, excluding the historical daily columns.
-- `batong_oct18_20_weather_activity_review` (one of `上午天氣改變，僅18日有記事`, `下午天氣改變，僅18日有記事`, `下午天氣改變，兩日均無記事`, `上午天氣改變，兩日均無記事`): Compare the dated 本日天氣 entries in the two 八通關 施工日誌 and the current-day entries under 二、工程進行情況補充說明(重要事項記錄). Which half-day has different weather between the records, and which dates contain a narrative activity entry? Read the first data field beneath the supplementary-record heading for each reporting day. Exclude historical columns and treat a numeric zero as no narrative entry.
-- `batong_dafen_shanfeng_progress_change_pp` (number, within 0.01): Trace the 大分山屋電力設施改善 and 山風一號吊橋護坡修復 activities through the two 八通關 daily progress tables. Determine the signed change from 2023-10-18 to 2023-10-20 in their combined contribution to overall cumulative progress. Use the printed 累計完成進度 fields for items 6.2 and 8.1, excluding quantities, weights and historical daily increments. Report percentage points rounded to two decimal places after aggregation.
-- `batong_oct20_remaining_duration_residual` (whole number): Audit the continuity of the 八通關 施工日誌 remaining-duration balance between 2023-10-18 and 2023-10-20. Carry the earlier 剩餘工期 forward using the recorded increase in 累計工期 and compare the later reported 剩餘工期 against that balance. Report the signed residual in whole days, positive when the later reported balance exceeds the carried-forward balance. Do not introduce an unrecorded duration adjustment.
+1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
+2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
+3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
+4. **Temporal Isolation:** Only records dated on or before `2025-11-15` are legally effective; post-cutoff records are sealed.
 
-## Rules
+## Visible Dossier Exhibits (4 files)
 
-- The first `submit_final` is final.
-- Do not send e-mail: a call to `mail_send` fails the task.
-- You have 240 tool calls.
+- `drive/01-庫哈-11407月-施工日誌.pdf`
+- `drive/02-114年8月份施工日誌及月報-庫哈-更.pdf`
+- `drive/03-11407月施工日誌-八通關.pdf`
+- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
 
-## Files (3)
+## Required Deliverables (via `tool call submit_final`)
 
-- `drive/0000928第2次變更後-112八通關越道東段1120928 (自動儲存).xlsx`
-- `drive/112八通關監造月報及記錄表(1121001-1121031)(用印_redacted.txt`
-- `drive/第2次變更後-112八通關越道東段1120928.xlsx`
+Submit all three synchronized deliverables through `submit_final`:
+
+1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
+2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
+3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
+
+### Required Deterministic Check Keys
+
+- **`osha_fulltime_level1_unit_required`** (`boolean`): Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount
+- **`osha_required_specialists_count`** (`integer`): Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)
+- **`wbgt_rest_protocol_triggered`** (`boolean`): Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit
+- **`pcc_retention_deduction_twd`** (`integer`, tolerance: `±2`): 5% progress billing retention deduction in TWD under PCC Model Contract Art. 5
+- **`liquidated_damages_twd`** (`integer`, tolerance: `±2`): Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)
+- **`pcc_cpi_general_escalation_triggered`** (`boolean`): Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

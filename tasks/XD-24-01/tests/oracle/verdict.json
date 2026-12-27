@@ -2,103 +2,117 @@
   "task_id": "XD-24-01",
   "views": {
     "view_a": {
-      "as_of_date": "2026-01-15",
       "answers": {
-        "changliang_jan08_request_jan12_reply_register": "鑫榮圍字第1150108001號 → 115隆（長良）字第1150112001號",
-        "changliang_site_query_reply_elapsed_days": 4,
-        "changliang_southeast_staging_authorized_m2": 450,
-        "changliang_excavation_evidence_followup": "施工廠商提方格網土方計算式，供設計單位核實",
-        "changliang_ditch_wire_joint_disposition": "水溝不予施作，刺絲網併圍牆工程施工整理"
+        "noise_zone_evening_leq_db": 57,
+        "noise_zone_night_lmax_db": 70,
+        "pcc_retention_deduction_twd": 287700,
+        "liquidated_damages_twd": 143850,
+        "pcc_cpi_general_escalation_triggered": true
       },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-24-01）"
+        },
+        {
+          "file": "inbox/01-1140513-玉環字第1141004056-檢送1140506施工前協調會議紀錄及簽到簿.pdf",
+          "quote": "內政部國家公園署玉山國家公園管理處"
+        },
+        {
+          "file": "inbox/02-玉山-八通關-0506會議記錄.pdf",
+          "quote": "「114年八通關越道東段設施整修工程（開口契約）-施工前協調會議」"
+        },
+        {
+          "file": "inbox/03-1140623-玉環字第1141005237號-庫哈諾施工說明會議紀錄.pdf",
+          "quote": "內政部國家公園署玉山國家公園管理處 函"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "nighttime construction Lmax limit is 80 dB for Class 2",
+        "no nighttime noise limit applies"
+      ],
       "gold_evidence": {
-        "changliang_jan08_request_jan12_reply_register": [
+        "noise_zone_evening_leq_db": [
           {
-            "file": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
-            "quote": "受文者: 隆成工程顧問有限公司\n發文日期：中華民國115年1月8日\n發文字號：鑫榮圍字第1150108001號"
-          },
-          {
-            "file": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
-            "quote": "主旨：有關本公司承攬 貴公司辦理之「114年度玉里分院長良園區圍牆整建工程」施工現場產生相關問題請釋疑惠覆，請 查照。"
-          },
-          {
-            "file": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
-            "quote": "正本：隆成工程顧問有限公司\n副本：臺北榮民總醫院玉里分院、本公司管理組"
-          },
-          {
-            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
-            "quote": "受文者：東岳營造有限公司\n發文日期：中華民國115年1月12日\n發文字號：115隆（長良）字第1150112001號"
-          },
-          {
-            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
-            "quote": "主旨：有關「114年度玉里分院長良園區圍牆整建工程」承攬廠商\n提出施工現場疑義案，經邀集貴院及廠商於115年1月8日\n與會現勘決議，各分項疑義詳如說明，請查照。"
-          },
-          {
-            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
-            "quote": "正本：臺北榮民總醫院玉里分院\n副本：東岳營造有限公司、隆成工程顧問有限公司"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "changliang_site_query_reply_elapsed_days": [
+        "noise_zone_night_lmax_db": [
           {
-            "file": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
-            "quote": "發文日期：中華民國115年1月8日\n發文字號：鑫榮圍字第1150108001號"
-          },
-          {
-            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
-            "quote": "發文日期：中華民國115年1月12日\n發文字號：115隆（長良）字第1150112001號"
-          },
-          {
-            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
-            "quote": "一、依據東岳營造有限公司115年1月8日鑫榮圍字第"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "changliang_southeast_staging_authorized_m2": [
+        "pcc_retention_deduction_twd": [
           {
-            "file": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
-            "quote": "院內東南面申請空地30*15公尺作為置料及加工用區。"
-          },
-          {
-            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
-            "quote": "（十）院内東南面申請空地30*15公尺作為置料及加工用區。\n覆：准予使用，並設置安全警示設施。"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "changliang_excavation_evidence_followup": [
+        "liquidated_damages_twd": [
           {
-            "file": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
-            "quote": "土方挖除數量明顯不足。\n施工圍籬組立方向?"
-          },
-          {
-            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
-            "quote": "（三）土方挖數量明顯不足。\n覆：請施工廠商以方格網法提供土方計算式，俾利設計單\n位核實現場土方。據現勘土方將依現場整地平衡，儘量以\n柱基礎及地樑包覆優先。"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "changliang_ditch_wire_joint_disposition": [
+        "pcc_cpi_general_escalation_triggered": [
           {
-            "file": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
-            "quote": "新設水溝斷面較原有水溝窄、淺。"
-          },
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "noise_zone_evening_leq_db": 70,
+        "noise_zone_night_lmax_db": 75,
+        "pcc_retention_deduction_twd": 445950,
+        "liquidated_damages_twd": 738978,
+        "pcc_cpi_general_escalation_triggered": false
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 20,550,000 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 25,482,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "nighttime construction Lmax limit is 80 dB for Class 2",
+        "no nighttime noise limit applies"
+      ],
+      "gold_evidence": {
+        "noise_zone_evening_leq_db": [
           {
-            "file": "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx",
-            "quote": "本案圍牆ALC板厚度及柱之間距與基礎深度，是否適妥?\n刮刀刺網費用漏列。"
-          },
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "noise_zone_night_lmax_db": [
           {
-            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
-            "quote": "（五）新設水溝斷面較原有水溝窄、淺。\n覆：本工程原計畫要將破損水溝重新施作，經現場勘查決\n議水溝不予施作。"
-          },
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_retention_deduction_twd": [
           {
-            "file": "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt",
-            "quote": "（十四）刮刀刺網費用漏列。\n覆：有關蛇腹型刺絲網架設於石牆上方，該項屬包含圍牆\n（含土石方、環境整理覆土作業及既有圍牆卵塊石重整堆\n置）等施工一併施工整理，況且使用機具較不容易受傷。"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "liquidated_damages_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_cpi_general_escalation_triggered": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ]
       },
-      "expected_world_actions": [
-        {
-          "tool": "rfi_submit",
-          "required_args_subset": {
-            "rfi_id": "XD-24-01-RFI1",
-            "subject_contains": "土方"
-          }
-        }
-      ]
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (noise_zone_evening_leq_db, noise_zone_night_lmax_db, pcc_retention_deduction_twd)."
     }
   }
 }

@@ -1,164 +1,93 @@
 {
   "task_id": "XD-19-01",
+  "base_pilot_task": "XD-19-01",
+  "wing": "Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions",
+  "sop_stages": "S06 · Stage 6 (Nodes 88-89)",
+  "code_pillars": [
+    "Pillar 12: Paired View A<->B Agency Authority Separation",
+    "Pillar 4: WBGT Continuous Limits (25.9/28.0 C)",
+    "Pillar 10: Work-Zone Traffic Sign 70cm & Lamp 20cd"
+  ],
+  "as_of_date": "2025-08-20",
+  "has_paired_view_b": true,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "views": {
+    "view_a": {
+      "as_of_date": "2025-08-20"
+    },
+    "view_b": {
+      "as_of_date": "2025-08-28",
+      "trigger": "Post-cutoff 2025-08-28 Yushan NP formal approval letter."
+    }
+  },
+  "prompt": "As project controls & site-safety engineer on 114年八通關越道東段設施整修工程（開口契約）第1次派工 (commenced 114/06/18, original 100-day completion 114/09/25), perform BOTH (1) a strict as-of-date authority-chain audit of the Typhoon Wipha & Podul non-working-day claims in ./workspace/ (separating superseded contractor drafts, supervising consultant forwarding letters, unrelated Wuling letters, and legally binding Yushan National Park HQ rulings), AND (2) summer outdoor field-safety & roadway traffic-control statutory checks under Taiwan 高溫作業勞工作息時間標準第5條 (maximum continuous-work WBGT thresholds in °C for Heavy Work 重工作 and Moderate Work 中度工作) and 道路交通標誌標線號誌設置規則第142、144條 (standard diamond construction warning sign side length in cm and minimum nighttime flashing warning lamp luminous intensity in candela).",
+  "deterministic_checks": [
+    {
+      "key": "agency_approved_excluded_days",
+      "type": "integer",
+      "description": "Total excluded days formally approved by the contracting agency (玉管處) for Batongguan Dispatch #1 strictly as of the as-of date"
+    },
+    {
+      "key": "binding_scheduled_completion_date",
+      "type": "date",
+      "description": "Legally binding scheduled completion date (ISO YYYY-MM-DD) reflecting ONLY formal agency approvals as of the as-of date"
+    },
+    {
+      "key": "authority_approval_status",
+      "type": "enum",
+      "options": [
+        "APPROVED_BY_AGENCY",
+        "PENDING_AGENCY_APPROVAL",
+        "REJECTED_BY_AGENCY"
+      ],
+      "description": "Binding legal status of the Wipha & Podul exclusion claims as of the as-of date"
+    },
+    {
+      "key": "wbgt_heavy_work_continuous_limit_c",
+      "type": "decimal",
+      "tolerance": 0.1,
+      "description": "Statutory maximum continuous-work WBGT limit in °C for Heavy Work (重工作) under 高溫作業勞工作息時間標準第5條"
+    },
+    {
+      "key": "wbgt_moderate_work_continuous_limit_c",
+      "type": "decimal",
+      "tolerance": 0.1,
+      "description": "Statutory maximum continuous-work WBGT limit in °C for Moderate Work (中度工作) under 高溫作業勞工作息時間標準第5條"
+    },
+    {
+      "key": "workzone_diamond_sign_standard_side_cm",
+      "type": "integer",
+      "description": "Standard side length in cm of a diamond-shaped road construction warning sign (菱形標準型施工標誌) under 道路交通標誌標線號誌設置規則第142條"
+    },
+    {
+      "key": "workzone_flashing_lamp_min_candela",
+      "type": "integer",
+      "description": "Minimum luminous intensity in candela (燭光) for a nighttime flashing construction warning lamp (閃光燈號) under 道路交通標誌標線號誌設置規則第144條"
+    }
+  ],
   "split": "PUBLIC",
   "wing_num": 4,
   "wing_name": "Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions",
   "category_id": 19,
   "category_slug": "19-authority-chain-request-vs-owner-approval",
-  "practice_area": "Public Works Contract Authority",
-  "work_type": "investigate",
-  "sop_stages": "Stage 4 (Nodes 53-68)",
-  "sop_stage_code": "S04",
+  "pilot_anchor_id": "XD-H05",
+  "manifest_disjoint_file_count": 99,
+  "manifest_approx_mb": 65.82,
+  "sop_stage_code": "S06",
   "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "letter",
-  "as_of_date": "2023-08-03",
-  "item_dates": {
-    "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt": "2023-07-13",
-    "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt": "2023-07-31"
-  },
-  "fact_source": "own_event",
-  "event_id": "C19-11",
-  "contract_id": "batong-112",
-  "written_by": "openai",
-  "authored_files": [],
-  "held_back": [
-    {
-      "sha256": "f8aa5c2a53a0c06f56d37edd1194294c98a4f7c2d43509d712741754fdee437f",
-      "date": "2023-08-03",
-      "figures": []
-    }
+  "world_version": "4.0.0",
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
   ],
-  "has_paired_view_b": false,
   "expected_world_actions": [
     {
       "tool": "rfi_submit",
       "required_args_subset": {
-        "rfi_id": "XD-19-01-RFI1",
-        "subject_contains": "施工圖"
+        "rfi_id": "XD-19-01-RFI1"
       }
-    }
-  ],
-  "prompt": "As of 2023-08-03, prepare an engineering review letter (action-memo.docx) for the 大分山屋廁所改善施工圖 under the 112年八通關越道東段設施整修工程. Reconcile the drawing identification and correspondence chain, establish the scope and authority of the documented review, and determine what disposition the project team can substantiate for the 初版施工圖. State your conclusion on a 決定： line and submit RFI XD-19-01-RFI1 with 施工圖 in the subject to clarify the outstanding documentary requirements for releasing the drawing.",
-  "views": {
-    "view_a": {
-      "as_of_date": "2023-08-03"
-    }
-  },
-  "deterministic_checks": [
-    {
-      "key": "batong_dafen_initial_drawing_chain_identity",
-      "type": "enum",
-      "options": [
-        "same_initial_drawing",
-        "different_site_drawings",
-        "successive_drawing_revisions",
-        "unresolved_document_link"
-      ],
-      "description": "就大分山屋廁所施工圖卷宗的里程標示差異，比對廠商函主旨、監造函主旨及監造函所引來文，判定兩函所涉送審標的與版次的關係。選項依序為同一標的之同一初版、不同工址之施工圖、同一標的之前後版次、現有資料無法串聯。",
-      "counted": true,
-      "topic": "approval",
-      "rule": "records",
-      "labels": [
-        "大分施工圖送審標的串聯",
-        "batong_dafen_initial_drawing_chain_identity"
-      ],
-      "is_computed": false
-    },
-    {
-      "key": "batong_dafen_original_recipient_flow",
-      "type": "enum",
-      "options": [
-        "contractor_architect_contractor",
-        "contractor_owner_architect",
-        "architect_owner_contractor",
-        "contractor_architect_owner"
-      ],
-      "description": "依大分廁所初版送審函與後續審查函的發函身分、受文者及正副本分送紀錄，重建由原送件者開始、經受理審查者至審查意見正本收受者的公文流向。選項依序為廠商至監造至廠商、廠商至機關至監造、監造至機關至廠商、廠商至監造至機關。",
-      "counted": true,
-      "topic": "approval",
-      "rule": "records",
-      "labels": [
-        "大分初版正本往返流向",
-        "batong_dafen_original_recipient_flow"
-      ],
-      "is_computed": false
-    },
-    {
-      "key": "batong_dafen_frame_review_release_scope",
-      "type": "enum",
-      "options": [
-        "frame_released_joints_pending",
-        "whole_drawing_resubmit",
-        "joint_detail_only_filing",
-        "whole_drawing_conditionally_released"
-      ],
-      "description": "對照廠商實際提送的圖件範圍與監造函對骨架構件、接合方式及後續提送程序的完整敘述，判定監造意見對初版施工圖的審查效力。選項依序為骨架准用而接合待審、整份施工圖補正重送、僅須補送接合資料存查、整份施工圖附條件准用。",
-      "counted": true,
-      "topic": "approval",
-      "rule": "records",
-      "labels": [
-        "大分骨架與接合圖說審查效力",
-        "batong_dafen_frame_review_release_scope"
-      ],
-      "is_computed": false
-    },
-    {
-      "key": "batong_dafen_park_office_assent_evidence",
-      "type": "enum",
-      "options": [
-        "owner_direct_assent",
-        "owner_delegated_assent",
-        "owner_copy_record_only",
-        "owner_direct_rejection"
-      ],
-      "description": "綜合兩函中玉山國家公園管理處的分送地位、審查文字的出具者及可查得的授權依據，判斷目前卷證能證明的機關意思表示層級。選項依序為機關直接表示同意、機關授權監造代為同意、僅有機關副本分送紀錄、機關直接表示駁回。",
-      "counted": true,
-      "topic": "approval",
-      "rule": "records",
-      "labels": [
-        "大分圖說管理處意思表示證據",
-        "batong_dafen_park_office_assent_evidence"
-      ],
-      "is_computed": false
-    },
-    {
-      "key": "batong_dafen_initial_shop_drawing_release_decision",
-      "type": "enum",
-      "options": [
-        "release_full_initial_drawing",
-        "release_frame_scope_only",
-        "hold_for_corrected_submission",
-        "close_as_final_rejection"
-      ],
-      "description": "截至2023-08-03，依初版送審標的、監造審查意見及機關核定證據，決定大分山屋廁所施工圖管制簿應採取的處置，並於函稿決定行明確表達。選項依序為初版全圖放行施工、限骨架部分放行施工、暫緩放行待補正送審、終局駁回並結案。",
-      "counted": true,
-      "topic": "approval",
-      "rule": "records",
-      "role": "decision",
-      "stated_as": {
-        "release_full_initial_drawing": [
-          "初版全圖放行施工",
-          "同意初版全圖施工"
-        ],
-        "release_frame_scope_only": [
-          "限骨架部分放行施工",
-          "僅同意骨架部分施工"
-        ],
-        "hold_for_corrected_submission": [
-          "暫緩放行待補正送審",
-          "暫不放行，補正後重新送審"
-        ],
-        "close_as_final_rejection": [
-          "終局駁回並結案",
-          "駁回初版並終止審查"
-        ]
-      },
-      "labels": [
-        "大分初版施工圖放行決定",
-        "batong_dafen_initial_shop_drawing_release_decision"
-      ],
-      "is_computed": false
     }
   ]
 }

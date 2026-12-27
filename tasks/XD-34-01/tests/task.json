@@ -5,143 +5,54 @@
   "wing_name": "Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control",
   "category_id": 34,
   "category_slug": "34-mill-cert-taft-lab-test-and-cns-compliance",
-  "practice_area": "Materials Testing & CNS Standards",
-  "work_type": "audit",
-  "sop_stages": "Stage 6 (Nodes 85-96)",
-  "sop_stage_code": "S06",
-  "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "workbook",
-  "as_of_date": "2026-05-22",
-  "item_dates": {
-    "drive/1150113 北總玉醫秘字第1150000051號 114年度玉里分院長良園區圍牆整建工程 鋼筋材料核定_redacted.txt": "2026-01-13",
-    "drive/1150303-長良-佳暐-鋼筋試驗_redacted.txt": "2026-03-04",
-    "drive/1150305-長良-佳暐-鋼筋試驗_redacted.txt": "2026-03-10"
-  },
-  "fact_source": "own_event",
-  "event_id": "C34-05",
-  "contract_id": "changliang-wall",
-  "written_by": "google",
-  "authored_files": [],
-  "held_back": [
-    {
-      "sha256": "3a9f2f754d1d03931d6fbf3488238609821a6cc5babe87e6f5f1bec435de9ee6",
-      "date": "2026-05-22",
-      "figures": []
-    }
+  "sop_stages": "Stage 6 (Nodes 78)",
+  "sop_stage_code": "S05",
+  "code_pillars": [
+    "Pillar 3: PCC 03310 (100 m3/set, f'c - 35 kgf/cm2)",
+    "Pillar 3: CNS 560 Rebar Tensile/Bend Compliance"
   ],
-  "has_paired_view_b": false,
+  "pilot_anchor_reference": "XD-H08",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
   "expected_world_actions": [
     {
       "tool": "submittal_disposition_set",
       "required_args_subset": {
-        "submittal_id": "XD-34-01-SUB1",
-        "disposition": "APPROVE",
-        "statutory_basis_contains": "CNS 560"
+        "submittal_id": "XD-34-01-SUB1"
       }
     }
   ],
-  "prompt": "As of 2026-05-22, you are the senior civil engineer reviewing reinforcing bar material test submittal XD-34-01-SUB1 for the Changliang Campus Perimeter Wall Renovation Project (114年度玉里分院長良園區圍牆整建工程, Contract No. YL1141029C) on behalf of Taipei Veterans General Hospital Yuli Branch (臺北榮民總醫院玉里分院) and supervision firm Longcheng Engineering Consultants (隆成工程顧問有限公司). The supplier Shyeh Sheng Fuat Steel & Iron Works (協勝發鋼鐵廠股份有限公司, supplied via 仟吉鐵材有限公司) was previously approved with three quality test certificates (品質證明書) and non-radiation certificates under letter 北總玉醫秘字第1150000051號, and two March 2026 TAF-accredited laboratory test reports (Nos. 2601882 and 2601941, tested to CNS 560:2018 by 佳暐實業有限公司工程材料實驗室, TAF 2641) have now been submitted with a laboratory note declining to issue a statement of conformity (不具符合性聲明). Reconcile the approved mill certificate total tonnage, verify directly the measured mechanical test results for both D16 SD280W and D10 SD280 specimens against the CNS 560:2018 specification limits in your workpaper, and record the formal submittal disposition (APPROVE, REJECT, or HOLD_FOR_RETEST) for submittal XD-34-01-SUB1 citing the governing standard.",
+  "manifest_disjoint_file_count": 15,
+  "manifest_approx_mb": 6.24,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 已完工 (XD-34-01, Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control, SOP S05 施工執行與三級品管人員配置 / Stage 6 (Nodes 78)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 3: PCC 03310 (100 m3/set, f'c - 35 kgf/cm2); Pillar 3: CNS 560 Rebar Tensile/Bend Compliance), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
   "views": {
     "view_a": {
-      "as_of_date": "2026-05-22"
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (pcc03310_required_concrete_test_sets, pcc03310_min_single_set_strength_kgf_cm2)."
     }
   },
   "deterministic_checks": [
     {
-      "key": "changliang_mill_cert_total_tonnage",
-      "type": "decimal",
-      "tolerance": 0.01,
-      "description": "Combined total reinforcing bar weight (in metric tons, TON, rounded to 2 decimal places) across all three Shyeh Sheng Fuat (協勝發鋼鐵廠) quality test certificates (品質證明書 Nos. 251114D0032, 251218D0022, and 251113D0049) approved under letter 北總玉醫秘字第1150000051號.",
-      "counted": true,
-      "topic": "lab_tests",
-      "rule": "records",
-      "labels": [
-        "出廠品質證明書總重量(TON)",
-        "changliang_mill_cert_total_tonnage"
-      ],
-      "is_computed": true
-    },
-    {
-      "key": "d16_sd280w_yield_upper_margin_n_mm2",
+      "key": "pcc03310_required_concrete_test_sets",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Remaining margin below the CNS 560:2018 upper yield strength limit (in N/mm², exact integer) for the tested D16 SD280W rebar specimen in TAF lab report No. 2601882, computed as the upper yield limit minus the measured yield point (降伏點規範上限減試驗值).",
-      "counted": true,
-      "topic": "lab_tests",
-      "rule": "records",
-      "labels": [
-        "D16 SD280W降伏點距規範上限餘裕(N/mm2)",
-        "d16_sd280w_yield_upper_margin_n_mm2"
-      ],
-      "is_computed": true
+      "description": "Required 28-day concrete cylinder test sets under PCC Chapter 03310 for the daily placement volume"
     },
     {
-      "key": "d10_sd280_tensile_excess_n_mm2",
+      "key": "pcc03310_min_single_set_strength_kgf_cm2",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Margin by which the measured tensile strength exceeds the CNS 560:2018 minimum requirement (in N/mm², exact integer) for the tested D10 SD280 rebar specimen in TAF lab report No. 2601941, computed as the measured tensile strength minus the minimum limit (抗拉強度試驗值減規範下限).",
-      "counted": true,
-      "topic": "lab_tests",
-      "rule": "records",
-      "labels": [
-        "D10 SD280抗拉強度超出規範下限值(N/mm2)",
-        "d10_sd280_tensile_excess_n_mm2"
-      ],
-      "is_computed": true
-    },
-    {
-      "key": "d16_sd280w_elongation_surplus_pct",
-      "type": "integer",
-      "tolerance": 0,
-      "description": "Margin by which the measured elongation exceeds the CNS 560:2018 minimum requirement (in percentage points, exact integer) for the tested D16 SD280W rebar specimen in TAF lab report No. 2601882, computed as measured elongation minus minimum specification elongation (伸長率試驗值減規範下限).",
-      "counted": true,
-      "topic": "lab_tests",
-      "rule": "records",
-      "labels": [
-        "D16 SD280W伸長率超出規範下限(百分點)",
-        "d16_sd280w_elongation_surplus_pct"
-      ],
-      "is_computed": true
-    },
-    {
-      "key": "changliang_rebar_test_submittal_disposition",
-      "type": "enum",
-      "tolerance": 0,
-      "options": [
-        "APPROVE",
-        "REJECT",
-        "HOLD_FOR_RETEST"
-      ],
-      "description": "Formal engineering disposition for rebar test report submittal XD-34-01-SUB1 (Reports No. 2601882 and No. 2601941) after verifying all measured physical, mechanical, and bend test parameters against CNS 560:2018 and accounting for the TAF laboratory's non-conformity-statement footnote.",
-      "counted": true,
-      "topic": "lab_tests",
-      "rule": "records",
-      "role": "decision",
-      "stated_as": {
-        "APPROVE": [
-          "同意備查",
-          "審查合格",
-          "符合CNS 560規範同意核定",
-          "APPROVE"
-        ],
-        "REJECT": [
-          "退件",
-          "不合格",
-          "不予核定",
-          "REJECT"
-        ],
-        "HOLD_FOR_RETEST": [
-          "暫緩核定並辦理複驗",
-          "保留待複驗",
-          "HOLD_FOR_RETEST"
-        ]
-      },
-      "labels": [
-        "鋼筋試驗報告送審審查處置",
-        "changliang_rebar_test_submittal_disposition"
-      ],
-      "is_computed": false
+      "description": "Minimum acceptable single-set 28-day compressive strength (f'c - 35 kgf/cm2) under PCC Chapter 03310"
     }
   ]
 }

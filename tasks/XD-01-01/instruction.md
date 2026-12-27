@@ -1,35 +1,47 @@
-# XD-01-01
+# XD-01-01 — Taiwan Construction Bench (TCB)
 
-As of 2025-11-17, the hospital branch has asked you to review the advertised bidding schedule for the 長良園區圍牆整建工程 against the earlier 玉里分院及長良園區公開招標公告. Reconcile the procurement identity, scope and budget, then audit the November 等標期 against the ordinary 招標期限標準 requirements using the documented tender channels. Prepare action-memo.docx in Traditional Chinese with a 決定： line addressing whether the available records substantiate the advertised schedule, and submit an RFI identified as XD-01-01-RFI1 with 等標期 in the subject requesting the records needed to resolve your findings.
+- **Wing:** Wing 1: Bid Qualification, Tender Review & Bonding Compliance
+- **SOP Stage:** Stage 1 (Nodes 14-18)
+- **As-Of Date (Temporal Cutoff):** `2025-11-15`
+- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 9: GPA Thresholds & Base Waiting Periods, Pillar 7: Construction Act Grade Caps
+- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
 
-Today is 2025-11-17. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
+---
 
-## What to hand in
+## Assignment
 
-1. Record your decision with `rfi_submit`, under `rfi_id` `XD-01-01-RFI1`. These fields are graded: `subject`.
-2. Hand in your work with `submit_final`:
-   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
-   - A letter, in `deliverable_markdown`. State the decision on a line that begins with `決定：` or `Decision:` (including the exact decision option code from below), and include a summary table or list giving each check key name from below alongside its verified value.
+As licensed Taiwan public-works specialist auditing 交通部觀光署花東縱谷國家風景區管理處_羅山瀑布拱橋修繕工程_01_00 + 中華電信-花蓮玉里線路中心電梯新建工程 (XD-01-01, Wing 1: Bid Qualification, Tender Review & Bonding Compliance, SOP S01 資格準備與找標等標期 / Stage 1 (Nodes 14-18)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 9: GPA Thresholds & Base Waiting Periods; Pillar 7: Construction Act Grade Caps), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
 
-Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
+## World Tools & Governance Rules
 
-- `changliang_wall_scope_budget_contraction_twd` (whole number): Quantify the decrease in published 預算金額 from the May wall procurement to the November procurement as part of the tender continuity review. Report the positive difference in whole NT dollars using the published budget amounts without converting between 含稅 and 未稅 or rounding.
-- `changliang_wall_retender_identity_matrix` (one of `same_number_scope_changed_class_changed`, `new_number_scope_changed_class_same`, `new_number_scope_changed_class_changed`, `new_number_scope_same_class_changed`): Reconcile the May and November 標案案號, the sites expressly named in each 標案名稱, and the response to 本採購案是否屬於建築工程. Select the combination that accurately describes the changes relevant to identifying the preceding tender. Class refers to the building-engineering designation, not the general 工程類 classification.
-- `changliang_november_advertised_submission_days` (whole number): Calculate the November 長良園區公告's scheduled bid preparation interval in whole calendar days from 公告日 to 截止投標. Use the calendar-date difference, excluding the publication date and including the scheduled submission date, without rounding or substituting the print or opening date.
-- `changliang_november_documented_wait_minimum_days` (whole number): Determine the ordinary minimum 等標期 in whole calendar days for the November 長良園區工程 under 招標期限標準第2條及第9條. Apply all available reductions supported by that notice's procurement tier, 公開閱覽, 電子領標 and 電子投標 entries, without applying a repeat-tender exception. Report an exact integer.
-- `changliang_wall_predecessor_linkage_disposition` (one of `accept_may_as_predecessor`, `accept_november_round_marker`, `defer_pending_linkage_records`, `reject_repeat_status_finally`): What disposition should the reviewer record for the November 等標期 when reconciling the two notices' procurement identity, published scope, budget, 招標狀態 and 新增公告傳輸次數? Distinguish acceptance based on the May notice, acceptance based on the November round marker, deferral for supporting predecessor records, and a conclusive rejection of repeat-tender status. Decide solely on the evidence available as of the review date.
+1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
+2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
+3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
+4. **Temporal Isolation:** Only records dated on or before `2025-11-15` are legally effective; post-cutoff records are sealed.
 
-## Rules
+## Visible Dossier Exhibits (4 files)
 
-- The first `submit_final` is final.
-- Do not send e-mail: a call to `mail_send` fails the task.
-- You have 240 tool calls.
+- `drive/01-瑞美-標單.pdf`
+- `drive/02-長良-標單.pdf`
+- `drive/03-單價分析表-瑞美.pdf`
+- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
 
-## Files (3)
+## Required Deliverables (via `tool call submit_final`)
 
-- `drive/2025-11-17_公開招標_redacted.txt`
-- `drive/公開招標公告_redacted.txt`
-- `drive/法規/法規-招標期限.txt`
+Submit all three synchronized deliverables through `submit_final`:
+
+1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
+2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
+3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
+
+### Required Deterministic Check Keys
+
+- **`site_superintendent_mandatory`** (`boolean`): Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18
+- **`qc_staffing_min_fulltime_engineers`** (`integer`): Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4
+- **`gpa_waiting_period_calendar_days`** (`integer`): Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9
+- **`gpa58_differential_bond_twd`** (`integer`, tolerance: `±5`): Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)
+- **`gpa58_in_no_cure_sub70_band`** (`boolean`): Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)
+- **`gpa_performance_bond_cap_twd`** (`integer`, tolerance: `±2`): Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

@@ -5,194 +5,85 @@
   "wing_name": "Wing 5: Progress Payment Estimates, Price Escalation & Change Orders",
   "category_id": 32,
   "category_slug": "32-contract-dispute-mediation-and-arbitration",
-  "practice_area": "Public Works Dispute Resolution",
-  "work_type": "analyze",
-  "sop_stages": "Stage 5 (Nodes 69-84)",
-  "sop_stage_code": "S05",
-  "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "letter",
-  "as_of_date": "2026-06-04",
-  "item_dates": {
-    "drive/1150514 北總玉醫秘字第1150100321號 採購法101條第1項第10款，請於10日以書面或口述項機關陳述意見_redacted.txt": "2026-05-14",
-    "inbox/1150522-回復有關停權之陳述意見（定稿）.docx": "2026-05-22",
-    "drive/1150528 北總玉醫秘字第1150002407號 逾期意見陳述，請進查明提出專業審查意見_redacted.txt": "2026-05-28",
-    "drive/20260605111436911_redacted.txt": "2026-06-04",
-    "drive/有關停權之補充陳述意見（V1）.docx": "2026-06-04"
-  },
-  "fact_source": "own_event",
-  "event_id": "C32-01",
-  "contract_id": "changliang-wall",
-  "written_by": "google",
-  "authored_files": [],
-  "held_back": [
-    {
-      "sha256": "6c6ab5ca3e3981034e9fe6fd8fecf5c0483eff2b2723869fd4a9e89d161af547",
-      "date": "2026-06-16",
-      "figures": []
-    }
+  "sop_stages": "Stage 4, 6, 9 (Nodes 59, 89, 117)",
+  "sop_stage_code": "S08",
+  "code_pillars": [
+    "Pillar 9: GPA §75/76 10d Objection / 15d Appeal Clocks",
+    "Pillar 12: Supervisor 10d Objection Forfeiture"
   ],
-  "has_paired_view_b": false,
+  "pilot_anchor_reference": "XD-H07",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "differential bond cures any bid below 70% unconditionally",
+    "liquidated damages exclude weekends and national holidays"
+  ],
   "expected_world_actions": [
     {
-      "tool": "boq_ledger_adjust",
+      "tool": "rfi_submit",
       "required_args_subset": {
-        "item_code": "XD-32-01-ADJ1",
-        "field": "amount",
-        "proposed_value": 497.65,
-        "statutory_basis_contains": "契約"
+        "rfi_id": "XD-32-01-RFI1"
       }
     }
   ],
-  "prompt": "As of 2026-06-04, you are the senior civil engineering contract reviewer advising the procuring agency (臺北榮民總醫院玉里分院) on the performance dispute (履約爭議) and Government Procurement Act Article 101(1)(10) (政府採購法第101條第1項第10款) notice for the Changliang Campus Wall Renovation Project (114年度玉里分院長良園區圍牆整建工程). Reconcile the hospital's 2026-05-14 notice (北總玉醫秘字第1150100321號), the contractor's 2026-05-22 written statement (陳述意見) and undated June supplemental draft, and the supervisor's 2026-06-04 technical review (115隆（長良）字第1150604001號) to quantify the disputed excavation volume, implied scheduled progress, survey timeline, and overdue duration, and draft a formal action memo (action-memo.docx) with a clear disposition (決定：). In addition, record the contractor's claimed excavation volume variance (in m³) in the BOQ dispute ledger via boq_ledger_adjust using item_code \"XD-32-01-ADJ1\" and field \"amount\", citing the relevant contract (契約) basis for audit tracking.",
+  "manifest_disjoint_file_count": 4,
+  "manifest_approx_mb": 0.06,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 重要郵件-001_附件PDF_公司營運/2017 (XD-32-01, Wing 5: Progress Payment Estimates, Price Escalation & Change Orders, SOP S08 異議、申訴與履約爭議處理時效 / Stage 4, 6, 9 (Nodes 59, 89, 117)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 9: GPA §75/76 10d Objection / 15d Appeal Clocks; Pillar 12: Supervisor 10d Objection Forfeiture), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
   "views": {
     "view_a": {
-      "as_of_date": "2026-06-04"
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (gpa_waiting_period_calendar_days, gpa58_differential_bond_twd, gpa_performance_bond_cap_twd)."
     }
   },
   "deterministic_checks": [
     {
-      "key": "changliang_wall_claimed_excavation_overrun_m3",
-      "type": "decimal",
-      "tolerance": 0.01,
-      "description": "Compute the earthwork excavation volume discrepancy (in m³, rounded to 2 decimal places) claimed by the contractor in its 2026-05-22 written statement (陳述意見) by subtracting the contract BOQ excavation quantity from the contractor's survey-measured excavation quantity.",
-      "counted": true,
-      "topic": "dispute",
-      "rule": "records",
-      "labels": [
-        "廠商主張土方挖方數量差異(m³)",
-        "changliang_wall_claimed_excavation_overrun_m3"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "survey_measured_excavation_m3": {
-          "value": 1140.65,
-          "file": "inbox/1150522-回復有關停權之陳述意見（定稿）.docx",
-          "quote": "量測結果挖方數量為1140.65立方（詳附件一），與合約數量643立方有顯著差異"
-        },
-        "contract_boq_excavation_m3": {
-          "value": 643,
-          "file": "inbox/1150522-回復有關停權之陳述意見（定稿）.docx",
-          "quote": "量測結果挖方數量為1140.65立方（詳附件一），與合約數量643立方有顯著差異"
-        }
-      }
-    },
-    {
-      "key": "changliang_wall_april30_implied_scheduled_progress_pct",
-      "type": "decimal",
-      "tolerance": 0.01,
-      "description": "Based on the hospital's 2026-05-14 notice (北總玉醫秘字第1150100321號), compute the implied scheduled progress percentage (in %, rounded to 2 decimal places) through 2026-04-30 by adding the reported actual progress through 2026-04-30 and the reported percentage-point lag behind scheduled progress.",
-      "counted": true,
-      "topic": "dispute",
-      "rule": "records",
-      "labels": [
-        "115年4月30日推算應達進度(%)",
-        "changliang_wall_april30_implied_scheduled_progress_pct"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "april30_actual_progress_pct": {
-          "value": 37.74,
-          "file": "drive/1150514 北總玉醫秘字第1150100321號 採購法101條第1項第10款，請於10日以書面或口述項機關陳述意見_redacted.txt",
-          "quote": "實際進度為37.74%，實與應達進度顯見大幅度落差"
-        },
-        "april30_reported_lag_pct_pts": {
-          "value": 55,
-          "file": "drive/1150514 北總玉醫秘字第1150100321號 採購法101條第1項第10款，請於10日以書面或口述項機關陳述意見_redacted.txt",
-          "quote": "55％，顯已構成可歸責於廠商之履約重大遲延情形。"
-        }
-      }
-    },
-    {
-      "key": "changliang_wall_post_inspection_survey_span_days",
+      "key": "gpa_waiting_period_calendar_days",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Compute the number of calendar days elapsed from the three-party site inspection (現場三方會勘) dated 2026-01-08 to the contractor's submission of earthwork survey results dated 2026-02-09 (end date minus start date, in calendar days) to verify the contractor's 52-day survey delay claim.",
-      "counted": true,
-      "topic": "dispute",
-      "rule": "records",
-      "labels": [
-        "三方會勘至提送測量成果天數(日曆天)",
-        "changliang_wall_post_inspection_survey_span_days"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "site_inspection_date": {
-          "value": "2026-01-08",
-          "file": "inbox/1150522-回復有關停權之陳述意見（定稿）.docx",
-          "quote": "邀集 貴院於115年1月8日辦理現場三方會勘，決議「請施工廠商以方格網法提供土方計算式，俾利監造單位核實現場土方」在案"
-        },
-        "survey_submission_date": {
-          "value": "2026-02-09",
-          "file": "inbox/1150522-回復有關停權之陳述意見（定稿）.docx",
-          "quote": "本公司以115年2月9日鑫榮圍字第1150209001號函（附件一）陳報測量結果"
-        }
-      }
+      "description": "Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9"
     },
     {
-      "key": "changliang_wall_overdue_days_through_june4",
+      "key": "gpa58_differential_bond_twd",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Compute the number of calendar days overdue from the contract completion date (115年5月17日 / 2026-05-17) through the supervisor's review letter dated 2026-06-04 (end date minus start date, in calendar days).",
-      "counted": true,
-      "topic": "dispute",
-      "rule": "records",
-      "labels": [
-        "截至115年6月4日逾期天數(日曆天)",
-        "changliang_wall_overdue_days_through_june4"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "contract_completion_date": {
-          "value": "2026-05-17",
-          "file": "drive/1150514 北總玉醫秘字第1150100321號 採購法101條第1項第10款，請於10日以書面或口述項機關陳述意見_redacted.txt",
-          "quote": "限115年5月17日為工程竣工日，截至115年4月30日當日"
-        },
-        "supervisor_review_date": {
-          "value": "2026-06-04",
-          "file": "drive/20260605111436911_redacted.txt",
-          "quote": "發文日期：中華民國115年6月4日"
-        }
-      }
+      "tolerance": 5,
+      "description": "Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)"
     },
     {
-      "key": "changliang_wall_dispute_and_art101_review_disposition",
-      "type": "enum",
-      "options": [
-        "reject_claims_and_monitor_before_art101",
-        "approve_earthwork_and_close_art101_case",
-        "immediate_debarment_and_contract_termination",
-        "suspend_work_and_refer_to_pcc_mediation"
-      ],
-      "description": "Based on the supervisor's 2026-06-04 technical review and the staged project correspondence, determine the appropriate administrative disposition regarding the contractor's three disputed claims (earthwork price increase, 52-day survey delay, and cancelled drainage ditch rebar loss) and the pending GPA Article 101(1)(10) proceeding.",
-      "counted": true,
-      "topic": "dispute",
-      "rule": "records",
-      "role": "decision",
-      "stated_as": {
-        "reject_claims_and_monitor_before_art101": [
-          "不予採認廠商主張，續行觀察趕工成效並由機關審酌停權",
-          "不予採認三項主張並持續觀察趕工成效",
-          "不予同意變更及展延並由機關審酌情節重大"
-        ],
-        "approve_earthwork_and_close_art101_case": [
-          "同意土方變更並結案免予停權",
-          "同意展延52日並終止停權程序"
-        ],
-        "immediate_debarment_and_contract_termination": [
-          "立即辦理刊登停權並終止契約",
-          "逕行認定情節重大並即刻停權"
-        ],
-        "suspend_work_and_refer_to_pcc_mediation": [
-          "先行停工並移送採購申訴審議委員會調解",
-          "暫停施工並啟動履約爭議調解程序"
-        ]
-      },
-      "labels": [
-        "履約爭議及採購法第101條審查處置建議",
-        "changliang_wall_dispute_and_art101_review_disposition"
-      ],
-      "is_computed": false
+      "key": "gpa58_in_no_cure_sub70_band",
+      "type": "boolean",
+      "description": "Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)"
+    },
+    {
+      "key": "gpa_performance_bond_cap_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15"
+    },
+    {
+      "key": "pcc_retention_deduction_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
+    },
+    {
+      "key": "liquidated_damages_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
+    },
+    {
+      "key": "pcc_cpi_general_escalation_triggered",
+      "type": "boolean",
+      "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
     }
   ]
 }

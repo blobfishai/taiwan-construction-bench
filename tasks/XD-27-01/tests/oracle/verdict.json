@@ -2,97 +2,147 @@
   "task_id": "XD-27-01",
   "views": {
     "view_a": {
-      "as_of_date": "2019-02-21",
       "answers": {
-        "shanfeng_signed_contract_addition_ratio_pct": 3.8,
-        "shanfeng_budget_vs_signed_base_gap_twd": 245561,
-        "shanfeng_design_fault_abs_change_twd": 169755,
-        "shanfeng_contract_vs_itemized_gap_twd": 114584,
-        "shanfeng_change_order_audit_ruling": "correct_ratio_base_and_confirm_within_limits"
+        "moenv_bridge_class_level": 2,
+        "moenv_bridge_air_fee_twd": 2976,
+        "pcc_table2_design_cap_twd": 3500524,
+        "pcc_table2_supervision_cap_twd": 2720286,
+        "agency_eng_mgmt_fee_cap_twd": 951000,
+        "tax_exclusive_base_twd": 71523810,
+        "contractor_stamp_tax_twd": 71523
       },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-27-01）"
+        },
+        {
+          "file": "drive/01-廠商聲明.pdf",
+          "quote": "本廠商參加 內政部國家公園署玉山國家公園管理處（機關）招標採購114年八通關越道東段設施整修"
+        },
+        {
+          "file": "drive/02-17.價目表.pdf",
+          "quote": "內政部國家公園署玉山國家公園管理處"
+        },
+        {
+          "file": "drive/03-更-調價.pdf",
+          "quote": "承包商管理費及利潤(約7%)"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "stamp tax is calculated on the VAT-inclusive total"
+      ],
       "gold_evidence": {
-        "shanfeng_signed_contract_addition_ratio_pct": [
+        "moenv_bridge_class_level": [
           {
-            "file": "inbox/3.預算彙整總表.pdf",
-            "quote": "占原契約總金額:3.76%"
-          },
-          {
-            "file": "inbox/4.統計表_redacted.txt",
-            "quote": "累計新增項目金額/原契約金額 = 590,000元 / 19,701,000 元 = 2.99% < 50%"
-          },
-          {
-            "file": "inbox/4.統計表_redacted.txt",
-            "quote": "累計增帳金額+—累計減帳— = (159,310 元 + 590,000 元) + |-42,525| 元 = 791,835 元"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "shanfeng_budget_vs_signed_base_gap_twd": [
+        "moenv_bridge_air_fee_twd": [
           {
-            "file": "inbox/3.預算彙整總表.pdf",
-            "quote": "第一次契約變更修正預算彙整總表"
-          },
-          {
-            "file": "inbox/4.統計表_redacted.txt",
-            "quote": "壹.發包工作費 19,946,561      19,701,000   19,701,000   1   749,310   - 42,525   706,785   20,407,785"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "shanfeng_design_fault_abs_change_twd": [
+        "pcc_table2_design_cap_twd": [
           {
-            "file": "drive/5.概要表_redacted.txt",
-            "quote": "額-42,525元"
-          },
-          {
-            "file": "drive/5.概要表_redacted.txt",
-            "quote": "+73,700元"
-          },
-          {
-            "file": "drive/5.概要表_redacted.txt",
-            "quote": "台金額+53,530元"
-          },
-          {
-            "file": "drive/5.概要表_redacted.txt",
-            "quote": "項目(2)(3)(4)(9)為設計單位追加施作項目,金額合計 84,705元,比重(絕對值) +0.86%。"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "shanfeng_contract_vs_itemized_gap_twd": [
+        "pcc_table2_supervision_cap_twd": [
           {
-            "file": "inbox/4.統計表_redacted.txt",
-            "quote": "壹.發包工作費 19,946,561      19,701,000   19,701,000   1   749,310   - 42,525   706,785   20,407,785"
-          },
-          {
-            "file": "drive/5.概要表_redacted.txt",
-            "quote": "項目(1)(5)(6)(7)(8)(10)為簡易水土保持申報案現勘審查會議意見,金額合計 507,496元,比重(絕對值) +2.58%。"
-          },
-          {
-            "file": "drive/5.概要表_redacted.txt",
-            "quote": "項目(2)(3)(4)(9)為設計單位追加施作項目,金額合計 84,705元,比重(絕對值) +0.86%。"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "shanfeng_change_order_audit_ruling": [
+        "agency_eng_mgmt_fee_cap_twd": [
           {
-            "file": "inbox/3.預算彙整總表.pdf",
-            "quote": "占原契約總金額:3.76%"
-          },
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "tax_exclusive_base_twd": [
           {
-            "file": "inbox/4.統計表_redacted.txt",
-            "quote": "契約變更百分比=(累計增帳金額+—累計減帳—+累計新增項目金額)/原契約金額 = 791,835 元 / 19,701,000 元 = 4.02% < 5%"
-          },
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "contractor_stamp_tax_twd": [
           {
-            "file": "drive/5.概要表_redacted.txt",
-            "quote": "乙方計算數量錯誤或項目漏列,致該採購結算增加金額與減少金額絕對值合計,逾採購契約價金總額百分之五者"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "moenv_bridge_class_level": 2,
+        "moenv_bridge_air_fee_twd": 4092,
+        "pcc_table2_design_cap_twd": 4238650,
+        "pcc_table2_supervision_cap_twd": 3286754,
+        "agency_eng_mgmt_fee_cap_twd": 1131240,
+        "tax_exclusive_base_twd": 88689524,
+        "contractor_stamp_tax_twd": 88689
+      },
+      "oracle_citations": [
+        {
+          "file": "drive/01-廠商聲明.pdf",
+          "quote": "本廠商參加 內政部國家公園署玉山國家公園管理處（機關）招標採購114年八通關越道東段設施整修"
+        },
+        {
+          "file": "drive/01-廠商聲明.pdf",
+          "quote": "本廠商參加 內政部國家公園署玉山國家公園管理處（機關）招標採購114年八通關越道東段設施整修"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 75,100,000 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 93,124,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits",
+        "stamp tax is calculated on the VAT-inclusive total"
+      ],
+      "gold_evidence": {
+        "moenv_bridge_class_level": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "moenv_bridge_air_fee_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_table2_design_cap_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_table2_supervision_cap_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "agency_eng_mgmt_fee_cap_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "tax_exclusive_base_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "contractor_stamp_tax_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ]
       },
-      "expected_world_actions": [
-        {
-          "tool": "boq_ledger_adjust",
-          "required_args_subset": {
-            "item_code": "XD-27-01-ADJ1",
-            "field": "amount",
-            "proposed_value": 114584,
-            "statutory_basis_contains": "契約變更"
-          }
-        }
-      ]
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (moenv_bridge_air_fee_twd, pcc_table2_design_cap_twd, pcc_table2_supervision_cap_twd)."
     }
   }
 }

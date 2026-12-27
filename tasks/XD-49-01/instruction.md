@@ -1,37 +1,47 @@
-# XD-49-01
+# XD-49-01 — Taiwan Construction Bench (TCB)
 
-As of 2024-01-26, you are the senior civil engineer auditing the pre-issuance settlement package for the Yushan National Park project 112年八通關越道東段設施整修工程 (contract no. 玉工契字第112-d10號) before the agency issues the final settlement and acceptance certificate (結算驗收證明書). Reconcile the stamped settlement table (結算明細表), the revised completion report (工程竣工報告), the Dafen Hut (大分山屋) material-hauling milestone correspondence, and the agency deduction memo (扣款項目-沈.docx) to build workpaper.xlsx verifying the settlement increase, omitted-work and insurance reductions, VAT adjustment, and milestone liquidated-damages rate exposure. Submit RFI XD-49-01-RFI1 addressing the settlement (結算) reconciliation issues that require agency confirmation prior to certificate issuance.
+- **Wing:** Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout
+- **SOP Stage:** Stage 7-8 (Nodes 104-110)
+- **As-Of Date (Temporal Cutoff):** `2025-11-15`
+- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 9: GPA §58 80%/70% Low-Bid Guarantee Math, Pillar 8: Final Settlement Stamp Tax & Art. 29 Base
+- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
 
-Today is 2024-01-26. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
+---
 
-## What to hand in
+## Assignment
 
-1. Record your decision with `rfi_submit`, under `rfi_id` `XD-49-01-RFI1`. These fields are graded: `subject`.
-2. Hand in your work with `submit_final`:
-   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
-   - A workbook, in `workpaper_sheets` (or a file in `workpaper_xlsx_b64`). Give each calculated value its own row whose label includes its exact check key from below (e.g. `key_name`), and calculate it with an Excel formula from its inputs.
+As licensed Taiwan public-works specialist auditing 已完工 (XD-49-01, Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout, SOP S09 竣工確認、初驗、正式驗收與逾期違約金 / Stage 7-8 (Nodes 104-110)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 9: GPA §58 80%/70% Low-Bid Guarantee Math; Pillar 8: Final Settlement Stamp Tax & Art. 29 Base), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
 
-Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
+## World Tools & Governance Rules
 
-- `batong_net_settlement_increase_over_original_twd` (whole number): Net tax-inclusive (含稅) settlement increase (in TWD, exact integer) of the final settled total (結算結果 壹至陸合計) over the original contract price (契約金額) recorded in the 112年八通關越道東段設施整修工程 settlement table (結算明細表).
-- `batong_omitted_works_and_insurance_pretax_reduction_twd` (whole number): Total pre-tax (未稅) reduction (in TWD, positive exact integer) between the post-second-change contract subtotal (原契約（經第2次變更後） 壹至伍合計) and the settled pre-tax subtotal (結算結果 壹至伍合計) in 結算明細表, reflecting the two omitted Jiaxing (佳心駐在所) items (3.1 and 3.2), proportional indirect-fee adjustments (貳至肆), and the construction insurance (營造綜合保險, 伍) deduction.
-- `batong_settlement_vat_reduction_twd` (whole number): Reduction in 5% business tax (營業稅, item 陸) (in TWD, positive exact integer) from the post-second-change contract column (原契約（經第2次變更後）) to the settlement column (結算結果) in 結算明細表.
-- `batong_milestone_rate_conflict_penalty_gap_twd` (whole number): Absolute dollar gap (in TWD, exact integer) between the 15-day Dafen Hut (大分山屋(42.3k)) material-hauling milestone liquidated damages calculated on the original contract price (契約金額, 含稅) using the daily rate stated in agency letter 玉環字第1121010236號函 versus the daily rate recorded in the agency deduction memo 扣款項目-沈.docx.
-- `batong_settlement_deduction_audit_disposition` (one of `issue_certificate_as_drafted`, `hold_for_ld_rate_and_date_audit`, `waive_all_milestone_penalties`, `reject_settlement_boq_totals`): Recommended contract-administration disposition as of 2024-01-26 prior to issuing the final settlement and acceptance certificate (結算驗收證明書) for 112年八通關越道東段設施整修工程 after auditing 結算明細表, 工程竣工報告, the milestone correspondence, and 扣款項目-沈.docx.
+1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
+2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
+3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
+4. **Temporal Isolation:** Only records dated on or before `2025-11-15` are legally effective; post-cutoff records are sealed.
 
-## Rules
+## Visible Dossier Exhibits (4 files)
 
-- The first `submit_final` is final.
-- Do not send e-mail: a call to `mail_send` fails the task.
-- You have 240 tool calls.
+- `drive/01-結算驗收證明書-112八通關_final_2.pdf`
+- `drive/02-112八通關-結算數量表1.pdf`
+- `drive/03-結算驗收證明書-112八通關_final.pdf`
+- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
 
-## Files (5)
+## Required Deliverables (via `tool call submit_final`)
 
-- `drive/1121029-1121029001-大分山屋(42.3K)施工材料已於1121029全數搬運至施工現場_redacted.txt`
-- `drive/1121031-玉環字第1121010236號函-有關工程採購契約條款補充規定第五點變更事宜，詳如說明，請查照_redacted.txt`
-- `drive/1121218竣工報告-1121228修正.docx`
-- `drive/2024-01-26_112八通關-結算明細1130217(用印final_redacted.txt`
-- `drive/扣款項目-沈.docx`
+Submit all three synchronized deliverables through `submit_final`:
+
+1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
+2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
+3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
+
+### Required Deterministic Check Keys
+
+- **`tax_exclusive_base_twd`** (`integer`, tolerance: `±2`): Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD
+- **`contractor_stamp_tax_twd`** (`integer`, tolerance: `±2`): Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)
+- **`gpa_waiting_period_calendar_days`** (`integer`): Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9
+- **`gpa58_differential_bond_twd`** (`integer`, tolerance: `±5`): Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)
+- **`gpa58_in_no_cure_sub70_band`** (`boolean`): Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)
+- **`gpa_performance_bond_cap_twd`** (`integer`, tolerance: `±2`): Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

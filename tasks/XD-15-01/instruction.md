@@ -1,35 +1,45 @@
-# XD-15-01
+# XD-15-01 — Taiwan Construction Bench (TCB)
 
-As of 2018-12-22, prepare an engineering review letter (action-memo.docx) for the 山風一號吊橋 project concerning the #6植筋 at the damaged 東側橋台基座下格子梁擋土牆. Reconcile the field measurements with D-03 and D-06, quantify the depth deficiencies under each drawing, and assess the 監造查驗,施工自主檢查 and 植筋劑 evidence against the audit findings and site meeting minutes. Use only evidence available on the audit date, excluding the 改善對策及結果 and 完成日期 columns, and state your disposition on a 決定： line with supporting calculations and document references. Submit RFI XD-15-01-RFI1 with 植筋深度 in the subject, identifying the relevant drawing annotations and field measurements and requesting written direction on the applicable depth and treatment of installed bars.
+- **Wing:** Wing 3: Multimodal CAD / Engineering Drawing Takeoff & Code Compliance
+- **SOP Stage:** Stage 2-3 (Nodes 27, 32)
+- **As-Of Date (Temporal Cutoff):** `2025-11-15`
+- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 2: Building Tech Rules §17 Structural Loads, Pillar 7: §18(4) 25m Bridge Span Superintendent Trigger
+- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
 
-Today is 2018-12-22. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
+---
 
-## What to hand in
+## Assignment
 
-1. Record your decision with `rfi_submit`, under `rfi_id` `XD-15-01-RFI1`. These fields are graded: `subject`.
-2. Hand in your work with `submit_final`:
-   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
-   - A letter, in `deliverable_markdown`. State the decision on a line that begins with `決定：` or `Decision:` (including the exact decision option code from below), and include a summary table or list giving each check key name from below alongside its verified value.
+As licensed Taiwan public-works specialist auditing 1130813開標-武陵吊橋災後復建 + 已完工 (XD-15-01, Wing 3: Multimodal CAD / Engineering Drawing Takeoff & Code Compliance, SOP S04 開工前人員報備、保險與環保水保許可 / Stage 2-3 (Nodes 27, 32)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 2: Building Tech Rules §17 Structural Loads; Pillar 7: §18(4) 25m Bridge Span Superintendent Trigger), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
 
-Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
+## World Tools & Governance Rules
 
-- `shanfeng_east_wall_d03_total_shortfall_cm` (whole number): Using the D-03 depth recorded in the audit finding for the east abutment grid-beam retaining wall, what is the cumulative depth deficiency across the recorded #6植筋 measurements? Evaluate each measurement separately, without offsetting deficiencies by excess embedment elsewhere. Report exact whole centimetres.
-- `shanfeng_east_wall_d06_max_deficit_cm` (whole number): Against the D-06 #6植筋 depth cited by the audit, what is the greatest individual embedment deficiency among the field measurements at the damaged east abutment grid-beam wall? Report exact whole centimetres.
-- `shanfeng_grid_wall_inspection_gaps` (one of `監造僅缺計畫項目，承商缺自檢及申驗`, `監造僅缺現場查驗，承商缺自檢及申驗`, `監造缺計畫及查驗，承商僅缺分段申驗`, `監造缺計畫及查驗，承商缺自檢及申驗`): Which combination accurately reconciles the audit findings concerning the wall 植筋 quality-management standards and inspection forms in the 監造計畫, actual supervisory verification, contractor self-inspection documentation and staged inspection requests? Distinguish a planning omission from an execution or submission gap.
-- `shanfeng_adhesive_pullout_evidence_status` (one of `會議列待送審，查核建議辦理拉拔`, `會議列已備查，查核建議辦理拉拔`, `會議列待送審，查核確認拉拔完成`, `會議列已備查，查核確認拉拔完成`): What combined evidence status is supported by the fourth site meeting decision on 植筋劑 submission at the time of that meeting and the audit-day 建議 concerning adhesive pull-out testing at the east grid-beam retaining wall? Distinguish the meeting's material disposition from evidence of completed testing.
-- `shanfeng_d03_d06_wall_bar_disposition` (one of `全數列為不足，請監造依D-06改圖`, `部分列為不足，餘點依D-03認列`, `共通不足列改善，分歧點待監造釋疑`, `全數暫緩判定，待監造釋疑再列改善`): Which disposition should appear on the 決定： line for the installed east abutment wall bars as of the audit date? Reconcile the point-by-point results under both drawings with the audit's requested action and the contract drawing instructions governing inconsistent dimensions and authority to resolve them.
+1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
+2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
+3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
+4. **Temporal Isolation:** Only records dated on or before `2025-11-15` are legally effective; post-cutoff records are sealed.
 
-## Rules
+## Visible Dossier Exhibits (4 files)
 
-- The first `submit_final` is final.
-- Do not send e-mail: a call to `mail_send` fails the task.
-- You have 240 tool calls.
+- `drive/01-7.113年0403地震武陵吊橋災後復建工程-圖說.pdf`
+- `drive/02-08_圖說_羅山瀑布拱橋修繕工程.pdf`
+- `drive/03-37工程設計圖說_吊橋.pdf`
+- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
 
-## Files (3)
+## Required Deliverables (via `tool call submit_final`)
 
-- `drive/1071210-展收1071003527(附件)-山風一號-檢送11月4日第4次程施工協調及進度管考會議紀錄_redacted.txt`
-- `drive/44工程設計圖說_redacted.txt`
-- `drive/參考-20181222-工程施工查核改善對策及結果表-4--.docx`
+Submit all three synchronized deliverables through `submit_final`:
+
+1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
+2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
+3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
+
+### Required Deterministic Check Keys
+
+- **`building_assembly_total_live_load_kgf`** (`integer`): Total minimum statutory design live load (kgf) for the movable-seat assembly hall (area × 建築技術規則建築構造編§17 unit live load)
+- **`floor_impact_sound_compliant`** (`boolean`): Whether the reported slab ΔLw test meets 建築技術規則建築設計施工編§46-6 minimum impact-sound reduction over a >=15cm RC slab
+- **`site_superintendent_mandatory`** (`boolean`): Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18
+- **`qc_staffing_min_fulltime_engineers`** (`integer`): Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

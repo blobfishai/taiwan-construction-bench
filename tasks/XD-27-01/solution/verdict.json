@@ -1,33 +1,27 @@
 {
-  "shanfeng_signed_contract_addition_ratio_pct": 3.8,
-  "shanfeng_budget_vs_signed_base_gap_twd": 245561,
-  "shanfeng_design_fault_abs_change_twd": 169755,
-  "shanfeng_contract_vs_itemized_gap_twd": 114584,
-  "shanfeng_change_order_audit_ruling": "correct_ratio_base_and_confirm_within_limits",
+  "moenv_bridge_class_level": 2,
+  "moenv_bridge_air_fee_twd": 2976,
+  "pcc_table2_design_cap_twd": 3500524,
+  "pcc_table2_supervision_cap_twd": 2720286,
+  "agency_eng_mgmt_fee_cap_twd": 951000,
+  "tax_exclusive_base_twd": 71523810,
+  "contractor_stamp_tax_twd": 71523,
   "citations": [
     {
-      "file": "inbox/3.預算彙整總表.pdf",
-      "quote": "第一次契約變更修正預算彙整總表"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-27-01）"
     },
     {
-      "file": "inbox/3.預算彙整總表.pdf",
-      "quote": "工程名稱:107年度山風一號吊橋及周邊設施整修工程"
+      "file": "drive/01-廠商聲明.pdf",
+      "quote": "本廠商參加 內政部國家公園署玉山國家公園管理處（機關）招標採購114年八通關越道東段設施整修"
     },
     {
-      "file": "inbox/4.統計表_redacted.txt",
-      "quote": "契約變更百分比=(累計增帳金額+—累計減帳—+累計新增項目金額)/原契約金額 = 791,835 元 / 19,701,000 元 = 4.02% < 5%"
+      "file": "drive/02-17.價目表.pdf",
+      "quote": "內政部國家公園署玉山國家公園管理處"
     },
     {
-      "file": "drive/5.概要表_redacted.txt",
-      "quote": "項目(1)(5)(6)(7)(8)(10)為簡易水土保持申報案現勘審查會議意見,金額合計 507,496元,比重(絕對值) +2.58%。"
-    },
-    {
-      "file": "drive/5.概要表_redacted.txt",
-      "quote": "項目(2)(3)(4)(9)為設計單位追加施作項目,金額合計 84,705元,比重(絕對值) +0.86%。"
-    },
-    {
-      "file": "drive/5.概要表_redacted.txt",
-      "quote": "乙方計算數量錯誤或項目漏列,致該採購結算增加金額與減少金額絕對值合計,逾採購契約價金總額百分之五者"
+      "file": "drive/03-更-調價.pdf",
+      "quote": "承包商管理費及利潤(約7%)"
     }
   ]
 }

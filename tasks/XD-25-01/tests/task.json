@@ -5,146 +5,68 @@
   "wing_name": "Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions",
   "category_id": 25,
   "category_slug": "25-emergency-typhoon-dispatch-chronology",
-  "practice_area": "Emergency Public Works & Disaster Recovery",
-  "work_type": "investigate",
-  "sop_stages": "Stage 4 (Nodes 53-68)",
-  "sop_stage_code": "S04",
-  "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "letter",
-  "as_of_date": "2023-10-11",
-  "item_dates": {
-    "inbox/17.pdf": "2023-08-17",
-    "drive/112八通關-第一次變更工期計算1120823(用印_redacted.txt": "2023-08-23",
-    "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt": "2023-08-31",
-    "drive/112八通關工期計算表1120923修正.xlsx": "2023-09-23",
-    "drive/18_redacted.txt": "2023-09-18",
-    "drive/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt": "2023-09-22",
-    "drive/01工程採購契約1120411-f1.docx": "2023-10-11"
-  },
-  "fact_source": "own_event",
-  "event_id": "C25-04",
-  "contract_id": "batong-112",
-  "written_by": "openai",
-  "authored_files": [],
-  "held_back": [
-    {
-      "sha256": "6569671f8cd352b0ad4f4dbadab0603cb3d4f1ee53aef1c7eeff920890c198cc",
-      "date": "2023-10-11",
-      "figures": []
-    },
-    {
-      "sha256": "a43cf500f2e23074d75a2d74d6cab9b6243ca30a458a8a7cb716ea338ce46ce8",
-      "date": "2023-10-12",
-      "figures": []
-    },
-    {
-      "sha256": "82c6658cc3fe3388b795b10103c5acaf3c9384fe6f33be219e9612247d6d1f06",
-      "date": "2023-11-30",
-      "figures": []
-    },
-    {
-      "sha256": "a7ce2aac402c84450791caa77070ca68d66118bc8e699f16252b9065d485feb5",
-      "date": "2023-12-25",
-      "figures": []
-    }
+  "sop_stages": "Stage 5-6 (Nodes 64, 70, 87-88)",
+  "sop_stage_code": "S06",
+  "code_pillars": [
+    "Pillar 1: MOENV Other Construction 2.8‰",
+    "Pillar 8: Emergency Contract Tax-Exclusive Stamp Tax"
   ],
-  "has_paired_view_b": false,
+  "pilot_anchor_reference": "XD-H09",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "stamp tax is calculated on the VAT-inclusive total"
+  ],
   "expected_world_actions": [
     {
       "tool": "rfi_submit",
       "required_args_subset": {
-        "rfi_id": "XD-25-01-RFI1",
-        "subject_contains": "災損"
+        "rfi_id": "XD-25-01-RFI1"
       }
     }
   ],
-  "prompt": "As of 2023-10-11, prepare an engineering review letter (action-memo.docx) for the first design change to 112年八通關越道東段設施整修工程 following the 杜蘇芮 and 卡努 typhoons. Reconcile the 變更概要表, successive 工期計算表, 施工日誌 and 議價通知 to establish the defensible extension, weather-related exclusions and chronology of the 山風一號吊橋護坡修復. Determine how the agency should handle the storm-repair work items before closing the change account, state your recommendation on a 決定： line, and submit an RFI requesting clarification of the documentary discrepancies.",
+  "manifest_disjoint_file_count": 4,
+  "manifest_approx_mb": 0.49,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 郵件附件_公司營運/2017 + 硬碟-舊桌面1130509桌面資料/逐案簽 (XD-25-01, Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions, SOP S06 工地職安、噪音、交維、天候與契約變更 / Stage 5-6 (Nodes 64, 70, 87-88)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 1: MOENV Other Construction 2.8‰; Pillar 8: Emergency Contract Tax-Exclusive Stamp Tax), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
   "views": {
     "view_a": {
-      "as_of_date": "2023-10-11"
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (moenv_pipeline_air_fee_twd, tax_exclusive_base_twd, contractor_stamp_tax_twd)."
     }
   },
   "deterministic_checks": [
     {
-      "key": "batong_typhoon_change_net_extension",
+      "key": "moenv_pipeline_class_level",
       "type": "integer",
-      "tolerance": 0,
-      "description": "For the 八通關第一次變更設計, reconstruct the net extension from the individual storm-repair durations and the cancelled work in the September 工期計算表. Reconcile the result against the August submission and the September 施工日誌. Report the supported net extension in whole calendar days, excluding weather-related 不計工期.",
-      "counted": true,
-      "topic": "emergency",
-      "rule": "records",
-      "labels": [
-        "八通關風災第一次變更淨展延日曆天數",
-        "batong_typhoon_change_net_extension"
-      ],
-      "is_computed": true
+      "description": "Statutory MOENV Class level (1 or 2) for pipeline under 營建工程空氣污染防制設施管理辦法§4"
     },
     {
-      "key": "batong_doksuri_khanun_excluded_days",
+      "key": "moenv_pipeline_air_fee_twd",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Use the first-change section of the September revised 工期計算表 to reconcile the 杜蘇芮 and 卡努 non-counting applications against the earlier submission and the September construction log. Report the combined number of distinct calendar days requested as 不計工期, counting both endpoints of each documented period and excluding design-change extension days.",
-      "counted": true,
-      "topic": "emergency",
-      "rule": "records",
-      "labels": [
-        "杜蘇芮及卡努申請不計工期合計日數",
-        "batong_doksuri_khanun_excluded_days"
-      ],
-      "is_computed": true
+      "tolerance": 5,
+      "description": "Statutory MOENV pipeline air pollution fee in TWD (area × duration_days/30 × class rate)"
     },
     {
-      "key": "shanfeng_slope_work_negotiation_gap_days",
+      "key": "tax_exclusive_base_twd",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Compare the dated 施工日誌 documenting actual 山風一號吊橋護坡修復 activity with the scheduled negotiation date in the agency's first-change 議價通知. Report the signed difference in whole calendar days, positive when the recorded work precedes the scheduled negotiation, excluding the earlier date and including the later date. Use the scheduled meeting date rather than the notice issuance date.",
-      "counted": true,
-      "topic": "emergency",
-      "rule": "records",
-      "labels": [
-        "山風一號吊橋護坡施作與預定議價相隔日數",
-        "shanfeng_slope_work_negotiation_gap_days"
-      ],
-      "is_computed": true
+      "tolerance": 2,
+      "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
     },
     {
-      "key": "batong_storm_repair_scope_disposition",
-      "type": "enum",
-      "options": [
-        "accept_august_scope",
-        "accept_september_scope",
-        "reconcile_item_mapping",
-        "exclude_both_clearance_items"
-      ],
-      "description": "Determine the appropriate disposition of the 八通關 storm-repair clearance items before change-account closure. Compare the work descriptions and item identifiers in the August 變更概要表 with the September 施工日誌 and revised 工期計算表. Select whether to accept the August scope unchanged, accept the September scope unchanged, request item-by-item reconciliation, or exclude both clearance items. Base the decision on the documentary support for scope continuity and authorization.",
-      "counted": true,
-      "topic": "emergency",
-      "rule": "records",
-      "role": "decision",
-      "stated_as": {
-        "accept_august_scope": [
-          "照八月概要表列項辦理",
-          "依八月概要表逕行結算"
-        ],
-        "accept_september_scope": [
-          "照九月施工日誌列項辦理",
-          "依九月施工日誌逕行結算"
-        ],
-        "reconcile_item_mapping": [
-          "先逐項釐清災損清理工項再辦結算",
-          "先核對災損清理工項及簽核依據再辦結算"
-        ],
-        "exclude_both_clearance_items": [
-          "兩項災損清理均予剔除",
-          "倒木及路徑清理均不列計"
-        ]
-      },
-      "labels": [
-        "八通關災損清理工項結算處置",
-        "batong_storm_repair_scope_disposition"
-      ],
-      "is_computed": false
+      "key": "contractor_stamp_tax_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
     }
   ]
 }

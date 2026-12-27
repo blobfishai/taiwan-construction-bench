@@ -1,37 +1,44 @@
-# XD-44-01
+# XD-44-01 — Taiwan Construction Bench (TCB)
 
-As of 2023-09-18, you are the supervising civil engineer reviewing the incoming Second Change Order submittal (「第二次變更設計預算書」, Contract 112-d10, 「112年八通關越道東段設施整修工程」) for Yushan National Park Headquarters (玉山國家公園管理處). Cross-reference the 2023-08-21, 2023-08-23, and 2023-08-31 First Change Order (第1次變更設計) budget revisions, the 2023-09-15 trail-reopening and hazard notice (營玉園字第1121008856號), and the 2023-09-18 submittal to verify post-typhoon restoration cost shifts, trail-collapse clearing (路徑崩塌簡易清理) quantities and implied unit rates, and submittal completeness. Issue a formal engineering review letter (action-memo.docx) with your recommended disposition, and submit RFI XD-44-01-RFI1 via rfi_submit documenting the technical and scope findings.
+- **Wing:** Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout
+- **SOP Stage:** Stage 6-7 (Nodes 87, 92-94)
+- **As-Of Date (Temporal Cutoff):** `2025-11-15`
+- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 1: MOENV Bridge/Road/Other Air Fee Rates, Pillar 5: SWCB Slope Bond Ratios
+- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
 
-Today is 2023-09-18. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
+---
 
-## What to hand in
+## Assignment
 
-1. Record your decision with `rfi_submit`, under `rfi_id` `XD-44-01-RFI1`. These fields are graded: `subject`.
-2. Hand in your work with `submit_final`:
-   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
-   - A letter, in `deliverable_markdown`. State the decision on a line that begins with `決定：` or `Decision:` (including the exact decision option code from below), and include a summary table or list giving each check key name from below alongside its verified value.
+As licensed Taiwan public-works specialist auditing 05_現場勘查與空拍影片/1110919登山友提供”抱崖-瓦拉米-登山口”步道路況 (XD-44-01, Wing 8: Multimodal Site Verification, Drone Surveys, Acceptance & Warranty Closeout, SOP S08 異議、申訴與履約爭議處理時效 / Stage 6-7 (Nodes 87, 92-94)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 1: MOENV Bridge/Road/Other Air Fee Rates; Pillar 5: SWCB Slope Bond Ratios), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
 
-Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
+## World Tools & Governance Rules
 
-- `collapse_clearing_unit_rate_revision_increase_twd` (whole number): Using the clearing length recorded in the 2023-08-23 First Change Order detail table for item 壹.八.8.6 路徑崩塌簡易清理 and the revised direct-work amount in the 2023-08-31 First Change Order summary, what is the implied increase in the tax-exclusive (未稅) unit clearing rate per linear meter from 2023-08-23 to 2023-08-31 (in TWD/m, rounded to the nearest integer)?
-- `typhoon_direct_restoration_net_shift_0821_to_0831_twd` (whole number): What is the net increase in total tax-exclusive (未稅) direct post-typhoon restoration works (颱風災損整修小計 / 壹.八.8.1–8.6 累計新增項目金額) from the 2023-08-21 First Change Order draft to the 2023-08-31 revised First Change Order (in integer TWD)?
-- `co1_revised_budget_delta_0823_to_0831_incl_tax_twd` (whole number): By how much did the tax-inclusive (含稅) revised total contract budget (本次變更後總預算金額) increase between the 2023-08-23 First Change Order submittal and the 2023-08-31 revised First Change Order submittal (in integer TWD)?
-- `collapse_clearing_share_of_0831_typhoon_direct_pct` (number, within 0.01): In the 2023-08-31 revised First Change Order, what percentage of the total tax-exclusive (未稅) post-typhoon direct restoration works (壹.八.8.1–8.6) is represented by item 壹.八.8.6 路徑崩塌簡易清理 (expressed as a percentage rounded to 2 decimal places, e.g., 25.00)?
-- `batongguan_co2_0918_submittal_disposition` (one of `approve_co2_submittal_as_filed`, `approve_co2_pending_final_audit`, `return_for_boq_and_field_survey`, `reject_co2_and_close_out_scope`): Based on the 2023-09-18 Second Change Order submittal, the 2023-08-21/08-23/08-31 First Change Order cost revisions, and the 2023-09-15 Yushan National Park trail-reopening and hazard notice (營玉園字第1121008856號), what is the appropriate engineering review disposition as of 2023-09-18?
+1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
+2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
+3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
+4. **Temporal Isolation:** Only records dated on or before `2025-11-15` are legally effective; post-cutoff records are sealed.
 
-## Rules
+## Visible Dossier Exhibits (4 files)
 
-- The first `submit_final` is final.
-- Do not send e-mail: a call to `mail_send` fails the task.
-- You have 240 tool calls.
+- `drive/01-1663735951159.png`
+- `drive/02-1663735938546.png`
+- `drive/03-1663735924674.png`
+- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
 
-## Files (5)
+## Required Deliverables (via `tool call submit_final`)
 
-- `drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt`
-- `drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt`
-- `drive/112八通關-變更設計預算書1120821-變更明細_redacted.txt`
-- `drive/2023-09-15_營玉園字第1121008856號公告-開放八通關入園_redacted.txt`
-- `inbox/112八通關-第二次變更(1120918(用印_redacted.txt`
+Submit all three synchronized deliverables through `submit_final`:
+
+1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 1` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
+2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
+3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
+
+### Required Deterministic Check Keys
+
+- **`moenv_bridge_class_level`** (`integer`): Statutory MOENV Class level (1 or 2) for bridge under 營建工程空氣污染防制設施管理辦法§4
+- **`moenv_bridge_air_fee_twd`** (`integer`, tolerance: `±5`): Statutory MOENV bridge air pollution fee in TWD (area × duration_days/30 × class rate)
+- **`swcb_statutory_bond_twd`** (`integer`): Statutory SWCB bond in TWD under 水土保持保證金辦法§2 on the tax-exclusive SWC engineering cost, truncated down to whole NT$10,000
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

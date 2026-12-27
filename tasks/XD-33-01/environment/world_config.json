@@ -1,73 +1,62 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.1.0",
+  "world_version": "4.0.0",
   "task_id": "XD-33-01",
   "view_id": "view_a",
-  "as_of_date": "2023-07-20",
+  "as_of_date": "2024-12-05",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
-  "item_dates": {
-    "drive/1120614-1120614002檢送c型鋼材料送審一式二份.docx": "2023-06-14",
-    "drive/壹.三.3.3-C型鋼- 材料設備送審規範比較表.docx": "2023-07-20",
-    "drive/A5_redacted.txt": "2023-07-20",
-    "drive/112八通關-監造月報及記錄表(1120604-1120630)(已用印_redacted.txt": "2023-06-30",
-    "drive/1120718-1120718001檢送不鏽鋼方管料送審一式三份.docx": "2023-07-18"
-  },
   "deliverables": [
     "workpaper.xlsx",
+    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 0,
-  "min_citations": 0,
-  "min_distinct_cited_files": 0,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
   "public_contract": {
     "task_id": "XD-33-01",
     "view_id": "view_a",
-    "as_of_date": "2023-07-20",
+    "as_of_date": "2024-12-05",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "batong112_deck_frame_first_submittal_width_shortfall_mm",
+        "key": "contractor_note_typo_delta_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Compute the cross-section width shortfall (in mm, exact integer) of the first submittal's C-channel (壹.三.3.3-C型鋼- 材料設備送審規範比較表) compared with the frame cross-section width required on Contract Drawing A5 for the 4.9K 佳心駐在所新設露營板 skeleton."
+        "description": "Dollar discrepancy (TWD) between the true BOQ Item 二.6 total and the misprinted figure in Notes 5-6 of the 3rd payment request"
       },
       {
-        "key": "batong112_deck_frame_resubmittal_thickness_delta_mm",
-        "type": "decimal",
-        "tolerance": 0.01,
-        "description": "Compute the wall-thickness reduction (in mm, rounded to 1 decimal place) from the C-channel offered in the first submittal (岳字第1120614002號) to the stainless steel square tube offered in the second submittal (岳字第1120718001號)."
-      },
-      {
-        "key": "batong112_deck_frame_submittal_cycle_elapsed_days",
+        "key": "corrected_final_disbursement_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Compute the elapsed calendar days (exact integer, simple calendar-day difference: second submittal issue date minus first submittal issue date, excluding the start date) between the contractor's first deck-frame submittal (岳字第1120614002號) and its second submittal (岳字第1120718001號)."
+        "description": "Corrected immediate final cash disbursement in TWD after 2% warranty bond and true deferred monitoring escrow"
       },
       {
-        "key": "batong112_second_submittal_remaining_a5_deviation",
-        "type": "enum",
-        "tolerance": 0,
-        "options": [
-          "profile_changed_channel_to_tube",
-          "thickness_below_drawing_minimum",
-          "material_still_galvanised_steel",
-          "outer_width_still_under_spec_cm"
-        ],
-        "description": "After reconciling the July 18 second submittal (岳字第1120718001號, 不鏽鋼方管 10cm×10cm×2.0mm) against Contract Drawing A5 (不鏽鋼C型鋼骨架, 10*10cm, t = 2mm以上), identify the sole remaining specification deviation between the resubmitted product and Drawing A5."
+        "key": "monitoring_gross_margin_untaxed_twd",
+        "type": "integer",
+        "description": "Untaxed gross margin in TWD on the 11 quarterly monitoring visits vs. 智博企業 subcontract"
       },
       {
-        "key": "batong112_first_submittal_formal_audit_disposition",
-        "type": "enum",
-        "tolerance": 0,
-        "options": [
-          "APPROVE",
-          "REJECT",
-          "HOLD_FOR_RETEST"
-        ],
-        "description": "Determine the formal audit disposition to record for the contractor's first deck-frame submittal (submittal ID XD-33-01-SUB1, Ref. 岳字第1120614002號 and 壹.三.3.3-C型鋼- 材料設備送審規範比較表) when audited directly against Contract Drawing A5."
+        "key": "shanfeng_stamp_tax_twd",
+        "type": "integer",
+        "tolerance": 1,
+        "description": "Contractor stamp tax in TWD on Contract 113-d08 (1‰ on tax-exclusive contract sum, truncated per Stamp Tax practice)"
+      },
+      {
+        "key": "pcc03310_concrete_lot_increment_m3",
+        "type": "integer",
+        "description": "Additional concrete pour volume increment in m3 requiring one extra compressive-strength test set under PCC 公共工程施工綱要規範第03310章"
+      },
+      {
+        "key": "pcc03310_single_set_lower_bound_delta_kgf_cm2",
+        "type": "integer",
+        "description": "Maximum allowable downward deviation below design strength f'c (in kgf/cm2) for any single 28-day concrete test set average (i.e., X in f'c - X) under PCC 第03310章"
+      },
+      {
+        "key": "swcb_building_land_bond_pct",
+        "type": "integer",
+        "description": "Statutory SWCB bond percentage (integer percentage points) for slopeland/forest building-land development (開發建築用地) under 水土保持保證金繳納及保管運用辦法第2條第4款"
       }
     ]
   },

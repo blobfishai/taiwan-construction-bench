@@ -1,33 +1,27 @@
 {
-  "batong_dafen_initial_drawing_chain_identity": "same_initial_drawing",
-  "batong_dafen_original_recipient_flow": "contractor_architect_contractor",
-  "batong_dafen_frame_review_release_scope": "whole_drawing_resubmit",
-  "batong_dafen_park_office_assent_evidence": "owner_copy_record_only",
-  "batong_dafen_initial_shop_drawing_release_decision": "hold_for_corrected_submission",
+  "agency_approved_excluded_days": 0,
+  "binding_scheduled_completion_date": "2025-09-25",
+  "authority_approval_status": "PENDING_AGENCY_APPROVAL",
+  "wbgt_heavy_work_continuous_limit_c": 25.9,
+  "wbgt_moderate_work_continuous_limit_c": 28.0,
+  "workzone_diamond_sign_standard_side_cm": 70,
+  "workzone_flashing_lamp_min_candela": 20,
   "citations": [
     {
-      "file": "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
-      "quote": "主旨：檢送本公司承攬 貴公司辦理監造之「112年八通關越道\n東段設施整修工程」43.3K 大分山屋廁所改善施工圖（初版）\n一式三份，請\n查照。"
+      "file": "archive/他案送審-106瓦拉米太陽能比較表.pdf",
+      "quote": "106 年度園區山屋維修工程"
     },
     {
-      "file": "inbox/1120713-1120713001檢送42.3K大分廁所整修施工圖一式三份正_redacted.txt",
-      "quote": "正本：[REDACTED_PERSON]建築師事務所\n副本：玉山國家公園管理處"
+      "file": "archive/參考-工程採購發包十大原則.pdf",
+      "quote": "專業•誠信 流程•控風險•創價值"
     },
     {
-      "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
-      "quote": "主旨：有關      貴公司承攬「112 年八通關越道東段設施整修工程」案之\n         43.3K 大分山屋廁所改善施工圖(初版)，詳如說明，請 查照。"
+      "file": "archive/型錄-TYD100-12-1規格書.pdf",
+      "quote": "TY DYNAMIC CO., LTD."
     },
     {
-      "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
-      "quote": "一、依 東岳營造有限公司       112 年 7 月 13 日 岳字第 1120713001 號函辦理。"
-    },
-    {
-      "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
-      "quote": "僅呈現出相關骨架構件，尚未詳細說明構件與構件之間的接合方式，\n         請貴公司盡快補齊相關資料，並重新提送施工圖。"
-    },
-    {
-      "file": "drive/郭建所字第112130號-大分山屋廁所改善施工圖(退件_redacted.txt",
-      "quote": "正本： 東岳營造有限公司\n    副本：玉山國家公園管理處、本所留存"
+      "file": "archive/工地管理-工具分類標語.docx",
+      "quote": "15.假設工程【設備B(架.板)具】"
     }
   ]
 }

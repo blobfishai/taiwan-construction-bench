@@ -1,75 +1,51 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.1.0",
+  "world_version": "4.0.0",
   "task_id": "XD-43-01",
   "view_id": "view_a",
-  "as_of_date": "2026-05-12",
+  "as_of_date": "2025-11-15",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
-  "item_dates": {
-    "drive/19.施工規範(merger)_redacted.txt": "2026-05-12",
-    "drive/22.施工廠商品質管制補充規定.docx": "2026-05-12",
-    "inbox/施工及品質計畫1218_redacted.txt": "2025-12-18",
-    "drive/施工計畫_瑞穗鄉瑞美運動公園環境改善計畫1224_redacted.txt": "2026-05-12",
-    "drive/施工計畫_花蓮縣光復鄉馬太鞍部落故事牆工程_redacted.txt": "2026-05-12",
-    "drive/115-崙山-趕工計畫.docx": "2026-05-12",
-    "drive/法規/法規-工地主任.txt": "2026-05-12"
-  },
   "deliverables": [
+    "workpaper.xlsx",
     "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 0,
-  "min_citations": 0,
-  "min_distinct_cited_files": 0,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
   "public_contract": {
     "task_id": "XD-43-01",
     "view_id": "view_a",
-    "as_of_date": "2026-05-12",
+    "as_of_date": "2025-11-15",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "changliang_concurrent_other_contracts_total_twd",
-        "type": "integer",
-        "tolerance": 0,
-        "description": "Compute the combined tax-inclusive contract sum (契約金額, 含稅, in TWD, exact integer) of the three other Hualien public-works projects (瑞穗鄉瑞美運動公園環境改善計畫, 花蓮縣光復鄉馬太鞍部落故事牆工程, and 卓溪鄉崙山村崙山部落文化廊道工程) on which the same quality officer (品管人員) is concurrently listed in East-Yue Construction's staged plans."
-      },
-      {
-        "key": "ruimei_concurrent_contract_superintendent_required",
+        "key": "osha_fulltime_level1_unit_required",
         "type": "boolean",
-        "tolerance": 0,
-        "description": "Under Construction Industry Act Art. 30 and Enforcement Rules Art. 18 (營造業法第30條及施行細則第18條), verify directly whether the largest of the three concurrent overlapping contracts (瑞穗鄉瑞美運動公園環境改善計畫, park and outdoor walkway/court improvement works) triggers the mandatory statutory requirement to assign a dedicated site superintendent (工地主任)."
+        "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
       },
       {
-        "key": "changliang_plan_submission_to_audit_elapsed_days",
+        "key": "osha_required_specialists_count",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Calculate the elapsed calendar days from the first submission date of the Changliang Construction and Quality Plan (施工及品質計畫提報日期) to the 2026-05-12 audit date (also the submission date of the Lunshan catch-up plan still naming the same quality officer), using exact date subtraction (end_date - start_date, integer calendar days)."
+        "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
       },
       {
-        "key": "changliang_pe_and_qc_concurrency_audit_finding",
-        "type": "enum",
-        "tolerance": 0,
-        "options": [
-          "pe_barred_across_jobs_and_qc_barred_across_jobs",
-          "pe_permitted_across_jobs_but_qc_barred_across_jobs",
-          "pe_barred_across_jobs_while_qc_allowed_under_50km",
-          "pe_and_qc_both_allowed_across_jobs_under_20m_twd"
-        ],
-        "description": "Reconciling Changliang's Supplementary Construction Specification (補充施工說明書 Section 拾) and Quality Control Supplement (施工廠商品質管制補充規定) against the staged plans for Ruimei, Mataian, and Lunshan, select the accurate compliance finding regarding the contractor's named professional engineer (專任工程人員) and quality officer (品管人員) appearing across multiple firm contracts."
+        "key": "wbgt_rest_protocol_triggered",
+        "type": "boolean",
+        "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
       },
       {
-        "key": "changliang_prestart_plan_submittal_disposition",
-        "type": "enum",
-        "tolerance": 0,
-        "options": [
-          "approve_plan_as_submitted",
-          "reject_and_replace_qc_staff",
-          "hold_for_distance_recheck"
-        ],
-        "description": "Determine the required agency review disposition for submittal XD-43-01-SUB1 (Changliang Construction and Quality Plan and pre-start personnel filing) as of 2026-05-12."
+        "key": "site_superintendent_mandatory",
+        "type": "boolean",
+        "description": "Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18"
+      },
+      {
+        "key": "qc_staffing_min_fulltime_engineers",
+        "type": "integer",
+        "description": "Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4"
       }
     ]
   },

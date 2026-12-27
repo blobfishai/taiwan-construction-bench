@@ -1,64 +1,48 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.1.0",
+  "world_version": "4.0.0",
   "task_id": "XD-10-01",
   "view_id": "view_a",
-  "as_of_date": "2018-07-18",
+  "as_of_date": "2025-11-15",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
-  "item_dates": {
-    "drive/7.第一次修正後預算詳細表.pdf": "2018-07-18",
-    "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt": "2018-07-12"
-  },
   "deliverables": [
     "workpaper.xlsx",
+    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 0,
-  "min_citations": 0,
-  "min_distinct_cited_files": 0,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
   "public_contract": {
     "task_id": "XD-10-01",
     "view_id": "view_a",
-    "as_of_date": "2018-07-18",
+    "as_of_date": "2025-11-15",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "shanfeng_0712_steelwork_normalized_amount",
+        "key": "pcc03310_required_concrete_test_sets",
         "type": "integer",
-        "tolerance": 0,
-        "description": "What is the normalized 未稅 procurement subtotal for 主索錨碇構件、橫桁與護欄柱組、下縱桁槽鋼 and 橋門柱與橋面接合設施 together, using the 2018-07-12 報價單 unit prices and the corresponding 契約簽訂(發包)後預算 quantities? Report the full package amount in 新臺幣元, rounding only the final subtotal to the nearest whole dollar."
+        "description": "Required 28-day concrete cylinder test sets under PCC Chapter 03310 for the daily placement volume"
       },
       {
-        "key": "shanfeng_channel_quote_quantity_cost_effect",
+        "key": "pcc03310_min_single_set_strength_kgf_cm2",
         "type": "integer",
-        "tolerance": 0,
-        "description": "For 下縱桁槽鋼, what signed 未稅 amount is attributable solely to the difference between the quoted and contracted lengths, holding the 2018-07-12 報價單 unit price constant? Use quoted length less contract length, retain the recorded metre precision and round the final result to the nearest 新臺幣元."
+        "description": "Minimum acceptable single-set 28-day compressive strength (f'c - 35 kgf/cm2) under PCC Chapter 03310"
       },
       {
-        "key": "shanfeng_rope_four_lines_contract_variance",
+        "key": "tax_exclusive_base_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "For 主索F200T、護欄索F130T、鍍鋅鋼索D10mm and 抗風索單元組件, reconcile specifications, units and quantities against the 契約簽訂(發包)後預算 column. What is the combined signed 未稅 variance of the 2018-07-12 quoted extensions less the corresponding contract amounts, rounded to the nearest 新臺幣元?"
+        "tolerance": 2,
+        "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
       },
       {
-        "key": "shanfeng_anchor_supply_scope_review_amount",
+        "key": "contractor_stamp_tax_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Match the F-60T and F-30T 地錨 entries in the 2018-07-12 報價單 to the contract schedule by capacity and length. What combined 未稅 quoted amount requires a separate scope review because the corresponding contract descriptions include 搭架費? Use the supplier's quoted extensions and round the final subtotal to the nearest 新臺幣元."
-      },
-      {
-        "key": "shanfeng_0712_testing_unloading_disposition",
-        "type": "enum",
-        "options": [
-          "試驗費已含，買方另列卸貨及小搬運",
-          "試驗費另詢，賣方負擔卸貨及小搬運",
-          "試驗費另詢，買方另列卸貨及小搬運",
-          "試驗費已含，賣方負擔卸貨及小搬運"
-        ],
-        "description": "When preparing the 山風一號吊橋 未稅 material cost comparison, which treatment of 材料試驗費 and the unloading and onward handling costs is supported jointly by the price entries and 交貨說明 of the 2018-07-12 報價單? Select the treatment that preserves the documented supplier scope without assigning an unsupported price."
+        "tolerance": 2,
+        "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
       }
     ]
   },

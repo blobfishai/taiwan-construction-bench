@@ -1,70 +1,17 @@
 {
-  "shanfeng_unfinished_drainage_component_metres": [
+  "moenv_pipeline_class_level": [
     {
-      "file": "drive/1080212展收1080462-(附件)玉山 107山風一號吊橋 水土保持申報案_redacted.txt",
-      "quote": "臨時排水溝30公尺及土包袋21公尺尚未施作完成,且工區截排水設施不完善,請改正。"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "shanfeng_sandbag_wall_scope_variance_m": [
+  "moenv_pipeline_air_fee_twd": [
     {
-      "file": "drive/9.單價分析表.pdf",
-      "quote": "臨時土包袋擋土牆                          m      30.000          191.00      5,730.00"
-    },
-    {
-      "file": "drive/9.單價分析表.pdf",
-      "quote": "土包袋與裝土                            包     250.000           29.67      7,418.00"
-    },
-    {
-      "file": "drive/1080212展收1080462-(附件)玉山 107山風一號吊橋 水土保持申報案_redacted.txt",
-      "quote": "臨時排水溝30公尺及土包袋21公尺尚未施作完成"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "shanfeng_buried_pipe_basin_verification": [
+  "swcb_statutory_bond_twd": [
     {
-      "file": "drive/9.單價分析表.pdf",
-      "quote": "PVC管D10\"*t7.0mm埋設                 組         1.000     3,070.00       3,070.00"
-    },
-    {
-      "file": "drive/9.單價分析表.pdf",
-      "quote": "臨時沉砂池                             座         1.000    2,859.000       2,859.00"
-    },
-    {
-      "file": "drive/1080212展收1080462-(附件)玉山 107山風一號吊橋 水土保持申報案_redacted.txt",
-      "quote": "(四)臨時性防災措施\n1.排水設施\n已設置,尚未施作完成。\n2.沉砂設施\n已設置"
-    },
-    {
-      "file": "drive/1080212展收1080462-(附件)玉山 107山風一號吊橋 水土保持申報案_redacted.txt",
-      "quote": "臨時排水溝30公尺及土包袋21公尺尚未施作完成,且工區截排水設施不完善,請改正。"
-    }
-  ],
-  "shanfeng_interception_drainage_acceptance_path": [
-    {
-      "file": "drive/1080212展收1080462-(附件)玉山 107山風一號吊橋 水土保持申報案_redacted.txt",
-      "quote": "(四)臨時性防災措施\n1.排水設施\n已設置,尚未施作完成。"
-    },
-    {
-      "file": "drive/1080212展收1080462-(附件)玉山 107山風一號吊橋 水土保持申報案_redacted.txt",
-      "quote": "二、實施與計畫或規定不符事項及改正期限\n無。\n三、其他注意事項"
-    },
-    {
-      "file": "drive/1080212展收1080462-(附件)玉山 107山風一號吊橋 水土保持申報案_redacted.txt",
-      "quote": "臨時排水溝30公尺及土包袋21公尺尚未施作完成,且工區截排水設施不完善,請改正。\n若因現場腹地不足,請設計單位辦理變更。"
-    },
-    {
-      "file": "drive/1080212展收1080462-(附件)玉山 107山風一號吊橋 水土保持申報案_redacted.txt",
-      "quote": "監造單位之監造紀錄,施作完成事項與現地不符,請改正。"
-    },
-    {
-      "file": "inbox/1080212展收1080462-玉山 107山風一號吊橋 水土保持申報案_redacted.txt",
-      "quote": "請依旨揭檢查紀錄所列缺失事項進行改善,並於108年2月\n14日前將改善資料(含改善結果及缺失改善前中後照片)函\n報本處彙整。"
-    },
-    {
-      "file": "drive/1080213展發1080116-107山風一號_redacted.txt",
-      "quote": "發文日期:中華民國108年2月13日"
-    },
-    {
-      "file": "drive/1080213展發1080116-107山風一號_redacted.txt",
-      "quote": "檢附工程施工查核改善對策及結果表,請查照"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ]
 }

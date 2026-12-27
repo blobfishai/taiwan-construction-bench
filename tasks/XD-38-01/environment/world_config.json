@@ -1,59 +1,43 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.1.0",
+  "world_version": "4.0.0",
   "task_id": "XD-38-01",
   "view_id": "view_a",
-  "as_of_date": "2019-09-24",
+  "as_of_date": "2025-11-15",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
-  "item_dates": {
-    "drive/20190916-新設吊橋部分驗收圖說_redacted.txt": "2019-09-16",
-    "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx": "2019-08-08",
-    "drive/20190923094113.pdf": "2019-09-23",
-    "inbox/107山風吊橋部分工程竣工報告.docx": "2019-09-24"
-  },
   "deliverables": [
     "workpaper.xlsx",
+    "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 0,
-  "min_citations": 0,
-  "min_distinct_cited_files": 0,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
   "public_contract": {
     "task_id": "XD-38-01",
     "view_id": "view_a",
-    "as_of_date": "2019-09-24",
+    "as_of_date": "2025-11-15",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "unbilled_load_cell_direct_cost_twd",
+        "key": "swcb_statutory_bond_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Reconcile the quantity of 地錨荷重計安裝與量測 (BOQ Item 31 in the 3rd payment valuation / Item 23 in the 2019-09-24 部分工程竣工報告) reported complete against the cumulative quantity valued in the 3rd payment valuation (第3次估驗單), and compute the remaining unbilled direct construction cost (直接施工費, 未含間接工程費及營業稅, in TWD, exact integer) using the contract unit price (合約單價)."
+        "description": "Statutory SWCB bond in TWD under 水土保持保證金辦法§2 on the tax-exclusive SWC engineering cost, truncated down to whole NT$10,000"
       },
       {
-        "key": "payapp3_anchors_lacking_acceptance_test_count",
+        "key": "tax_exclusive_base_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Audit the four prestressed ground-anchor line items (BOQ Items 17 through 20: F-60T*L40m, F-60T*L30m, F-30T*L35m, and F-30T*L25m) in the 3rd payment valuation (第3次估驗單, 2019-08-08) and compute the total cumulative quantity (以前完成數量 + 本期完成數量, in 支, exact integer) of ground anchors valued while still noted as lacking acceptance tests (驗收性未做)."
+        "tolerance": 2,
+        "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
       },
       {
-        "key": "monitoring_plan_post_payapp3_lag_days",
+        "key": "contractor_stamp_tax_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Compute the elapsed calendar days (exact integer, end date minus start date) from the 3rd payment valuation date (估驗日期 in 第3次估驗單, when load cells were already noted as installed without a test report) to the date of the monitoring facility plan scan (20190923094113.pdf, 監測設施計晝書)."
-      },
-      {
-        "key": "partial_completion_monitoring_submittal_disposition",
-        "type": "enum",
-        "options": [
-          "approve_partial_completion",
-          "hold_for_monitoring_report",
-          "reject_and_remove_load_cells"
-        ],
-        "description": "Determine the proper engineering supervision disposition as of 2019-09-24 for partial completion submittal XD-38-01-SUB1 (部分工程竣工報告) given the documented load-cell installation, missing test/monitoring reports, monitoring plan timing, and drawing monitoring requirements."
+        "tolerance": 2,
+        "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
       }
     ]
   },

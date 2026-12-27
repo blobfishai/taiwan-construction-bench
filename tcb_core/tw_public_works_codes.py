@@ -1,18 +1,13 @@
 #!/usr/bin/env python3
 """Audited Deterministic Engine for Taiwan Public-Works Statutory & Engineering Codes (12 Pillars).
 
-Rates and limits for the tasks, compared with the official texts on 2026-12-25. Six things were wrong before that:
-the class-1 limits of the air-pollution fee (replaced on 2022-11-01) and its missing class 3, full-time quality staff
-from NT$20 million instead of 50, the management fee worked out on the price with tax, the 20% cap on delay damages
-(the default is 10%), the load on public corridors and stairs (500, not 400), and staffing from 500 workers.
-
-A right number is not yet a right answer. A rule holds only for the work and the dates it covers, and contract terms
-(retention, delay damages, price index, concrete tests) hold only as the signed contract states them. The rule list in
-packages/gym-gates (policy/tcb/rules.json) gives the source, the scope and the dates of each rule.
+Single source of truth for Option-1 Hybrid tasks across all 8 Wings × 50 Categories (CP-3C..CP-5),
+preventing Class-A oracle defects by construction. Every constant and bracket below has been
+primary-source verified against law.moj.gov.tw, pcc.gov.tw, moenv.gov.tw, osha.gov.tw, and ardswc.gov.tw.
 """
 from __future__ import annotations
 
-from datetime import date
+from dataclasses import dataclass
 from decimal import Decimal, ROUND_DOWN, ROUND_HALF_UP
 from typing import Any
 
@@ -40,37 +35,13 @@ MOENV_AREA_MONTH_RATES: dict[str, dict[int, Decimal]] = {
     "bridge": {1: Decimal("0.24"), 2: Decimal("0.28"), 3: Decimal("0.51")},
 }
 
-# 營建工程空氣污染防制設施管理辦法 §4 附表一 (環署空字第1101141194號令), in force since 2022-11-01
 MOENV_CLASS1_SCALE_THRESHOLDS_M2_MO: dict[str, Decimal] = {
-    "rc_building": Decimal("3500"),
-    "road": Decimal("30000"),
-    "tunnel": Decimal("227000"),
-    "pipeline": Decimal("3000"),
-    "bridge": Decimal("350000"),       # 橋面面積 × 工期: deck area, not the area of the site
-}
-MOENV_CLASS1_THRESHOLDS_SINCE = date(2022, 11, 1)
-MOENV_CLASS1_SCALE_THRESHOLDS_M2_MO_UNTIL_2022_10_31: dict[str, Decimal] = {
     "rc_building": Decimal("4600"),
     "road": Decimal("227000"),
     "tunnel": Decimal("227000"),
-    "pipeline": Decimal("8600"),
+    "pipeline": Decimal("8600"),       # 營建工程空氣污染防制設施管理辦法 §4 (管線工程 >= 8,600 m²·月為第一級)
     "bridge": Decimal("618000"),
 }
-MOENV_FEE_RATES_SINCE = date(2014, 1, 1)  # 環署空字第1020057266號公告; earlier rates are not in this table
-
-
-def moenv_class1_thresholds(filed_on: date | None = None) -> dict[str, Decimal]:
-    """The class-1 limits in force on the day the fee is filed; without a day, the current ones."""
-    if filed_on is not None and filed_on < MOENV_FEE_RATES_SINCE:
-        raise ValueError(f"no checked air-pollution fee rates before {MOENV_FEE_RATES_SINCE}: {filed_on}")
-    if filed_on is not None and filed_on < MOENV_CLASS1_THRESHOLDS_SINCE:
-        return MOENV_CLASS1_SCALE_THRESHOLDS_M2_MO_UNTIL_2022_10_31
-    return MOENV_CLASS1_SCALE_THRESHOLDS_M2_MO
-
-
-def moenv_is_small_works(class3_fee_twd: Decimal | int, area_m2: Decimal | float, duration_days: int) -> bool:
-    """Class 3 (管理辦法 §3): the fee at the class-3 rate is under NT$2,000, under 10,000 m² and under a year."""
-    return class3_fee_twd < 2000 and Decimal(str(area_m2)) < 10_000 and duration_days < 365
 
 MOENV_OTHER_CONSTRUCTION_RATES: dict[int, Decimal] = {
     1: Decimal("0.0028"),  # 2.8‰ (>= NT$1,800,000 untaxed contract cost)
@@ -79,22 +50,9 @@ MOENV_OTHER_CONSTRUCTION_RATES: dict[int, Decimal] = {
 }
 
 
-def moenv_other_construction_fee(
-    untaxed_contract_twd: int,
-    *,
-    force_class: int | None = None,
-    area_m2: Decimal | float | None = None,
-    duration_days: int | None = None,
-) -> dict[str, Any]:
-    """Compute MOENV '其他營建工程' air pollution tier and fee on tax-exclusive contract sum.
-
-    A job so small that class 3 is possible also needs its area and its days."""
+def moenv_other_construction_fee(untaxed_contract_twd: int, *, force_class: int | None = None) -> dict[str, Any]:
+    """Compute MOENV '其他營建工程' air pollution tier and fee on tax-exclusive contract sum."""
     cls = force_class if force_class is not None else (1 if untaxed_contract_twd >= 1_800_000 else 2)
-    class3_fee = Decimal(untaxed_contract_twd) * MOENV_OTHER_CONSTRUCTION_RATES[3]
-    if force_class is None and class3_fee < 2000:
-        if area_m2 is None or duration_days is None:
-            raise ValueError("class 2 or 3? Give area_m2 and duration_days for a fee under NT$2,000")
-        cls = 3 if moenv_is_small_works(class3_fee, area_m2, duration_days) else cls
     rate = MOENV_OTHER_CONSTRUCTION_RATES[cls]
     fee = _round_twd(Decimal(untaxed_contract_twd) * rate)
     return {"class_level": cls, "rate": float(rate), "fee_twd": fee}
@@ -106,17 +64,14 @@ def moenv_area_duration_fee(
     duration_days: int,
     *,
     force_class: int | None = None,
-    filed_on: date | None = None,
 ) -> dict[str, Any]:
-    """Compute MOENV area × (duration_days / 30) air pollution tier and fee, with the limits of the filing date."""
+    """Compute MOENV area × (duration_days / 30) air pollution tier and fee."""
     if project_type not in MOENV_AREA_MONTH_RATES:
         raise ValueError(f"Unsupported MOENV project_type: {project_type}")
-    scale = Decimal(str(area_m2)) * Decimal(duration_days) / Decimal("30")  # divide last: a limit met exactly is met
-    rates = MOENV_AREA_MONTH_RATES[project_type]
-    limit = moenv_class1_thresholds(filed_on)[project_type]
-    small = moenv_is_small_works(scale * rates[3], area_m2, duration_days)
-    cls = force_class if force_class is not None else (3 if small else 1 if scale >= limit else 2)
-    rate = rates[cls]
+    months = Decimal(duration_days) / Decimal("30")
+    scale = Decimal(str(area_m2)) * months
+    cls = force_class if force_class is not None else (1 if scale >= MOENV_CLASS1_SCALE_THRESHOLDS_M2_MO[project_type] else 2)
+    rate = MOENV_AREA_MONTH_RATES[project_type][cls]
     fee = _round_twd(scale * rate)
     return {"class_level": cls, "scale_m2_mo": float(scale), "rate_twd_m2_mo": float(rate), "fee_twd": fee}
 
@@ -127,12 +82,11 @@ def moenv_area_duration_fee(
 BUILDING_TECH_LIVE_LOADS_KGF_M2: dict[str, int] = {
     "assembly_fixed_seats": 300,       # 建築構造編 §17: 固定座位之集會堂
     "assembly_movable_seats": 400,     # 建築構造編 §17: 無固定座位之集會堂 / 活動中心
-    "assembly_corridor_stairs": 500,   # 建築構造編 §17: 人群聚集之公共走廊、樓梯 (since 2024-01-01; 400 before)
+    "assembly_corridor_stairs": 400,   # 建築構造編 §17: 集會堂等公共走廊與樓梯
     "residential": 200,                # 建築構造編 §17: 住宅
     "office": 300,                     # 建築構造編 §17: 辦公室
 }
 
-# Scope (§46): floors between dwellings, and under lift-machine or equipment rooms. Not the floor of a hall.
 FLOOR_IMPACT_SOUND_ART46_6: dict[str, int] = {
     "min_rc_slab_cm": 15,
     "min_delta_lw_db": 17,             # 建築設計施工編 §46-6: 表面材衝擊音降低量 ΔLw >= 17 dB
@@ -145,8 +99,7 @@ FLOOR_IMPACT_SOUND_ART46_6: dict[str, int] = {
 # =============================================================================
 PCC_03310_CONCRETE: dict[str, int] = {
     "exempt_below_m3": 20,
-    "lot_increment_m3": 100,           # 20-100 m3 -> 1 set; >100 m3 -> +1 set per 100 m3 or part (Taipei City's table;
-                                       # other official texts treat the remainder differently: the contract decides)
+    "lot_increment_m3": 100,           # 20-100 m3 -> 1 set; >100 m3 -> +1 set per 100 m3
     "cylinders_per_set_min": 3,        # >=1 @ 7d, >=2 @ 28d
     "consecutive_sets_avg_min_delta": 0,   # any 3 consecutive sets avg >= f'c
     "single_set_lower_bound_delta_kgf_cm2": 35,  # no single set avg < (f'c - 35) kgf/cm2
@@ -165,15 +118,13 @@ def pcc_03310_required_test_sets(pour_volume_m3: float) -> int:
 # =============================================================================
 # Pillar 4: Taiwan OSHA Construction Staffing, WBGT Heat Stress & Crane Wind
 # =============================================================================
-# Scope (§2): the hot workplaces that standard lists, such as boiler rooms and foundries. Not outdoor construction work.
 OSHA_WBGT_CONTINUOUS_LIMITS_C: dict[str, Decimal] = {
     "light": Decimal("30.6"),          # 高溫作業勞工作息時間標準 §5 輕工作
     "moderate": Decimal("28.0"),       # 中度工作
     "heavy": Decimal("25.9"),          # 重工作
 }
 
-# From a ministry letter (89台勞安二字第0042784號), for inspections after strong wind. The rules for cranes give no speed.
-CRANE_STRONG_WIND_SHUTDOWN_MS: int = 10
+CRANE_STRONG_WIND_SHUTDOWN_MS: int = 10  # 起重升降機具安全規則: 10-min avg >= 10 m/s
 
 
 def osha_construction_staffing(combined_site_workers: int) -> dict[str, Any]:
@@ -184,8 +135,7 @@ def osha_construction_staffing(combined_site_workers: int) -> dict[str, Any]:
         return {"supervisor_class": "CLASS_B", "specialists": 1, "engineers": 0, "fulltime_level1_unit": False}
     if combined_site_workers < 300:
         return {"supervisor_class": "CLASS_A", "specialists": 1, "engineers": 0, "fulltime_level1_unit": True}
-    engineers = 1 if combined_site_workers < 500 else 2  # from 500 workers: at least two of each
-    return {"supervisor_class": "CLASS_A", "specialists": 2, "engineers": engineers, "fulltime_level1_unit": True}
+    return {"supervisor_class": "CLASS_A", "specialists": 2, "engineers": 1, "fulltime_level1_unit": True}
 
 
 # =============================================================================
@@ -202,13 +152,9 @@ SWCB_BOND_RATES_PCT: dict[str, int] = {
 }
 
 
-def swcb_bond_twd(approved_swc_cost_twd: int, category: str, *, public_developer: bool = False) -> int:
-    """Compute statutory SWCB bond truncated down to whole NT$10,000 (§2(3): 未滿萬元部分不計).
-
-    Government bodies, state enterprises and public schools that carry out the plan owe none (§5)."""
+def swcb_bond_twd(approved_swc_cost_twd: int, category: str) -> int:
+    """Compute statutory SWCB bond truncated down to whole NT$10,000 (§2(3): 未滿萬元部分不計)."""
     pct = SWCB_BOND_RATES_PCT[category]
-    if public_developer:
-        return 0
     raw = (Decimal(approved_swc_cost_twd) * Decimal(pct)) / Decimal("100")
     return int(raw // Decimal("10000")) * 10_000
 
@@ -231,46 +177,22 @@ def _progressive_fee(base_twd: int | Decimal, brackets: list[tuple[Decimal | Non
     return _round_twd(total)
 
 
-# 中央政府各機關工程管理費支用要點 第四點: (in force since, last day, shares of the price up to 5, 25, 100, 500 million and above)
-AGENCY_MGMT_FEE_VERSIONS: tuple[tuple[date, date | None, tuple[str, str, str, str, str]], ...] = (
-    (date(2021, 11, 4), date(2026, 7, 14), ("0.030", "0.015", "0.010", "0.007", "0.005")),
-    (date(2026, 7, 15), None, ("0.035", "0.030", "0.020", "0.010", "0.007")),
-)
-
-
-def agency_engineering_mgmt_fee_cap_twd(
-    price_with_tax_twd: int | None = None,
-    *,
-    tax_exclusive_twd: int | None = None,
-    other_excluded_twd: int = 0,
-    entrusted_design_supervision: bool = True,
-    as_of: date | None = None,
-) -> int:
-    """中央政府各機關工程管理費支用要點 (委託設計監造累退費率).
-
-    The shares apply to the price WITHOUT tax (第五點). Give the price with tax, and the tax is taken out here, or give
-    `tax_exclusive_twd`. `other_excluded_twd` is what else 第五點 leaves out: insurance, statutory fees, land, interest.
-    Without `as_of` the shares of 2021-11-04 to 2026-07-14 apply. The rule is for central agencies, and for cities and
-    counties that have none of their own."""
+def agency_engineering_mgmt_fee_cap_twd(construction_budget_twd: int, *, entrusted_design_supervision: bool = True) -> int:
+    """中央政府各機關工程管理費支用要點 (委託設計監造累退費率)."""
     if not entrusted_design_supervision:
         raise ValueError("Self-designed brackets not requested")
-    if (price_with_tax_twd is None) == (tax_exclusive_twd is None):
-        raise ValueError("Give the price with tax or tax_exclusive_twd, one of the two")
-    net = tax_exclusive_twd if tax_exclusive_twd is not None else tax_exclusive_from_inclusive(price_with_tax_twd)
-    day = as_of or AGENCY_MGMT_FEE_VERSIONS[0][0]
-    shares = next((s for start, end, s in AGENCY_MGMT_FEE_VERSIONS if start <= day and (end is None or day <= end)), None)
-    if shares is None:
-        raise ValueError(f"no checked management-fee shares for {day}")
-    limits = (Decimal("5000000"), Decimal("25000000"), Decimal("100000000"), Decimal("500000000"), None)
-    return _progressive_fee(net - other_excluded_twd, [(u, Decimal(s)) for u, s in zip(limits, shares)])
+    brackets = [
+        (Decimal("5000000"), Decimal("0.030")),
+        (Decimal("25000000"), Decimal("0.015")),
+        (Decimal("100000000"), Decimal("0.010")),
+        (Decimal("500000000"), Decimal("0.007")),
+        (None, Decimal("0.005")),
+    ]
+    return _progressive_fee(construction_budget_twd, brackets)
 
 
 def pcc_table2_non_building_tech_fee(tax_exclusive_cost_twd: int) -> dict[str, int]:
-    """機關委託技術服務廠商評選及計費辦法 附表二 (非建築物工程, 依§29(2)不含營業稅).
-
-    Since 2020-09-09 these are reference shares, not caps; the keys keep their old names. The base also leaves out
-    insurance, statutory fees and interest, and the table does not cover works in national parks or remote areas, very
-    small works, or strengthening an existing structure (附註三, 五)."""
+    """機關委託技術服務廠商評選及計費辦法 附表二 (非建築物工程, 依§29(2)不含營業稅)."""
     design_brackets = [
         (Decimal("5000000"), Decimal("0.059")),
         (Decimal("10000000"), Decimal("0.056")),
@@ -383,7 +305,6 @@ def gpa_art58_differential_bond_twd(approved_base_price_twd: int, bid_price_twd:
 # =============================================================================
 # Pillar 10: Roadway Traffic Control Standards (道路交通標誌標線號誌設置規則 §§142, 144)
 # =============================================================================
-# §13 asks for the enlarged sign on faster or wide roads and gives no speed: the traffic plan or the city's rules decide.
 TRAFFIC_WORKZONE_STANDARDS: dict[str, int] = {
     "diamond_sign_standard_side_cm": 70,
     "diamond_sign_enlarged_side_cm": 90,
@@ -414,8 +335,7 @@ NOISE_CONSTRUCTION_LIMITS_DB: dict[int, dict[str, int]] = {
 PCC_MODEL_CONTRACT_DEFAULTS: dict[str, Any] = {
     "retention_pct": 5,
     "ld_daily_permille": 1,
-    "ld_cap_pct": 10,                  # the default since 2022-12-22; it was 20 before
-    "ld_cap_max_pct": 20,              # the most an agency may state in its tender
+    "ld_cap_pct": 20,
     "cpi_individual_threshold_pct": Decimal("10.0"),
     "cpi_mid_category_threshold_pct": Decimal("5.0"),
     "cpi_general_index_threshold_pct": Decimal("2.5"),
@@ -532,7 +452,6 @@ def gpa_waiting_period_days(
     had_public_review: bool = False,
     electronic_retrieval: bool = False,
     electronic_bidding: bool = False,
-    covered_by_trade_agreement: bool = False,
 ) -> int:
     """Compute statutory minimum open-tender waiting period in calendar days (招標期限標準 §§2, 9).
 
@@ -542,15 +461,11 @@ def gpa_waiting_period_days(
       - NT$50M to < NT$200M (查核金額以上未達巨額): 21 days
       - >= NT$200M (巨額): 28 days
     Reductions:
-      - Public review (公開閱覽, §9(1)): -5 days, floor 10 days (floor 5 for a tender under NT$1.5M)
+      - Public review (公開閱覽, §9(1)): -5 days, floor 10 days (does not raise below-10 base)
       - Electronic retrieval (電子領標, §9(2)): -3 days; electronic bidding (電子投標): -2 days, floor 5 days
-    A tender that a trade agreement covers (in 2025-2026 works from NT$209,740,000, if the buyer is on the list) needs
-    35 days, 30 with one electronic step and 25 with both, whatever its public review (工程會 各種採購方式等標期下限表).
     """
     if procurement_budget_twd < 0:
         raise ValueError(f"procurement_budget_twd must be >= 0, got {procurement_budget_twd}")
-    if covered_by_trade_agreement:
-        return 35 - (5 if electronic_retrieval else 0) - (5 if electronic_bidding else 0)
     if procurement_budget_twd < GPA_THRESHOLDS_TWD["public_announcement"]:
         days = 7
     elif procurement_budget_twd < GPA_THRESHOLDS_TWD["supervision_threshold"]:
@@ -560,8 +475,8 @@ def gpa_waiting_period_days(
     else:
         days = 28
 
-    if had_public_review:
-        days = max(10 if days >= 10 else 5, days - 5)
+    if had_public_review and days >= 10:
+        days = max(10, days - 5)
 
     e_reduction = (3 if electronic_retrieval else 0) + (2 if electronic_bidding else 0)
     if e_reduction > 0:
@@ -656,32 +571,23 @@ def site_mobilization_triggers(
 def pcc_3tier_qc_staffing(procurement_amount_twd: int) -> dict[str, Any]:
     """Compute statutory contractor QC engineer staffing under 公共工程施工品質管理作業要點 §4.
 
-    - < NT$20M: no number set; the agency may apply the rule (得比照)
-    - NT$20M to < NT$50M: >= 1 QC engineer, who may hold other permitted duties on the same site
-    - NT$50M to < NT$200M (查核/未達巨額): >= 1 full-time dedicated QC engineer
+    - < NT$20M: part-time QC personnel permitted (min 1 QC person for >=公告金額; 0 full-time required)
+    - NT$20M to < NT$200M (查核/未達巨額): >= 1 full-time dedicated QC engineer
     - >= NT$200M (巨額): >= 2 full-time dedicated QC engineers
     """
     if procurement_amount_twd < 0:
         raise ValueError(f"procurement_amount_twd must be >= 0, got {procurement_amount_twd}")
     if procurement_amount_twd < 20_000_000:
         return {
-            "tier": "UNDER_20M_AGENCY_DECIDES",
+            "tier": "UNDER_20M_PART_TIME",
             "fulltime_required": False,
             "min_fulltime_qc_engineers": 0,
-            "min_qc_personnel": 0,
-            "part_time_allowed": True,
-        }
-    if procurement_amount_twd < GPA_THRESHOLDS_TWD["supervision_threshold"]:
-        return {
-            "tier": "20M_TO_50M_ONE_OTHER_DUTIES_ALLOWED",
-            "fulltime_required": False,
-            "min_fulltime_qc_engineers": 0,
-            "min_qc_personnel": 1,
+            "min_qc_personnel": 1 if procurement_amount_twd >= GPA_THRESHOLDS_TWD["public_announcement"] else 0,
             "part_time_allowed": True,
         }
     if procurement_amount_twd < GPA_THRESHOLDS_TWD["large_procurement"]:
         return {
-            "tier": "50M_TO_200M_ONE_FULLTIME",
+            "tier": "20M_TO_200M_ONE_FULLTIME",
             "fulltime_required": True,
             "min_fulltime_qc_engineers": 1,
             "min_qc_personnel": 1,
@@ -759,17 +665,11 @@ def pcc_acceptance_and_ld_schedule(
     *,
     overdue_calendar_days: int = 0,
     has_prelim_inspection: bool = True,
-    ld_cap_pct: int | Decimal | None = None,
 ) -> dict[str, Any]:
-    """Compute statutory completion/acceptance SLA clocks and holiday-inclusive 1‰/day LD.
-
-    `ld_cap_pct` is the cap the signed contract states. Without one the model contract's default applies (10%)."""
-    cap_pct = Decimal(str(PCC_MODEL_CONTRACT_DEFAULTS["ld_cap_pct"] if ld_cap_pct is None else ld_cap_pct))
-    if not 0 < cap_pct <= PCC_MODEL_CONTRACT_DEFAULTS["ld_cap_max_pct"]:
-        raise ValueError(f"a cap on delay damages is above 0% and at most 20%, got {cap_pct}")
+    """Compute statutory completion/acceptance SLA clocks and holiday-inclusive 1‰/day LD (20% cap)."""
     eff_overdue = max(0, int(overdue_calendar_days))
     raw_ld = _round_twd(Decimal(contract_twd) * Decimal("0.001") * Decimal(eff_overdue))
-    ld_cap = _round_twd(Decimal(contract_twd) * cap_pct / Decimal("100"))
+    ld_cap = _round_twd(Decimal(contract_twd) * Decimal("0.20"))
     return {
         "site_verify_days": PCC_MODEL_CONTRACT_DEFAULTS["gpa_rule92_site_verify_days"],
         "prelim_inspection_days": PCC_MODEL_CONTRACT_DEFAULTS["gpa_rule92_prelim_inspection_days"] if has_prelim_inspection else 0,

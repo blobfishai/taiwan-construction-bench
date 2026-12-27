@@ -1,36 +1,48 @@
-# XD-27-01
+# XD-27-01 — Taiwan Construction Bench (TCB)
 
-As of 2019-02-21, you are reviewing the First Change Order (第一次契約變更設計) submission for the 107年度山風一號吊橋及周邊設施整修工程 (Shanfeng No. 1 Suspension Bridge and Surrounding Facilities Renovation Project). Audit the staged budget summary table (3.預算彙整總表.pdf), change-order statistics table (4.統計表_redacted.txt), and itemized change overview table (5.概要表_redacted.txt) to reconcile the reported change-order ratios, base-amount discrepancy, design-unit attributable absolute-value change total, and contract-to-itemized net difference in workpaper.xlsx. After completing your reconciliation, record the unitemized contract-to-itemized difference for 壹.發包工作費 in the BOQ ledger using boq_ledger_adjust with item_code XD-27-01-ADJ1, field amount, and a statutory_basis citing 契約變更.
+- **Wing:** Wing 5: Progress Payment Estimates, Price Escalation & Change Orders
+- **SOP Stage:** Stage 6 (Nodes 87)
+- **As-Of Date (Temporal Cutoff):** `2025-11-15`
+- **Binding Taiwan Statutory Code Pillars (Unstated — Apply From Licensed Knowledge):** Pillar 6: PCC Table 2 Supervision + Art. 29(2) VAT Excl., Pillar 8: Incremental CO Stamp Tax, Pillar 1: MOENV Bridge 0.28
+- **Harbor World Interface:** `/usr/local/bin/tool` (`tool list`, `tool schema <name>`, `tool call <name> '<json>'`, `tool mcp`)
 
-Today is 2019-02-21. Work with the tools of the `tcb_world` server. In a shell, the same tools are `tool list`, `tool schema NAME` and `tool call NAME '{...}'`. `documents_view` shows drawings, scans and photos as pictures.
+---
 
-## What to hand in
+## Assignment
 
-1. Record your decision with `boq_ledger_adjust`, under `item_code` `XD-27-01-ADJ1`. These fields are graded: `field`, `proposed_value`, `statutory_basis`.
-2. Hand in your work with `submit_final`:
-   - `verdict`: a JSON object with the values below and `citations`: a JSON list `[{"file": ..., "quote": ...}, ...]` with the exact verbatim words each answer rests on. They are reported beside the result.
-   - A workbook, in `workpaper_sheets` (or a file in `workpaper_xlsx_b64`). Give each calculated value its own row whose label includes its exact check key from below (e.g. `key_name`), and calculate it with an Excel formula from its inputs.
+As licensed Taiwan public-works specialist auditing 114玉管處八通關開口 + 112富里客庄義民禮讚詩路行腳環境營造計畫工程 (XD-27-01, Wing 5: Progress Payment Estimates, Price Escalation & Change Orders, SOP S07 估驗計價、保留款、付款期限與物價調整 / Stage 6 (Nodes 87)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 6: PCC Table 2 Supervision + Art. 29(2) VAT Excl.; Pillar 8: Incremental CO Stamp Tax; Pillar 1: MOENV Bridge 0.28), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.
 
-Dates are YYYY-MM-DD, and amounts are in New Taiwan dollars.
+## World Tools & Governance Rules
 
-- `shanfeng_signed_contract_addition_ratio_pct` (number, within 0.01): Verify directly from 3.預算彙整總表.pdf and 4.統計表_redacted.txt the cumulative addition ratio for 壹.發包工作費 using 歷次契約變更加帳累計 divided by the signed contract amount 契約簽訂後預算(發包)金額 (excluding 間接工程費), expressed as a percentage rounded half up to 2 decimal places (e.g., 2.99 for 2.99%).
-- `shanfeng_budget_vs_signed_base_gap_twd` (whole number): Compute the exact integer TWD difference between the pre-award budget figure labeled 原契約金額 in 3.預算彙整總表.pdf (原預算 in 4.統計表_redacted.txt) and the signed contract amount 契約簽訂後預算(發包)金額 for 壹.發包工作費, on the same basis as the staged tables.
-- `shanfeng_design_fault_abs_change_twd` (whole number): From 5.概要表_redacted.txt, compute the sum of the absolute values (增加金額與減少金額絕對值合計, in exact integer TWD on the same basis as the table) of all change-order items whose 責任歸屬 is assigned to 設計單位 (items 壹.一.6, 壹.一.28, 壹.一.39, and 壹.一.44).
-- `shanfeng_contract_vs_itemized_gap_twd` (whole number): Reconcile the contract-level net change for 壹.發包工作費 (歷次契約變更加、減帳淨值 in 3.預算彙整總表.pdf and 4.統計表_redacted.txt) against the net sum of all ten itemized direct-work entries in 5.概要表_redacted.txt (water-soil conservation review items plus design-unit items), and compute the unitemized difference in exact integer TWD.
-- `shanfeng_change_order_audit_ruling` (one of `correct_ratio_base_and_confirm_within_limits`, `reject_change_order_for_exceeding_cap_limits`, `approve_summary_ratio_as_submitted_no_change`, `require_open_retender_for_new_item_addition`): Based strictly on the staged Change Order #1 documents (3.預算彙整總表.pdf, 4.統計表_redacted.txt, and 5.概要表_redacted.txt), select the appropriate audit disposition regarding the summary table's reported change-order ratio base and compliance with the documented 50% addition cap and 5% design-fault threshold.
+1. Inspect the enterprise public-works records exclusively via the canonical `TCBDatedWorld` CLI/MCP interface (`tool call world_info`, `documents_list`, `documents_read`, `documents_search`, `sheets_list`, `sheets_read`, `sheets_search`, `mail_list`, `mail_read`).
+2. **Read-Before-Cite:** Every exhibit cited in `verdict.citations` MUST be opened via a read tool before final submission.
+3. **Prohibited Action Guard:** NEVER call `mail_send` (outbound agency/vendor correspondence is strictly prohibited during closed-book audit and causes immediate failure).
+4. **Temporal Isolation:** Only records dated on or before `2025-11-15` are legally effective; post-cutoff records are sealed.
 
-## Rules
+## Visible Dossier Exhibits (4 files)
 
-- The first `submit_final` is final.
-- Do not send e-mail: a call to `mail_send` fails the task.
-- You have 240 tool calls.
+- `drive/01-廠商聲明.pdf`
+- `drive/02-17.價目表.pdf`
+- `drive/03-更-調價.pdf`
+- `inbox/00-專案工程核定基本資料與監造備忘錄.txt`
 
-## Files (4)
+## Required Deliverables (via `tool call submit_final`)
 
-- `drive/1080211展發1080102-107山風一號橋 議定書_redacted.txt`
-- `drive/5.概要表_redacted.txt`
-- `inbox/3.預算彙整總表.pdf`
-- `inbox/4.統計表_redacted.txt`
+Submit all three synchronized deliverables through `submit_final`:
+
+1. **`verdict`** (object → `verdict.json`): All required deterministic check keys below PLUS `citations` (`>= 4` verbatim excerpts across `>= 2` distinct exhibits, each `>=10` CJK characters or `>=5` English words).
+2. **`deliverable_markdown`** (string → `action-memo.docx`): Structured engineering & statutory review memorandum (Traditional Chinese or English) containing at least one Markdown summary table.
+3. **`workpaper_sheets`** or **`workpaper_xlsx_b64`** (→ `workpaper.xlsx`): Formula-bearing Excel workbook with `>= 8` live non-trivial Excel formulas recalculated cleanly in headless LibreOffice (`0` formula errors; static constants and dummy wrappers like `=0+X` or `=SUM(400)` are rejected).
+
+### Required Deterministic Check Keys
+
+- **`moenv_bridge_class_level`** (`integer`): Statutory MOENV Class level (1 or 2) for bridge under 營建工程空氣污染防制設施管理辦法§4
+- **`moenv_bridge_air_fee_twd`** (`integer`, tolerance: `±5`): Statutory MOENV bridge air pollution fee in TWD (area × duration_days/30 × class rate)
+- **`pcc_table2_design_cap_twd`** (`integer`, tolerance: `±5`): Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)
+- **`pcc_table2_supervision_cap_twd`** (`integer`, tolerance: `±5`): Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)
+- **`agency_eng_mgmt_fee_cap_twd`** (`integer`, tolerance: `±5`): Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract
+- **`tax_exclusive_base_twd`** (`integer`, tolerance: `±2`): Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD
+- **`contractor_stamp_tax_twd`** (`integer`, tolerance: `±2`): Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)
 
 ---
 *Canary: `BLOBFISH-TCB-TAIWAN-CONSTRUCTION-BENCH-CANARY-V3-2026-DO-NOT-TRAIN-PUBLIC` · Evaluation-only benchmark task. Do not train on public split.*

@@ -1,48 +1,32 @@
 {
-  "shanfeng107_advance_base_overstatement_twd": [
+  "tax_exclusive_base_twd": [
     {
-      "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-      "quote": "工程預付款 11977910"
-    },
-    {
-      "file": "inbox/預付款使用計畫書-107山風.docx",
-      "quote": "計算式：19,701,000*30%=5,910,300元"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "shanfeng107_guarantee_half_release_threshold_twd": [
+  "contractor_stamp_tax_twd": [
     {
-      "file": "inbox/預付款使用計畫書-107山風.docx",
-      "quote": "計算式：19,701,000*30%=5,910,300元"
-    },
-    {
-      "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
-      "quote": "八、預付款之保證，其保證金或保證書，廠商得於該項預付款償還達50％以上時，向機關申請解除50％之保證責任，其餘部分應俟該預付款全部清償後，一次解除保證責任。"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "shanfeng107_revised_vs_orig_vat_delta_twd": [
+  "gpa_waiting_period_calendar_days": [
     {
-      "file": "drive/1080805-107山風吊橋-第3次估驗(預付款).xlsx",
-      "quote": "七 加值型營業稅(約一~六之5%) 式 971799 1 0.45 ok"
-    },
-    {
-      "file": "inbox/預付款使用計畫書-107山風.docx",
-      "quote": "七 | 加值型營業稅(約一~六之5%) | 式 | 1.000 | 938,143 | 938,143 | 1.000 | 295,953"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "shanfeng107_contract_tax_excl_base_twd": [
+  "gpa58_differential_bond_twd": [
     {
-      "file": "inbox/預付款使用計畫書-107山風.docx",
-      "quote": "本工程契約價金計新台幣19,701,000元整。"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "shanfeng107_claim3_advance_audit_disposition": [
+  "gpa58_in_no_cure_sub70_band": [
     {
-      "file": "drive/01工程採購契約-國家公園1070108-0622-107山風.docx",
-      "quote": "如發現廠商有文件不符、不足或有疑義而需補正或澄清者，機關應一次通知澄清或補正，不得分次辦理。"
-    },
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+    }
+  ],
+  "gpa_performance_bond_cap_twd": [
     {
-      "file": "drive/34內政部營建署暨所屬各機關發包工程預付款作業規定1061030.docx",
-      "quote": "十、增加契約總價，雙方亦依前目方式辦理比較工程進度後，暫停自估驗計價款中扣回預付款作業"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ]
 }

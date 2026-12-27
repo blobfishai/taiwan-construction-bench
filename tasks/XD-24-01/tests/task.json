@@ -5,147 +5,73 @@
   "wing_name": "Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions",
   "category_id": 24,
   "category_slug": "24-site-inspection-minutes-and-agency-letters",
-  "practice_area": "Public Works Correspondence Audit",
-  "work_type": "investigate",
-  "sop_stages": "Stage 4 (Nodes 53-68)",
-  "sop_stage_code": "S04",
-  "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "workbook",
-  "as_of_date": "2026-01-15",
-  "item_dates": {
-    "inbox/1150108-1150108001號-有關工程現況問題釋疑.docx": "2026-01-08",
-    "drive/1150112-鑫收-隆長001-0108現勘釋疑_redacted.txt": "2026-01-12"
-  },
-  "fact_source": "own_event",
-  "event_id": "C24-02",
-  "contract_id": "changliang-wall",
-  "written_by": "openai",
-  "authored_files": [],
-  "held_back": [
-    {
-      "sha256": "16842a11180ada669bf8853a4f81ccb2f4b98055d2ad753a0dfd87fe8ce69b2d",
-      "date": "2026-01-15",
-      "figures": []
-    },
-    {
-      "sha256": "dc324218167bd7a23398a782275a3eac7fb2f2fdb78733682caf87672bec9187",
-      "date": "2026-06-04",
-      "figures": []
-    },
-    {
-      "sha256": "6c6ab5ca3e3981034e9fe6fd8fecf5c0483eff2b2723869fd4a9e89d161af547",
-      "date": "2026-06-16",
-      "figures": []
-    },
-    {
-      "sha256": "4d0c5a48375df6703a410cbcf6b5845944241bc564d4bf2916d8d2668cd5b918",
-      "date": "2026-09-08",
-      "figures": []
-    }
+  "sop_stages": "Stage 6 (Nodes 82, 88-89)",
+  "sop_stage_code": "S06",
+  "code_pillars": [
+    "Pillar 12: Cross-Project Distractor Rejection (HOLD)",
+    "Pillar 11: Zone 1/2/3 Construction Noise Limits"
   ],
-  "has_paired_view_b": false,
+  "pilot_anchor_reference": "XD-H05",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "nighttime construction Lmax limit is 80 dB for Class 2",
+    "no nighttime noise limit applies"
+  ],
   "expected_world_actions": [
     {
       "tool": "rfi_submit",
       "required_args_subset": {
-        "rfi_id": "XD-24-01-RFI1",
-        "subject_contains": "土方"
+        "rfi_id": "XD-24-01-RFI1"
       }
     }
   ],
-  "prompt": "As of 2026-01-15, prepare workpaper.xlsx for the 114年度玉里分院長良園區圍牆整建工程 correspondence register. Reconcile the contractor’s 工程現況問題釋疑函 with the supervising consultant’s 現勘釋疑函 using the project title, issuance details, distribution lists and question sequence, and calculate the response interval and authorized material-processing area. Record the follow-up disposition for the earthwork, drainage and wire-installation questions, distinguishing the contractor’s requests from the written 現勘決議. Submit an RFI under XD-24-01-RFI1 with 土方 in the subject to clarify the evidence required for closing the earthwork issue.",
+  "manifest_disjoint_file_count": 15,
+  "manifest_approx_mb": 33.61,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 114玉管處八通關開口 + 114年庫哈諾辛山屋及步道設施整修工程 (XD-24-01, Wing 4: Official Agency Authority, Schedule Control & Typhoon Extensions, SOP S06 工地職安、噪音、交維、天候與契約變更 / Stage 6 (Nodes 82, 88-89)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 12: Cross-Project Distractor Rejection (HOLD); Pillar 11: Zone 1/2/3 Construction Noise Limits), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
   "views": {
     "view_a": {
-      "as_of_date": "2026-01-15"
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (noise_zone_evening_leq_db, noise_zone_night_lmax_db, pcc_retention_deduction_twd)."
     }
   },
   "deterministic_checks": [
     {
-      "key": "changliang_jan08_request_jan12_reply_register",
-      "type": "enum",
-      "options": [
-        "鑫榮圍字第1150108001號 → 115隆（長良）字第1150112001號",
-        "115隆（長良）字第1150112001號 → 鑫榮圍字第1150108001號",
-        "鑫榮圍字第1150108001號 → 鑫榮圍字第1150108001號",
-        "115隆（長良）字第1150112001號 → 115隆（長良）字第1150112001號"
-      ],
-      "description": "Which ordered pair belongs in the 長良園區圍牆釋疑 register as the originating contractor letter followed by the consultant’s substantive response? Reconcile the issuing parties, project title, question sequence and original/copy distribution against each letter’s own 發文字號.",
-      "counted": true,
-      "topic": "correspondence",
-      "rule": "records",
-      "labels": [
-        "長良圍牆釋疑原函及覆函文號",
-        "changliang_jan08_request_jan12_reply_register"
-      ],
-      "is_computed": false
-    },
-    {
-      "key": "changliang_site_query_reply_elapsed_days",
+      "key": "noise_zone_evening_leq_db",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Calculate the elapsed calendar days from issuance of the contractor’s 長良圍牆施工疑義函 to issuance of the matching consultant response. Use the respective 發文日期, excluding the originating date and including the response date. Report exact whole days.",
-      "counted": true,
-      "topic": "correspondence",
-      "rule": "records",
-      "labels": [
-        "長良圍牆釋疑發函至覆函日曆天數",
-        "changliang_site_query_reply_elapsed_days"
-      ],
-      "is_computed": true
+      "description": "Statutory evening (19:00-22:00) construction Leq limit in dB(A) for the governing Noise Control Zone under 噪音管制標準§6"
     },
     {
-      "key": "changliang_southeast_staging_authorized_m2",
+      "key": "noise_zone_night_lmax_db",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Reconcile the contractor’s requested dimensions for the 院內東南面置料及加工用區 with the consultant’s written disposition. What rectangular area may be entered as authorized in the site follow-up register? Report exact whole square metres without double-counting distributed copies.",
-      "counted": true,
-      "topic": "correspondence",
-      "rule": "records",
-      "labels": [
-        "東南面置料加工區准用面積（平方公尺）",
-        "changliang_southeast_staging_authorized_m2"
-      ],
-      "is_computed": true
+      "description": "Statutory nighttime construction Lmax limit in dB(A) for the governing Noise Control Zone under 噪音管制標準§6 (Class 1-2: 70 dB; Class 3-4: 75 dB)"
     },
     {
-      "key": "changliang_excavation_evidence_followup",
-      "type": "enum",
-      "options": [
-        "施工廠商提方格網土方計算式，供設計單位核實",
-        "設計單位提方格網土方計算式，供施工廠商核實",
-        "施工廠商提技師結構計算函，供設計單位核實",
-        "施工廠商提現場整地施工方案，供保全單位核實"
-      ],
-      "description": "For the contractor’s 土方挖除數量不足 objection, which responsible party, documentary deliverable and reviewing party should be recorded for follow-up under the consultant’s item-specific 現勘回覆? Distinguish this obligation from the responses about ground levels and structural design.",
-      "counted": true,
-      "topic": "correspondence",
-      "rule": "records",
-      "role": "decision",
-      "labels": [
-        "長良圍牆土方數量疑義追蹤責任及佐證",
-        "changliang_excavation_evidence_followup"
-      ],
-      "is_computed": false
+      "key": "pcc_retention_deduction_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
     },
     {
-      "key": "changliang_ditch_wire_joint_disposition",
-      "type": "enum",
-      "options": [
-        "水溝不予施作，刺絲網併圍牆工程施工整理",
-        "水溝重新施作，刺絲網併圍牆工程施工整理",
-        "水溝不予施作，刺絲網另案增列施工費用",
-        "水溝重新施作，刺絲網另案增列施工費用"
-      ],
-      "description": "Reconcile the contractor’s questions about the narrower and shallower drainage section and the allegedly omitted 刮刀刺網費用 with their respective consultant responses. Which paired scope disposition should be entered in the 長良圍牆現勘追蹤表?",
-      "counted": true,
-      "topic": "correspondence",
-      "rule": "records",
-      "labels": [
-        "長良圍牆水溝及刺絲網會勘處置",
-        "changliang_ditch_wire_joint_disposition"
-      ],
-      "is_computed": false
+      "key": "liquidated_damages_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
+    },
+    {
+      "key": "pcc_cpi_general_escalation_triggered",
+      "type": "boolean",
+      "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
     }
   ]
 }

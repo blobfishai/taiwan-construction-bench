@@ -1,33 +1,24 @@
 {
-  "batong_86_august_repricing_delta": 56680,
-  "batong_second_reach_original_basis": 164690,
-  "batong_second_reach_revised_extension": 209118,
-  "batong_86_rounding_exposure": 57,
-  "batong_86_quantity_pricing_disposition": "revised_change_estimate",
+  "swcb_statutory_bond_twd": 10870000,
+  "pcc_table2_design_cap_twd": 2763381,
+  "pcc_table2_supervision_cap_twd": 2154571,
+  "agency_eng_mgmt_fee_cap_twd": 771000,
   "citations": [
     {
-      "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
-      "quote": "壹.八.8.6 路徑崩塌簡易清                                                      增加金額 = 209,840元                  本項變更非屬設"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-12-01）"
     },
     {
-      "file": "drive/112八通關-第一次變更契約預算書1120823(用印-P16-P24_redacted.txt",
-      "quote": "原定數量        變更後數量       增減數量     原定合價         變更後合價            增減合價"
+      "file": "drive/01-材料詢價單.docx",
+      "quote": "公司：東岳營造有限公司"
     },
     {
-      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
-      "quote": "壹.八.8.6路徑崩塌簡易清\n因受「杜蘇芮」及「卡努」颱風影響，山區持續降雨，\n土石鬆軟，造成路徑多處崩塌，嚴重影響通行安全，故\n理\n需先行清理修復。"
+      "file": "drive/02-紅磚粉粒詢價單.docx",
+      "quote": "地址：花蓮縣玉里鎮中山路二段100號"
     },
     {
-      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
-      "quote": "增加金額=401,800元\n減少金額=0元\n增加金額=120,874元\n減少金額=0元\n增加金額=48,760元\n減少金額=0元\n增加金額=31,320元\n減少金額=0元\n增加金額=94,080元\n減少金額=0元\n增加金額=266.520元\n減少金額=0元\n增加金額=90,432元"
-    },
-    {
-      "file": "drive/112八通關-第一次變更(1120831修正(用印-P16-P17_redacted.txt",
-      "quote": "累計增帳金額=\n累計減帳金額=\n累計新增項目金額=\n累計新增項目金額/原契約金額%＜50%\n累計增帳+丨累計減帳|=\n契約變更百分比=（累計增帳+| 累計減帳|）/原契約金額=\n確認：承攬廠商：\n日期：112年8月\n90,432\n362,700\n963,354"
-    },
-    {
-      "file": "inbox/112八通關-第二次變更(1120918(用印_redacted.txt",
-      "quote": "112年八通關越道東段設施整修工程"
+      "file": "drive/03-東岳-八通關_送審.pdf",
+      "quote": "工程名稱：114年八通關越道東段設"
     }
   ]
 }

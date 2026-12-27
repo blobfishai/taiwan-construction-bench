@@ -5,144 +5,87 @@
   "wing_name": "Wing 5: Progress Payment Estimates, Price Escalation & Change Orders",
   "category_id": 27,
   "category_slug": "27-change-order-negotiation-and-new-item-pricing",
-  "practice_area": "Contract Modification & Pricing",
-  "work_type": "reconcile",
-  "sop_stages": "Stage 5 (Nodes 69-84)",
-  "sop_stage_code": "S05",
-  "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "workbook",
-  "as_of_date": "2019-02-21",
-  "item_dates": {
-    "inbox/3.預算彙整總表.pdf": "2019-02-21",
-    "inbox/4.統計表_redacted.txt": "2019-02-21",
-    "drive/5.概要表_redacted.txt": "2019-02-21",
-    "drive/1080211展發1080102-107山風一號橋 議定書_redacted.txt": "2019-02-01"
-  },
-  "fact_source": "own_event",
-  "event_id": "C27-07",
-  "contract_id": "shanfeng-107",
-  "written_by": "google",
-  "authored_files": [],
-  "held_back": [
-    {
-      "sha256": "6c9978d16d7cc412463976aad7c14adec51192b4acaa6539bcc196257eac9a6e",
-      "date": "2019-02-21",
-      "figures": []
-    }
+  "sop_stages": "Stage 6 (Nodes 87)",
+  "sop_stage_code": "S07",
+  "code_pillars": [
+    "Pillar 6: PCC Table 2 Supervision + Art. 29(2) VAT Excl.",
+    "Pillar 8: Incremental CO Stamp Tax",
+    "Pillar 1: MOENV Bridge 0.28"
   ],
-  "has_paired_view_b": false,
+  "pilot_anchor_reference": "XD-H06",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "stamp tax is calculated on the VAT-inclusive total"
+  ],
   "expected_world_actions": [
     {
       "tool": "boq_ledger_adjust",
       "required_args_subset": {
-        "item_code": "XD-27-01-ADJ1",
-        "field": "amount",
-        "proposed_value": 114584,
-        "statutory_basis_contains": "契約變更"
+        "item_code": "XD-27-01-CO1"
       }
     }
   ],
-  "prompt": "As of 2019-02-21, you are reviewing the First Change Order (第一次契約變更設計) submission for the 107年度山風一號吊橋及周邊設施整修工程 (Shanfeng No. 1 Suspension Bridge and Surrounding Facilities Renovation Project). Audit the staged budget summary table (3.預算彙整總表.pdf), change-order statistics table (4.統計表_redacted.txt), and itemized change overview table (5.概要表_redacted.txt) to reconcile the reported change-order ratios, base-amount discrepancy, design-unit attributable absolute-value change total, and contract-to-itemized net difference in workpaper.xlsx. After completing your reconciliation, record the unitemized contract-to-itemized difference for 壹.發包工作費 in the BOQ ledger using boq_ledger_adjust with item_code XD-27-01-ADJ1, field amount, and a statutory_basis citing 契約變更.",
+  "manifest_disjoint_file_count": 13,
+  "manifest_approx_mb": 152.33,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 114玉管處八通關開口 + 112富里客庄義民禮讚詩路行腳環境營造計畫工程 (XD-27-01, Wing 5: Progress Payment Estimates, Price Escalation & Change Orders, SOP S07 估驗計價、保留款、付款期限與物價調整 / Stage 6 (Nodes 87)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 6: PCC Table 2 Supervision + Art. 29(2) VAT Excl.; Pillar 8: Incremental CO Stamp Tax; Pillar 1: MOENV Bridge 0.28), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
   "views": {
     "view_a": {
-      "as_of_date": "2019-02-21"
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (moenv_bridge_air_fee_twd, pcc_table2_design_cap_twd, pcc_table2_supervision_cap_twd)."
     }
   },
   "deterministic_checks": [
     {
-      "key": "shanfeng_signed_contract_addition_ratio_pct",
-      "type": "decimal",
-      "tolerance": 0.01,
-      "description": "Verify directly from 3.預算彙整總表.pdf and 4.統計表_redacted.txt the cumulative addition ratio for 壹.發包工作費 using 歷次契約變更加帳累計 divided by the signed contract amount 契約簽訂後預算(發包)金額 (excluding 間接工程費), expressed as a percentage rounded half up to 2 decimal places (e.g., 2.99 for 2.99%).",
-      "counted": true,
-      "topic": "change_order",
-      "rule": "records",
-      "labels": [
-        "契約簽訂後發包金額累計加帳比率(%)",
-        "shanfeng_signed_contract_addition_ratio_pct"
-      ],
-      "is_computed": true
-    },
-    {
-      "key": "shanfeng_budget_vs_signed_base_gap_twd",
+      "key": "moenv_bridge_class_level",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Compute the exact integer TWD difference between the pre-award budget figure labeled 原契約金額 in 3.預算彙整總表.pdf (原預算 in 4.統計表_redacted.txt) and the signed contract amount 契約簽訂後預算(發包)金額 for 壹.發包工作費, on the same basis as the staged tables.",
-      "counted": true,
-      "topic": "change_order",
-      "rule": "records",
-      "labels": [
-        "原預算與發包後契約金額差額(元)",
-        "shanfeng_budget_vs_signed_base_gap_twd"
-      ],
-      "is_computed": true
+      "description": "Statutory MOENV Class level (1 or 2) for bridge under 營建工程空氣污染防制設施管理辦法§4"
     },
     {
-      "key": "shanfeng_design_fault_abs_change_twd",
+      "key": "moenv_bridge_air_fee_twd",
       "type": "integer",
-      "tolerance": 0,
-      "description": "From 5.概要表_redacted.txt, compute the sum of the absolute values (增加金額與減少金額絕對值合計, in exact integer TWD on the same basis as the table) of all change-order items whose 責任歸屬 is assigned to 設計單位 (items 壹.一.6, 壹.一.28, 壹.一.39, and 壹.一.44).",
-      "counted": true,
-      "topic": "change_order",
-      "rule": "records",
-      "labels": [
-        "設計單位責任項目增減金額絕對值合計(元)",
-        "shanfeng_design_fault_abs_change_twd"
-      ],
-      "is_computed": true
+      "tolerance": 5,
+      "description": "Statutory MOENV bridge air pollution fee in TWD (area × duration_days/30 × class rate)"
     },
     {
-      "key": "shanfeng_contract_vs_itemized_gap_twd",
+      "key": "pcc_table2_design_cap_twd",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Reconcile the contract-level net change for 壹.發包工作費 (歷次契約變更加、減帳淨值 in 3.預算彙整總表.pdf and 4.統計表_redacted.txt) against the net sum of all ten itemized direct-work entries in 5.概要表_redacted.txt (water-soil conservation review items plus design-unit items), and compute the unitemized difference in exact integer TWD.",
-      "counted": true,
-      "topic": "change_order",
-      "rule": "records",
-      "labels": [
-        "發包工作費淨變更與概要表明細淨額差額(元)",
-        "shanfeng_contract_vs_itemized_gap_twd"
-      ],
-      "is_computed": true
+      "tolerance": 5,
+      "description": "Maximum non-building Design & Tender Assist cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
     },
     {
-      "key": "shanfeng_change_order_audit_ruling",
-      "type": "enum",
-      "options": [
-        "correct_ratio_base_and_confirm_within_limits",
-        "reject_change_order_for_exceeding_cap_limits",
-        "approve_summary_ratio_as_submitted_no_change",
-        "require_open_retender_for_new_item_addition"
-      ],
-      "description": "Based strictly on the staged Change Order #1 documents (3.預算彙整總表.pdf, 4.統計表_redacted.txt, and 5.概要表_redacted.txt), select the appropriate audit disposition regarding the summary table's reported change-order ratio base and compliance with the documented 50% addition cap and 5% design-fault threshold.",
-      "counted": true,
-      "topic": "change_order",
-      "rule": "records",
-      "role": "decision",
-      "stated_as": {
-        "correct_ratio_base_and_confirm_within_limits": [
-          "修正累計加帳比率分母為發包後契約金額並確認未逾上限",
-          "correct ratio base to signed contract amount and confirm within limits"
-        ],
-        "reject_change_order_for_exceeding_cap_limits": [
-          "變更幅度逾越法定或契約上限予以退件",
-          "reject change order for exceeding cap limits"
-        ],
-        "approve_summary_ratio_as_submitted_no_change": [
-          "照原送審預算彙整總表比率核定免予修正",
-          "approve summary ratio as submitted with no change"
-        ],
-        "require_open_retender_for_new_item_addition": [
-          "新增項目須另案重新公開招標",
-          "require open retender for new item addition"
-        ]
-      },
-      "labels": [
-        "第一次契約變更審查處理結論",
-        "shanfeng_change_order_audit_ruling"
-      ],
-      "is_computed": false
+      "key": "pcc_table2_supervision_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum non-building Supervision cap in TWD under 附表二 (Art. 29(2) tax-exclusive base)"
+    },
+    {
+      "key": "agency_eng_mgmt_fee_cap_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Maximum agency engineering management fee cap in TWD (委託設計監造累退級距) on tax-inclusive contract"
+    },
+    {
+      "key": "tax_exclusive_base_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
+    },
+    {
+      "key": "contractor_stamp_tax_twd",
+      "type": "integer",
+      "tolerance": 2,
+      "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
     }
   ]
 }

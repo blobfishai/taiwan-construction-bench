@@ -1,67 +1,65 @@
 {
   "schema": "tcb.world_config.v2",
-  "world_version": "4.1.0",
+  "world_version": "4.0.0",
   "task_id": "XD-50-01",
   "view_id": "view_a",
-  "as_of_date": "2026-09-10",
+  "as_of_date": "2025-11-15",
   "statute_mode": "closed_book",
   "max_tool_calls": 240,
-  "item_dates": {
-    "drive/長良-保固切結書.pdf": "2026-09-07",
-    "drive/1150910001-修正保固金額_redacted.txt": "2026-09-10",
-    "drive/1150910001-修正保固金額.docx": "2026-09-10",
-    "drive/03.工程契約_redacted.txt": "2026-09-10",
-    "drive/19.施工規範(merger)_redacted.txt": "2026-09-10"
-  },
   "deliverables": [
+    "workpaper.xlsx",
     "action-memo.docx",
     "verdict.json"
   ],
-  "min_formulas": 0,
-  "min_citations": 0,
-  "min_distinct_cited_files": 0,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
   "public_contract": {
     "task_id": "XD-50-01",
     "view_id": "view_a",
-    "as_of_date": "2026-09-10",
+    "as_of_date": "2025-11-15",
     "statute_mode": "closed_book",
     "currency": "TWD (New Taiwan Dollar, integer NT$ unless specified)",
     "date_format": "ISO YYYY-MM-DD (ROC Year + 1911 = Gregorian Year)",
     "checks": [
       {
-        "key": "settled_price_discrepancy_twd",
+        "key": "gpa_waiting_period_calendar_days",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Tax-inclusive (含稅) settled price discrepancy in TWD between the 2026-09-10 bond correction letter (1150910001-修正保固金額_redacted.txt) and the 2026-09-07 warranty undertaking (長良-保固切結書.pdf), computed as corrected settled price minus undertaking settled price (exact integer TWD)."
+        "description": "Statutory minimum open-tender waiting period in calendar days under 招標期限標準§§2, 9"
       },
       {
-        "key": "warranty_bond_corrected_twd",
+        "key": "gpa58_differential_bond_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Required warranty bond amount (保固保證金) in TWD calculated at the 3% rate specified in the supplementary construction specification (19.施工規範(merger)_redacted.txt) on the corrected tax-inclusive (含稅) settled price in the 2026-09-10 bond correction letter (1150910001-修正保固金額_redacted.txt), rounded to the nearest integer TWD (四捨五入至整數元)."
+        "tolerance": 5,
+        "description": "Statutory GPA Art. 58 differential bond in TWD: max(0, approved_base × 80% - submitted_bid)"
       },
       {
-        "key": "warranty_bond_adjustment_delta_twd",
-        "type": "integer",
-        "tolerance": 0,
-        "description": "Increase in the 3% warranty bond (保固保證金) in TWD caused by updating the tax-inclusive (含稅) settled price from the 2026-09-07 warranty undertaking (長良-保固切結書.pdf) to the 2026-09-10 bond correction letter (1150910001-修正保固金額_redacted.txt), computed as the rounded 3% bond on the corrected settled price minus the rounded 3% bond on the undertaking settled price (exact integer TWD)."
+        "key": "gpa58_in_no_cure_sub70_band",
+        "type": "boolean",
+        "description": "Whether the submitted bid falls below 70% of approved base price (no differential-bond cure allowed if unreasonable)"
       },
       {
-        "key": "non_structural_warranty_period_gap_years",
+        "key": "gpa_performance_bond_cap_twd",
         "type": "integer",
-        "tolerance": 0,
-        "description": "Difference in whole years (整數年) between the non-structural warranty period (非結構物保固期限) stated in the 2026-09-07 warranty undertaking (長良-保固切結書.pdf) and the warranty period stated in Section 5 (伍、完工及保固規定) of the supplementary construction specification (19.施工規範(merger)_redacted.txt)."
+        "tolerance": 2,
+        "description": "Maximum statutory performance bond cap (10% of contract amount) under 押標金保證金辦法§15"
       },
       {
-        "key": "warranty_package_review_disposition",
-        "type": "enum",
-        "options": [
-          "approve_package_as_submitted",
-          "conditional_hold_for_reissue",
-          "reject_deduction_from_final",
-          "defer_until_warranty_expiry"
-        ],
-        "description": "Contract-administration review disposition as of 2026-09-10 for the contractor's warranty undertaking and warranty-bond retention request, considering the settled price mismatch on the undertaking, the conflicting acceptance date in the draft letter, and the warranty period conflict between the contract/undertaking and the supplementary construction specification."
+        "key": "pcc_retention_deduction_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "5% progress billing retention deduction in TWD under PCC Model Contract Art. 5"
+      },
+      {
+        "key": "liquidated_damages_twd",
+        "type": "integer",
+        "tolerance": 2,
+        "description": "Holiday-inclusive 1‰/day liquidated damages in TWD (capped at 20% of contract total under PCC Art. 17)"
+      },
+      {
+        "key": "pcc_cpi_general_escalation_triggered",
+        "type": "boolean",
+        "description": "Whether the general construction CPI change exceeds PCC Art. 5(1)(6) 2.5% threshold"
       }
     ]
   },

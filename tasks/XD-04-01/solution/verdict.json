@@ -1,33 +1,24 @@
 {
-  "batong_cc01_offer_preparation_calendar_days": 5,
-  "batong_cc01_base_price_upper_places_twd": 708000,
-  "batong_cc01_pricing_scope_reconciliation": "first_change_new_work_negotiation",
-  "batong_cc01_reduction_sequence_audit": "no_complete_price_pair_verifiable",
-  "batong_cc01_price_relationship_certification": "defer_price_relationship_certification",
+  "gpa_waiting_period_calendar_days": 18,
+  "gpa58_differential_bond_twd": 0,
+  "gpa58_in_no_cure_sub70_band": false,
+  "gpa_performance_bond_cap_twd": 11440000,
   "citations": [
     {
-      "file": "inbox/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt",
-      "quote": "主旨：為本處「112年八通關越道東段設施整修工程」第I次變更\n設計新增工作項目限制性招標議價案"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-04-01）"
     },
     {
-      "file": "inbox/1120922-玉環字第1121008935號函-第1次變更議價案，1120927上午1030辦理議價_redacted.txt",
-      "quote": "112年9月27日（星期三）上午10時30分，假本處3樓第\n2會議室辦理議價，屆時請派代表洽議，請查照。"
+      "file": "drive/03-113武陵吊橋-品質與施工計畫書1.pdf",
+      "quote": "工程名稱：113 年0403 地震武陵吊橋災後復建工程"
     },
     {
-      "file": "drive/東岳-議價單1120927_redacted.txt",
-      "quote": "112年八通關越道東段設施整修工程第1次變更設計\n新增工作項目限制性招標議價案"
+      "file": "inbox/01-1140321-延鄉財字第1140004423-所送油漆送審資料同意備查.pdf",
+      "quote": "世址：053嘉南肜延亞鄉桃源村昇平路一號"
     },
     {
-      "file": "drive/東岳-議價單1120927_redacted.txt",
-      "quote": "標價\n第一次減價後之標價\n第二次減價後之標價"
-    },
-    {
-      "file": "drive/東岳-議價單1120927_redacted.txt",
-      "quote": "本策底價為〔總價新臺幣 柒拾零萬捌仟零佰雪 拾零元整〕"
-    },
-    {
-      "file": "drive/東岳-議價單1120927_redacted.txt",
-      "quote": "經廠商同意！第1次變更設計新增工作項目限制性招標議（總）償以\n議價過程\n新臺幣榮 拾零 萬故）仟零佰零檢學元整」辦理，由主持人[REDACTED_PERSON]"
+      "file": "inbox/02-20250718084733.pdf",
+      "quote": "山址：953嘉南縣延亚鄉桃源村昇平路一號"
     }
   ]
 }

@@ -1,151 +1,99 @@
 {
   "task_id": "XD-40-01",
+  "base_pilot_task": "XD-40-01",
+  "wing": "Wing 7: OSHA Safety, Construction Insurance, Environmental & SWCB Compliance",
+  "sop_stages": "S04 · Stage 5 (Nodes 64)",
+  "code_pillars": [
+    "Pillar 1: MOENV Other Construction Class 1 (2.8‰) & Pipeline Rate",
+    "Pillar 8: Tax-Exclusive Stamp Tax",
+    "Pillar 4: OSHA 100-Worker Full-Time Unit Threshold"
+  ],
+  "as_of_date": "2026-07-25",
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "Perform a statutory insurance, environmental air-fee, tax, and OSHA compliance audit from ./workspace/ covering the Fubon CAR + Employer Liability policies (康芮颱風搶修) and the Kaohsiung City EPA settlement for 114年庫哈諾辛山屋及步道設施整修工程 (Control No. E114SQZ038-1, using its actual tax-exclusive contract sum from 契約調價總表-114庫哈諾辛山屋.xlsx): (1) Reconcile combined CAR+EL premium, inclusive actual EPA construction days, and mandatory EPA seal party; and (2) Apply Taiwan MOENV Construction Air Pollution Fee schedules (determining Kuhano's statutory class level & exact fee under '其他營建工程', plus the statutory Class-2 rate in TWD/m2-month for Pipeline Engineering 管線工程第二級費率), Kuhano contractor stamp tax (1‰ tax-exclusive), and Taiwan 職業安全衛生管理辦法第2-1、3條 combined site worker threshold mandating a dedicated full-time Level-1 OSHA management unit (第一類事業專責一級管理單位).",
+  "deterministic_checks": [
+    {
+      "key": "combined_insurance_premium_twd",
+      "type": "integer",
+      "description": "Combined CAR + Employer Liability total insurance premium in TWD"
+    },
+    {
+      "key": "epa_actual_construction_days_inclusive",
+      "type": "integer",
+      "description": "Inclusive actual construction duration in calendar days reported on the Kuhano EPA settlement form"
+    },
+    {
+      "key": "epa_mandatory_seal_party",
+      "type": "enum",
+      "options": [
+        "CONTRACTOR_SEAL_ONLY",
+        "PROJECT_OWNER_AGENCY_SEAL",
+        "SUPERVISOR_CONSULTANT_SEAL"
+      ],
+      "description": "Party whose official seal must be affixed to the printed Kaohsiung EPA online declaration"
+    },
+    {
+      "key": "kuhano_epa_class_level",
+      "type": "integer",
+      "description": "MOENV Construction Air Pollution Control tier (1, 2, or 3) for 庫哈諾辛山屋 ('其他營建工程')"
+    },
+    {
+      "key": "kuhano_epa_statutory_fee_twd",
+      "type": "integer",
+      "tolerance": 5,
+      "description": "Statutory MOENV air pollution control fee in TWD for 庫哈諾辛山屋 ('其他營建工程') on its tax-exclusive contract sum"
+    },
+    {
+      "key": "kuhano_stamp_tax_twd",
+      "type": "integer",
+      "tolerance": 1,
+      "description": "Contractor stamp tax in TWD on 庫哈諾辛山屋 (1‰ of tax-exclusive contract sum)"
+    },
+    {
+      "key": "moenv_pipeline_class2_rate_twd_m2_mo",
+      "type": "decimal",
+      "tolerance": 0.01,
+      "description": "Statutory MOENV Class-2 air pollution control fee rate in TWD per m2-month for Pipeline Engineering (管線工程第二級費率)"
+    },
+    {
+      "key": "osha_fulltime_unit_worker_threshold",
+      "type": "integer",
+      "description": "Minimum combined site worker headcount in construction (第一類事業) mandating a dedicated full-time Level-1 OSHA unit under 職業安全衛生管理辦法第2-1條"
+    }
+  ],
   "split": "PUBLIC",
   "wing_num": 7,
   "wing_name": "Wing 7: OSHA Safety, Construction Insurance, Environmental & SWCB Compliance",
   "category_id": 40,
   "category_slug": "40-car-and-employer-liability-insurance-audit",
-  "practice_area": "Construction Insurance Compliance",
-  "work_type": "audit",
-  "sop_stages": "Stage 7 (Nodes 97-108)",
-  "sop_stage_code": "S07",
-  "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "workbook",
-  "as_of_date": "2026-01-16",
-  "item_dates": {
-    "drive/03.工程契約_redacted.txt": "2026-01-16",
-    "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt": "2026-01-16"
-  },
-  "fact_source": "own_event",
-  "event_id": "C40-01",
-  "contract_id": "changliang-wall",
-  "written_by": "google",
-  "authored_files": [],
-  "held_back": [
-    {
-      "sha256": "12b450dfca58ddc3bf3f340f806d4e2315df15a4d01df2e3e7f7c64591d511a0",
-      "date": "2026-01-15",
-      "figures": []
-    },
-    {
-      "sha256": "7e64aad5eb4f7195b4f47b07483ce60b7de43f050fe1be4204d90ffbfd017a91",
-      "date": null,
-      "figures": []
-    }
-  ],
-  "has_paired_view_b": false,
-  "expected_world_actions": [
-    {
-      "tool": "submittal_disposition_set",
-      "required_args_subset": {
-        "submittal_id": "XD-40-01-SUB1",
-        "disposition": "REJECT",
-        "statutory_basis_contains": "保險"
-      }
-    }
-  ],
-  "prompt": "As of 2026-01-16, you are auditing contractor submittal XD-40-01-SUB1 for the Changliang Campus Perimeter Wall Renovation Project (114年度玉里分院長良園區圍牆整建工程), consisting of a Fubon employer's liability insurance extension endorsement (富邦產物雇主意外責任保險批單), premium receipt (保險費收據), and payment certificate (繳款證明). Extract the governing contract duration, insurance period clauses, policy dates, and endorsement premium directly from the staged contract and endorsement exhibits to compute the required coverage expiry date, extension length, total continuous coverage span, and daily additional premium rate in your workpaper workbook. Under the hospital's documentary acceptance rules for XD-40-01-SUB1, this employer's liability endorsement package may be marked APPROVE only if (a) the extended calendar expiry date satisfies the contract's coverage period, (b) the endorsement number (批單號碼) matches identically across the endorsement, premium receipt, and payment certificate, and (c) the payment certificate is properly executed with collector stamp/details and payment date/time (收費時間); any package failing one or more of these documentary criteria must be marked REJECT.",
+  "pilot_anchor_id": "XD-H09",
+  "has_paired_view_b": true,
+  "manifest_disjoint_file_count": 9,
+  "manifest_approx_mb": 10.19,
   "views": {
     "view_a": {
-      "as_of_date": "2026-01-16"
+      "as_of_date": "2026-07-25"
+    },
+    "view_b": {
+      "as_of_date": "2026-07-25",
+      "trigger": "Post-cutoff Kuhanuoxin closeout addendum extends actual construction period to 315 inclusive days and revises settlement to NT$7,560,000 tax-inclusive, updating MOENV fee & stamp tax."
     }
   },
-  "deterministic_checks": [
+  "sop_stage_code": "S04",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
+  "expected_world_actions": [
     {
-      "key": "changliang_required_expiry_date",
-      "type": "date",
-      "tolerance": 0,
-      "description": "Using the project's reported construction commencement date of 2025-12-19 (民國114年12月19日) together with the contract duration, inclusive start-day rule (第7條), and post-completion insurance coverage period (第13條) extracted from the staged contract, determine the contractually required insurance expiry date (YYYY-MM-DD, calendar-date basis).",
-      "counted": true,
-      "topic": "insurance",
-      "rule": "records",
-      "labels": [
-        "契約規定保險屆滿日",
-        "changliang_required_expiry_date"
-      ],
-      "is_computed": true
-    },
-    {
-      "key": "changliang_endorsement_extension_days",
-      "type": "integer",
-      "tolerance": 0,
-      "description": "From the staged employer's liability insurance endorsement (富邦產物雇主意外責任保險批單), compute the exact number of calendar days added by the endorsement effective period (批單有效期間), measured as the calendar-date difference between the extended expiry date and the original policy expiry date (exact integer days).",
-      "counted": true,
-      "topic": "insurance",
-      "rule": "records",
-      "labels": [
-        "批單延長保險天數",
-        "changliang_endorsement_extension_days"
-      ],
-      "is_computed": true
-    },
-    {
-      "key": "changliang_continuous_coverage_days",
-      "type": "integer",
-      "tolerance": 0,
-      "description": "From the staged employer's liability insurance endorsement (富邦產物雇主意外責任保險批單), compute the total continuous coverage span in calendar days from the original policy inception date through the extended expiry date (calendar-date difference, exact integer days).",
-      "counted": true,
-      "topic": "insurance",
-      "rule": "records",
-      "labels": [
-        "延長後累計連續承保天數",
-        "changliang_continuous_coverage_days"
-      ],
-      "is_computed": true
-    },
-    {
-      "key": "changliang_extension_daily_premium_twd",
-      "type": "decimal",
-      "tolerance": 0.01,
-      "description": "From the staged endorsement and premium receipt, divide the additional endorsement premium (NTD, stated face amount) by the endorsement extension duration in calendar days to obtain the daily additional premium rate in NTD/day, rounded to 2 decimal places.",
-      "counted": true,
-      "topic": "insurance",
-      "rule": "records",
-      "labels": [
-        "延長期間每日加繳保費(元/日)",
-        "changliang_extension_daily_premium_twd"
-      ],
-      "is_computed": true
-    },
-    {
-      "key": "changliang_endorsement_documentary_audit",
-      "type": "enum",
-      "tolerance": 0,
-      "options": [
-        "approve_all_endorsement_and_receipt_terms",
-        "reject_number_mismatch_and_blank_receipt",
-        "reject_coverage_expiry_short_of_contract",
-        "hold_for_retest_pending_policy_reissue"
-      ],
-      "description": "Audit submittal XD-40-01-SUB1 against the hospital's three documentary acceptance rules stated in the prompt (extended calendar expiry date vs. contract requirement, exact cross-document endorsement number reconciliation across the endorsement, premium receipt, and payment certificate, and execution of the payment certificate collector/timestamp fields) and select the single governing documentary audit finding and disposition.",
-      "counted": true,
-      "topic": "insurance",
-      "rule": "records",
-      "role": "decision",
-      "stated_as": {
-        "reject_number_mismatch_and_blank_receipt": [
-          "退回補正（批單號碼不一致且繳款證明未填載收費時間及未蓋收款人章）",
-          "REJECT due to endorsement number mismatch and unexecuted payment certificate"
-        ],
-        "approve_all_endorsement_and_receipt_terms": [
-          "核定通過（批單及繳款證明均符合規定）",
-          "APPROVE all endorsement and receipt terms"
-        ],
-        "reject_coverage_expiry_short_of_contract": [
-          "退回補正（延長後保險屆滿日仍短於契約規定）",
-          "REJECT due to coverage expiry shortfall"
-        ],
-        "hold_for_retest_pending_policy_reissue": [
-          "暫緩核定（待重出保單複測）",
-          "HOLD_FOR_RETEST pending policy reissue"
-        ]
-      },
-      "labels": [
-        "雇主意外責任險批單文件審查結論",
-        "changliang_endorsement_documentary_audit"
-      ],
-      "is_computed": false
+      "tool": "rfi_submit",
+      "required_args_subset": {
+        "rfi_id": "XD-40-01-RFI1"
+      }
     }
   ]
 }

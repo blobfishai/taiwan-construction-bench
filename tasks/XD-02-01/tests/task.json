@@ -5,164 +5,54 @@
   "wing_name": "Wing 1: Bid Qualification, Tender Review & Bonding Compliance",
   "category_id": 2,
   "category_slug": "02-contractor-grade-and-capital-cap-review",
-  "practice_area": "Construction Industry Act Compliance",
-  "work_type": "audit",
-  "sop_stages": "Stage 1 (Nodes 1-20)",
+  "sop_stages": "Stage 0-1 (Nodes 1-6, 19-20)",
   "sop_stage_code": "S01",
+  "code_pillars": [
+    "Pillar 7: Grade A/B/C Capital, Bid Caps & Upgrade Volume",
+    "Pillar 7: §30/§18 Superintendent Triggers"
+  ],
+  "pilot_anchor_reference": "XD-H01",
   "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "letter",
-  "as_of_date": "2019-01-28",
-  "item_dates": {
-    "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt": "2018-02-13",
-    "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt": "2018-07-12",
-    "drive/山風一號吊橋-報價0718_redacted.txt": "2018-07-18",
-    "drive/3.預算彙整總表.pdf": "2019-01-28",
-    "drive/16營造業登記證、承攬工程手冊_redacted.txt": "2018-09-27"
-  },
-  "fact_source": "own_event",
-  "event_id": "C02-12",
-  "contract_id": "shanfeng-107",
-  "written_by": "openai",
-  "authored_files": [],
-  "held_back": [],
-  "has_paired_view_b": false,
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
   "expected_world_actions": [
     {
       "tool": "rfi_submit",
       "required_args_subset": {
-        "rfi_id": "XD-02-01-RFI1",
-        "subject_contains": "承攬造價限額"
+        "rfi_id": "XD-02-01-RFI1"
       }
     }
   ],
-  "prompt": "As of 2019-01-28, prepare an internal engineering review letter (action-memo.docx) on 東岳營造有限公司’s potential participation in 107年度山風一號吊橋及周邊設施整修工程. Reconcile the supplier quotations with the 投標須知 provisions governing 營造業資格, substitution of qualifications and 承攬造價限額, and audit the original monetary bases in the 第一次契約變更修正預算彙整總表. Determine what the available records establish about the reason for the contractor’s procurement outcome and state your disposition on the 決定： line. Submit RFI XD-02-01-RFI1 with 承攬造價限額 in the subject, requesting the contemporaneous bidder qualification and award review records needed to substantiate the finding.",
+  "manifest_disjoint_file_count": 4,
+  "manifest_approx_mb": 0.15,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 標案/113年 + 標案/114年 (XD-02-01, Wing 1: Bid Qualification, Tender Review & Bonding Compliance, SOP S01 資格準備與找標等標期 / Stage 0-1 (Nodes 1-6, 19-20)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 7: Grade A/B/C Capital, Bid Caps & Upgrade Volume; Pillar 7: §30/§18 Superintendent Triggers), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
   "views": {
     "view_a": {
-      "as_of_date": "2019-01-28"
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (qc_staffing_min_fulltime_engineers)."
     }
   },
   "deterministic_checks": [
     {
-      "key": "shanfeng_july_supplier_qualification_substitution",
-      "type": "enum",
-      "options": [
-        "supplier_quote_sufficient",
-        "buyer_identity_sufficient",
-        "express_permission_required",
-        "subcontract_intent_sufficient"
-      ],
-      "description": "就山風吊橋七月兩份報價所載買方、供應商及交易範圍，對照投標須知第二節第五、六款，判斷東岳若欲以供應商資格替代其部分營造業投標資格，卷內應具備何種依據。選項依序為供應商報價即可、買方具名即可、招標文件明許方可、分包意向即可。",
-      "counted": true,
-      "topic": "licence_grade",
-      "rule": "records",
-      "labels": [
-        "山風材料商資格替代依據",
-        "shanfeng_july_supplier_qualification_substitution"
-      ],
-      "is_computed": false
+      "key": "site_superintendent_mandatory",
+      "type": "boolean",
+      "description": "Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18"
     },
     {
-      "key": "shanfeng_builder_credentials_opening_treatment",
-      "type": "enum",
-      "options": [
-        "opening_invalid",
-        "award_deferred",
-        "contract_stage_review",
-        "automatic_supplement"
-      ],
-      "description": "將山風吊橋投標須知第二節的資格證件要求、第四節的投標後補正限制及第五節的開標處理規定合併審查。對未依第二節檢附營造業資格文件且招標文件未列為可補正的投標案件，應歸入何種處理程序？選項依序為開標判為無效、暫緩辦理決標、簽約階段審查、逕予通知補正。",
-      "counted": true,
-      "topic": "licence_grade",
-      "rule": "records",
-      "labels": [
-        "山風營造業資格缺件處理",
-        "shanfeng_builder_credentials_opening_treatment"
-      ],
-      "is_computed": false
-    },
-    {
-      "key": "shanfeng_prechange_cap_screen_basis_gap",
+      "key": "qc_staffing_min_fulltime_engineers",
       "type": "integer",
-      "tolerance": 0,
-      "description": "為避免山風吊橋承攬造價限額初審誤用金額，核對第一次契約變更修正預算彙整總表的「原契約金額」與「契約簽訂後預算(發包)金額」，計算兩欄原列總額的絕對差額。採表列新臺幣元原值，不另換算含稅或未稅，不計入變更加減帳，取整元、不作中間捨入。",
-      "counted": true,
-      "topic": "licence_grade",
-      "rule": "records",
-      "labels": [
-        "山風承攬限額初審原始金額差額",
-        "shanfeng_prechange_cap_screen_basis_gap"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "original_contract_field": {
-          "value": 19946561,
-          "file": "drive/3.預算彙整總表.pdf",
-          "quote": "原契約金額                                    19,946,561.00"
-        },
-        "signed_award_budget_field": {
-          "value": 19701000,
-          "file": "drive/3.預算彙整總表.pdf",
-          "quote": "(1)契約簽訂後預算(發包)金額                         19,701,000.00"
-        }
-      }
-    },
-    {
-      "key": "shanfeng_cap_review_transaction_basis",
-      "type": "enum",
-      "options": [
-        "supplier_material_total",
-        "original_budget_total",
-        "award_record_amount",
-        "revised_contract_total"
-      ],
-      "description": "交叉核對山風吊橋兩份材料報價的交易性質、預算彙整總表的契約變更時點與投標須知第二節第九款，判定辦理該款營造業承攬造價限額審查時，應查證哪一類交易金額。選項依序為供應商材料總價、原列預算總額、決標紀錄金額、變更後契約總額。",
-      "counted": true,
-      "topic": "licence_grade",
-      "rule": "records",
-      "labels": [
-        "山風營造業限額查核金額性質",
-        "shanfeng_cap_review_transaction_basis"
-      ],
-      "is_computed": false
-    },
-    {
-      "key": "shanfeng_dongyue_nonaward_cause_disposition",
-      "type": "enum",
-      "options": [
-        "grade_rejection_confirmed",
-        "cap_rejection_confirmed",
-        "withdrawal_confirmed",
-        "cause_unsubstantiated"
-      ],
-      "description": "截至2019-01-28，綜合山風吊橋材料報價的受報價廠商、投標須知所列資格與決標限制，以及預算彙整總表的承攬廠商欄，判定東岳未承攬本案的原因可作何種卷證認定。選項依序為等級不符遭剔除、超出限額遭剔除、自行退出本案、原因尚待查證。",
-      "counted": true,
-      "topic": "licence_grade",
-      "rule": "records",
-      "role": "decision",
-      "stated_as": {
-        "grade_rejection_confirmed": [
-          "確認因營造業等級不符遭剔除",
-          "認定因營造業等級不符未獲決標"
-        ],
-        "cap_rejection_confirmed": [
-          "確認因超出承攬造價限額遭剔除",
-          "認定因超出承攬造價限額未獲決標"
-        ],
-        "withdrawal_confirmed": [
-          "確認東岳自行退出本案",
-          "認定東岳主動放棄投標"
-        ],
-        "cause_unsubstantiated": [
-          "東岳未承攬原因尚待查證",
-          "現有卷證不足以認定未承攬原因"
-        ]
-      },
-      "labels": [
-        "山風東岳未承攬原因認定",
-        "shanfeng_dongyue_nonaward_cause_disposition"
-      ],
-      "is_computed": false
+      "description": "Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4"
     }
   ]
 }

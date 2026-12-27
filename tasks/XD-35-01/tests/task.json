@@ -5,166 +5,69 @@
   "wing_name": "Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control",
   "category_id": 35,
   "category_slug": "35-three-tier-qc-plan-and-self-inspection",
-  "practice_area": "Public Works Quality Management",
-  "work_type": "audit",
-  "sop_stages": "Stage 6 (Nodes 85-96)",
-  "sop_stage_code": "S06",
-  "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "letter",
-  "as_of_date": "2023-12-04",
-  "item_dates": {
-    "drive/露營板自主檢查表1121015.pdf": "2023-10-15",
-    "drive/3.1121204缺失改善_redacted.txt": "2023-12-04"
-  },
-  "fact_source": "own_event",
-  "event_id": "C35-11",
-  "contract_id": "batong-112",
-  "written_by": "google",
-  "authored_files": [],
-  "held_back": [
-    {
-      "sha256": "d99667c5d4e0a47dde271b29d5b2dc20d295d26607688107819aeeb14de13454",
-      "date": "2023-11-15",
-      "figures": []
-    },
-    {
-      "sha256": "aa752869519f81c7e68998cb82f6942b070d9738c6b22492b7bc1e339af5b636",
-      "date": "2023-12-27",
-      "figures": []
-    }
+  "sop_stages": "Stage 5-6 (Nodes 65, 67, 76-79)",
+  "sop_stage_code": "S05",
+  "code_pillars": [
+    "Pillar 7: Three-Tier QC Staffing Thresholds (20M/200M)",
+    "Pillar 4: OSHA Construction Staffing Tiers"
   ],
-  "has_paired_view_b": false,
+  "pilot_anchor_reference": "XD-H08",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits"
+  ],
   "expected_world_actions": [
     {
       "tool": "submittal_disposition_set",
       "required_args_subset": {
-        "submittal_id": "XD-35-01-SUB1",
-        "disposition": "HOLD_FOR_RETEST",
-        "statutory_basis_contains": "自主檢查"
+        "submittal_id": "XD-35-01-SUB1"
       }
     }
   ],
-  "prompt": "As of 2023-12-04, you are the supervising licensed civil engineer reviewing the contractor's corrective-action submittal (岳字第1121204002號, submittal ID XD-35-01-SUB1) for the 112年八通關越道東段設施整修工程 camping-deck (露營板) deficiency cited in the 2023-11-15 inspection notice (玉環字第1121011096號函). Reconcile the contractor's earlier self-inspection record (表3-2 露營板工程自主檢查表) against the 2023-12-04 deficiency-rectification package (施工查驗缺失改善), verify the elapsed rectification duration and nominal member-layout geometry from the inspection criteria, and issue a formal review letter (action-memo.docx) with your disposition on XD-35-01-SUB1.",
+  "manifest_disjoint_file_count": 78,
+  "manifest_approx_mb": 277.48,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 已完工 (XD-35-01, Wing 6: Material Submittals, Lab Testing & Three-Tier Quality Control, SOP S05 施工執行與三級品管人員配置 / Stage 5-6 (Nodes 65, 67, 76-79)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 7: Three-Tier QC Staffing Thresholds (20M/200M); Pillar 4: OSHA Construction Staffing Tiers), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
   "views": {
     "view_a": {
-      "as_of_date": "2023-12-04"
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (osha_required_specialists_count, wbgt_rest_protocol_triggered, qc_staffing_min_fulltime_engineers)."
     }
   },
   "deterministic_checks": [
     {
-      "key": "batong_rectification_elapsed_days",
-      "type": "integer",
-      "tolerance": 0,
-      "description": "Elapsed calendar days from the inspection deficiency notice letter (玉環字第1121011096號函) to the contractor's corrective-action submission letter (岳字第1121204002號), computed as submission date minus notice date (exact integer, in days).",
-      "counted": true,
-      "topic": "quality_plan",
-      "rule": "records",
-      "labels": [
-        "缺失改善提送歷時天數",
-        "batong_rectification_elapsed_days"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "notice_date": {
-          "value": "2023-11-15",
-          "file": "drive/3.1121204缺失改善_redacted.txt",
-          "quote": "依據112年11月15日玉環字第1121011096號函辦理。"
-        },
-        "submission_date": {
-          "value": "2023-12-04",
-          "file": "drive/3.1121204缺失改善_redacted.txt",
-          "quote": "發文日期:中華民國112年12月4日"
-        }
-      }
+      "key": "osha_fulltime_level1_unit_required",
+      "type": "boolean",
+      "description": "Whether 職業安全衛生管理辦法§2-1 requires a dedicated full-time Level-1 safety unit for the combined prime+sub site headcount"
     },
     {
-      "key": "batong_wpc_board_center_pitch_mm",
+      "key": "osha_required_specialists_count",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Nominal center-to-center pitch (中心距, one board width plus one joint spacing) of adjacent WPC decking boards (塑木) per the 材料 and 安裝間距 criteria in 表3-2 露營板工程自主檢查表, in millimeters (mm, exact integer).",
-      "counted": true,
-      "topic": "quality_plan",
-      "rule": "records",
-      "labels": [
-        "塑木板中心間距(mm)",
-        "batong_wpc_board_center_pitch_mm"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "wpc_board_width_cm": {
-          "value": 14,
-          "file": "drive/露營板自主檢查表1121015.pdf",
-          "quote": "塑木250cmx14cmx2cm"
-        },
-        "wpc_board_gap_mm": {
-          "value": 10,
-          "file": "drive/露營板自主檢查表1121015.pdf",
-          "quote": "塑木板-10mm"
-        }
-      }
+      "description": "Minimum licensed 職業安全衛生管理員 count under 附表二 for construction (第一類事業)"
     },
     {
-      "key": "batong_steel_tube_clear_gap_cm",
-      "type": "integer",
-      "tolerance": 0,
-      "description": "Nominal clear face-to-face gap (淨間距) between adjacent stainless steel square tubes (不鏽鋼方管) derived from the tube cross-sectional width under 材料 and center-to-center spacing under 安裝間距 in 表3-2 露營板工程自主檢查表, in centimeters (cm, exact integer).",
-      "counted": true,
-      "topic": "quality_plan",
-      "rule": "records",
-      "labels": [
-        "不鏽鋼方管淨間距(cm)",
-        "batong_steel_tube_clear_gap_cm"
-      ],
-      "is_computed": true,
-      "inputs": {
-        "steel_tube_ctc_spacing_cm": {
-          "value": 30,
-          "file": "drive/露營板自主檢查表1121015.pdf",
-          "quote": "不鏽鋼方管-心對心30cm"
-        },
-        "steel_tube_width_cm": {
-          "value": 10,
-          "file": "drive/露營板自主檢查表1121015.pdf",
-          "quote": "不鏽鋼方管 250cmx10cmx10cmx2cm"
-        }
-      }
+      "key": "wbgt_rest_protocol_triggered",
+      "type": "boolean",
+      "description": "Whether the recorded outdoor WBGT exceeds Taiwan 高溫作業勞工作息時間標準§5 continuous-work limit"
     },
     {
-      "key": "batong_deck_rectification_disposition",
-      "type": "enum",
-      "options": [
-        "APPROVE",
-        "REJECT",
-        "HOLD_FOR_RETEST"
-      ],
-      "description": "Disposition for the contractor's 2023-12-04 camping-deck deficiency rectification submittal (岳字第1121204002號, submittal ID XD-35-01-SUB1) under three-tier QC re-verification standards: APPROVE (accept and close deficiency), REJECT (reject repair and order rework), or HOLD_FOR_RETEST (hold pending re-inspection and verification records).",
-      "counted": true,
-      "topic": "quality_plan",
-      "rule": "records",
-      "role": "decision",
-      "stated_as": {
-        "APPROVE": [
-          "同意備查",
-          "核定結案",
-          "准予通過"
-        ],
-        "REJECT": [
-          "退回重作",
-          "不予同意",
-          "駁回改善"
-        ],
-        "HOLD_FOR_RETEST": [
-          "暫緩核備",
-          "待現場複驗",
-          "補附複查量測紀錄後再行複驗"
-        ]
-      },
-      "labels": [
-        "露營板缺失改善審查決定",
-        "batong_deck_rectification_disposition"
-      ],
-      "is_computed": false
+      "key": "site_superintendent_mandatory",
+      "type": "boolean",
+      "description": "Whether a licensed Site Superintendent (工地主任) is legally mandatory under 營造業法§30 / 施行細則§18"
+    },
+    {
+      "key": "qc_staffing_min_fulltime_engineers",
+      "type": "integer",
+      "description": "Minimum dedicated full-time QC engineers (專任品管人員) required under 公共工程施工品質管理作業要點§4"
     }
   ]
 }

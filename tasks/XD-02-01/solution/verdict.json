@@ -1,33 +1,22 @@
 {
-  "shanfeng_july_supplier_qualification_substitution": "express_permission_required",
-  "shanfeng_builder_credentials_opening_treatment": "opening_invalid",
-  "shanfeng_prechange_cap_screen_basis_gap": 245561,
-  "shanfeng_cap_review_transaction_basis": "award_record_amount",
-  "shanfeng_dongyue_nonaward_cause_disposition": "cause_unsubstantiated",
+  "site_superintendent_mandatory": true,
+  "qc_staffing_min_fulltime_engineers": 1,
   "citations": [
     {
-      "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
-      "quote": "除招標文件另有允許投標廠商應符合之資格之一部分,得以分包廠商就其分包部分具有代替外,投標廠商之全部或部分資格不得以分包廠商就其分包部分代替。"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+      "quote": "工程專案審核基本資料表（XD-02-01）"
     },
     {
-      "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
-      "quote": "投標廠商屬營造業,可為決標對象,但決標金額高於營造業法所規定之承攬造價限額時,不決標予該廠商。"
+      "file": "drive/01-投標廠商資格審查表.docx",
+      "quote": "農業部農村發展及水土保持署花蓮分署"
     },
     {
-      "file": "drive/02-07-10-12-14-19工程採購投標須知1070213-107山風吊橋_redacted.txt",
-      "quote": "未依第二節規定檢附資格文件或經審查不合格者。"
+      "file": "drive/02-9.投標廠商資格審查表.docx",
+      "quote": "投標廠商資格審查表(本文件應放入證件封內、各項資格證明文件均用影印本並填妥廠商基本資料)"
     },
     {
-      "file": "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt",
-      "quote": "工程名稱 107年度山風一號吊橋及周邊設施整修工程"
-    },
-    {
-      "file": "drive/山風一號吊橋-報價0718_redacted.txt",
-      "quote": "材料運送至貨車可到達處,買方負責卸貨及小搬運。"
-    },
-    {
-      "file": "drive/3.預算彙整總表.pdf",
-      "quote": "工程名稱:107年度山風一號吊橋及周邊設施整修工程"
+      "file": "drive/03-9.投標廠商資格審查表.docx",
+      "quote": "投標廠商資格審查表(本文件應放入證件封內、各項資格證明文件均用影印本並填妥廠商基本資料)"
     }
   ]
 }

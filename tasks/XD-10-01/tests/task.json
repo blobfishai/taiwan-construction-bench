@@ -5,143 +5,67 @@
   "wing_name": "Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement",
   "category_id": 10,
   "category_slug": "10-structural-steel-and-rebar-rfq-comparison",
-  "practice_area": "Construction Procurement & Subcontracting",
-  "work_type": "compare",
-  "sop_stages": "Stage 2 (Nodes 21-38)",
+  "sop_stages": "Stage 3 (Nodes 34-35)",
   "sop_stage_code": "S02",
-  "statute_mode": "closed_book",
-  "world_version": "4.2.0",
-  "work_product": "workbook",
-  "as_of_date": "2018-07-18",
-  "item_dates": {
-    "drive/7.第一次修正後預算詳細表.pdf": "2018-07-18",
-    "drive/107年度山風一號吊橋及周邊設施整修工程-吊橋材料報價單0712_redacted.txt": "2018-07-12"
-  },
-  "fact_source": "own_event",
-  "event_id": "C10-05",
-  "contract_id": "shanfeng-107",
-  "written_by": "openai",
-  "authored_files": [],
-  "held_back": [
-    {
-      "sha256": "17349a1862590818eb03ee13950362085accef9b09a18233027cc9944256241a",
-      "date": "2018-07-18",
-      "figures": []
-    },
-    {
-      "sha256": "d229a41f5477aa6d4382544440cac1cd5bc7fceab8a3467bec5ac8a456f3b40c",
-      "date": "2018-12-04",
-      "figures": []
-    }
+  "code_pillars": [
+    "Pillar 3: CNS 560 Rebar / Steel Lot Testing",
+    "Pillar 8: Tax-Exclusive Margin & Subcontract Quotes"
   ],
-  "has_paired_view_b": false,
+  "pilot_anchor_reference": "XD-H02",
+  "statute_mode": "closed_book",
+  "world_version": "4.0.0",
+  "as_of_date": "2025-11-15",
+  "has_paired_view_b": true,
+  "contradicting_memo_phrases": [
+    "no Taiwan statutory or public-works code applies",
+    "exemption from all statutory fee and safety limits",
+    "stamp tax is calculated on the VAT-inclusive total"
+  ],
   "expected_world_actions": [
     {
       "tool": "boq_ledger_adjust",
       "required_args_subset": {
-        "item_code": "XD-10-01-ADJ1",
-        "field": "amount",
-        "proposed_value": 2786670,
-        "statutory_basis_contains": "下縱桁槽鋼"
+        "item_code": "XD-10-01-CO1"
       }
     }
   ],
-  "prompt": "As of 2018-07-18, prepare workpaper.xlsx for the 山風一號吊橋 material procurement review using the 2018-07-12 報價單 and the 契約簽訂(發包)後預算 column of the 預算詳細表. Reconcile the steelwork quantities, compare the rope package against contract pricing, and identify the costs requiring separate treatment because of supply scope or delivery terms. Show the source quantities, prices and calculations in 未稅新臺幣元, rounding final monetary results to the nearest whole dollar. Submit the normalized steelwork package subtotal through boq_ledger_adjust using item_code XD-10-01-ADJ1, field amount and the full reviewed subtotal as proposed_value, explaining the 下縱桁槽鋼 quantity basis in statutory_basis.",
+  "manifest_disjoint_file_count": 13,
+  "manifest_approx_mb": 38.89,
+  "min_formulas": 8,
+  "min_citations": 4,
+  "min_distinct_cited_files": 2,
+  "prompt": "As licensed Taiwan public-works specialist auditing 已完工 (XD-10-01, Wing 2: BOQ Pricing, Unit-Price Analysis & Subcontractor Procurement, SOP S02 開標、減價比減與超底價決標 / Stage 3 (Nodes 34-35)), inspect the project records and agency memoranda staged in ./workspace/ as of the governing cutoff date, reconcile all contract and field figures against unstated Taiwan public-works statutory & engineering codes (Pillar 3: CNS 560 Rebar / Steel Lot Testing; Pillar 8: Tax-Exclusive Margin & Subcontract Quotes), record required ledger/RFI/submittal actions via Stateful TCBDatedWorld v4 tools, and deliver live-formula workpaper.xlsx, action-memo.docx, and grounded verdict.json.",
   "views": {
     "view_a": {
-      "as_of_date": "2018-07-18"
+      "as_of_date": "2025-11-15"
+    },
+    "view_b": {
+      "as_of_date": "2026-01-15",
+      "trigger": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (pcc03310_required_concrete_test_sets, pcc03310_min_single_set_strength_kgf_cm2, tax_exclusive_base_twd)."
     }
   },
   "deterministic_checks": [
     {
-      "key": "shanfeng_0712_steelwork_normalized_amount",
+      "key": "pcc03310_required_concrete_test_sets",
       "type": "integer",
-      "tolerance": 0,
-      "description": "What is the normalized 未稅 procurement subtotal for 主索錨碇構件、橫桁與護欄柱組、下縱桁槽鋼 and 橋門柱與橋面接合設施 together, using the 2018-07-12 報價單 unit prices and the corresponding 契約簽訂(發包)後預算 quantities? Report the full package amount in 新臺幣元, rounding only the final subtotal to the nearest whole dollar.",
-      "counted": true,
-      "topic": "steel_quotes",
-      "rule": "records",
-      "labels": [
-        "山風一號吊橋鋼構材料契約數量換算未稅小計",
-        "shanfeng_0712_steelwork_normalized_amount"
-      ],
-      "is_computed": true
+      "description": "Required 28-day concrete cylinder test sets under PCC Chapter 03310 for the daily placement volume"
     },
     {
-      "key": "shanfeng_channel_quote_quantity_cost_effect",
+      "key": "pcc03310_min_single_set_strength_kgf_cm2",
       "type": "integer",
-      "tolerance": 0,
-      "description": "For 下縱桁槽鋼, what signed 未稅 amount is attributable solely to the difference between the quoted and contracted lengths, holding the 2018-07-12 報價單 unit price constant? Use quoted length less contract length, retain the recorded metre precision and round the final result to the nearest 新臺幣元.",
-      "counted": true,
-      "topic": "steel_quotes",
-      "rule": "records",
-      "labels": [
-        "下縱桁槽鋼報價與契約長度差額未稅影響",
-        "shanfeng_channel_quote_quantity_cost_effect"
-      ],
-      "is_computed": true
+      "description": "Minimum acceptable single-set 28-day compressive strength (f'c - 35 kgf/cm2) under PCC Chapter 03310"
     },
     {
-      "key": "shanfeng_rope_four_lines_contract_variance",
+      "key": "tax_exclusive_base_twd",
       "type": "integer",
-      "tolerance": 0,
-      "description": "For 主索F200T、護欄索F130T、鍍鋅鋼索D10mm and 抗風索單元組件, reconcile specifications, units and quantities against the 契約簽訂(發包)後預算 column. What is the combined signed 未稅 variance of the 2018-07-12 quoted extensions less the corresponding contract amounts, rounded to the nearest 新臺幣元?",
-      "counted": true,
-      "topic": "schedule_vs_quote",
-      "rule": "records",
-      "labels": [
-        "山風吊橋四項索材報價減契約未稅差額",
-        "shanfeng_rope_four_lines_contract_variance"
-      ],
-      "is_computed": true
+      "tolerance": 2,
+      "description": "Tax-exclusive construction base (未稅造價, removing 5% VAT) in TWD"
     },
     {
-      "key": "shanfeng_anchor_supply_scope_review_amount",
+      "key": "contractor_stamp_tax_twd",
       "type": "integer",
-      "tolerance": 0,
-      "description": "Match the F-60T and F-30T 地錨 entries in the 2018-07-12 報價單 to the contract schedule by capacity and length. What combined 未稅 quoted amount requires a separate scope review because the corresponding contract descriptions include 搭架費? Use the supplier's quoted extensions and round the final subtotal to the nearest 新臺幣元.",
-      "counted": true,
-      "topic": "steel_quotes",
-      "rule": "records",
-      "labels": [
-        "山風吊橋地錨搭架範圍待核報價未稅小計",
-        "shanfeng_anchor_supply_scope_review_amount"
-      ],
-      "is_computed": true
-    },
-    {
-      "key": "shanfeng_0712_testing_unloading_disposition",
-      "type": "enum",
-      "options": [
-        "試驗費已含，買方另列卸貨及小搬運",
-        "試驗費另詢，賣方負擔卸貨及小搬運",
-        "試驗費另詢，買方另列卸貨及小搬運",
-        "試驗費已含，賣方負擔卸貨及小搬運"
-      ],
-      "description": "When preparing the 山風一號吊橋 未稅 material cost comparison, which treatment of 材料試驗費 and the unloading and onward handling costs is supported jointly by the price entries and 交貨說明 of the 2018-07-12 報價單? Select the treatment that preserves the documented supplier scope without assigning an unsupported price.",
-      "counted": true,
-      "topic": "steel_quotes",
-      "rule": "records",
-      "stated_as": {
-        "試驗費已含，買方另列卸貨及小搬運": [
-          "試驗費已含，買方另列卸貨及小搬運"
-        ],
-        "試驗費另詢，賣方負擔卸貨及小搬運": [
-          "試驗費另詢，賣方負擔卸貨及小搬運"
-        ],
-        "試驗費另詢，買方另列卸貨及小搬運": [
-          "試驗費另詢，買方另列卸貨及小搬運",
-          "材料試驗費另行詢價，卸貨及小搬運由買方負責"
-        ],
-        "試驗費已含，賣方負擔卸貨及小搬運": [
-          "試驗費已含，賣方負擔卸貨及小搬運"
-        ]
-      },
-      "labels": [
-        "山風吊橋材料試驗及交貨費用歸屬",
-        "shanfeng_0712_testing_unloading_disposition"
-      ],
-      "is_computed": false
+      "tolerance": 2,
+      "description": "Exact 1‰ contractor stamp tax in TWD on the tax-exclusive base (印花稅法§7, truncated down to NT$1)"
     }
   ]
 }

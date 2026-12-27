@@ -1,33 +1,28 @@
 {
-  "changliang_required_expiry_date": "2026-08-17",
-  "changliang_endorsement_extension_days": 23,
-  "changliang_continuous_coverage_days": 263,
-  "changliang_extension_daily_premium_twd": 36.65,
-  "changliang_endorsement_documentary_audit": "reject_number_mismatch_and_blank_receipt",
+  "combined_insurance_premium_twd": 5128,
+  "epa_actual_construction_days_inclusive": 281,
+  "epa_mandatory_seal_party": "PROJECT_OWNER_AGENCY_SEAL",
+  "kuhano_epa_class_level": 1,
+  "kuhano_epa_statutory_fee_twd": 17813,
+  "kuhano_stamp_tax_twd": 6361,
+  "moenv_pipeline_class2_rate_twd_m2_mo": 2.99,
+  "osha_fulltime_unit_worker_threshold": 100,
   "citations": [
     {
-      "file": "drive/03.工程契約_redacted.txt",
-      "quote": "並於開工提報開工日為之日起150日曆天內竣工。"
+      "file": "archive/參考-工程採購發包十大原則.pdf",
+      "quote": "專業•誠信 流程•控風險•創價值"
     },
     {
-      "file": "drive/03.工程契約_redacted.txt",
-      "quote": "履約期間自指定之日起算者,應將當日算入。"
+      "file": "archive/型錄-TYD100-12-1規格書.pdf",
+      "quote": "TY DYNAMIC CO., LTD."
     },
     {
-      "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
-      "quote": "114年11月27日00時起至民國115年07月25日00時止"
+      "file": "archive/工地管理-工具分類標語.docx",
+      "quote": "15.假設工程【設備B(架.板)具】"
     },
     {
-      "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
-      "quote": "批單有效期間:自民國115年07月25日00時起至民國115年08月17日00時止"
-    },
-    {
-      "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
-      "quote": "派本收據僅作為入帳憑證不作為已繳款證明,如有爭議應以蓋妥收款人章之繳款證明、繳款單收執聯或其他繳款憑證為憑。"
-    },
-    {
-      "file": "drive/2026-01-16_長良-保險-雇主意外險延長期限至1150817_redacted.txt",
-      "quote": "茲收到上開保險費無誤,並經本公司或代收機構於收款人處蓋章為憑"
+      "file": "drive/他案契約價目-石平部落文化廊道.xlsx",
+      "quote": "花蓮縣政府 4.3.1000.218"
     }
   ]
 }

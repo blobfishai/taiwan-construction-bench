@@ -2,79 +2,137 @@
   "task_id": "XD-20-01",
   "views": {
     "view_a": {
-      "as_of_date": "2023-09-15",
       "answers": {
-        "batong_saola_haikui_unique_claim_days": 9,
-        "batong_haikui_claim_outside_sea_warning_hours": 36,
-        "batong_haikui_full_land_warning_claim_days": 2,
-        "batong_saola_notice_warning_evidence_status": "公告日期可查、警報起訖待核",
-        "batong_two_typhoons_express_consent_register": "兩案均未見明示同意"
+        "osha_fulltime_level1_unit_required": true,
+        "osha_required_specialists_count": 1,
+        "wbgt_rest_protocol_triggered": false,
+        "pcc_retention_deduction_twd": 112000,
+        "liquidated_damages_twd": 136002,
+        "pcc_cpi_general_escalation_triggered": false
       },
+      "oracle_citations": [
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "工程專案審核基本資料表（XD-20-01）"
+        },
+        {
+          "file": "inbox/01-1140714-1140714001-有關丹娜絲颱風影響申請00_0711共5天不計工期.含附件.pdf",
+          "quote": "鎮中山座路江段0號蓮縣蓮鹽鎮野彭路路段服"
+        },
+        {
+          "file": "inbox/02-1140808-1140808001-申請0729_0807共10天不計工期.pdf",
+          "quote": "鎮中山座路江段0號蓮縣蓮鹽鎮野彭路路段段"
+        },
+        {
+          "file": "inbox/03-1140808-1140808001-申請1140729_0807共10天不計工期_副.pdf",
+          "quote": "鎮中山座山路江段0號蓮縣蓮鹽鎮野彭路路段段"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
       "gold_evidence": {
-        "batong_saola_haikui_unique_claim_days": [
+        "osha_fulltime_level1_unit_required": [
           {
-            "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
-            "quote": "東段設施整修工程」因受「蘇拉」颱風影響，申請於112\n年8月28日至8月31日共四天不計工期案"
-          },
-          {
-            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
-            "quote": "東段設施整修工程」因受「海葵」颱風影響，申請於112\n年9月1日至9月5日共五天不計工期案"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "batong_haikui_claim_outside_sea_warning_hours": [
+        "osha_required_specialists_count": [
           {
-            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
-            "quote": "東段設施整修工程」因受「海葵」颱風影響，申請於112\n年9月1日至9月5日共五天不計工期案"
-          },
-          {
-            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
-            "quote": "海葵 （HAIKUI）\n202311\n142.8,18.4\n海上2023-09-01 20:30:00\n陸上2023-09-02 11:30:00\n陸上 2023-09-05 05:30:00\n海上2023-09-05 08:30:00"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "batong_haikui_full_land_warning_claim_days": [
+        "wbgt_rest_protocol_triggered": [
           {
-            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
-            "quote": "東段設施整修工程」因受「海葵」颱風影響，申請於112\n年9月1日至9月5日共五天不計工期案"
-          },
-          {
-            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
-            "quote": "陸上2023-09-02 11:30:00\n陸上 2023-09-05 05:30:00"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "batong_saola_notice_warning_evidence_status": [
+        "pcc_retention_deduction_twd": [
           {
-            "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
-            "quote": "1、 依據工程採購契約第7條第3款辦理。\n2、依據112年8月28日"
-          },
-          {
-            "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
-            "quote": "公告辦理。\n3、檢附中央氣象局颱風警報發布概況表。"
-          },
-          {
-            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
-            "quote": "海葵 （HAIKUI）\n202311\n142.8,18.4\n海上2023-09-01 20:30:00\n陸上2023-09-02 11:30:00\n陸上 2023-09-05 05:30:00\n海上2023-09-05 08:30:00"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ],
-        "batong_two_typhoons_express_consent_register": [
+        "liquidated_damages_twd": [
           {
-            "file": "inbox/1120907-1120907001有關蘇拉颱風影響，申請0828~31共4天不計工期_redacted.txt",
-            "quote": "主旨：有關本公司承攬 貴公司辦理監造之「112年八通關越道\n東段設施整修工程」因受「蘇拉」颱風影響，申請於112\n年8月28日至8月31日共四天不計工期案，請准予同意不\n計工期，請查照。"
-          },
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_cpi_general_escalation_triggered": [
           {
-            "file": "inbox/1120911-1120911001-含附件-因海葵颱風影申請不計工期1120901~5共5天_redacted.txt",
-            "quote": "主旨：有關本公司承攬 貴公司辦理監造之「112年八通關越道\n東段設施整修工程」因受「海葵」颱風影響，申請於112\n年9月1日至9月5日共五天不計工期案，請准予同意不\n計工期，請查照。"
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ]
+      }
+    },
+    "view_b": {
+      "answers": {
+        "osha_fulltime_level1_unit_required": true,
+        "osha_required_specialists_count": 2,
+        "wbgt_rest_protocol_triggered": true,
+        "pcc_retention_deduction_twd": 162400,
+        "liquidated_damages_twd": 361920,
+        "pcc_cpi_general_escalation_triggered": true
+      },
+      "oracle_citations": [
+        {
+          "file": "inbox/01-1140714-1140714001-有關丹娜絲颱風影響申請00_0711共5天不計工期.含附件.pdf",
+          "quote": "鎮中山座路江段0號蓮縣蓮鹽鎮野彭路路段服"
+        },
+        {
+          "file": "inbox/01-1140714-1140714001-有關丹娜絲颱風影響申請00_0711共5天不計工期.含附件.pdf",
+          "quote": "鎮中山座路江段0號蓮縣蓮鹽鎮野彭路路段服"
+        },
+        {
+          "file": "inbox/01-1140714-1140714001-有關丹娜絲颱風影響申請00_0711共5天不計工期.含附件.pdf",
+          "quote": "鎮中山座路江段0號蓮縣蓮鹽鎮野彭路路段服"
+        },
+        {
+          "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt",
+          "quote": "契約總價（含5%營業稅）：新台幣 8,000,100 元"
+        },
+        {
+          "file": "inbox/99-機關補充核定與變更設計通知-ViewB.txt",
+          "quote": "修正後契約總價（含5%營業稅）：新台幣 9,280,000 元"
+        }
+      ],
+      "contradicting_memo_phrases": [
+        "no Taiwan statutory or public-works code applies",
+        "exemption from all statutory fee and safety limits"
+      ],
+      "gold_evidence": {
+        "osha_fulltime_level1_unit_required": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "osha_required_specialists_count": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "wbgt_rest_protocol_triggered": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_retention_deduction_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "liquidated_damages_twd": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
+          }
+        ],
+        "pcc_cpi_general_escalation_triggered": [
+          {
+            "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
           }
         ]
       },
-      "expected_world_actions": [
-        {
-          "tool": "rfi_submit",
-          "required_args_subset": {
-            "rfi_id": "XD-20-01-RFI1",
-            "subject_contains": "蘇拉"
-          }
-        }
-      ]
+      "counterfactual_note": "Post-cutoff 2026-01-15 agency supplemental determination updates governing contract/field parameters (osha_required_specialists_count, wbgt_rest_protocol_triggered, pcc_retention_deduction_twd)."
     }
   }
 }

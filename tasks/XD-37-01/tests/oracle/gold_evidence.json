@@ -1,52 +1,22 @@
 {
-  "shanfeng_board_posted_duration_days": [
+  "workzone_required_diamond_sign_side_cm": [
     {
-      "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
-      "quote": "自民留107年8月13日至108年6月8日"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "shanfeng_inspection_to_deadline_days": [
+  "workzone_flashing_lamp_compliant": [
     {
-      "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
-      "quote": "檢送107年12月4日本處「107年度山風一號吊橋及周邊設"
-    },
-    {
-      "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
-      "quote": "請承商於107年12月14日前完成改善。"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "shanfeng_accident_escalation_span_hours": [
+  "noise_zone_evening_leq_db": [
     {
-      "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
-      "quote": "1 小時内工務段製\n作「勞工傷亡職業\n災寄通報單」電傳\n工程處劳安科"
-    },
-    {
-      "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
-      "quote": "4 小時內屬重大職\n災事件由本局工務\n組勞安科將「勞工\n傷亡職業災害通報\n單」電傳及E-mail\n至交通部重大工程\n督導會報"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ],
-  "shanfeng_rectification_package_audit_finding": [
+  "noise_zone_night_lmax_db": [
     {
-      "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
-      "quote": "並以正式公文檢送改善完成結果及照片等資料至監造單位"
-    },
-    {
-      "file": "drive/1071213-秉發107832(附件)-山風一號-工程查驗缺失改善覆函_redacted.txt",
-      "quote": "4 小時內屬重大職\n災事件由本局工務\n組勞安科將「勞工\n傷亡職業災害通報\n單」電傳及E-mail\n至交通部重大工程\n督導會報"
-    }
-  ],
-  "shanfeng_rectification_submittal_disposition": [
-    {
-      "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
-      "quote": "一、依旨揭工程契約第11條工程品管規定辦理。"
-    },
-    {
-      "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
-      "quote": "請承商於107年12月14日前完成改善。"
-    },
-    {
-      "file": "inbox/1071212-展收1071003522-山風一號-檢送12月4日工程施工查驗紀錄表查驗缺失於12月14日前改善_redacted.txt",
-      "quote": "並以正式公文檢送改善完成結果及照片等資料至監造單位"
+      "file": "inbox/00-專案工程核定基本資料與監造備忘錄.txt"
     }
   ]
 }
